@@ -34,7 +34,7 @@ Flashscore downloads (2026-12-20, the user asked for "all the data_gaps we need 
 - Darts (B11) collector: oddsportal_bt/collect_darts_fs.py -> tracking/darts/darts_fs.db. PDC TV majors + Players Championship 1–34, from 2017/18 (Flashscore keeps no older darts stats).
 - Darts stats need GraphQL `dts` with providerId=7 (football uses 101), and players are matched by the feed's JA/JB ids, not PX/PY.
 - Target markets: SportyBet Total 180s (lines 3.5–9.5), player total 180s (0.5–6.5), 1st set total legs. Not backtested yet.
-- Darts download finished 2026-12-20: 67,800 matches (TV 5,947, Players Championship 33,343, MODUS 2020–26 28,510). MODUS is about 4,800 matches a year. Flashscore result feeds need more than 30 pages for it.
+- Darts download finished 2026-12-20: 67,800 matches (TV 5,947, Players Championship 33,343, MODUS 2020–26 28,510). But 180s, averages and checkouts exist for only about 5,900 (TV majors + MODUS 2020). Players Championship and MODUS 2021+ have legs only. has_stats=1 in darts_fs.db means "any stat row", not "has 180s". Flashscore result feeds need more than 30 pages for it.
 - Other free gaps fetched by oddsportal_bt/collect_free_gaps.py: MoneyPuck shots 2015–26 (tracking/moneypuck/), TennisMyLife ATP main tour 2018–26 with serve stats, nflverse 2025 weekly player stats (file renamed by nflverse to stats_player_week_2025.csv).
 - Understat was down on 2026-12-20, so B3 is still open.
 - Baseball (user asked 2026-12-20): oddsportal_bt/collect_baseball.py -> tracking/baseball/, MLB + winter leagues (LMP, LVBP, LIDOM, ABL) 2015–26, 41,373 games with inning scores. SportyBet baseball lines looked 50/50-only in the off-season census.
