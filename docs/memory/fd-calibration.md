@@ -111,3 +111,20 @@ Rule added 2026-12-20, prompted by the Adelaide (A-League) leg on V64MXD:
 - V64MXD was rebooked without the Adelaide leg as M8GP8S: 37 legs, odds 5,609.
 
 Caveat: these rates cover all games. The legs we pick are the ones where SportyBet's price disagrees with the model, so their true rate may be a little lower. Related: [[betting-tracker-scorecard]], [[calculated-risk-plan]].
+
+Flashscore stat markets (2026-12-20):
+- Scripts: oddsportal_bt/fl_backtest.py (32k games, 22 leagues, FT and 1H) and fl_sr_compare.py (1,558 games present in both Flashscore and Sportradar).
+- Passing:
+  - 1H corners
+  - 1H SOT
+  - offsides Unders
+  - offsides Overs, from the 0.85 band only
+- Corners are identical in both feeds.
+- Throw-ins disagree between the feeds (Sportradar counts about 1.1 fewer; only 28% identical), so they are capped at Tier 2.
+- longshot.py fl_tier() reads reports/fl_calib.json.
+- fb_stats_picks.py now also writes fb_stats_every_{date}.json (every leg per game; `--min-gap 0` applies the 0–15-point rule), and longshot.py reads it.
+- The combined Tier 1 ticket MWXMTC (37 legs, odds 7,059, booked 2026-12-20 ~08:45) replaced M8GP8S.
+  - It adds Heidenheim 1H home corners U4.5, Freiburg 1H home bookings U1.5, and Thun v Sion 1H Sion U1.5.
+  - It drops 3 legs whose price fell below 1.20.
+  - Builder: book_tier1_all.py.
+- Details are in tracking/TESTED_MARKETS.md.

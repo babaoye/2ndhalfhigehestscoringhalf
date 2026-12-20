@@ -230,3 +230,40 @@ Rules a leg must meet:
 - `cricket_picks.py` correctly found 0 legs today. It's wired into `longshot.py` and will pick up IPL and PSL legs in season.
 
 **Improvement to make before the IPL:** a separate run spread for each competition, instead of one pooled figure.
+
+
+## Flashscore stat markets (tested 20 Dec 2026, `oddsportal_bt/fl_backtest.py` → `reports/fl_calib.json`)
+
+**Data:** `oddsportal_bt/flashscore.db`, 31,986 games, the 22 FootyStats leagues, 2022/23 to now, team stats for the full game and the 1st half. TEST period: from 2025-07-01. The test replays the LIVE model (`fb_stats_picks.py` model2) on every game.
+
+**Feed check** (`fl_sr_compare.py` → `reports/fl_sr_compare.json`): the same 1,558 games compared in Flashscore and in Sportradar, the feed SportyBet settles on.
+
+| Stat | Same count | Within 1 | Mean diff (Sportradar − Flashscore) | Verdict |
+|---|---|---|---|---|
+| Corners, full game and 1H | 100% | 100% | 0.00 | Trusted |
+| Offsides, full game | 85% | 97% | −0.11 | Trusted |
+| Offsides, 1H | 92% | 99% | −0.06 | Trusted |
+| SOT, 1H | 70% | 96% | 0.00 | Trusted |
+| SOT, full game | 49% | 87% | −0.07 | Already validated on FootyStats |
+| Throw-ins, full game | 28% | 61% | −1.13 | **Not trusted: capped at Tier 2** |
+| Fouls, full game | 34% | 70% | −0.89 | Not used |
+
+**Results: how often the model's 80%+ calls came in, overall (TEST in brackets):**
+
+| Market | 0.80 band | 0.85 band | 0.90+ band | Verdict |
+|---|---|---|---|---|
+| 1H corners, team Over / Under | 83.7% (84) / 83.9% (84) | 88.7 / 87.1 | 92.9 / 92.7 | **PASS** |
+| 1H corners, match Over / Under | 83.6% (83) / 83.1% (83) | 87.3 / – | – | **PASS** (5 leagues under 80% on match Under) |
+| 1H SOT, team Over / Under | 82.7% (82) / 84.8% (84) | 88.2 / 87.3 | 93.8 / 92.6 | **PASS** |
+| 1H SOT, match Over / Under | 82.7% (84) / 84.9% (84) | 89.6 / – | 92.4 / – | **PASS** |
+| Offsides, team Under / match Under | 83.5% (83) / 83.0% (82) | 86.9 / 86.8 | 92.9 / 92.7 | **PASS** |
+| Offsides, team Over / match Over | 78.9% / 81.3% | 85.1 / 85.7 | 90.1 / 91.3 | Pass from the 0.85 band only |
+| 1H offsides, team Under | 83.6% (84) | 86.9 | 88.5 | **PASS**, but SportyBet has no 1H offsides market |
+| 1H offsides Over, match Under | 69.9–81.9% | | | FAIL |
+| Throw-ins (all) | 82.7–85.8% | 87.7–90.5 | 92–95 | Pass on Flashscore, but the feeds disagree: **Tier 2 max** |
+| Full-game corners and SOT (cross-check) | 81.5–88.0% | 87–93 | 92–95 | Agrees with FootyStats. SOT team/match Over pass only from 0.85 |
+
+**Wiring:**
+- `longshot.py` `fl_tier()` uses the leg's band in `fl_calib`, capped by the league's own 80%+ record (150+ games). It covers market ids 177, 900302/3 (1H corners), 900550, 900654/5 (1H SOT), 900396, 900568/9 (offsides) and 900769, 900778/9, 900782 (throw-ins, Tier 2 max).
+- `fb_stats_picks.py` now also writes `fb_stats_every_{date}.json`: every qualifying leg of a game, not just one per game. `longshot.py` reads it, so a game's best-tier leg is used. `--min-gap 0` applies the user's 0–15-point rule.
+- Goal kicks, tackles, woodwork and shots outside the box are not tested: Flashscore has them for the current season only.

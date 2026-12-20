@@ -1,0 +1,9094 @@
+{
+ "belgium/jupiler-pro-league | corners/ft/team Over": {
+  "0.70": [
+   1631,
+   2206
+  ],
+  "0.80+": [
+   1777,
+   2057
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/ft/team Under": {
+  "0.70": [
+   1670,
+   2125
+  ],
+  "0.80+": [
+   1892,
+   2148
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/ft/tot Over": {
+  "0.70": [
+   1013,
+   1326
+  ],
+  "0.80+": [
+   20,
+   26
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/ft/tot Under": {
+  "0.70": [
+   996,
+   1291
+  ],
+  "0.80+": [
+   26,
+   31
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/h1/team Over": {
+  "0.70": [
+   1011,
+   1327
+  ],
+  "0.80+": [
+   2100,
+   2400
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/h1/team Under": {
+  "0.70": [
+   1152,
+   1493
+  ],
+  "0.80+": [
+   2942,
+   3340
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/h1/tot Over": {
+  "0.70": [
+   616,
+   785
+  ],
+  "0.80+": [
+   744,
+   876
+  ]
+ },
+ "belgium/jupiler-pro-league | corners/h1/tot Under": {
+  "0.70": [
+   850,
+   1085
+  ],
+  "0.80+": [
+   240,
+   292
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/ft/team Over": {
+  "0.70": [
+   877,
+   1205
+  ],
+  "0.80+": [
+   1407,
+   1691
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/ft/team Under": {
+  "0.70": [
+   966,
+   1247
+  ],
+  "0.80+": [
+   2493,
+   2870
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/ft/tot Over": {
+  "0.70": [
+   572,
+   786
+  ],
+  "0.80+": [
+   1092,
+   1284
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/ft/tot Under": {
+  "0.70": [
+   600,
+   804
+  ],
+  "0.80+": [
+   960,
+   1137
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/h1/team Over": {
+  "0.70": [
+   349,
+   517
+  ],
+  "0.80+": [
+   137,
+   190
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/h1/team Under": {
+  "0.70": [
+   842,
+   1113
+  ],
+  "0.80+": [
+   815,
+   952
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/h1/tot Over": {
+  "0.70": [
+   466,
+   609
+  ],
+  "0.80+": [
+   686,
+   819
+  ]
+ },
+ "belgium/jupiler-pro-league | offsides/h1/tot Under": {
+  "0.70": [
+   458,
+   589
+  ],
+  "0.80+": [
+   208,
+   266
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/ft/team Over": {
+  "0.70": [
+   1461,
+   2007
+  ],
+  "0.80+": [
+   3895,
+   4339
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/ft/team Under": {
+  "0.70": [
+   1314,
+   1650
+  ],
+  "0.80+": [
+   1324,
+   1556
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/ft/tot Over": {
+  "0.70": [
+   1062,
+   1435
+  ],
+  "0.80+": [
+   1622,
+   1864
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/ft/tot Under": {
+  "0.70": [
+   946,
+   1243
+  ],
+  "0.80+": [
+   147,
+   177
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/h1/team Over": {
+  "0.70": [
+   864,
+   1169
+  ],
+  "0.80+": [
+   1874,
+   2170
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/h1/team Under": {
+  "0.70": [
+   1072,
+   1405
+  ],
+  "0.80+": [
+   1541,
+   1756
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/h1/tot Over": {
+  "0.70": [
+   795,
+   1059
+  ],
+  "0.80+": [
+   1433,
+   1625
+  ]
+ },
+ "belgium/jupiler-pro-league | sot/h1/tot Under": {
+  "0.70": [
+   799,
+   1052
+  ],
+  "0.80+": [
+   66,
+   83
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/ft/team Over": {
+  "0.70": [
+   1689,
+   2238
+  ],
+  "0.80+": [
+   2538,
+   2890
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/ft/team Under": {
+  "0.70": [
+   1387,
+   1815
+  ],
+  "0.80+": [
+   1205,
+   1389
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/ft/tot Over": {
+  "0.70": [
+   994,
+   1300
+  ],
+  "0.80+": [
+   1218,
+   1377
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/ft/tot Under": {
+  "0.70": [
+   1019,
+   1332
+  ],
+  "0.80+": [
+   1221,
+   1377
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/h1/team Over": {
+  "0.70": [
+   1611,
+   2148
+  ],
+  "0.80+": [
+   812,
+   949
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/h1/team Under": {
+  "0.70": [
+   764,
+   1028
+  ],
+  "0.80+": [
+   154,
+   179
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/h1/tot Over": {
+  "0.70": [
+   1001,
+   1304
+  ],
+  "0.80+": [
+   540,
+   618
+  ]
+ },
+ "belgium/jupiler-pro-league | throwins/h1/tot Under": {
+  "0.70": [
+   667,
+   900
+  ],
+  "0.80+": [
+   156,
+   181
+  ]
+ },
+ "corners/ft/team Over": {
+  "0.70": [
+   16672,
+   23890
+  ],
+  "0.75": [
+   19504,
+   25729
+  ],
+  "0.80": [
+   19870,
+   24101
+  ],
+  "0.85": [
+   13330,
+   15227
+  ],
+  "0.90+": [
+   4205,
+   4487
+  ]
+ },
+ "corners/ft/team Over TEST": {
+  "0.70": [
+   5423,
+   7794
+  ],
+  "0.75": [
+   6478,
+   8500
+  ],
+  "0.80": [
+   6418,
+   7831
+  ],
+  "0.85": [
+   4389,
+   5014
+  ],
+  "0.90+": [
+   1278,
+   1372
+  ]
+ },
+ "corners/ft/team Over train": {
+  "0.70": [
+   11249,
+   16096
+  ],
+  "0.75": [
+   13026,
+   17229
+  ],
+  "0.80": [
+   13452,
+   16270
+  ],
+  "0.85": [
+   8941,
+   10213
+  ],
+  "0.90+": [
+   2927,
+   3115
+  ]
+ },
+ "corners/ft/team Under": {
+  "0.70": [
+   17593,
+   23007
+  ],
+  "0.75": [
+   19660,
+   24376
+  ],
+  "0.80": [
+   19142,
+   22406
+  ],
+  "0.85": [
+   16693,
+   18574
+  ],
+  "0.90+": [
+   8533,
+   9041
+  ]
+ },
+ "corners/ft/team Under TEST": {
+  "0.70": [
+   5819,
+   7593
+  ],
+  "0.75": [
+   6420,
+   7993
+  ],
+  "0.80": [
+   6311,
+   7437
+  ],
+  "0.85": [
+   5446,
+   6086
+  ],
+  "0.90+": [
+   2827,
+   2995
+  ]
+ },
+ "corners/ft/team Under train": {
+  "0.70": [
+   11774,
+   15414
+  ],
+  "0.75": [
+   13240,
+   16383
+  ],
+  "0.80": [
+   12831,
+   14969
+  ],
+  "0.85": [
+   11247,
+   12488
+  ],
+  "0.90+": [
+   5706,
+   6046
+  ]
+ },
+ "corners/ft/tot Over": {
+  "0.70": [
+   12601,
+   17375
+  ],
+  "0.75": [
+   7761,
+   9873
+  ],
+  "0.80": [
+   866,
+   1051
+  ],
+  "0.85": [
+   13,
+   17
+  ]
+ },
+ "corners/ft/tot Over TEST": {
+  "0.70": [
+   4186,
+   5790
+  ],
+  "0.75": [
+   2456,
+   3136
+  ],
+  "0.80": [
+   225,
+   271
+  ],
+  "0.85": [
+   1,
+   2
+  ]
+ },
+ "corners/ft/tot Over train": {
+  "0.70": [
+   8415,
+   11585
+  ],
+  "0.75": [
+   5305,
+   6737
+  ],
+  "0.80": [
+   641,
+   780
+  ],
+  "0.85": [
+   12,
+   15
+  ]
+ },
+ "corners/ft/tot Under": {
+  "0.70": [
+   12703,
+   16567
+  ],
+  "0.75": [
+   11046,
+   13450
+  ],
+  "0.80": [
+   1342,
+   1586
+  ],
+  "0.85": [
+   3,
+   3
+  ]
+ },
+ "corners/ft/tot Under TEST": {
+  "0.70": [
+   4176,
+   5452
+  ],
+  "0.75": [
+   3697,
+   4519
+  ],
+  "0.80": [
+   419,
+   509
+  ]
+ },
+ "corners/ft/tot Under train": {
+  "0.70": [
+   8527,
+   11115
+  ],
+  "0.75": [
+   7349,
+   8931
+  ],
+  "0.80": [
+   923,
+   1077
+  ],
+  "0.85": [
+   3,
+   3
+  ]
+ },
+ "corners/h1/team Over": {
+  "0.70": [
+   9897,
+   14344
+  ],
+  "0.75": [
+   11664,
+   15197
+  ],
+  "0.80": [
+   18914,
+   22592
+  ],
+  "0.85": [
+   19373,
+   21829
+  ],
+  "0.90+": [
+   8013,
+   8629
+  ]
+ },
+ "corners/h1/team Over TEST": {
+  "0.70": [
+   3261,
+   4699
+  ],
+  "0.75": [
+   3831,
+   4989
+  ],
+  "0.80": [
+   6191,
+   7411
+  ],
+  "0.85": [
+   6415,
+   7192
+  ],
+  "0.90+": [
+   2581,
+   2781
+  ]
+ },
+ "corners/h1/team Over train": {
+  "0.70": [
+   6636,
+   9645
+  ],
+  "0.75": [
+   7833,
+   10208
+  ],
+  "0.80": [
+   12723,
+   15181
+  ],
+  "0.85": [
+   12958,
+   14637
+  ],
+  "0.90+": [
+   5432,
+   5848
+  ]
+ },
+ "corners/h1/team Under": {
+  "0.70": [
+   10731,
+   14322
+  ],
+  "0.75": [
+   14414,
+   18165
+  ],
+  "0.80": [
+   17669,
+   21070
+  ],
+  "0.85": [
+   19420,
+   22306
+  ],
+  "0.90+": [
+   30227,
+   32597
+  ]
+ },
+ "corners/h1/team Under TEST": {
+  "0.70": [
+   3501,
+   4720
+  ],
+  "0.75": [
+   4769,
+   5987
+  ],
+  "0.80": [
+   5766,
+   6862
+  ],
+  "0.85": [
+   6399,
+   7392
+  ],
+  "0.90+": [
+   9927,
+   10694
+  ]
+ },
+ "corners/h1/team Under train": {
+  "0.70": [
+   7230,
+   9602
+  ],
+  "0.75": [
+   9645,
+   12178
+  ],
+  "0.80": [
+   11903,
+   14208
+  ],
+  "0.85": [
+   13021,
+   14914
+  ],
+  "0.90+": [
+   20300,
+   21903
+  ]
+ },
+ "corners/h1/tot Over": {
+  "0.70": [
+   4404,
+   6169
+  ],
+  "0.75": [
+   9780,
+   12199
+  ],
+  "0.80": [
+   14022,
+   16769
+  ],
+  "0.85": [
+   802,
+   919
+  ],
+  "0.90+": [
+   1,
+   1
+  ]
+ },
+ "corners/h1/tot Over TEST": {
+  "0.70": [
+   1412,
+   2001
+  ],
+  "0.75": [
+   3220,
+   4000
+  ],
+  "0.80": [
+   4603,
+   5518
+  ],
+  "0.85": [
+   227,
+   266
+  ]
+ },
+ "corners/h1/tot Over train": {
+  "0.70": [
+   2992,
+   4168
+  ],
+  "0.75": [
+   6560,
+   8199
+  ],
+  "0.80": [
+   9419,
+   11251
+  ],
+  "0.85": [
+   575,
+   653
+  ],
+  "0.90+": [
+   1,
+   1
+  ]
+ },
+ "corners/h1/tot Under": {
+  "0.70": [
+   3254,
+   4378
+  ],
+  "0.75": [
+   14826,
+   18544
+  ],
+  "0.80": [
+   6852,
+   8250
+  ],
+  "0.85": [
+   49,
+   53
+  ]
+ },
+ "corners/h1/tot Under TEST": {
+  "0.70": [
+   1045,
+   1410
+  ],
+  "0.75": [
+   4846,
+   6092
+  ],
+  "0.80": [
+   2285,
+   2759
+  ],
+  "0.85": [
+   17,
+   17
+  ]
+ },
+ "corners/h1/tot Under train": {
+  "0.70": [
+   2209,
+   2968
+  ],
+  "0.75": [
+   9980,
+   12452
+  ],
+  "0.80": [
+   4567,
+   5491
+  ],
+  "0.85": [
+   32,
+   36
+  ]
+ },
+ "czech-republic/chance-liga | corners/ft/team Over": {
+  "0.70": [
+   1482,
+   1982
+  ],
+  "0.80+": [
+   1761,
+   2002
+  ]
+ },
+ "czech-republic/chance-liga | corners/ft/team Under": {
+  "0.70": [
+   1395,
+   1796
+  ],
+  "0.80+": [
+   1606,
+   1821
+  ]
+ },
+ "czech-republic/chance-liga | corners/ft/tot Over": {
+  "0.70": [
+   996,
+   1268
+  ],
+  "0.80+": [
+   89,
+   101
+  ]
+ },
+ "czech-republic/chance-liga | corners/ft/tot Under": {
+  "0.70": [
+   750,
+   1000
+  ],
+  "0.80+": [
+   8,
+   11
+  ]
+ },
+ "czech-republic/chance-liga | corners/h1/team Over": {
+  "0.70": [
+   914,
+   1201
+  ],
+  "0.80+": [
+   2029,
+   2230
+  ]
+ },
+ "czech-republic/chance-liga | corners/h1/team Under": {
+  "0.70": [
+   1014,
+   1317
+  ],
+  "0.80+": [
+   2513,
+   2875
+  ]
+ },
+ "czech-republic/chance-liga | corners/h1/tot Over": {
+  "0.70": [
+   565,
+   715
+  ],
+  "0.80+": [
+   804,
+   915
+  ]
+ },
+ "czech-republic/chance-liga | corners/h1/tot Under": {
+  "0.70": [
+   795,
+   1043
+  ],
+  "0.80+": [
+   123,
+   157
+  ]
+ },
+ "czech-republic/chance-liga | offsides/ft/team Over": {
+  "0.70": [
+   894,
+   1239
+  ],
+  "0.80+": [
+   695,
+   851
+  ]
+ },
+ "czech-republic/chance-liga | offsides/ft/team Under": {
+  "0.70": [
+   898,
+   1163
+  ],
+  "0.80+": [
+   2767,
+   3076
+  ]
+ },
+ "czech-republic/chance-liga | offsides/ft/tot Over": {
+  "0.70": [
+   531,
+   734
+  ],
+  "0.80+": [
+   453,
+   563
+  ]
+ },
+ "czech-republic/chance-liga | offsides/ft/tot Under": {
+  "0.70": [
+   562,
+   732
+  ],
+  "0.80+": [
+   1328,
+   1521
+  ]
+ },
+ "czech-republic/chance-liga | offsides/h1/team Over": {
+  "0.70": [
+   168,
+   273
+  ],
+  "0.80+": [
+   32,
+   46
+  ]
+ },
+ "czech-republic/chance-liga | offsides/h1/team Under": {
+  "0.70": [
+   748,
+   922
+  ],
+  "0.80+": [
+   983,
+   1170
+  ]
+ },
+ "czech-republic/chance-liga | offsides/h1/tot Over": {
+  "0.70": [
+   488,
+   630
+  ],
+  "0.80+": [
+   362,
+   461
+  ]
+ },
+ "czech-republic/chance-liga | offsides/h1/tot Under": {
+  "0.70": [
+   495,
+   623
+  ],
+  "0.80+": [
+   323,
+   393
+  ]
+ },
+ "czech-republic/chance-liga | sot/ft/team Over": {
+  "0.70": [
+   1273,
+   1778
+  ],
+  "0.80+": [
+   3287,
+   3700
+  ]
+ },
+ "czech-republic/chance-liga | sot/ft/team Under": {
+  "0.70": [
+   1196,
+   1481
+  ],
+  "0.80+": [
+   1389,
+   1549
+  ]
+ },
+ "czech-republic/chance-liga | sot/ft/tot Over": {
+  "0.70": [
+   943,
+   1258
+  ],
+  "0.80+": [
+   1235,
+   1459
+  ]
+ },
+ "czech-republic/chance-liga | sot/ft/tot Under": {
+  "0.70": [
+   925,
+   1163
+  ],
+  "0.80+": [
+   260,
+   295
+  ]
+ },
+ "czech-republic/chance-liga | sot/h1/team Over": {
+  "0.70": [
+   773,
+   1038
+  ],
+  "0.80+": [
+   1685,
+   1920
+  ]
+ },
+ "czech-republic/chance-liga | sot/h1/team Under": {
+  "0.70": [
+   956,
+   1233
+  ],
+  "0.80+": [
+   1408,
+   1580
+  ]
+ },
+ "czech-republic/chance-liga | sot/h1/tot Over": {
+  "0.70": [
+   743,
+   944
+  ],
+  "0.80+": [
+   1308,
+   1444
+  ]
+ },
+ "czech-republic/chance-liga | sot/h1/tot Under": {
+  "0.70": [
+   727,
+   948
+  ],
+  "0.80+": [
+   55,
+   68
+  ]
+ },
+ "czech-republic/chance-liga | throwins/ft/team Over": {
+  "0.70": [
+   1599,
+   2126
+  ],
+  "0.80+": [
+   4750,
+   5270
+  ]
+ },
+ "czech-republic/chance-liga | throwins/ft/team Under": {
+  "0.70": [
+   431,
+   601
+  ],
+  "0.80+": [
+   125,
+   151
+  ]
+ },
+ "czech-republic/chance-liga | throwins/ft/tot Over": {
+  "0.70": [
+   1138,
+   1492
+  ],
+  "0.80+": [
+   3260,
+   3662
+  ]
+ },
+ "czech-republic/chance-liga | throwins/ft/tot Under": {
+  "0.70": [
+   238,
+   323
+  ],
+  "0.80+": [
+   70,
+   83
+  ]
+ },
+ "czech-republic/chance-liga | throwins/h1/team Over": {
+  "0.70": [
+   1998,
+   2508
+  ],
+  "0.80+": [
+   2343,
+   2669
+  ]
+ },
+ "czech-republic/chance-liga | throwins/h1/team Under": {
+  "0.70": [
+   128,
+   188
+  ],
+  "0.80+": [
+   13,
+   16
+  ]
+ },
+ "czech-republic/chance-liga | throwins/h1/tot Over": {
+  "0.70": [
+   1488,
+   1826
+  ],
+  "0.80+": [
+   2035,
+   2290
+  ]
+ },
+ "czech-republic/chance-liga | throwins/h1/tot Under": {
+  "0.70": [
+   41,
+   57
+  ],
+  "0.80+": [
+   5,
+   5
+  ]
+ },
+ "denmark/superliga | corners/ft/team Over": {
+  "0.70": [
+   1017,
+   1366
+  ],
+  "0.80+": [
+   1047,
+   1232
+  ]
+ },
+ "denmark/superliga | corners/ft/team Under": {
+  "0.70": [
+   1018,
+   1303
+  ],
+  "0.80+": [
+   1177,
+   1333
+  ]
+ },
+ "denmark/superliga | corners/ft/tot Over": {
+  "0.70": [
+   595,
+   791
+  ],
+  "0.80+": [
+   17,
+   25
+  ]
+ },
+ "denmark/superliga | corners/ft/tot Under": {
+  "0.70": [
+   624,
+   799
+  ],
+  "0.80+": [
+   27,
+   29
+  ]
+ },
+ "denmark/superliga | corners/h1/team Over": {
+  "0.70": [
+   615,
+   819
+  ],
+  "0.80+": [
+   1299,
+   1501
+  ]
+ },
+ "denmark/superliga | corners/h1/team Under": {
+  "0.70": [
+   655,
+   885
+  ],
+  "0.80+": [
+   1770,
+   2039
+  ]
+ },
+ "denmark/superliga | corners/h1/tot Over": {
+  "0.70": [
+   378,
+   503
+  ],
+  "0.80+": [
+   485,
+   577
+  ]
+ },
+ "denmark/superliga | corners/h1/tot Under": {
+  "0.70": [
+   531,
+   702
+  ],
+  "0.80+": [
+   127,
+   155
+  ]
+ },
+ "denmark/superliga | offsides/ft/team Over": {
+  "0.70": [
+   680,
+   920
+  ],
+  "0.80+": [
+   456,
+   572
+  ]
+ },
+ "denmark/superliga | offsides/ft/team Under": {
+  "0.70": [
+   650,
+   830
+  ],
+  "0.80+": [
+   1908,
+   2097
+  ]
+ },
+ "denmark/superliga | offsides/ft/tot Over": {
+  "0.70": [
+   366,
+   499
+  ],
+  "0.80+": [
+   325,
+   409
+  ]
+ },
+ "denmark/superliga | offsides/ft/tot Under": {
+  "0.70": [
+   398,
+   498
+  ],
+  "0.80+": [
+   931,
+   1045
+  ]
+ },
+ "denmark/superliga | offsides/h1/team Over": {
+  "0.70": [
+   86,
+   153
+  ],
+  "0.80+": [
+   13,
+   23
+  ]
+ },
+ "denmark/superliga | offsides/h1/team Under": {
+  "0.70": [
+   544,
+   672
+  ],
+  "0.80+": [
+   695,
+   816
+  ]
+ },
+ "denmark/superliga | offsides/h1/tot Over": {
+  "0.70": [
+   344,
+   462
+  ],
+  "0.80+": [
+   229,
+   292
+  ]
+ },
+ "denmark/superliga | offsides/h1/tot Under": {
+  "0.70": [
+   360,
+   434
+  ],
+  "0.80+": [
+   238,
+   289
+  ]
+ },
+ "denmark/superliga | sot/ft/team Over": {
+  "0.70": [
+   889,
+   1195
+  ],
+  "0.80+": [
+   2460,
+   2759
+  ]
+ },
+ "denmark/superliga | sot/ft/team Under": {
+  "0.70": [
+   798,
+   1029
+  ],
+  "0.80+": [
+   768,
+   883
+  ]
+ },
+ "denmark/superliga | sot/ft/tot Over": {
+  "0.70": [
+   647,
+   882
+  ],
+  "0.80+": [
+   1027,
+   1208
+  ]
+ },
+ "denmark/superliga | sot/ft/tot Under": {
+  "0.70": [
+   545,
+   725
+  ],
+  "0.80+": [
+   67,
+   78
+  ]
+ },
+ "denmark/superliga | sot/h1/team Over": {
+  "0.70": [
+   502,
+   687
+  ],
+  "0.80+": [
+   1227,
+   1397
+  ]
+ },
+ "denmark/superliga | sot/h1/team Under": {
+  "0.70": [
+   637,
+   832
+  ],
+  "0.80+": [
+   886,
+   1030
+  ]
+ },
+ "denmark/superliga | sot/h1/tot Over": {
+  "0.70": [
+   464,
+   607
+  ],
+  "0.80+": [
+   953,
+   1061
+  ]
+ },
+ "denmark/superliga | sot/h1/tot Under": {
+  "0.70": [
+   465,
+   619
+  ],
+  "0.80+": [
+   22,
+   30
+  ]
+ },
+ "denmark/superliga | throwins/ft/team Over": {
+  "0.70": [
+   916,
+   1232
+  ],
+  "0.80+": [
+   696,
+   821
+  ]
+ },
+ "denmark/superliga | throwins/ft/team Under": {
+  "0.70": [
+   1062,
+   1386
+  ],
+  "0.80+": [
+   1348,
+   1537
+  ]
+ },
+ "denmark/superliga | throwins/ft/tot Over": {
+  "0.70": [
+   376,
+   497
+  ],
+  "0.80+": [
+   172,
+   198
+  ]
+ },
+ "denmark/superliga | throwins/ft/tot Under": {
+  "0.70": [
+   760,
+   1004
+  ],
+  "0.80+": [
+   1424,
+   1611
+  ]
+ },
+ "denmark/superliga | throwins/h1/team Over": {
+  "0.70": [
+   635,
+   876
+  ],
+  "0.80+": [
+   113,
+   144
+  ]
+ },
+ "denmark/superliga | throwins/h1/team Under": {
+  "0.70": [
+   841,
+   1106
+  ],
+  "0.80+": [
+   213,
+   257
+  ]
+ },
+ "denmark/superliga | throwins/h1/tot Over": {
+  "0.70": [
+   300,
+   401
+  ],
+  "0.80+": [
+   26,
+   36
+  ]
+ },
+ "denmark/superliga | throwins/h1/tot Under": {
+  "0.70": [
+   731,
+   958
+  ],
+  "0.80+": [
+   333,
+   382
+  ]
+ },
+ "england/championship | corners/ft/team Over": {
+  "0.70": [
+   2975,
+   3981
+  ],
+  "0.80+": [
+   3255,
+   3808
+  ]
+ },
+ "england/championship | corners/ft/team Under": {
+  "0.70": [
+   2875,
+   3759
+  ],
+  "0.80+": [
+   3055,
+   3461
+  ]
+ },
+ "england/championship | corners/ft/tot Over": {
+  "0.70": [
+   1916,
+   2483
+  ],
+  "0.80+": [
+   117,
+   136
+  ]
+ },
+ "england/championship | corners/ft/tot Under": {
+  "0.70": [
+   1580,
+   2081
+  ],
+  "0.80+": [
+   12,
+   14
+  ]
+ },
+ "england/championship | corners/h1/team Over": {
+  "0.70": [
+   1638,
+   2233
+  ],
+  "0.80+": [
+   3774,
+   4318
+  ]
+ },
+ "england/championship | corners/h1/team Under": {
+  "0.70": [
+   2056,
+   2649
+  ],
+  "0.80+": [
+   5066,
+   5787
+  ]
+ },
+ "england/championship | corners/h1/tot Over": {
+  "0.70": [
+   1056,
+   1372
+  ],
+  "0.80+": [
+   1336,
+   1574
+  ]
+ },
+ "england/championship | corners/h1/tot Under": {
+  "0.70": [
+   1465,
+   1918
+  ],
+  "0.80+": [
+   378,
+   473
+  ]
+ },
+ "england/championship | offsides/ft/team Over": {
+  "0.70": [
+   1605,
+   2160
+  ],
+  "0.80+": [
+   2336,
+   2784
+  ]
+ },
+ "england/championship | offsides/ft/team Under": {
+  "0.70": [
+   1701,
+   2211
+  ],
+  "0.80+": [
+   4357,
+   4995
+  ]
+ },
+ "england/championship | offsides/ft/tot Over": {
+  "0.70": [
+   1048,
+   1416
+  ],
+  "0.80+": [
+   1779,
+   2078
+  ]
+ },
+ "england/championship | offsides/ft/tot Under": {
+  "0.70": [
+   1015,
+   1375
+  ],
+  "0.80+": [
+   1719,
+   2047
+  ]
+ },
+ "england/championship | offsides/h1/team Over": {
+  "0.70": [
+   618,
+   945
+  ],
+  "0.80+": [
+   169,
+   242
+  ]
+ },
+ "england/championship | offsides/h1/team Under": {
+  "0.70": [
+   1636,
+   2096
+  ],
+  "0.80+": [
+   1205,
+   1492
+  ]
+ },
+ "england/championship | offsides/h1/tot Over": {
+  "0.70": [
+   741,
+   968
+  ],
+  "0.80+": [
+   1250,
+   1476
+  ]
+ },
+ "england/championship | offsides/h1/tot Under": {
+  "0.70": [
+   864,
+   1146
+  ],
+  "0.80+": [
+   265,
+   339
+  ]
+ },
+ "england/championship | sot/ft/team Over": {
+  "0.70": [
+   2465,
+   3473
+  ],
+  "0.80+": [
+   5461,
+   6319
+  ]
+ },
+ "england/championship | sot/ft/team Under": {
+  "0.70": [
+   2697,
+   3244
+  ],
+  "0.80+": [
+   3310,
+   3647
+  ]
+ },
+ "england/championship | sot/ft/tot Over": {
+  "0.70": [
+   1696,
+   2459
+  ],
+  "0.80+": [
+   1573,
+   1943
+  ]
+ },
+ "england/championship | sot/ft/tot Under": {
+  "0.70": [
+   2052,
+   2446
+  ],
+  "0.80+": [
+   1273,
+   1418
+  ]
+ },
+ "england/championship | sot/h1/team Over": {
+  "0.70": [
+   1439,
+   2008
+  ],
+  "0.80+": [
+   2842,
+   3391
+  ]
+ },
+ "england/championship | sot/h1/team Under": {
+  "0.70": [
+   2241,
+   2754
+  ],
+  "0.80+": [
+   3028,
+   3385
+  ]
+ },
+ "england/championship | sot/h1/tot Over": {
+  "0.70": [
+   1381,
+   1980
+  ],
+  "0.80+": [
+   2128,
+   2475
+  ]
+ },
+ "england/championship | sot/h1/tot Under": {
+  "0.70": [
+   1550,
+   1853
+  ],
+  "0.80+": [
+   390,
+   457
+  ]
+ },
+ "england/championship | throwins/ft/team Over": {
+  "0.70": [
+   3055,
+   4073
+  ],
+  "0.80+": [
+   6766,
+   7649
+  ]
+ },
+ "england/championship | throwins/ft/team Under": {
+  "0.70": [
+   1577,
+   2160
+  ],
+  "0.80+": [
+   831,
+   977
+  ]
+ },
+ "england/championship | throwins/ft/tot Over": {
+  "0.70": [
+   2088,
+   2746
+  ],
+  "0.80+": [
+   4159,
+   4686
+  ]
+ },
+ "england/championship | throwins/ft/tot Under": {
+  "0.70": [
+   1067,
+   1458
+  ],
+  "0.80+": [
+   744,
+   873
+  ]
+ },
+ "england/championship | throwins/h1/team Over": {
+  "0.70": [
+   3363,
+   4307
+  ],
+  "0.80+": [
+   2316,
+   2669
+  ]
+ },
+ "england/championship | throwins/h1/team Under": {
+  "0.70": [
+   783,
+   1059
+  ],
+  "0.80+": [
+   128,
+   156
+  ]
+ },
+ "england/championship | throwins/h1/tot Over": {
+  "0.70": [
+   2314,
+   2893
+  ],
+  "0.80+": [
+   1795,
+   1983
+  ]
+ },
+ "england/championship | throwins/h1/tot Under": {
+  "0.70": [
+   600,
+   831
+  ],
+  "0.80+": [
+   109,
+   126
+  ]
+ },
+ "england/premier-league | corners/ft/team Over": {
+  "0.70": [
+   1927,
+   2629
+  ],
+  "0.80+": [
+   2253,
+   2604
+  ]
+ },
+ "england/premier-league | corners/ft/team Under": {
+  "0.70": [
+   1870,
+   2388
+  ],
+  "0.80+": [
+   2200,
+   2508
+  ]
+ },
+ "england/premier-league | corners/ft/tot Over": {
+  "0.70": [
+   1263,
+   1631
+  ],
+  "0.80+": [
+   83,
+   102
+  ]
+ },
+ "england/premier-league | corners/ft/tot Under": {
+  "0.70": [
+   1092,
+   1419
+  ],
+  "0.80+": [
+   18,
+   24
+  ]
+ },
+ "england/premier-league | corners/h1/team Over": {
+  "0.70": [
+   1184,
+   1603
+  ],
+  "0.80+": [
+   2500,
+   2856
+  ]
+ },
+ "england/premier-league | corners/h1/team Under": {
+  "0.70": [
+   1326,
+   1725
+  ],
+  "0.80+": [
+   3449,
+   3924
+  ]
+ },
+ "england/premier-league | corners/h1/tot Over": {
+  "0.70": [
+   719,
+   929
+  ],
+  "0.80+": [
+   945,
+   1103
+  ]
+ },
+ "england/premier-league | corners/h1/tot Under": {
+  "0.70": [
+   1044,
+   1326
+  ],
+  "0.80+": [
+   237,
+   302
+  ]
+ },
+ "england/premier-league | offsides/ft/team Over": {
+  "0.70": [
+   1210,
+   1641
+  ],
+  "0.80+": [
+   1355,
+   1630
+  ]
+ },
+ "england/premier-league | offsides/ft/team Under": {
+  "0.70": [
+   1193,
+   1518
+  ],
+  "0.80+": [
+   3252,
+   3626
+  ]
+ },
+ "england/premier-league | offsides/ft/tot Over": {
+  "0.70": [
+   719,
+   969
+  ],
+  "0.80+": [
+   1057,
+   1249
+  ]
+ },
+ "england/premier-league | offsides/ft/tot Under": {
+  "0.70": [
+   722,
+   934
+  ],
+  "0.80+": [
+   1402,
+   1592
+  ]
+ },
+ "england/premier-league | offsides/h1/team Over": {
+  "0.70": [
+   346,
+   541
+  ],
+  "0.80+": [
+   151,
+   197
+  ]
+ },
+ "england/premier-league | offsides/h1/team Under": {
+  "0.70": [
+   980,
+   1251
+  ],
+  "0.80+": [
+   1123,
+   1302
+  ]
+ },
+ "england/premier-league | offsides/h1/tot Over": {
+  "0.70": [
+   590,
+   778
+  ],
+  "0.80+": [
+   691,
+   840
+  ]
+ },
+ "england/premier-league | offsides/h1/tot Under": {
+  "0.70": [
+   551,
+   723
+  ],
+  "0.80+": [
+   345,
+   402
+  ]
+ },
+ "england/premier-league | sot/ft/team Over": {
+  "0.70": [
+   1708,
+   2330
+  ],
+  "0.80+": [
+   4640,
+   5164
+  ]
+ },
+ "england/premier-league | sot/ft/team Under": {
+  "0.70": [
+   1552,
+   1967
+  ],
+  "0.80+": [
+   1716,
+   1912
+  ]
+ },
+ "england/premier-league | sot/ft/tot Over": {
+  "0.70": [
+   1275,
+   1681
+  ],
+  "0.80+": [
+   1896,
+   2177
+  ]
+ },
+ "england/premier-league | sot/ft/tot Under": {
+  "0.70": [
+   1127,
+   1424
+  ],
+  "0.80+": [
+   244,
+   290
+  ]
+ },
+ "england/premier-league | sot/h1/team Over": {
+  "0.70": [
+   993,
+   1350
+  ],
+  "0.80+": [
+   2277,
+   2589
+  ]
+ },
+ "england/premier-league | sot/h1/team Under": {
+  "0.70": [
+   1289,
+   1637
+  ],
+  "0.80+": [
+   1798,
+   2070
+  ]
+ },
+ "england/premier-league | sot/h1/tot Over": {
+  "0.70": [
+   961,
+   1255
+  ],
+  "0.80+": [
+   1756,
+   1948
+  ]
+ },
+ "england/premier-league | sot/h1/tot Under": {
+  "0.70": [
+   956,
+   1258
+  ],
+  "0.80+": [
+   65,
+   82
+  ]
+ },
+ "england/premier-league | throwins/ft/team Over": {
+  "0.70": [
+   1264,
+   1716
+  ],
+  "0.80+": [
+   597,
+   723
+  ]
+ },
+ "england/premier-league | throwins/ft/team Under": {
+  "0.70": [
+   2202,
+   2770
+  ],
+  "0.80+": [
+   4239,
+   4677
+  ]
+ },
+ "england/premier-league | throwins/ft/tot Over": {
+  "0.70": [
+   279,
+   393
+  ],
+  "0.80+": [
+   87,
+   105
+  ]
+ },
+ "england/premier-league | throwins/ft/tot Under": {
+  "0.70": [
+   1596,
+   1988
+  ],
+  "0.80+": [
+   4425,
+   4858
+  ]
+ },
+ "england/premier-league | throwins/h1/team Over": {
+  "0.70": [
+   719,
+   1016
+  ],
+  "0.80+": [
+   90,
+   109
+  ]
+ },
+ "england/premier-league | throwins/h1/team Under": {
+  "0.70": [
+   2180,
+   2726
+  ],
+  "0.80+": [
+   974,
+   1094
+  ]
+ },
+ "england/premier-league | throwins/h1/tot Over": {
+  "0.70": [
+   199,
+   277
+  ],
+  "0.80+": [
+   31,
+   36
+  ]
+ },
+ "england/premier-league | throwins/h1/tot Under": {
+  "0.70": [
+   1800,
+   2253
+  ],
+  "0.80+": [
+   1468,
+   1651
+  ]
+ },
+ "france/ligue-1 | corners/ft/team Over": {
+  "0.70": [
+   1549,
+   2175
+  ],
+  "0.80+": [
+   1489,
+   1777
+  ]
+ },
+ "france/ligue-1 | corners/ft/team Under": {
+  "0.70": [
+   1744,
+   2183
+  ],
+  "0.80+": [
+   2196,
+   2480
+  ]
+ },
+ "france/ligue-1 | corners/ft/tot Over": {
+  "0.70": [
+   735,
+   1057
+  ],
+  "0.80+": [
+   6,
+   7
+  ]
+ },
+ "france/ligue-1 | corners/ft/tot Under": {
+  "0.70": [
+   1232,
+   1510
+  ],
+  "0.80+": [
+   108,
+   128
+  ]
+ },
+ "france/ligue-1 | corners/h1/team Over": {
+  "0.70": [
+   979,
+   1372
+  ],
+  "0.80+": [
+   1982,
+   2302
+  ]
+ },
+ "france/ligue-1 | corners/h1/team Under": {
+  "0.70": [
+   1101,
+   1429
+  ],
+  "0.80+": [
+   3110,
+   3504
+  ]
+ },
+ "france/ligue-1 | corners/h1/tot Over": {
+  "0.70": [
+   662,
+   854
+  ],
+  "0.80+": [
+   547,
+   680
+  ]
+ },
+ "france/ligue-1 | corners/h1/tot Under": {
+  "0.70": [
+   781,
+   970
+  ],
+  "0.80+": [
+   373,
+   461
+  ]
+ },
+ "france/ligue-1 | offsides/ft/team Over": {
+  "0.70": [
+   1001,
+   1390
+  ],
+  "0.80+": [
+   934,
+   1143
+  ]
+ },
+ "france/ligue-1 | offsides/ft/team Under": {
+  "0.70": [
+   975,
+   1244
+  ],
+  "0.80+": [
+   3036,
+   3384
+  ]
+ },
+ "france/ligue-1 | offsides/ft/tot Over": {
+  "0.70": [
+   630,
+   847
+  ],
+  "0.80+": [
+   669,
+   800
+  ]
+ },
+ "france/ligue-1 | offsides/ft/tot Under": {
+  "0.70": [
+   625,
+   811
+  ],
+  "0.80+": [
+   1388,
+   1590
+  ]
+ },
+ "france/ligue-1 | offsides/h1/team Over": {
+  "0.70": [
+   262,
+   431
+  ],
+  "0.80+": [
+   43,
+   68
+  ]
+ },
+ "france/ligue-1 | offsides/h1/team Under": {
+  "0.70": [
+   831,
+   1066
+  ],
+  "0.80+": [
+   1042,
+   1212
+  ]
+ },
+ "france/ligue-1 | offsides/h1/tot Over": {
+  "0.70": [
+   500,
+   680
+  ],
+  "0.80+": [
+   510,
+   624
+  ]
+ },
+ "france/ligue-1 | offsides/h1/tot Under": {
+  "0.70": [
+   509,
+   660
+  ],
+  "0.80+": [
+   334,
+   408
+  ]
+ },
+ "france/ligue-1 | sot/ft/team Over": {
+  "0.70": [
+   1442,
+   2011
+  ],
+  "0.80+": [
+   3930,
+   4389
+  ]
+ },
+ "france/ligue-1 | sot/ft/team Under": {
+  "0.70": [
+   1287,
+   1645
+  ],
+  "0.80+": [
+   1396,
+   1585
+  ]
+ },
+ "france/ligue-1 | sot/ft/tot Over": {
+  "0.70": [
+   1051,
+   1428
+  ],
+  "0.80+": [
+   1608,
+   1890
+  ]
+ },
+ "france/ligue-1 | sot/ft/tot Under": {
+  "0.70": [
+   961,
+   1220
+  ],
+  "0.80+": [
+   174,
+   216
+  ]
+ },
+ "france/ligue-1 | sot/h1/team Over": {
+  "0.70": [
+   855,
+   1184
+  ],
+  "0.80+": [
+   1918,
+   2206
+  ]
+ },
+ "france/ligue-1 | sot/h1/team Under": {
+  "0.70": [
+   1053,
+   1320
+  ],
+  "0.80+": [
+   1547,
+   1784
+  ]
+ },
+ "france/ligue-1 | sot/h1/tot Over": {
+  "0.70": [
+   827,
+   1065
+  ],
+  "0.80+": [
+   1476,
+   1660
+  ]
+ },
+ "france/ligue-1 | sot/h1/tot Under": {
+  "0.70": [
+   828,
+   1070
+  ],
+  "0.80+": [
+   47,
+   56
+  ]
+ },
+ "france/ligue-1 | throwins/ft/team Over": {
+  "0.70": [
+   1173,
+   1593
+  ],
+  "0.80+": [
+   485,
+   586
+  ]
+ },
+ "france/ligue-1 | throwins/ft/team Under": {
+  "0.70": [
+   1882,
+   2387
+  ],
+  "0.80+": [
+   3360,
+   3757
+  ]
+ },
+ "france/ligue-1 | throwins/ft/tot Over": {
+  "0.70": [
+   252,
+   329
+  ],
+  "0.80+": [
+   57,
+   67
+  ]
+ },
+ "france/ligue-1 | throwins/ft/tot Under": {
+  "0.70": [
+   1342,
+   1705
+  ],
+  "0.80+": [
+   3546,
+   3920
+  ]
+ },
+ "france/ligue-1 | throwins/h1/team Over": {
+  "0.70": [
+   760,
+   1114
+  ],
+  "0.80+": [
+   106,
+   133
+  ]
+ },
+ "france/ligue-1 | throwins/h1/team Under": {
+  "0.70": [
+   1672,
+   2116
+  ],
+  "0.80+": [
+   550,
+   628
+  ]
+ },
+ "france/ligue-1 | throwins/h1/tot Over": {
+  "0.70": [
+   263,
+   370
+  ],
+  "0.80+": [
+   32,
+   39
+  ]
+ },
+ "france/ligue-1 | throwins/h1/tot Under": {
+  "0.70": [
+   1445,
+   1851
+  ],
+  "0.80+": [
+   831,
+   968
+  ]
+ },
+ "germany/2-bundesliga | corners/ft/team Over": {
+  "0.70": [
+   1593,
+   2147
+  ],
+  "0.80+": [
+   1700,
+   1990
+  ]
+ },
+ "germany/2-bundesliga | corners/ft/team Under": {
+  "0.70": [
+   1559,
+   2035
+  ],
+  "0.80+": [
+   1594,
+   1849
+  ]
+ },
+ "germany/2-bundesliga | corners/ft/tot Over": {
+  "0.70": [
+   1027,
+   1341
+  ],
+  "0.80+": [
+   40,
+   44
+  ]
+ },
+ "germany/2-bundesliga | corners/ft/tot Under": {
+  "0.70": [
+   836,
+   1132
+  ],
+  "0.80+": [
+   3,
+   7
+  ]
+ },
+ "germany/2-bundesliga | corners/h1/team Over": {
+  "0.70": [
+   884,
+   1204
+  ],
+  "0.80+": [
+   2016,
+   2297
+  ]
+ },
+ "germany/2-bundesliga | corners/h1/team Under": {
+  "0.70": [
+   1067,
+   1367
+  ],
+  "0.80+": [
+   2792,
+   3170
+  ]
+ },
+ "germany/2-bundesliga | corners/h1/tot Over": {
+  "0.70": [
+   555,
+   708
+  ],
+  "0.80+": [
+   709,
+   828
+  ]
+ },
+ "germany/2-bundesliga | corners/h1/tot Under": {
+  "0.70": [
+   829,
+   1026
+  ],
+  "0.80+": [
+   206,
+   264
+  ]
+ },
+ "germany/2-bundesliga | offsides/ft/team Over": {
+  "0.70": [
+   914,
+   1254
+  ],
+  "0.80+": [
+   1097,
+   1307
+  ]
+ },
+ "germany/2-bundesliga | offsides/ft/team Under": {
+  "0.70": [
+   940,
+   1177
+  ],
+  "0.80+": [
+   2603,
+   2930
+  ]
+ },
+ "germany/2-bundesliga | offsides/ft/tot Over": {
+  "0.70": [
+   567,
+   789
+  ],
+  "0.80+": [
+   815,
+   958
+  ]
+ },
+ "germany/2-bundesliga | offsides/ft/tot Under": {
+  "0.70": [
+   551,
+   729
+  ],
+  "0.80+": [
+   1139,
+   1306
+  ]
+ },
+ "germany/2-bundesliga | offsides/h1/team Over": {
+  "0.70": [
+   272,
+   448
+  ],
+  "0.80+": [
+   79,
+   104
+  ]
+ },
+ "germany/2-bundesliga | offsides/h1/team Under": {
+  "0.70": [
+   745,
+   958
+  ],
+  "0.80+": [
+   917,
+   1082
+  ]
+ },
+ "germany/2-bundesliga | offsides/h1/tot Over": {
+  "0.70": [
+   443,
+   600
+  ],
+  "0.80+": [
+   538,
+   657
+  ]
+ },
+ "germany/2-bundesliga | offsides/h1/tot Under": {
+  "0.70": [
+   444,
+   596
+  ],
+  "0.80+": [
+   276,
+   338
+  ]
+ },
+ "germany/2-bundesliga | sot/ft/team Over": {
+  "0.70": [
+   1372,
+   1873
+  ],
+  "0.80+": [
+   3920,
+   4378
+  ]
+ },
+ "germany/2-bundesliga | sot/ft/team Under": {
+  "0.70": [
+   1136,
+   1516
+  ],
+  "0.80+": [
+   1046,
+   1215
+  ]
+ },
+ "germany/2-bundesliga | sot/ft/tot Over": {
+  "0.70": [
+   985,
+   1322
+  ],
+  "0.80+": [
+   1749,
+   2019
+  ]
+ },
+ "germany/2-bundesliga | sot/ft/tot Under": {
+  "0.70": [
+   761,
+   1006
+  ],
+  "0.80+": [
+   63,
+   76
+  ]
+ },
+ "germany/2-bundesliga | sot/h1/team Over": {
+  "0.70": [
+   732,
+   994
+  ],
+  "0.80+": [
+   1886,
+   2191
+  ]
+ },
+ "germany/2-bundesliga | sot/h1/team Under": {
+  "0.70": [
+   1008,
+   1349
+  ],
+  "0.80+": [
+   1325,
+   1560
+  ]
+ },
+ "germany/2-bundesliga | sot/h1/tot Over": {
+  "0.70": [
+   730,
+   960
+  ],
+  "0.80+": [
+   1425,
+   1612
+  ]
+ },
+ "germany/2-bundesliga | sot/h1/tot Under": {
+  "0.70": [
+   762,
+   1006
+  ],
+  "0.80+": [
+   27,
+   35
+  ]
+ },
+ "germany/2-bundesliga | throwins/ft/team Over": {
+  "0.70": [
+   1654,
+   2171
+  ],
+  "0.80+": [
+   2435,
+   2805
+  ]
+ },
+ "germany/2-bundesliga | throwins/ft/team Under": {
+  "0.70": [
+   1315,
+   1732
+  ],
+  "0.80+": [
+   901,
+   1053
+  ]
+ },
+ "germany/2-bundesliga | throwins/ft/tot Over": {
+  "0.70": [
+   1008,
+   1351
+  ],
+  "0.80+": [
+   1089,
+   1270
+  ]
+ },
+ "germany/2-bundesliga | throwins/ft/tot Under": {
+  "0.70": [
+   908,
+   1218
+  ],
+  "0.80+": [
+   895,
+   1056
+  ]
+ },
+ "germany/2-bundesliga | throwins/h1/team Over": {
+  "0.70": [
+   1640,
+   2158
+  ],
+  "0.80+": [
+   636,
+   762
+  ]
+ },
+ "germany/2-bundesliga | throwins/h1/team Under": {
+  "0.70": [
+   620,
+   870
+  ],
+  "0.80+": [
+   63,
+   80
+  ]
+ },
+ "germany/2-bundesliga | throwins/h1/tot Over": {
+  "0.70": [
+   1036,
+   1335
+  ],
+  "0.80+": [
+   387,
+   457
+  ]
+ },
+ "germany/2-bundesliga | throwins/h1/tot Under": {
+  "0.70": [
+   545,
+   757
+  ],
+  "0.80+": [
+   72,
+   87
+  ]
+ },
+ "germany/bundesliga | corners/ft/team Over": {
+  "0.70": [
+   1489,
+   2035
+  ],
+  "0.80+": [
+   1642,
+   1891
+  ]
+ },
+ "germany/bundesliga | corners/ft/team Under": {
+  "0.70": [
+   1536,
+   1956
+  ],
+  "0.80+": [
+   1983,
+   2197
+  ]
+ },
+ "germany/bundesliga | corners/ft/tot Over": {
+  "0.70": [
+   875,
+   1167
+  ],
+  "0.80+": [
+   14,
+   22
+  ]
+ },
+ "germany/bundesliga | corners/ft/tot Under": {
+  "0.70": [
+   1011,
+   1296
+  ],
+  "0.80+": [
+   46,
+   56
+  ]
+ },
+ "germany/bundesliga | corners/h1/team Over": {
+  "0.70": [
+   940,
+   1293
+  ],
+  "0.80+": [
+   1908,
+   2181
+  ]
+ },
+ "germany/bundesliga | corners/h1/team Under": {
+  "0.70": [
+   1074,
+   1381
+  ],
+  "0.80+": [
+   2900,
+   3262
+  ]
+ },
+ "germany/bundesliga | corners/h1/tot Over": {
+  "0.70": [
+   609,
+   785
+  ],
+  "0.80+": [
+   559,
+   673
+  ]
+ },
+ "germany/bundesliga | corners/h1/tot Under": {
+  "0.70": [
+   753,
+   937
+  ],
+  "0.80+": [
+   352,
+   415
+  ]
+ },
+ "germany/bundesliga | offsides/ft/team Over": {
+  "0.70": [
+   876,
+   1197
+  ],
+  "0.80+": [
+   1235,
+   1506
+  ]
+ },
+ "germany/bundesliga | offsides/ft/team Under": {
+  "0.70": [
+   963,
+   1253
+  ],
+  "0.80+": [
+   2407,
+   2738
+  ]
+ },
+ "germany/bundesliga | offsides/ft/tot Over": {
+  "0.70": [
+   592,
+   787
+  ],
+  "0.80+": [
+   926,
+   1112
+  ]
+ },
+ "germany/bundesliga | offsides/ft/tot Under": {
+  "0.70": [
+   571,
+   759
+  ],
+  "0.80+": [
+   966,
+   1127
+  ]
+ },
+ "germany/bundesliga | offsides/h1/team Over": {
+  "0.70": [
+   286,
+   461
+  ],
+  "0.80+": [
+   62,
+   94
+  ]
+ },
+ "germany/bundesliga | offsides/h1/team Under": {
+  "0.70": [
+   903,
+   1148
+  ],
+  "0.80+": [
+   746,
+   913
+  ]
+ },
+ "germany/bundesliga | offsides/h1/tot Over": {
+  "0.70": [
+   434,
+   562
+  ],
+  "0.80+": [
+   614,
+   747
+  ]
+ },
+ "germany/bundesliga | offsides/h1/tot Under": {
+  "0.70": [
+   489,
+   660
+  ],
+  "0.80+": [
+   205,
+   245
+  ]
+ },
+ "germany/bundesliga | sot/ft/team Over": {
+  "0.70": [
+   1417,
+   1899
+  ],
+  "0.80+": [
+   4078,
+   4513
+  ]
+ },
+ "germany/bundesliga | sot/ft/team Under": {
+  "0.70": [
+   1129,
+   1463
+  ],
+  "0.80+": [
+   1154,
+   1308
+  ]
+ },
+ "germany/bundesliga | sot/ft/tot Over": {
+  "0.70": [
+   1026,
+   1340
+  ],
+  "0.80+": [
+   1915,
+   2148
+  ]
+ },
+ "germany/bundesliga | sot/ft/tot Under": {
+  "0.70": [
+   714,
+   928
+  ],
+  "0.80+": [
+   72,
+   88
+  ]
+ },
+ "germany/bundesliga | sot/h1/team Over": {
+  "0.70": [
+   809,
+   1088
+  ],
+  "0.80+": [
+   1917,
+   2179
+  ]
+ },
+ "germany/bundesliga | sot/h1/team Under": {
+  "0.70": [
+   958,
+   1247
+  ],
+  "0.80+": [
+   1417,
+   1626
+  ]
+ },
+ "germany/bundesliga | sot/h1/tot Over": {
+  "0.70": [
+   729,
+   944
+  ],
+  "0.80+": [
+   1540,
+   1692
+  ]
+ },
+ "germany/bundesliga | sot/h1/tot Under": {
+  "0.70": [
+   689,
+   905
+  ],
+  "0.80+": [
+   29,
+   40
+  ]
+ },
+ "germany/bundesliga | throwins/ft/team Over": {
+  "0.70": [
+   1501,
+   2003
+  ],
+  "0.80+": [
+   1497,
+   1731
+  ]
+ },
+ "germany/bundesliga | throwins/ft/team Under": {
+  "0.70": [
+   1579,
+   2048
+  ],
+  "0.80+": [
+   1730,
+   1958
+  ]
+ },
+ "germany/bundesliga | throwins/ft/tot Over": {
+  "0.70": [
+   753,
+   970
+  ],
+  "0.80+": [
+   480,
+   547
+  ]
+ },
+ "germany/bundesliga | throwins/ft/tot Under": {
+  "0.70": [
+   1132,
+   1495
+  ],
+  "0.80+": [
+   1803,
+   2009
+  ]
+ },
+ "germany/bundesliga | throwins/h1/team Over": {
+  "0.70": [
+   1252,
+   1684
+  ],
+  "0.80+": [
+   366,
+   431
+  ]
+ },
+ "germany/bundesliga | throwins/h1/team Under": {
+  "0.70": [
+   1024,
+   1343
+  ],
+  "0.80+": [
+   249,
+   283
+  ]
+ },
+ "germany/bundesliga | throwins/h1/tot Over": {
+  "0.70": [
+   656,
+   857
+  ],
+  "0.80+": [
+   175,
+   196
+  ]
+ },
+ "germany/bundesliga | throwins/h1/tot Under": {
+  "0.70": [
+   939,
+   1231
+  ],
+  "0.80+": [
+   308,
+   358
+  ]
+ },
+ "greece/super-league | corners/ft/team Over": {
+  "0.70": [
+   1041,
+   1513
+  ],
+  "0.80+": [
+   991,
+   1135
+  ]
+ },
+ "greece/super-league | corners/ft/team Under": {
+  "0.70": [
+   1297,
+   1587
+  ],
+  "0.80+": [
+   1910,
+   2067
+  ]
+ },
+ "greece/super-league | corners/ft/tot Over": {
+  "0.70": [
+   315,
+   468
+  ],
+  "0.80+": [
+   2,
+   2
+  ]
+ },
+ "greece/super-league | corners/ft/tot Under": {
+  "0.70": [
+   1063,
+   1247
+  ],
+  "0.80+": [
+   227,
+   254
+  ]
+ },
+ "greece/super-league | corners/h1/team Over": {
+  "0.70": [
+   716,
+   1015
+  ],
+  "0.80+": [
+   1400,
+   1603
+  ]
+ },
+ "greece/super-league | corners/h1/team Under": {
+  "0.70": [
+   861,
+   1087
+  ],
+  "0.80+": [
+   2397,
+   2615
+  ]
+ },
+ "greece/super-league | corners/h1/tot Over": {
+  "0.70": [
+   524,
+   684
+  ],
+  "0.80+": [
+   299,
+   367
+  ]
+ },
+ "greece/super-league | corners/h1/tot Under": {
+  "0.70": [
+   525,
+   634
+  ],
+  "0.80+": [
+   427,
+   482
+  ]
+ },
+ "greece/super-league | offsides/ft/team Over": {
+  "0.70": [
+   674,
+   932
+  ],
+  "0.80+": [
+   830,
+   1006
+  ]
+ },
+ "greece/super-league | offsides/ft/team Under": {
+  "0.70": [
+   675,
+   869
+  ],
+  "0.80+": [
+   2094,
+   2355
+  ]
+ },
+ "greece/super-league | offsides/ft/tot Over": {
+  "0.70": [
+   413,
+   566
+  ],
+  "0.80+": [
+   630,
+   741
+  ]
+ },
+ "greece/super-league | offsides/ft/tot Under": {
+  "0.70": [
+   462,
+   604
+  ],
+  "0.80+": [
+   897,
+   1030
+  ]
+ },
+ "greece/super-league | offsides/h1/team Over": {
+  "0.70": [
+   223,
+   341
+  ],
+  "0.80+": [
+   33,
+   51
+  ]
+ },
+ "greece/super-league | offsides/h1/team Under": {
+  "0.70": [
+   589,
+   759
+  ],
+  "0.80+": [
+   742,
+   867
+  ]
+ },
+ "greece/super-league | offsides/h1/tot Over": {
+  "0.70": [
+   355,
+   469
+  ],
+  "0.80+": [
+   398,
+   479
+  ]
+ },
+ "greece/super-league | offsides/h1/tot Under": {
+  "0.70": [
+   366,
+   478
+  ],
+  "0.80+": [
+   240,
+   281
+  ]
+ },
+ "greece/super-league | sot/ft/team Over": {
+  "0.70": [
+   1074,
+   1527
+  ],
+  "0.80+": [
+   2481,
+   2821
+  ]
+ },
+ "greece/super-league | sot/ft/team Under": {
+  "0.70": [
+   1044,
+   1287
+  ],
+  "0.80+": [
+   1346,
+   1455
+  ]
+ },
+ "greece/super-league | sot/ft/tot Over": {
+  "0.70": [
+   759,
+   1051
+  ],
+  "0.80+": [
+   832,
+   999
+  ]
+ },
+ "greece/super-league | sot/ft/tot Under": {
+  "0.70": [
+   792,
+   953
+  ],
+  "0.80+": [
+   413,
+   464
+  ]
+ },
+ "greece/super-league | sot/h1/team Over": {
+  "0.70": [
+   648,
+   891
+  ],
+  "0.80+": [
+   1247,
+   1435
+  ]
+ },
+ "greece/super-league | sot/h1/team Under": {
+  "0.70": [
+   831,
+   1019
+  ],
+  "0.80+": [
+   1297,
+   1440
+  ]
+ },
+ "greece/super-league | sot/h1/tot Over": {
+  "0.70": [
+   586,
+   793
+  ],
+  "0.80+": [
+   953,
+   1087
+  ]
+ },
+ "greece/super-league | sot/h1/tot Under": {
+  "0.70": [
+   608,
+   754
+  ],
+  "0.80+": [
+   156,
+   179
+  ]
+ },
+ "greece/super-league | throwins/ft/team Over": {
+  "0.70": [
+   1249,
+   1655
+  ],
+  "0.80+": [
+   1896,
+   2171
+  ]
+ },
+ "greece/super-league | throwins/ft/team Under": {
+  "0.70": [
+   1004,
+   1344
+  ],
+  "0.80+": [
+   780,
+   883
+  ]
+ },
+ "greece/super-league | throwins/ft/tot Over": {
+  "0.70": [
+   782,
+   1030
+  ],
+  "0.80+": [
+   831,
+   978
+  ]
+ },
+ "greece/super-league | throwins/ft/tot Under": {
+  "0.70": [
+   752,
+   993
+  ],
+  "0.80+": [
+   710,
+   840
+  ]
+ },
+ "greece/super-league | throwins/h1/team Over": {
+  "0.70": [
+   1271,
+   1671
+  ],
+  "0.80+": [
+   644,
+   756
+  ]
+ },
+ "greece/super-league | throwins/h1/team Under": {
+  "0.70": [
+   443,
+   622
+  ],
+  "0.80+": [
+   77,
+   92
+  ]
+ },
+ "greece/super-league | throwins/h1/tot Over": {
+  "0.70": [
+   847,
+   1090
+  ],
+  "0.80+": [
+   388,
+   449
+  ]
+ },
+ "greece/super-league | throwins/h1/tot Under": {
+  "0.70": [
+   372,
+   527
+  ],
+  "0.80+": [
+   47,
+   63
+  ]
+ },
+ "italy/serie-a | corners/ft/team Over": {
+  "0.70": [
+   1835,
+   2610
+  ],
+  "0.80+": [
+   1669,
+   1996
+  ]
+ },
+ "italy/serie-a | corners/ft/team Under": {
+  "0.70": [
+   2020,
+   2513
+  ],
+  "0.80+": [
+   2658,
+   2947
+  ]
+ },
+ "italy/serie-a | corners/ft/tot Over": {
+  "0.70": [
+   823,
+   1177
+  ],
+  "0.80+": [
+   8,
+   10
+  ]
+ },
+ "italy/serie-a | corners/ft/tot Under": {
+  "0.70": [
+   1487,
+   1802
+  ],
+  "0.80+": [
+   153,
+   178
+  ]
+ },
+ "italy/serie-a | corners/h1/team Over": {
+  "0.70": [
+   1153,
+   1612
+  ],
+  "0.80+": [
+   2307,
+   2665
+  ]
+ },
+ "italy/serie-a | corners/h1/team Under": {
+  "0.70": [
+   1301,
+   1667
+  ],
+  "0.80+": [
+   3734,
+   4166
+  ]
+ },
+ "italy/serie-a | corners/h1/tot Over": {
+  "0.70": [
+   795,
+   1049
+  ],
+  "0.80+": [
+   580,
+   723
+  ]
+ },
+ "italy/serie-a | corners/h1/tot Under": {
+  "0.70": [
+   848,
+   1054
+  ],
+  "0.80+": [
+   559,
+   647
+  ]
+ },
+ "italy/serie-a | offsides/ft/team Over": {
+  "0.70": [
+   1099,
+   1557
+  ],
+  "0.80+": [
+   1139,
+   1362
+  ]
+ },
+ "italy/serie-a | offsides/ft/team Under": {
+  "0.70": [
+   1073,
+   1363
+  ],
+  "0.80+": [
+   3603,
+   3999
+  ]
+ },
+ "italy/serie-a | offsides/ft/tot Over": {
+  "0.70": [
+   703,
+   968
+  ],
+  "0.80+": [
+   804,
+   956
+  ]
+ },
+ "italy/serie-a | offsides/ft/tot Under": {
+  "0.70": [
+   691,
+   922
+  ],
+  "0.80+": [
+   1661,
+   1883
+  ]
+ },
+ "italy/serie-a | offsides/h1/team Over": {
+  "0.70": [
+   301,
+   450
+  ],
+  "0.80+": [
+   89,
+   123
+  ]
+ },
+ "italy/serie-a | offsides/h1/team Under": {
+  "0.70": [
+   871,
+   1109
+  ],
+  "0.80+": [
+   1355,
+   1571
+  ]
+ },
+ "italy/serie-a | offsides/h1/tot Over": {
+  "0.70": [
+   619,
+   844
+  ],
+  "0.80+": [
+   521,
+   648
+  ]
+ },
+ "italy/serie-a | offsides/h1/tot Under": {
+  "0.70": [
+   508,
+   659
+  ],
+  "0.80+": [
+   496,
+   598
+  ]
+ },
+ "italy/serie-a | sot/ft/team Over": {
+  "0.70": [
+   1720,
+   2358
+  ],
+  "0.80+": [
+   3934,
+   4471
+  ]
+ },
+ "italy/serie-a | sot/ft/team Under": {
+  "0.70": [
+   1710,
+   2094
+  ],
+  "0.80+": [
+   2112,
+   2333
+  ]
+ },
+ "italy/serie-a | sot/ft/tot Over": {
+  "0.70": [
+   1193,
+   1676
+  ],
+  "0.80+": [
+   1277,
+   1562
+  ]
+ },
+ "italy/serie-a | sot/ft/tot Under": {
+  "0.70": [
+   1336,
+   1630
+  ],
+  "0.80+": [
+   683,
+   752
+  ]
+ },
+ "italy/serie-a | sot/h1/team Over": {
+  "0.70": [
+   1098,
+   1482
+  ],
+  "0.80+": [
+   1955,
+   2284
+  ]
+ },
+ "italy/serie-a | sot/h1/team Under": {
+  "0.70": [
+   1436,
+   1760
+  ],
+  "0.80+": [
+   2007,
+   2262
+  ]
+ },
+ "italy/serie-a | sot/h1/tot Over": {
+  "0.70": [
+   998,
+   1365
+  ],
+  "0.80+": [
+   1511,
+   1705
+  ]
+ },
+ "italy/serie-a | sot/h1/tot Under": {
+  "0.70": [
+   1051,
+   1299
+  ],
+  "0.80+": [
+   193,
+   225
+  ]
+ },
+ "italy/serie-a | throwins/ft/team Over": {
+  "0.70": [
+   1636,
+   2215
+  ],
+  "0.80+": [
+   1475,
+   1701
+  ]
+ },
+ "italy/serie-a | throwins/ft/team Under": {
+  "0.70": [
+   2018,
+   2608
+  ],
+  "0.80+": [
+   2838,
+   3199
+  ]
+ },
+ "italy/serie-a | throwins/ft/tot Over": {
+  "0.70": [
+   706,
+   904
+  ],
+  "0.80+": [
+   439,
+   506
+  ]
+ },
+ "italy/serie-a | throwins/ft/tot Under": {
+  "0.70": [
+   1444,
+   1906
+  ],
+  "0.80+": [
+   2935,
+   3297
+  ]
+ },
+ "italy/serie-a | throwins/h1/team Over": {
+  "0.70": [
+   1312,
+   1757
+  ],
+  "0.80+": [
+   349,
+   418
+  ]
+ },
+ "italy/serie-a | throwins/h1/team Under": {
+  "0.70": [
+   1577,
+   2023
+  ],
+  "0.80+": [
+   486,
+   581
+  ]
+ },
+ "italy/serie-a | throwins/h1/tot Over": {
+  "0.70": [
+   644,
+   832
+  ],
+  "0.80+": [
+   155,
+   179
+  ]
+ },
+ "italy/serie-a | throwins/h1/tot Under": {
+  "0.70": [
+   1375,
+   1788
+  ],
+  "0.80+": [
+   682,
+   800
+  ]
+ },
+ "italy/serie-b | corners/ft/team Over": {
+  "0.70": [
+   1971,
+   2724
+  ],
+  "0.80+": [
+   1644,
+   1986
+  ]
+ },
+ "italy/serie-b | corners/ft/team Under": {
+  "0.70": [
+   2107,
+   2647
+  ],
+  "0.80+": [
+   2374,
+   2743
+  ]
+ },
+ "italy/serie-b | corners/ft/tot Over": {
+  "0.70": [
+   922,
+   1294
+  ],
+  "0.80+": [
+   8,
+   9
+  ]
+ },
+ "italy/serie-b | corners/ft/tot Under": {
+  "0.70": [
+   1436,
+   1775
+  ],
+  "0.80+": [
+   82,
+   102
+  ]
+ },
+ "italy/serie-b | corners/h1/team Over": {
+  "0.70": [
+   1032,
+   1438
+  ],
+  "0.80+": [
+   2471,
+   2825
+  ]
+ },
+ "italy/serie-b | corners/h1/team Under": {
+  "0.70": [
+   1356,
+   1724
+  ],
+  "0.80+": [
+   3610,
+   4094
+  ]
+ },
+ "italy/serie-b | corners/h1/tot Over": {
+  "0.70": [
+   763,
+   980
+  ],
+  "0.80+": [
+   685,
+   823
+  ]
+ },
+ "italy/serie-b | corners/h1/tot Under": {
+  "0.70": [
+   899,
+   1132
+  ],
+  "0.80+": [
+   440,
+   523
+  ]
+ },
+ "italy/serie-b | offsides/ft/team Over": {
+  "0.70": [
+   1087,
+   1519
+  ],
+  "0.80+": [
+   1108,
+   1314
+  ]
+ },
+ "italy/serie-b | offsides/ft/team Under": {
+  "0.70": [
+   1027,
+   1329
+  ],
+  "0.80+": [
+   3716,
+   4114
+  ]
+ },
+ "italy/serie-b | offsides/ft/tot Over": {
+  "0.70": [
+   675,
+   957
+  ],
+  "0.80+": [
+   767,
+   885
+  ]
+ },
+ "italy/serie-b | offsides/ft/tot Under": {
+  "0.70": [
+   735,
+   944
+  ],
+  "0.80+": [
+   1733,
+   1962
+  ]
+ },
+ "italy/serie-b | offsides/h1/team Over": {
+  "0.70": [
+   335,
+   492
+  ],
+  "0.80+": [
+   88,
+   118
+  ]
+ },
+ "italy/serie-b | offsides/h1/team Under": {
+  "0.70": [
+   892,
+   1135
+  ],
+  "0.80+": [
+   1323,
+   1528
+  ]
+ },
+ "italy/serie-b | offsides/h1/tot Over": {
+  "0.70": [
+   567,
+   784
+  ],
+  "0.80+": [
+   611,
+   719
+  ]
+ },
+ "italy/serie-b | offsides/h1/tot Under": {
+  "0.70": [
+   528,
+   701
+  ],
+  "0.80+": [
+   465,
+   548
+  ]
+ },
+ "italy/serie-b | sot/ft/team Over": {
+  "0.70": [
+   1687,
+   2399
+  ],
+  "0.80+": [
+   3862,
+   4414
+  ]
+ },
+ "italy/serie-b | sot/ft/team Under": {
+  "0.70": [
+   1880,
+   2251
+  ],
+  "0.80+": [
+   2019,
+   2238
+  ]
+ },
+ "italy/serie-b | sot/ft/tot Over": {
+  "0.70": [
+   1168,
+   1673
+  ],
+  "0.80+": [
+   1226,
+   1492
+  ]
+ },
+ "italy/serie-b | sot/ft/tot Under": {
+  "0.70": [
+   1363,
+   1650
+  ],
+  "0.80+": [
+   744,
+   815
+  ]
+ },
+ "italy/serie-b | sot/h1/team Over": {
+  "0.70": [
+   999,
+   1324
+  ],
+  "0.80+": [
+   2055,
+   2389
+  ]
+ },
+ "italy/serie-b | sot/h1/team Under": {
+  "0.70": [
+   1486,
+   1849
+  ],
+  "0.80+": [
+   1977,
+   2211
+  ]
+ },
+ "italy/serie-b | sot/h1/tot Over": {
+  "0.70": [
+   977,
+   1358
+  ],
+  "0.80+": [
+   1501,
+   1716
+  ]
+ },
+ "italy/serie-b | sot/h1/tot Under": {
+  "0.70": [
+   1068,
+   1307
+  ],
+  "0.80+": [
+   195,
+   223
+  ]
+ },
+ "italy/serie-b | throwins/ft/team Over": {
+  "0.70": [
+   1919,
+   2581
+  ],
+  "0.80+": [
+   2380,
+   2760
+  ]
+ },
+ "italy/serie-b | throwins/ft/team Under": {
+  "0.70": [
+   1775,
+   2324
+  ],
+  "0.80+": [
+   1831,
+   2097
+  ]
+ },
+ "italy/serie-b | throwins/ft/tot Over": {
+  "0.70": [
+   991,
+   1334
+  ],
+  "0.80+": [
+   1054,
+   1213
+  ]
+ },
+ "italy/serie-b | throwins/ft/tot Under": {
+  "0.70": [
+   1271,
+   1667
+  ],
+  "0.80+": [
+   1924,
+   2161
+  ]
+ },
+ "italy/serie-b | throwins/h1/team Over": {
+  "0.70": [
+   1683,
+   2287
+  ],
+  "0.80+": [
+   703,
+   835
+  ]
+ },
+ "italy/serie-b | throwins/h1/team Under": {
+  "0.70": [
+   1125,
+   1523
+  ],
+  "0.80+": [
+   198,
+   236
+  ]
+ },
+ "italy/serie-b | throwins/h1/tot Over": {
+  "0.70": [
+   980,
+   1285
+  ],
+  "0.80+": [
+   483,
+   552
+  ]
+ },
+ "italy/serie-b | throwins/h1/tot Under": {
+  "0.70": [
+   1005,
+   1334
+  ],
+  "0.80+": [
+   319,
+   370
+  ]
+ },
+ "japan/j1-league | corners/ft/team Over": {
+  "0.70": [
+   1818,
+   2496
+  ],
+  "0.80+": [
+   1610,
+   1941
+  ]
+ },
+ "japan/j1-league | corners/ft/team Under": {
+  "0.70": [
+   1943,
+   2443
+  ],
+  "0.80+": [
+   2191,
+   2518
+  ]
+ },
+ "japan/j1-league | corners/ft/tot Over": {
+  "0.70": [
+   884,
+   1223
+  ],
+  "0.80+": [
+   25,
+   29
+  ]
+ },
+ "japan/j1-league | corners/ft/tot Under": {
+  "0.70": [
+   1291,
+   1588
+  ],
+  "0.80+": [
+   94,
+   118
+  ]
+ },
+ "japan/j1-league | corners/h1/team Over": {
+  "0.70": [
+   969,
+   1392
+  ],
+  "0.80+": [
+   2127,
+   2517
+  ]
+ },
+ "japan/j1-league | corners/h1/team Under": {
+  "0.70": [
+   1184,
+   1488
+  ],
+  "0.80+": [
+   3527,
+   3942
+  ]
+ },
+ "japan/j1-league | corners/h1/tot Over": {
+  "0.70": [
+   747,
+   989
+  ],
+  "0.80+": [
+   522,
+   648
+  ]
+ },
+ "japan/j1-league | corners/h1/tot Under": {
+  "0.70": [
+   793,
+   964
+  ],
+  "0.80+": [
+   544,
+   642
+  ]
+ },
+ "japan/j1-league | offsides/ft/team Over": {
+  "0.70": [
+   1120,
+   1484
+  ],
+  "0.80+": [
+   1334,
+   1590
+  ]
+ },
+ "japan/j1-league | offsides/ft/team Under": {
+  "0.70": [
+   1189,
+   1516
+  ],
+  "0.80+": [
+   2940,
+   3285
+  ]
+ },
+ "japan/j1-league | offsides/ft/tot Over": {
+  "0.70": [
+   657,
+   895
+  ],
+  "0.80+": [
+   1017,
+   1181
+  ]
+ },
+ "japan/j1-league | offsides/ft/tot Under": {
+  "0.70": [
+   704,
+   911
+  ],
+  "0.80+": [
+   1255,
+   1427
+  ]
+ },
+ "japan/j1-league | offsides/h1/team Over": {
+  "0.70": [
+   335,
+   520
+  ],
+  "0.80+": [
+   74,
+   105
+  ]
+ },
+ "japan/j1-league | offsides/h1/team Under": {
+  "0.70": [
+   1022,
+   1296
+  ],
+  "0.80+": [
+   941,
+   1130
+  ]
+ },
+ "japan/j1-league | offsides/h1/tot Over": {
+  "0.70": [
+   520,
+   675
+  ],
+  "0.80+": [
+   685,
+   806
+  ]
+ },
+ "japan/j1-league | offsides/h1/tot Under": {
+  "0.70": [
+   568,
+   759
+  ],
+  "0.80+": [
+   282,
+   327
+  ]
+ },
+ "japan/j1-league | sot/ft/team Over": {
+  "0.70": [
+   1533,
+   2174
+  ],
+  "0.80+": [
+   3549,
+   4095
+  ]
+ },
+ "japan/j1-league | sot/ft/team Under": {
+  "0.70": [
+   1647,
+   2030
+  ],
+  "0.80+": [
+   1950,
+   2181
+  ]
+ },
+ "japan/j1-league | sot/ft/tot Over": {
+  "0.70": [
+   1079,
+   1553
+  ],
+  "0.80+": [
+   1108,
+   1362
+  ]
+ },
+ "japan/j1-league | sot/ft/tot Under": {
+  "0.70": [
+   1242,
+   1529
+  ],
+  "0.80+": [
+   689,
+   776
+  ]
+ },
+ "japan/j1-league | sot/h1/team Over": {
+  "0.70": [
+   915,
+   1319
+  ],
+  "0.80+": [
+   1801,
+   2120
+  ]
+ },
+ "japan/j1-league | sot/h1/team Under": {
+  "0.70": [
+   1399,
+   1754
+  ],
+  "0.80+": [
+   1871,
+   2084
+  ]
+ },
+ "japan/j1-league | sot/h1/tot Over": {
+  "0.70": [
+   842,
+   1199
+  ],
+  "0.80+": [
+   1374,
+   1588
+  ]
+ },
+ "japan/j1-league | sot/h1/tot Under": {
+  "0.70": [
+   915,
+   1138
+  ],
+  "0.80+": [
+   250,
+   291
+  ]
+ },
+ "japan/j1-league | throwins/ft/team Over": {
+  "0.70": [
+   676,
+   898
+  ],
+  "0.80+": [
+   1463,
+   1653
+  ]
+ },
+ "japan/j1-league | throwins/ft/team Under": {
+  "0.70": [
+   404,
+   522
+  ],
+  "0.80+": [
+   184,
+   221
+  ]
+ },
+ "japan/j1-league | throwins/ft/tot Over": {
+  "0.70": [
+   457,
+   607
+  ],
+  "0.80+": [
+   872,
+   982
+  ]
+ },
+ "japan/j1-league | throwins/ft/tot Under": {
+  "0.70": [
+   289,
+   367
+  ],
+  "0.80+": [
+   179,
+   204
+  ]
+ },
+ "japan/j1-league | throwins/h1/team Over": {
+  "0.70": [
+   747,
+   961
+  ],
+  "0.80+": [
+   394,
+   465
+  ]
+ },
+ "japan/j1-league | throwins/h1/team Under": {
+  "0.70": [
+   174,
+   247
+  ],
+  "0.80+": [
+   17,
+   25
+  ]
+ },
+ "japan/j1-league | throwins/h1/tot Over": {
+  "0.70": [
+   514,
+   650
+  ],
+  "0.80+": [
+   261,
+   312
+  ]
+ },
+ "japan/j1-league | throwins/h1/tot Under": {
+  "0.70": [
+   140,
+   193
+  ],
+  "0.80+": [
+   14,
+   16
+  ]
+ },
+ "netherlands/eredivisie | corners/ft/team Over": {
+  "0.70": [
+   1546,
+   2108
+  ],
+  "0.80+": [
+   2004,
+   2299
+  ]
+ },
+ "netherlands/eredivisie | corners/ft/team Under": {
+  "0.70": [
+   1470,
+   1891
+  ],
+  "0.80+": [
+   1901,
+   2117
+  ]
+ },
+ "netherlands/eredivisie | corners/ft/tot Over": {
+  "0.70": [
+   1102,
+   1408
+  ],
+  "0.80+": [
+   68,
+   88
+  ]
+ },
+ "netherlands/eredivisie | corners/ft/tot Under": {
+  "0.70": [
+   829,
+   1119
+  ],
+  "0.80+": [
+   10,
+   12
+  ]
+ },
+ "netherlands/eredivisie | corners/h1/team Over": {
+  "0.70": [
+   1024,
+   1390
+  ],
+  "0.80+": [
+   2040,
+   2338
+  ]
+ },
+ "netherlands/eredivisie | corners/h1/team Under": {
+  "0.70": [
+   1089,
+   1429
+  ],
+  "0.80+": [
+   2889,
+   3251
+  ]
+ },
+ "netherlands/eredivisie | corners/h1/tot Over": {
+  "0.70": [
+   625,
+   806
+  ],
+  "0.80+": [
+   741,
+   887
+  ]
+ },
+ "netherlands/eredivisie | corners/h1/tot Under": {
+  "0.70": [
+   806,
+   1049
+  ],
+  "0.80+": [
+   234,
+   293
+  ]
+ },
+ "netherlands/eredivisie | offsides/ft/team Over": {
+  "0.70": [
+   950,
+   1328
+  ],
+  "0.80+": [
+   499,
+   625
+  ]
+ },
+ "netherlands/eredivisie | offsides/ft/team Under": {
+  "0.70": [
+   909,
+   1123
+  ],
+  "0.80+": [
+   3473,
+   3789
+  ]
+ },
+ "netherlands/eredivisie | offsides/ft/tot Over": {
+  "0.70": [
+   570,
+   786
+  ],
+  "0.80+": [
+   272,
+   341
+  ]
+ },
+ "netherlands/eredivisie | offsides/ft/tot Under": {
+  "0.70": [
+   617,
+   781
+  ],
+  "0.80+": [
+   1818,
+   2010
+  ]
+ },
+ "netherlands/eredivisie | offsides/h1/team Over": {
+  "0.70": [
+   121,
+   180
+  ],
+  "0.80+": [
+   8,
+   14
+  ]
+ },
+ "netherlands/eredivisie | offsides/h1/team Under": {
+  "0.70": [
+   744,
+   906
+  ],
+  "0.80+": [
+   1312,
+   1525
+  ]
+ },
+ "netherlands/eredivisie | offsides/h1/tot Over": {
+  "0.70": [
+   547,
+   786
+  ],
+  "0.80+": [
+   243,
+   307
+  ]
+ },
+ "netherlands/eredivisie | offsides/h1/tot Under": {
+  "0.70": [
+   467,
+   564
+  ],
+  "0.80+": [
+   561,
+   669
+  ]
+ },
+ "netherlands/eredivisie | sot/ft/team Over": {
+  "0.70": [
+   1415,
+   1936
+  ],
+  "0.80+": [
+   4394,
+   4836
+  ]
+ },
+ "netherlands/eredivisie | sot/ft/team Under": {
+  "0.70": [
+   1079,
+   1393
+  ],
+  "0.80+": [
+   1188,
+   1349
+  ]
+ },
+ "netherlands/eredivisie | sot/ft/tot Over": {
+  "0.70": [
+   1087,
+   1405
+  ],
+  "0.80+": [
+   2161,
+   2410
+  ]
+ },
+ "netherlands/eredivisie | sot/ft/tot Under": {
+  "0.70": [
+   576,
+   813
+  ],
+  "0.80+": [
+   40,
+   51
+  ]
+ },
+ "netherlands/eredivisie | sot/h1/team Over": {
+  "0.70": [
+   908,
+   1201
+  ],
+  "0.80+": [
+   2014,
+   2263
+  ]
+ },
+ "netherlands/eredivisie | sot/h1/team Under": {
+  "0.70": [
+   946,
+   1220
+  ],
+  "0.80+": [
+   1416,
+   1665
+  ]
+ },
+ "netherlands/eredivisie | sot/h1/tot Over": {
+  "0.70": [
+   732,
+   923
+  ],
+  "0.80+": [
+   1684,
+   1843
+  ]
+ },
+ "netherlands/eredivisie | sot/h1/tot Under": {
+  "0.70": [
+   659,
+   890
+  ],
+  "0.80+": [
+   24,
+   28
+  ]
+ },
+ "netherlands/eredivisie | throwins/ft/team Over": {
+  "0.70": [
+   1511,
+   2009
+  ],
+  "0.80+": [
+   1416,
+   1624
+  ]
+ },
+ "netherlands/eredivisie | throwins/ft/team Under": {
+  "0.70": [
+   1686,
+   2169
+  ],
+  "0.80+": [
+   2004,
+   2244
+  ]
+ },
+ "netherlands/eredivisie | throwins/ft/tot Over": {
+  "0.70": [
+   676,
+   922
+  ],
+  "0.80+": [
+   338,
+   388
+  ]
+ },
+ "netherlands/eredivisie | throwins/ft/tot Under": {
+  "0.70": [
+   1267,
+   1627
+  ],
+  "0.80+": [
+   2013,
+   2269
+  ]
+ },
+ "netherlands/eredivisie | throwins/h1/team Over": {
+  "0.70": [
+   1156,
+   1530
+  ],
+  "0.80+": [
+   222,
+   278
+  ]
+ },
+ "netherlands/eredivisie | throwins/h1/team Under": {
+  "0.70": [
+   1306,
+   1637
+  ],
+  "0.80+": [
+   358,
+   407
+  ]
+ },
+ "netherlands/eredivisie | throwins/h1/tot Over": {
+  "0.70": [
+   485,
+   663
+  ],
+  "0.80+": [
+   67,
+   81
+  ]
+ },
+ "netherlands/eredivisie | throwins/h1/tot Under": {
+  "0.70": [
+   1213,
+   1534
+  ],
+  "0.80+": [
+   430,
+   497
+  ]
+ },
+ "norway/eliteserien | corners/ft/team Over": {
+  "0.70": [
+   1400,
+   1874
+  ],
+  "0.80+": [
+   1774,
+   2016
+  ]
+ },
+ "norway/eliteserien | corners/ft/team Under": {
+  "0.70": [
+   1268,
+   1658
+  ],
+  "0.80+": [
+   1450,
+   1653
+  ]
+ },
+ "norway/eliteserien | corners/ft/tot Over": {
+  "0.70": [
+   957,
+   1236
+  ],
+  "0.80+": [
+   167,
+   195
+  ]
+ },
+ "norway/eliteserien | corners/ft/tot Under": {
+  "0.70": [
+   602,
+   814
+  ],
+  "0.80+": [
+   15,
+   18
+  ]
+ },
+ "norway/eliteserien | corners/h1/team Over": {
+  "0.70": [
+   916,
+   1207
+  ],
+  "0.80+": [
+   1859,
+   2090
+  ]
+ },
+ "norway/eliteserien | corners/h1/team Under": {
+  "0.70": [
+   904,
+   1208
+  ],
+  "0.80+": [
+   2378,
+   2729
+  ]
+ },
+ "norway/eliteserien | corners/h1/tot Over": {
+  "0.70": [
+   540,
+   685
+  ],
+  "0.80+": [
+   757,
+   895
+  ]
+ },
+ "norway/eliteserien | corners/h1/tot Under": {
+  "0.70": [
+   736,
+   980
+  ],
+  "0.80+": [
+   111,
+   144
+  ]
+ },
+ "norway/eliteserien | offsides/ft/team Over": {
+  "0.70": [
+   807,
+   1116
+  ],
+  "0.80+": [
+   470,
+   585
+  ]
+ },
+ "norway/eliteserien | offsides/ft/team Under": {
+  "0.70": [
+   756,
+   953
+  ],
+  "0.80+": [
+   2891,
+   3147
+  ]
+ },
+ "norway/eliteserien | offsides/ft/tot Over": {
+  "0.70": [
+   436,
+   624
+  ],
+  "0.80+": [
+   306,
+   372
+  ]
+ },
+ "norway/eliteserien | offsides/ft/tot Under": {
+  "0.70": [
+   550,
+   668
+  ],
+  "0.80+": [
+   1501,
+   1655
+  ]
+ },
+ "norway/eliteserien | offsides/h1/team Over": {
+  "0.70": [
+   118,
+   198
+  ],
+  "0.80+": [
+   16,
+   25
+  ]
+ },
+ "norway/eliteserien | offsides/h1/team Under": {
+  "0.70": [
+   634,
+   786
+  ],
+  "0.80+": [
+   1072,
+   1231
+  ]
+ },
+ "norway/eliteserien | offsides/h1/tot Over": {
+  "0.70": [
+   428,
+   587
+  ],
+  "0.80+": [
+   264,
+   330
+  ]
+ },
+ "norway/eliteserien | offsides/h1/tot Under": {
+  "0.70": [
+   393,
+   484
+  ],
+  "0.80+": [
+   440,
+   512
+  ]
+ },
+ "norway/eliteserien | sot/ft/team Over": {
+  "0.70": [
+   1216,
+   1686
+  ],
+  "0.80+": [
+   3234,
+   3643
+  ]
+ },
+ "norway/eliteserien | sot/ft/team Under": {
+  "0.70": [
+   1089,
+   1385
+  ],
+  "0.80+": [
+   1196,
+   1362
+  ]
+ },
+ "norway/eliteserien | sot/ft/tot Over": {
+  "0.70": [
+   871,
+   1197
+  ],
+  "0.80+": [
+   1315,
+   1543
+  ]
+ },
+ "norway/eliteserien | sot/ft/tot Under": {
+  "0.70": [
+   785,
+   1020
+  ],
+  "0.80+": [
+   176,
+   211
+  ]
+ },
+ "norway/eliteserien | sot/h1/team Over": {
+  "0.70": [
+   727,
+   959
+  ],
+  "0.80+": [
+   1617,
+   1866
+  ]
+ },
+ "norway/eliteserien | sot/h1/team Under": {
+  "0.70": [
+   891,
+   1128
+  ],
+  "0.80+": [
+   1290,
+   1478
+  ]
+ },
+ "norway/eliteserien | sot/h1/tot Over": {
+  "0.70": [
+   669,
+   872
+  ],
+  "0.80+": [
+   1255,
+   1422
+  ]
+ },
+ "norway/eliteserien | sot/h1/tot Under": {
+  "0.70": [
+   652,
+   857
+  ],
+  "0.80+": [
+   50,
+   64
+  ]
+ },
+ "norway/eliteserien | throwins/ft/team Over": {
+  "0.70": [
+   1196,
+   1638
+  ],
+  "0.80+": [
+   1167,
+   1390
+  ]
+ },
+ "norway/eliteserien | throwins/ft/team Under": {
+  "0.70": [
+   1324,
+   1750
+  ],
+  "0.80+": [
+   1577,
+   1857
+  ]
+ },
+ "norway/eliteserien | throwins/ft/tot Over": {
+  "0.70": [
+   565,
+   787
+  ],
+  "0.80+": [
+   381,
+   444
+  ]
+ },
+ "norway/eliteserien | throwins/ft/tot Under": {
+  "0.70": [
+   962,
+   1292
+  ],
+  "0.80+": [
+   1644,
+   1894
+  ]
+ },
+ "norway/eliteserien | throwins/h1/team Over": {
+  "0.70": [
+   913,
+   1259
+  ],
+  "0.80+": [
+   202,
+   247
+  ]
+ },
+ "norway/eliteserien | throwins/h1/team Under": {
+  "0.70": [
+   987,
+   1315
+  ],
+  "0.80+": [
+   342,
+   396
+  ]
+ },
+ "norway/eliteserien | throwins/h1/tot Over": {
+  "0.70": [
+   452,
+   621
+  ],
+  "0.80+": [
+   79,
+   89
+  ]
+ },
+ "norway/eliteserien | throwins/h1/tot Under": {
+  "0.70": [
+   876,
+   1162
+  ],
+  "0.80+": [
+   470,
+   544
+  ]
+ },
+ "offsides/ft/team Over": {
+  "0.70": [
+   9490,
+   13664
+  ],
+  "0.75": [
+   11904,
+   15776
+  ],
+  "0.80": [
+   10890,
+   13804
+  ],
+  "0.85": [
+   8231,
+   9672
+  ],
+  "0.90+": [
+   5811,
+   6452
+  ]
+ },
+ "offsides/ft/team Over TEST": {
+  "0.70": [
+   3307,
+   4756
+  ],
+  "0.75": [
+   3890,
+   5163
+  ],
+  "0.80": [
+   3438,
+   4378
+  ],
+  "0.85": [
+   2525,
+   2995
+  ],
+  "0.90+": [
+   1865,
+   2057
+  ]
+ },
+ "offsides/ft/team Over train": {
+  "0.70": [
+   6183,
+   8908
+  ],
+  "0.75": [
+   8014,
+   10613
+  ],
+  "0.80": [
+   7452,
+   9426
+  ],
+  "0.85": [
+   5706,
+   6677
+  ],
+  "0.90+": [
+   3946,
+   4395
+  ]
+ },
+ "offsides/ft/team Under": {
+  "0.70": [
+   9034,
+   11993
+  ],
+  "0.75": [
+   12538,
+   15598
+  ],
+  "0.80": [
+   13729,
+   16449
+  ],
+  "0.85": [
+   13850,
+   15932
+  ],
+  "0.90+": [
+   35218,
+   37917
+  ]
+ },
+ "offsides/ft/team Under TEST": {
+  "0.70": [
+   2922,
+   3898
+  ],
+  "0.75": [
+   4130,
+   5152
+  ],
+  "0.80": [
+   4659,
+   5607
+  ],
+  "0.85": [
+   4472,
+   5115
+  ],
+  "0.90+": [
+   11995,
+   12907
+  ]
+ },
+ "offsides/ft/team Under train": {
+  "0.70": [
+   6112,
+   8095
+  ],
+  "0.75": [
+   8408,
+   10446
+  ],
+  "0.80": [
+   9070,
+   10842
+  ],
+  "0.85": [
+   9378,
+   10817
+  ],
+  "0.90+": [
+   23223,
+   25010
+  ]
+ },
+ "offsides/ft/tot Over": {
+  "0.70": [
+   6144,
+   8725
+  ],
+  "0.75": [
+   7075,
+   9386
+  ],
+  "0.80": [
+   7558,
+   9300
+  ],
+  "0.85": [
+   6323,
+   7374
+  ],
+  "0.90+": [
+   4891,
+   5358
+  ]
+ },
+ "offsides/ft/tot Over TEST": {
+  "0.70": [
+   2042,
+   2880
+  ],
+  "0.75": [
+   2419,
+   3178
+  ],
+  "0.80": [
+   2382,
+   2916
+  ],
+  "0.85": [
+   1945,
+   2293
+  ],
+  "0.90+": [
+   1500,
+   1636
+  ]
+ },
+ "offsides/ft/tot Over train": {
+  "0.70": [
+   4102,
+   5845
+  ],
+  "0.75": [
+   4656,
+   6208
+  ],
+  "0.80": [
+   5176,
+   6384
+  ],
+  "0.85": [
+   4378,
+   5081
+  ],
+  "0.90+": [
+   3391,
+   3722
+  ]
+ },
+ "offsides/ft/tot Under": {
+  "0.70": [
+   6213,
+   8382
+  ],
+  "0.75": [
+   7228,
+   9186
+  ],
+  "0.80": [
+   8674,
+   10453
+  ],
+  "0.85": [
+   9566,
+   11018
+  ],
+  "0.90+": [
+   9372,
+   10113
+  ]
+ },
+ "offsides/ft/tot Under TEST": {
+  "0.70": [
+   1965,
+   2689
+  ],
+  "0.75": [
+   2384,
+   3046
+  ],
+  "0.80": [
+   2917,
+   3546
+  ],
+  "0.85": [
+   3172,
+   3634
+  ],
+  "0.90+": [
+   3361,
+   3619
+  ]
+ },
+ "offsides/ft/tot Under train": {
+  "0.70": [
+   4248,
+   5693
+  ],
+  "0.75": [
+   4844,
+   6140
+  ],
+  "0.80": [
+   5757,
+   6907
+  ],
+  "0.85": [
+   6394,
+   7384
+  ],
+  "0.90+": [
+   6011,
+   6494
+  ]
+ },
+ "offsides/h1/team Over": {
+  "0.70": [
+   4012,
+   6417
+  ],
+  "0.75": [
+   2277,
+   3395
+  ],
+  "0.80": [
+   1170,
+   1674
+  ],
+  "0.85": [
+   505,
+   650
+  ],
+  "0.90+": [
+   251,
+   304
+  ]
+ },
+ "offsides/h1/team Over TEST": {
+  "0.70": [
+   1263,
+   2038
+  ],
+  "0.75": [
+   698,
+   1050
+  ],
+  "0.80": [
+   357,
+   515
+  ],
+  "0.85": [
+   178,
+   227
+  ],
+  "0.90+": [
+   75,
+   91
+  ]
+ },
+ "offsides/h1/team Over train": {
+  "0.70": [
+   2749,
+   4379
+  ],
+  "0.75": [
+   1579,
+   2345
+  ],
+  "0.80": [
+   813,
+   1159
+  ],
+  "0.85": [
+   327,
+   423
+  ],
+  "0.90+": [
+   176,
+   213
+  ]
+ },
+ "offsides/h1/team Under": {
+  "0.70": [
+   7051,
+   9347
+  ],
+  "0.75": [
+   11539,
+   14333
+  ],
+  "0.80": [
+   13821,
+   16525
+  ],
+  "0.85": [
+   7131,
+   8209
+  ],
+  "0.90+": [
+   425,
+   480
+  ]
+ },
+ "offsides/h1/team Under TEST": {
+  "0.70": [
+   2236,
+   2985
+  ],
+  "0.75": [
+   3805,
+   4728
+  ],
+  "0.80": [
+   4682,
+   5555
+  ],
+  "0.85": [
+   2526,
+   2902
+  ],
+  "0.90+": [
+   121,
+   142
+  ]
+ },
+ "offsides/h1/team Under train": {
+  "0.70": [
+   4815,
+   6362
+  ],
+  "0.75": [
+   7734,
+   9605
+  ],
+  "0.80": [
+   9139,
+   10970
+  ],
+  "0.85": [
+   4605,
+   5307
+  ],
+  "0.90+": [
+   304,
+   338
+  ]
+ },
+ "offsides/h1/tot Over": {
+  "0.70": [
+   4268,
+   5932
+  ],
+  "0.75": [
+   6455,
+   8380
+  ],
+  "0.80": [
+   6415,
+   7982
+  ],
+  "0.85": [
+   4393,
+   5179
+  ],
+  "0.90+": [
+   1796,
+   2049
+  ]
+ },
+ "offsides/h1/tot Over TEST": {
+  "0.70": [
+   1454,
+   1998
+  ],
+  "0.75": [
+   2237,
+   2857
+  ],
+  "0.80": [
+   2004,
+   2517
+  ],
+  "0.85": [
+   1404,
+   1655
+  ],
+  "0.90+": [
+   543,
+   614
+  ]
+ },
+ "offsides/h1/tot Over train": {
+  "0.70": [
+   2814,
+   3934
+  ],
+  "0.75": [
+   4218,
+   5523
+  ],
+  "0.80": [
+   4411,
+   5465
+  ],
+  "0.85": [
+   2989,
+   3524
+  ],
+  "0.90+": [
+   1253,
+   1435
+  ]
+ },
+ "offsides/h1/tot Under": {
+  "0.70": [
+   4506,
+   6046
+  ],
+  "0.75": [
+   6275,
+   7943
+  ],
+  "0.80": [
+   5187,
+   6336
+  ],
+  "0.85": [
+   1500,
+   1754
+  ],
+  "0.90+": [
+   51,
+   59
+  ]
+ },
+ "offsides/h1/tot Under TEST": {
+  "0.70": [
+   1407,
+   1898
+  ],
+  "0.75": [
+   2153,
+   2693
+  ],
+  "0.80": [
+   1777,
+   2192
+  ],
+  "0.85": [
+   544,
+   635
+  ],
+  "0.90+": [
+   17,
+   19
+  ]
+ },
+ "offsides/h1/tot Under train": {
+  "0.70": [
+   3099,
+   4148
+  ],
+  "0.75": [
+   4122,
+   5250
+  ],
+  "0.80": [
+   3410,
+   4144
+  ],
+  "0.85": [
+   956,
+   1119
+  ],
+  "0.90+": [
+   34,
+   40
+  ]
+ },
+ "poland/ekstraklasa | corners/ft/team Over": {
+  "0.70": [
+   1612,
+   2192
+  ],
+  "0.80+": [
+   1562,
+   1855
+  ]
+ },
+ "poland/ekstraklasa | corners/ft/team Under": {
+  "0.70": [
+   1646,
+   2113
+  ],
+  "0.80+": [
+   1802,
+   2045
+  ]
+ },
+ "poland/ekstraklasa | corners/ft/tot Over": {
+  "0.70": [
+   901,
+   1215
+  ],
+  "0.80+": [
+   18,
+   24
+  ]
+ },
+ "poland/ekstraklasa | corners/ft/tot Under": {
+  "0.70": [
+   1020,
+   1297
+  ],
+  "0.80+": [
+   38,
+   44
+  ]
+ },
+ "poland/ekstraklasa | corners/h1/team Over": {
+  "0.70": [
+   861,
+   1184
+  ],
+  "0.80+": [
+   2023,
+   2337
+  ]
+ },
+ "poland/ekstraklasa | corners/h1/team Under": {
+  "0.70": [
+   1124,
+   1467
+  ],
+  "0.80+": [
+   2838,
+   3234
+  ]
+ },
+ "poland/ekstraklasa | corners/h1/tot Over": {
+  "0.70": [
+   566,
+   742
+  ],
+  "0.80+": [
+   675,
+   801
+  ]
+ },
+ "poland/ekstraklasa | corners/h1/tot Under": {
+  "0.70": [
+   811,
+   1026
+  ],
+  "0.80+": [
+   253,
+   309
+  ]
+ },
+ "poland/ekstraklasa | offsides/ft/team Over": {
+  "0.70": [
+   1024,
+   1417
+  ],
+  "0.80+": [
+   747,
+   907
+  ]
+ },
+ "poland/ekstraklasa | offsides/ft/team Under": {
+  "0.70": [
+   952,
+   1197
+  ],
+  "0.80+": [
+   3055,
+   3360
+  ]
+ },
+ "poland/ekstraklasa | offsides/ft/tot Over": {
+  "0.70": [
+   574,
+   783
+  ],
+  "0.80+": [
+   530,
+   638
+  ]
+ },
+ "poland/ekstraklasa | offsides/ft/tot Under": {
+  "0.70": [
+   621,
+   787
+  ],
+  "0.80+": [
+   1481,
+   1651
+  ]
+ },
+ "poland/ekstraklasa | offsides/h1/team Over": {
+  "0.70": [
+   180,
+   289
+  ],
+  "0.80+": [
+   29,
+   45
+  ]
+ },
+ "poland/ekstraklasa | offsides/h1/team Under": {
+  "0.70": [
+   775,
+   965
+  ],
+  "0.80+": [
+   1131,
+   1323
+  ]
+ },
+ "poland/ekstraklasa | offsides/h1/tot Over": {
+  "0.70": [
+   528,
+   707
+  ],
+  "0.80+": [
+   362,
+   449
+  ]
+ },
+ "poland/ekstraklasa | offsides/h1/tot Under": {
+  "0.70": [
+   506,
+   635
+  ],
+  "0.80+": [
+   408,
+   488
+  ]
+ },
+ "poland/ekstraklasa | sot/ft/team Over": {
+  "0.70": [
+   1376,
+   1892
+  ],
+  "0.80+": [
+   3414,
+   3884
+  ]
+ },
+ "poland/ekstraklasa | sot/ft/team Under": {
+  "0.70": [
+   1400,
+   1764
+  ],
+  "0.80+": [
+   1416,
+   1615
+  ]
+ },
+ "poland/ekstraklasa | sot/ft/tot Over": {
+  "0.70": [
+   996,
+   1363
+  ],
+  "0.80+": [
+   1236,
+   1470
+  ]
+ },
+ "poland/ekstraklasa | sot/ft/tot Under": {
+  "0.70": [
+   1023,
+   1302
+  ],
+  "0.80+": [
+   342,
+   398
+  ]
+ },
+ "poland/ekstraklasa | sot/h1/team Over": {
+  "0.70": [
+   750,
+   994
+  ],
+  "0.80+": [
+   1738,
+   2042
+  ]
+ },
+ "poland/ekstraklasa | sot/h1/team Under": {
+  "0.70": [
+   1126,
+   1442
+  ],
+  "0.80+": [
+   1554,
+   1761
+  ]
+ },
+ "poland/ekstraklasa | sot/h1/tot Over": {
+  "0.70": [
+   798,
+   1103
+  ],
+  "0.80+": [
+   1272,
+   1433
+  ]
+ },
+ "poland/ekstraklasa | sot/h1/tot Under": {
+  "0.70": [
+   871,
+   1090
+  ],
+  "0.80+": [
+   102,
+   117
+  ]
+ },
+ "poland/ekstraklasa | throwins/ft/team Over": {
+  "0.70": [
+   1491,
+   2006
+  ],
+  "0.80+": [
+   1266,
+   1502
+  ]
+ },
+ "poland/ekstraklasa | throwins/ft/team Under": {
+  "0.70": [
+   1663,
+   2137
+  ],
+  "0.80+": [
+   1936,
+   2209
+  ]
+ },
+ "poland/ekstraklasa | throwins/ft/tot Over": {
+  "0.70": [
+   631,
+   871
+  ],
+  "0.80+": [
+   380,
+   466
+  ]
+ },
+ "poland/ekstraklasa | throwins/ft/tot Under": {
+  "0.70": [
+   1181,
+   1552
+  ],
+  "0.80+": [
+   2044,
+   2314
+  ]
+ },
+ "poland/ekstraklasa | throwins/h1/team Over": {
+  "0.70": [
+   1142,
+   1519
+  ],
+  "0.80+": [
+   219,
+   273
+  ]
+ },
+ "poland/ekstraklasa | throwins/h1/team Under": {
+  "0.70": [
+   1210,
+   1577
+  ],
+  "0.80+": [
+   265,
+   308
+  ]
+ },
+ "poland/ekstraklasa | throwins/h1/tot Over": {
+  "0.70": [
+   525,
+   730
+  ],
+  "0.80+": [
+   95,
+   120
+  ]
+ },
+ "poland/ekstraklasa | throwins/h1/tot Under": {
+  "0.70": [
+   1068,
+   1376
+  ],
+  "0.80+": [
+   458,
+   516
+  ]
+ },
+ "portugal/liga-portugal | corners/ft/team Over": {
+  "0.70": [
+   1439,
+   2016
+  ],
+  "0.80+": [
+   1707,
+   1966
+  ]
+ },
+ "portugal/liga-portugal | corners/ft/team Under": {
+  "0.70": [
+   1518,
+   1945
+  ],
+  "0.80+": [
+   1973,
+   2201
+  ]
+ },
+ "portugal/liga-portugal | corners/ft/tot Over": {
+  "0.70": [
+   849,
+   1164
+  ],
+  "0.80+": [
+   35,
+   45
+  ]
+ },
+ "portugal/liga-portugal | corners/ft/tot Under": {
+  "0.70": [
+   981,
+   1257
+  ],
+  "0.80+": [
+   59,
+   68
+  ]
+ },
+ "portugal/liga-portugal | corners/h1/team Over": {
+  "0.70": [
+   979,
+   1358
+  ],
+  "0.80+": [
+   1929,
+   2198
+  ]
+ },
+ "portugal/liga-portugal | corners/h1/team Under": {
+  "0.70": [
+   1074,
+   1377
+  ],
+  "0.80+": [
+   2855,
+   3206
+  ]
+ },
+ "portugal/liga-portugal | corners/h1/tot Over": {
+  "0.70": [
+   591,
+   770
+  ],
+  "0.80+": [
+   643,
+   778
+  ]
+ },
+ "portugal/liga-portugal | corners/h1/tot Under": {
+  "0.70": [
+   765,
+   976
+  ],
+  "0.80+": [
+   287,
+   348
+  ]
+ },
+ "portugal/liga-portugal | offsides/ft/team Over": {
+  "0.70": [
+   895,
+   1223
+  ],
+  "0.80+": [
+   1107,
+   1329
+  ]
+ },
+ "portugal/liga-portugal | offsides/ft/team Under": {
+  "0.70": [
+   912,
+   1174
+  ],
+  "0.80+": [
+   2626,
+   2940
+  ]
+ },
+ "portugal/liga-portugal | offsides/ft/tot Over": {
+  "0.70": [
+   543,
+   755
+  ],
+  "0.80+": [
+   838,
+   975
+  ]
+ },
+ "portugal/liga-portugal | offsides/ft/tot Under": {
+  "0.70": [
+   569,
+   746
+  ],
+  "0.80+": [
+   1131,
+   1313
+  ]
+ },
+ "portugal/liga-portugal | offsides/h1/team Over": {
+  "0.70": [
+   220,
+   379
+  ],
+  "0.80+": [
+   89,
+   122
+  ]
+ },
+ "portugal/liga-portugal | offsides/h1/team Under": {
+  "0.70": [
+   770,
+   1002
+  ],
+  "0.80+": [
+   940,
+   1094
+  ]
+ },
+ "portugal/liga-portugal | offsides/h1/tot Over": {
+  "0.70": [
+   436,
+   592
+  ],
+  "0.80+": [
+   529,
+   651
+  ]
+ },
+ "portugal/liga-portugal | offsides/h1/tot Under": {
+  "0.70": [
+   433,
+   555
+  ],
+  "0.80+": [
+   310,
+   389
+  ]
+ },
+ "portugal/liga-portugal | sot/ft/team Over": {
+  "0.70": [
+   1364,
+   1870
+  ],
+  "0.80+": [
+   3283,
+   3671
+  ]
+ },
+ "portugal/liga-portugal | sot/ft/team Under": {
+  "0.70": [
+   1376,
+   1670
+  ],
+  "0.80+": [
+   1736,
+   1881
+  ]
+ },
+ "portugal/liga-portugal | sot/ft/tot Over": {
+  "0.70": [
+   953,
+   1336
+  ],
+  "0.80+": [
+   1095,
+   1315
+  ]
+ },
+ "portugal/liga-portugal | sot/ft/tot Under": {
+  "0.70": [
+   1072,
+   1309
+  ],
+  "0.80+": [
+   483,
+   546
+  ]
+ },
+ "portugal/liga-portugal | sot/h1/team Over": {
+  "0.70": [
+   873,
+   1211
+  ],
+  "0.80+": [
+   1585,
+   1828
+  ]
+ },
+ "portugal/liga-portugal | sot/h1/team Under": {
+  "0.70": [
+   1111,
+   1358
+  ],
+  "0.80+": [
+   1647,
+   1832
+  ]
+ },
+ "portugal/liga-portugal | sot/h1/tot Over": {
+  "0.70": [
+   749,
+   1030
+  ],
+  "0.80+": [
+   1268,
+   1436
+  ]
+ },
+ "portugal/liga-portugal | sot/h1/tot Under": {
+  "0.70": [
+   819,
+   978
+  ],
+  "0.80+": [
+   163,
+   182
+  ]
+ },
+ "portugal/liga-portugal | throwins/ft/team Over": {
+  "0.70": [
+   1573,
+   2136
+  ],
+  "0.80+": [
+   2467,
+   2870
+  ]
+ },
+ "portugal/liga-portugal | throwins/ft/team Under": {
+  "0.70": [
+   1261,
+   1666
+  ],
+  "0.80+": [
+   993,
+   1148
+  ]
+ },
+ "portugal/liga-portugal | throwins/ft/tot Over": {
+  "0.70": [
+   981,
+   1325
+  ],
+  "0.80+": [
+   1138,
+   1343
+  ]
+ },
+ "portugal/liga-portugal | throwins/ft/tot Under": {
+  "0.70": [
+   922,
+   1222
+  ],
+  "0.80+": [
+   916,
+   1072
+  ]
+ },
+ "portugal/liga-portugal | throwins/h1/team Over": {
+  "0.70": [
+   1635,
+   2156
+  ],
+  "0.80+": [
+   750,
+   892
+  ]
+ },
+ "portugal/liga-portugal | throwins/h1/team Under": {
+  "0.70": [
+   615,
+   841
+  ],
+  "0.80+": [
+   130,
+   160
+  ]
+ },
+ "portugal/liga-portugal | throwins/h1/tot Over": {
+  "0.70": [
+   1063,
+   1399
+  ],
+  "0.80+": [
+   414,
+   485
+  ]
+ },
+ "portugal/liga-portugal | throwins/h1/tot Under": {
+  "0.70": [
+   528,
+   715
+  ],
+  "0.80+": [
+   92,
+   109
+  ]
+ },
+ "romania/superliga | corners/ft/team Over": {
+  "0.70": [
+   1609,
+   2257
+  ],
+  "0.80+": [
+   1358,
+   1643
+  ]
+ },
+ "romania/superliga | corners/ft/team Under": {
+  "0.70": [
+   1801,
+   2268
+  ],
+  "0.80+": [
+   2191,
+   2436
+  ]
+ },
+ "romania/superliga | corners/ft/tot Over": {
+  "0.70": [
+   717,
+   993
+  ],
+  "0.80+": [
+   1,
+   1
+  ]
+ },
+ "romania/superliga | corners/ft/tot Under": {
+  "0.70": [
+   1283,
+   1561
+  ],
+  "0.80+": [
+   133,
+   155
+  ]
+ },
+ "romania/superliga | corners/h1/team Over": {
+  "0.70": [
+   963,
+   1325
+  ],
+  "0.80+": [
+   2026,
+   2351
+  ]
+ },
+ "romania/superliga | corners/h1/team Under": {
+  "0.70": [
+   1113,
+   1422
+  ],
+  "0.80+": [
+   3131,
+   3524
+  ]
+ },
+ "romania/superliga | corners/h1/tot Over": {
+  "0.70": [
+   623,
+   818
+  ],
+  "0.80+": [
+   574,
+   698
+  ]
+ },
+ "romania/superliga | corners/h1/tot Under": {
+  "0.70": [
+   789,
+   996
+  ],
+  "0.80+": [
+   366,
+   434
+  ]
+ },
+ "romania/superliga | offsides/ft/team Over": {
+  "0.70": [
+   1039,
+   1450
+  ],
+  "0.80+": [
+   807,
+   992
+  ]
+ },
+ "romania/superliga | offsides/ft/team Under": {
+  "0.70": [
+   997,
+   1230
+  ],
+  "0.80+": [
+   3153,
+   3486
+  ]
+ },
+ "romania/superliga | offsides/ft/tot Over": {
+  "0.70": [
+   623,
+   851
+  ],
+  "0.80+": [
+   573,
+   694
+  ]
+ },
+ "romania/superliga | offsides/ft/tot Under": {
+  "0.70": [
+   607,
+   779
+  ],
+  "0.80+": [
+   1517,
+   1709
+  ]
+ },
+ "romania/superliga | offsides/h1/team Over": {
+  "0.70": [
+   237,
+   383
+  ],
+  "0.80+": [
+   79,
+   106
+  ]
+ },
+ "romania/superliga | offsides/h1/team Under": {
+  "0.70": [
+   775,
+   972
+  ],
+  "0.80+": [
+   1095,
+   1283
+  ]
+ },
+ "romania/superliga | offsides/h1/tot Over": {
+  "0.70": [
+   537,
+   708
+  ],
+  "0.80+": [
+   472,
+   568
+  ]
+ },
+ "romania/superliga | offsides/h1/tot Under": {
+  "0.70": [
+   492,
+   617
+  ],
+  "0.80+": [
+   375,
+   449
+  ]
+ },
+ "romania/superliga | sot/ft/team Over": {
+  "0.70": [
+   1464,
+   2057
+  ],
+  "0.80+": [
+   3439,
+   3910
+  ]
+ },
+ "romania/superliga | sot/ft/team Under": {
+  "0.70": [
+   1465,
+   1827
+  ],
+  "0.80+": [
+   1676,
+   1857
+  ]
+ },
+ "romania/superliga | sot/ft/tot Over": {
+  "0.70": [
+   1035,
+   1424
+  ],
+  "0.80+": [
+   1179,
+   1423
+  ]
+ },
+ "romania/superliga | sot/ft/tot Under": {
+  "0.70": [
+   1111,
+   1378
+  ],
+  "0.80+": [
+   487,
+   556
+  ]
+ },
+ "romania/superliga | sot/h1/team Over": {
+  "0.70": [
+   837,
+   1125
+  ],
+  "0.80+": [
+   1807,
+   2105
+  ]
+ },
+ "romania/superliga | sot/h1/team Under": {
+  "0.70": [
+   1196,
+   1533
+  ],
+  "0.80+": [
+   1638,
+   1836
+  ]
+ },
+ "romania/superliga | sot/h1/tot Over": {
+  "0.70": [
+   826,
+   1119
+  ],
+  "0.80+": [
+   1357,
+   1530
+  ]
+ },
+ "romania/superliga | sot/h1/tot Under": {
+  "0.70": [
+   875,
+   1092
+  ],
+  "0.80+": [
+   130,
+   152
+  ]
+ },
+ "romania/superliga | throwins/ft/team Over": {
+  "0.70": [
+   1834,
+   2410
+  ],
+  "0.80+": [
+   5018,
+   5631
+  ]
+ },
+ "romania/superliga | throwins/ft/team Under": {
+  "0.70": [
+   586,
+   833
+  ],
+  "0.80+": [
+   181,
+   217
+  ]
+ },
+ "romania/superliga | throwins/ft/tot Over": {
+  "0.70": [
+   1274,
+   1650
+  ],
+  "0.80+": [
+   3437,
+   3843
+  ]
+ },
+ "romania/superliga | throwins/ft/tot Under": {
+  "0.70": [
+   365,
+   518
+  ],
+  "0.80+": [
+   131,
+   165
+  ]
+ },
+ "romania/superliga | throwins/h1/team Over": {
+  "0.70": [
+   2247,
+   2858
+  ],
+  "0.80+": [
+   2313,
+   2650
+  ]
+ },
+ "romania/superliga | throwins/h1/team Under": {
+  "0.70": [
+   169,
+   256
+  ],
+  "0.80+": [
+   10,
+   13
+  ]
+ },
+ "romania/superliga | throwins/h1/tot Over": {
+  "0.70": [
+   1617,
+   2025
+  ],
+  "0.80+": [
+   2002,
+   2217
+  ]
+ },
+ "romania/superliga | throwins/h1/tot Under": {
+  "0.70": [
+   81,
+   122
+  ],
+  "0.80+": [
+   4,
+   7
+  ]
+ },
+ "scotland/premiership | corners/ft/team Over": {
+  "0.70": [
+   1206,
+   1604
+  ],
+  "0.80+": [
+   1564,
+   1777
+  ]
+ },
+ "scotland/premiership | corners/ft/team Under": {
+  "0.70": [
+   1136,
+   1471
+  ],
+  "0.80+": [
+   1314,
+   1487
+  ]
+ },
+ "scotland/premiership | corners/ft/tot Over": {
+  "0.70": [
+   852,
+   1069
+  ],
+  "0.80+": [
+   110,
+   130
+  ]
+ },
+ "scotland/premiership | corners/ft/tot Under": {
+  "0.70": [
+   560,
+   760
+  ],
+  "0.80+": [
+   5,
+   6
+  ]
+ },
+ "scotland/premiership | corners/h1/team Over": {
+  "0.70": [
+   743,
+   1022
+  ],
+  "0.80+": [
+   1636,
+   1835
+  ]
+ },
+ "scotland/premiership | corners/h1/team Under": {
+  "0.70": [
+   794,
+   1089
+  ],
+  "0.80+": [
+   2073,
+   2380
+  ]
+ },
+ "scotland/premiership | corners/h1/tot Over": {
+  "0.70": [
+   468,
+   605
+  ],
+  "0.80+": [
+   673,
+   771
+  ]
+ },
+ "scotland/premiership | corners/h1/tot Under": {
+  "0.70": [
+   631,
+   851
+  ],
+  "0.80+": [
+   95,
+   133
+  ]
+ },
+ "scotland/premiership | offsides/ft/team Over": {
+  "0.70": [
+   697,
+   948
+  ],
+  "0.80+": [
+   598,
+   739
+  ]
+ },
+ "scotland/premiership | offsides/ft/team Under": {
+  "0.70": [
+   704,
+   887
+  ],
+  "0.80+": [
+   2080,
+   2303
+  ]
+ },
+ "scotland/premiership | offsides/ft/tot Over": {
+  "0.70": [
+   402,
+   557
+  ],
+  "0.80+": [
+   432,
+   514
+  ]
+ },
+ "scotland/premiership | offsides/ft/tot Under": {
+  "0.70": [
+   426,
+   543
+  ],
+  "0.80+": [
+   993,
+   1120
+  ]
+ },
+ "scotland/premiership | offsides/h1/team Over": {
+  "0.70": [
+   130,
+   229
+  ],
+  "0.80+": [
+   36,
+   48
+  ]
+ },
+ "scotland/premiership | offsides/h1/team Under": {
+  "0.70": [
+   599,
+   740
+  ],
+  "0.80+": [
+   709,
+   847
+  ]
+ },
+ "scotland/premiership | offsides/h1/tot Over": {
+  "0.70": [
+   371,
+   490
+  ],
+  "0.80+": [
+   312,
+   384
+  ]
+ },
+ "scotland/premiership | offsides/h1/tot Under": {
+  "0.70": [
+   360,
+   450
+  ],
+  "0.80+": [
+   234,
+   292
+  ]
+ },
+ "scotland/premiership | sot/ft/team Over": {
+  "0.70": [
+   1042,
+   1458
+  ],
+  "0.80+": [
+   2623,
+   2972
+  ]
+ },
+ "scotland/premiership | sot/ft/team Under": {
+  "0.70": [
+   999,
+   1218
+  ],
+  "0.80+": [
+   1287,
+   1412
+  ]
+ },
+ "scotland/premiership | sot/ft/tot Over": {
+  "0.70": [
+   763,
+   1040
+  ],
+  "0.80+": [
+   990,
+   1149
+  ]
+ },
+ "scotland/premiership | sot/ft/tot Under": {
+  "0.70": [
+   762,
+   943
+  ],
+  "0.80+": [
+   323,
+   358
+  ]
+ },
+ "scotland/premiership | sot/h1/team Over": {
+  "0.70": [
+   669,
+   910
+  ],
+  "0.80+": [
+   1291,
+   1498
+  ]
+ },
+ "scotland/premiership | sot/h1/team Under": {
+  "0.70": [
+   812,
+   1017
+  ],
+  "0.80+": [
+   1227,
+   1397
+  ]
+ },
+ "scotland/premiership | sot/h1/tot Over": {
+  "0.70": [
+   586,
+   792
+  ],
+  "0.80+": [
+   1021,
+   1148
+  ]
+ },
+ "scotland/premiership | sot/h1/tot Under": {
+  "0.70": [
+   594,
+   741
+  ],
+  "0.80+": [
+   103,
+   125
+  ]
+ },
+ "scotland/premiership | throwins/ft/team Over": {
+  "0.70": [
+   883,
+   1163
+  ],
+  "0.80+": [
+   2206,
+   2489
+  ]
+ },
+ "scotland/premiership | throwins/ft/team Under": {
+  "0.70": [
+   409,
+   531
+  ],
+  "0.80+": [
+   189,
+   224
+  ]
+ },
+ "scotland/premiership | throwins/ft/tot Over": {
+  "0.70": [
+   585,
+   788
+  ],
+  "0.80+": [
+   1462,
+   1642
+  ]
+ },
+ "scotland/premiership | throwins/ft/tot Under": {
+  "0.70": [
+   273,
+   356
+  ],
+  "0.80+": [
+   146,
+   170
+  ]
+ },
+ "scotland/premiership | throwins/h1/team Over": {
+  "0.70": [
+   1003,
+   1286
+  ],
+  "0.80+": [
+   1017,
+   1147
+  ]
+ },
+ "scotland/premiership | throwins/h1/team Under": {
+  "0.70": [
+   169,
+   231
+  ],
+  "0.80+": [
+   24,
+   30
+  ]
+ },
+ "scotland/premiership | throwins/h1/tot Over": {
+  "0.70": [
+   738,
+   925
+  ],
+  "0.80+": [
+   792,
+   889
+  ]
+ },
+ "scotland/premiership | throwins/h1/tot Under": {
+  "0.70": [
+   101,
+   135
+  ],
+  "0.80+": [
+   7,
+   7
+  ]
+ },
+ "sot/ft/team Over": {
+  "0.70": [
+   14581,
+   21269
+  ],
+  "0.75": [
+   17582,
+   23375
+  ],
+  "0.80": [
+   22250,
+   27227
+  ],
+  "0.85": [
+   26655,
+   30258
+  ],
+  "0.90+": [
+   32405,
+   34215
+  ]
+ },
+ "sot/ft/team Over TEST": {
+  "0.70": [
+   4841,
+   6955
+  ],
+  "0.75": [
+   5745,
+   7649
+  ],
+  "0.80": [
+   7347,
+   9003
+  ],
+  "0.85": [
+   8882,
+   10065
+  ],
+  "0.90+": [
+   11170,
+   11784
+  ]
+ },
+ "sot/ft/team Over train": {
+  "0.70": [
+   9740,
+   14314
+  ],
+  "0.75": [
+   11837,
+   15726
+  ],
+  "0.80": [
+   14903,
+   18224
+  ],
+  "0.85": [
+   17773,
+   20193
+  ],
+  "0.90+": [
+   21235,
+   22431
+  ]
+ },
+ "sot/ft/team Under": {
+  "0.70": [
+   14830,
+   19003
+  ],
+  "0.75": [
+   16153,
+   19562
+  ],
+  "0.80": [
+   14983,
+   17311
+  ],
+  "0.85": [
+   13213,
+   14574
+  ],
+  "0.90+": [
+   6777,
+   7163
+  ]
+ },
+ "sot/ft/team Under TEST": {
+  "0.70": [
+   4746,
+   6188
+  ],
+  "0.75": [
+   5126,
+   6295
+  ],
+  "0.80": [
+   4765,
+   5576
+  ],
+  "0.85": [
+   4091,
+   4554
+  ],
+  "0.90+": [
+   2014,
+   2160
+  ]
+ },
+ "sot/ft/team Under train": {
+  "0.70": [
+   10084,
+   12815
+  ],
+  "0.75": [
+   11027,
+   13267
+  ],
+  "0.80": [
+   10218,
+   11735
+  ],
+  "0.85": [
+   9122,
+   10020
+  ],
+  "0.90+": [
+   4763,
+   5003
+  ]
+ },
+ "sot/ft/tot Over": {
+  "0.70": [
+   10364,
+   14921
+  ],
+  "0.75": [
+   12634,
+   16742
+  ],
+  "0.80": [
+   15220,
+   18686
+  ],
+  "0.85": [
+   12574,
+   14328
+  ],
+  "0.90+": [
+   2857,
+   3097
+  ]
+ },
+ "sot/ft/tot Over TEST": {
+  "0.70": [
+   3516,
+   4971
+  ],
+  "0.75": [
+   4171,
+   5432
+  ],
+  "0.80": [
+   5144,
+   6273
+  ],
+  "0.85": [
+   4516,
+   5135
+  ],
+  "0.90+": [
+   1093,
+   1169
+  ]
+ },
+ "sot/ft/tot Over train": {
+  "0.70": [
+   6848,
+   9950
+  ],
+  "0.75": [
+   8463,
+   11310
+  ],
+  "0.80": [
+   10076,
+   12413
+  ],
+  "0.85": [
+   8058,
+   9193
+  ],
+  "0.90+": [
+   1764,
+   1928
+  ]
+ },
+ "sot/ft/tot Under": {
+  "0.70": [
+   11117,
+   14375
+  ],
+  "0.75": [
+   11384,
+   13810
+  ],
+  "0.80": [
+   7428,
+   8443
+  ],
+  "0.85": [
+   1171,
+   1264
+  ],
+  "0.90+": [
+   6,
+   6
+  ]
+ },
+ "sot/ft/tot Under TEST": {
+  "0.70": [
+   3559,
+   4709
+  ],
+  "0.75": [
+   3534,
+   4366
+  ],
+  "0.80": [
+   2169,
+   2472
+  ],
+  "0.85": [
+   221,
+   236
+  ]
+ },
+ "sot/ft/tot Under train": {
+  "0.70": [
+   7558,
+   9666
+  ],
+  "0.75": [
+   7850,
+   9444
+  ],
+  "0.80": [
+   5259,
+   5971
+  ],
+  "0.85": [
+   950,
+   1028
+  ],
+  "0.90+": [
+   6,
+   6
+  ]
+ },
+ "sot/h1/team Over": {
+  "0.70": [
+   7052,
+   10173
+  ],
+  "0.75": [
+   12088,
+   15796
+  ],
+  "0.80": [
+   18704,
+   22624
+  ],
+  "0.85": [
+   15669,
+   17763
+  ],
+  "0.90+": [
+   5908,
+   6296
+  ]
+ },
+ "sot/h1/team Over TEST": {
+  "0.70": [
+   2354,
+   3367
+  ],
+  "0.75": [
+   3966,
+   5157
+  ],
+  "0.80": [
+   6068,
+   7382
+  ],
+  "0.85": [
+   5281,
+   5986
+  ],
+  "0.90+": [
+   2018,
+   2150
+  ]
+ },
+ "sot/h1/team Over train": {
+  "0.70": [
+   4698,
+   6806
+  ],
+  "0.75": [
+   8122,
+   10639
+  ],
+  "0.80": [
+   12636,
+   15242
+  ],
+  "0.85": [
+   10388,
+   11777
+  ],
+  "0.90+": [
+   3890,
+   4146
+  ]
+ },
+ "sot/h1/team Under": {
+  "0.70": [
+   12916,
+   16845
+  ],
+  "0.75": [
+   12631,
+   15395
+  ],
+  "0.80": [
+   10183,
+   12004
+  ],
+  "0.85": [
+   13352,
+   15293
+  ],
+  "0.90+": [
+   12558,
+   13555
+  ]
+ },
+ "sot/h1/team Under TEST": {
+  "0.70": [
+   4208,
+   5548
+  ],
+  "0.75": [
+   3974,
+   4915
+  ],
+  "0.80": [
+   3284,
+   3922
+  ],
+  "0.85": [
+   4440,
+   5106
+  ],
+  "0.90+": [
+   3913,
+   4271
+  ]
+ },
+ "sot/h1/team Under train": {
+  "0.70": [
+   8708,
+   11297
+  ],
+  "0.75": [
+   8657,
+   10480
+  ],
+  "0.80": [
+   6899,
+   8082
+  ],
+  "0.85": [
+   8912,
+   10187
+  ],
+  "0.90+": [
+   8645,
+   9284
+  ]
+ },
+ "sot/h1/tot Over": {
+  "0.70": [
+   7734,
+   10885
+  ],
+  "0.75": [
+   10032,
+   13108
+  ],
+  "0.80": [
+   7062,
+   8542
+  ],
+  "0.85": [
+   17943,
+   20023
+  ],
+  "0.90+": [
+   6003,
+   6499
+  ]
+ },
+ "sot/h1/tot Over TEST": {
+  "0.70": [
+   2520,
+   3510
+  ],
+  "0.75": [
+   3401,
+   4420
+  ],
+  "0.80": [
+   2262,
+   2687
+  ],
+  "0.85": [
+   5973,
+   6676
+  ],
+  "0.90+": [
+   2100,
+   2263
+  ]
+ },
+ "sot/h1/tot Over train": {
+  "0.70": [
+   5214,
+   7375
+  ],
+  "0.75": [
+   6631,
+   8688
+  ],
+  "0.80": [
+   4800,
+   5855
+  ],
+  "0.85": [
+   11970,
+   13347
+  ],
+  "0.90+": [
+   3903,
+   4236
+  ]
+ },
+ "sot/h1/tot Under": {
+  "0.70": [
+   7639,
+   9969
+  ],
+  "0.75": [
+   10718,
+   13257
+  ],
+  "0.80": [
+   2819,
+   3321
+  ],
+  "0.85": [
+   24,
+   25
+  ]
+ },
+ "sot/h1/tot Under TEST": {
+  "0.70": [
+   2563,
+   3398
+  ],
+  "0.75": [
+   3483,
+   4336
+  ],
+  "0.80": [
+   755,
+   900
+  ],
+  "0.85": [
+   5,
+   5
+  ]
+ },
+ "sot/h1/tot Under train": {
+  "0.70": [
+   5076,
+   6571
+  ],
+  "0.75": [
+   7235,
+   8921
+  ],
+  "0.80": [
+   2064,
+   2421
+  ],
+  "0.85": [
+   19,
+   20
+  ]
+ },
+ "spain/laliga | corners/ft/team Over": {
+  "0.70": [
+   1871,
+   2613
+  ],
+  "0.80+": [
+   1828,
+   2159
+  ]
+ },
+ "spain/laliga | corners/ft/team Under": {
+  "0.70": [
+   1991,
+   2502
+  ],
+  "0.80+": [
+   2513,
+   2809
+  ]
+ },
+ "spain/laliga | corners/ft/tot Over": {
+  "0.70": [
+   977,
+   1332
+  ],
+  "0.80+": [
+   12,
+   16
+  ]
+ },
+ "spain/laliga | corners/ft/tot Under": {
+  "0.70": [
+   1422,
+   1732
+  ],
+  "0.80+": [
+   78,
+   95
+  ]
+ },
+ "spain/laliga | corners/h1/team Over": {
+  "0.70": [
+   1121,
+   1531
+  ],
+  "0.80+": [
+   2411,
+   2769
+  ]
+ },
+ "spain/laliga | corners/h1/team Under": {
+  "0.70": [
+   1330,
+   1707
+  ],
+  "0.80+": [
+   3675,
+   4096
+  ]
+ },
+ "spain/laliga | corners/h1/tot Over": {
+  "0.70": [
+   779,
+   995
+  ],
+  "0.80+": [
+   680,
+   807
+  ]
+ },
+ "spain/laliga | corners/h1/tot Under": {
+  "0.70": [
+   917,
+   1130
+  ],
+  "0.80+": [
+   453,
+   535
+  ]
+ },
+ "spain/laliga | offsides/ft/team Over": {
+  "0.70": [
+   1079,
+   1536
+  ],
+  "0.80+": [
+   2160,
+   2531
+  ]
+ },
+ "spain/laliga | offsides/ft/team Under": {
+  "0.70": [
+   1069,
+   1388
+  ],
+  "0.80+": [
+   2545,
+   2927
+  ]
+ },
+ "spain/laliga | offsides/ft/tot Over": {
+  "0.70": [
+   700,
+   965
+  ],
+  "0.80+": [
+   1834,
+   2084
+  ]
+ },
+ "spain/laliga | offsides/ft/tot Under": {
+  "0.70": [
+   592,
+   814
+  ],
+  "0.80+": [
+   801,
+   962
+  ]
+ },
+ "spain/laliga | offsides/h1/team Over": {
+  "0.70": [
+   546,
+   805
+  ],
+  "0.80+": [
+   310,
+   403
+  ]
+ },
+ "spain/laliga | offsides/h1/team Under": {
+  "0.70": [
+   922,
+   1205
+  ],
+  "0.80+": [
+   784,
+   934
+  ]
+ },
+ "spain/laliga | offsides/h1/tot Over": {
+  "0.70": [
+   482,
+   644
+  ],
+  "0.80+": [
+   1042,
+   1222
+  ]
+ },
+ "spain/laliga | offsides/h1/tot Under": {
+  "0.70": [
+   451,
+   601
+  ],
+  "0.80+": [
+   158,
+   201
+  ]
+ },
+ "spain/laliga | sot/ft/team Over": {
+  "0.70": [
+   1708,
+   2383
+  ],
+  "0.80+": [
+   4199,
+   4694
+  ]
+ },
+ "spain/laliga | sot/ft/team Under": {
+  "0.70": [
+   1703,
+   2077
+  ],
+  "0.80+": [
+   2001,
+   2186
+  ]
+ },
+ "spain/laliga | sot/ft/tot Over": {
+  "0.70": [
+   1223,
+   1680
+  ],
+  "0.80+": [
+   1488,
+   1763
+  ]
+ },
+ "spain/laliga | sot/ft/tot Under": {
+  "0.70": [
+   1290,
+   1566
+  ],
+  "0.80+": [
+   523,
+   581
+  ]
+ },
+ "spain/laliga | sot/h1/team Over": {
+  "0.70": [
+   1063,
+   1420
+  ],
+  "0.80+": [
+   1984,
+   2320
+  ]
+ },
+ "spain/laliga | sot/h1/team Under": {
+  "0.70": [
+   1388,
+   1703
+  ],
+  "0.80+": [
+   2070,
+   2287
+  ]
+ },
+ "spain/laliga | sot/h1/tot Over": {
+  "0.70": [
+   902,
+   1274
+  ],
+  "0.80+": [
+   1541,
+   1785
+  ]
+ },
+ "spain/laliga | sot/h1/tot Under": {
+  "0.70": [
+   969,
+   1197
+  ],
+  "0.80+": [
+   225,
+   270
+  ]
+ },
+ "spain/laliga | throwins/ft/team Over": {
+  "0.70": [
+   1802,
+   2432
+  ],
+  "0.80+": [
+   1925,
+   2205
+  ]
+ },
+ "spain/laliga | throwins/ft/team Under": {
+  "0.70": [
+   1944,
+   2516
+  ],
+  "0.80+": [
+   2230,
+   2488
+  ]
+ },
+ "spain/laliga | throwins/ft/tot Over": {
+  "0.70": [
+   899,
+   1191
+  ],
+  "0.80+": [
+   708,
+   800
+  ]
+ },
+ "spain/laliga | throwins/ft/tot Under": {
+  "0.70": [
+   1375,
+   1797
+  ],
+  "0.80+": [
+   2358,
+   2603
+  ]
+ },
+ "spain/laliga | throwins/h1/team Over": {
+  "0.70": [
+   1567,
+   2095
+  ],
+  "0.80+": [
+   534,
+   628
+  ]
+ },
+ "spain/laliga | throwins/h1/team Under": {
+  "0.70": [
+   1316,
+   1681
+  ],
+  "0.80+": [
+   304,
+   348
+  ]
+ },
+ "spain/laliga | throwins/h1/tot Over": {
+  "0.70": [
+   892,
+   1157
+  ],
+  "0.80+": [
+   285,
+   329
+  ]
+ },
+ "spain/laliga | throwins/h1/tot Under": {
+  "0.70": [
+   1133,
+   1432
+  ],
+  "0.80+": [
+   465,
+   528
+  ]
+ },
+ "spain/laliga2 | corners/ft/team Over": {
+  "0.70": [
+   2387,
+   3284
+  ],
+  "0.80+": [
+   1919,
+   2315
+  ]
+ },
+ "spain/laliga2 | corners/ft/team Under": {
+  "0.70": [
+   2581,
+   3209
+  ],
+  "0.80+": [
+   3001,
+   3369
+  ]
+ },
+ "spain/laliga2 | corners/ft/tot Over": {
+  "0.70": [
+   1037,
+   1471
+  ],
+  "0.80+": [
+   3,
+   3
+  ]
+ },
+ "spain/laliga2 | corners/ft/tot Under": {
+  "0.70": [
+   1846,
+   2237
+  ],
+  "0.80+": [
+   118,
+   140
+  ]
+ },
+ "spain/laliga2 | corners/h1/team Over": {
+  "0.70": [
+   1245,
+   1753
+  ],
+  "0.80+": [
+   2898,
+   3348
+  ]
+ },
+ "spain/laliga2 | corners/h1/team Under": {
+  "0.70": [
+   1621,
+   2067
+  ],
+  "0.80+": [
+   4511,
+   5049
+  ]
+ },
+ "spain/laliga2 | corners/h1/tot Over": {
+  "0.70": [
+   969,
+   1254
+  ],
+  "0.80+": [
+   684,
+   838
+  ]
+ },
+ "spain/laliga2 | corners/h1/tot Under": {
+  "0.70": [
+   1084,
+   1314
+  ],
+  "0.80+": [
+   626,
+   731
+  ]
+ },
+ "spain/laliga2 | offsides/ft/team Over": {
+  "0.70": [
+   1286,
+   1763
+  ],
+  "0.80+": [
+   2313,
+   2732
+  ]
+ },
+ "spain/laliga2 | offsides/ft/team Under": {
+  "0.70": [
+   1393,
+   1820
+  ],
+  "0.80+": [
+   3332,
+   3817
+  ]
+ },
+ "spain/laliga2 | offsides/ft/tot Over": {
+  "0.70": [
+   865,
+   1182
+  ],
+  "0.80+": [
+   1843,
+   2115
+  ]
+ },
+ "spain/laliga2 | offsides/ft/tot Under": {
+  "0.70": [
+   837,
+   1115
+  ],
+  "0.80+": [
+   1174,
+   1392
+  ]
+ },
+ "spain/laliga2 | offsides/h1/team Over": {
+  "0.70": [
+   538,
+   842
+  ],
+  "0.80+": [
+   205,
+   260
+  ]
+ },
+ "spain/laliga2 | offsides/h1/team Under": {
+  "0.70": [
+   1292,
+   1661
+  ],
+  "0.80+": [
+   1032,
+   1254
+  ]
+ },
+ "spain/laliga2 | offsides/h1/tot Over": {
+  "0.70": [
+   609,
+   791
+  ],
+  "0.80+": [
+   1092,
+   1306
+  ]
+ },
+ "spain/laliga2 | offsides/h1/tot Under": {
+  "0.70": [
+   717,
+   957
+  ],
+  "0.80+": [
+   208,
+   265
+  ]
+ },
+ "spain/laliga2 | sot/ft/team Over": {
+  "0.70": [
+   2011,
+   2882
+  ],
+  "0.80+": [
+   4514,
+   5170
+  ]
+ },
+ "spain/laliga2 | sot/ft/team Under": {
+  "0.70": [
+   2240,
+   2721
+  ],
+  "0.80+": [
+   2650,
+   2912
+  ]
+ },
+ "spain/laliga2 | sot/ft/tot Over": {
+  "0.70": [
+   1386,
+   2019
+  ],
+  "0.80+": [
+   1279,
+   1593
+  ]
+ },
+ "spain/laliga2 | sot/ft/tot Under": {
+  "0.70": [
+   1602,
+   1966
+  ],
+  "0.80+": [
+   1084,
+   1192
+  ]
+ },
+ "spain/laliga2 | sot/h1/team Over": {
+  "0.70": [
+   1223,
+   1673
+  ],
+  "0.80+": [
+   2284,
+   2720
+  ]
+ },
+ "spain/laliga2 | sot/h1/team Under": {
+  "0.70": [
+   1870,
+   2324
+  ],
+  "0.80+": [
+   2519,
+   2777
+  ]
+ },
+ "spain/laliga2 | sot/h1/tot Over": {
+  "0.70": [
+   1068,
+   1514
+  ],
+  "0.80+": [
+   1750,
+   2050
+  ]
+ },
+ "spain/laliga2 | sot/h1/tot Under": {
+  "0.70": [
+   1134,
+   1390
+  ],
+  "0.80+": [
+   442,
+   500
+  ]
+ },
+ "spain/laliga2 | throwins/ft/team Over": {
+  "0.70": [
+   2506,
+   3399
+  ],
+  "0.80+": [
+   4282,
+   4968
+  ]
+ },
+ "spain/laliga2 | throwins/ft/team Under": {
+  "0.70": [
+   1742,
+   2308
+  ],
+  "0.80+": [
+   1102,
+   1305
+  ]
+ },
+ "spain/laliga2 | throwins/ft/tot Over": {
+  "0.70": [
+   1595,
+   2110
+  ],
+  "0.80+": [
+   2277,
+   2632
+  ]
+ },
+ "spain/laliga2 | throwins/ft/tot Under": {
+  "0.70": [
+   1276,
+   1664
+  ],
+  "0.80+": [
+   1116,
+   1267
+  ]
+ },
+ "spain/laliga2 | throwins/h1/team Over": {
+  "0.70": [
+   2679,
+   3533
+  ],
+  "0.80+": [
+   1411,
+   1665
+  ]
+ },
+ "spain/laliga2 | throwins/h1/team Under": {
+  "0.70": [
+   728,
+   1025
+  ],
+  "0.80+": [
+   71,
+   84
+  ]
+ },
+ "spain/laliga2 | throwins/h1/tot Over": {
+  "0.70": [
+   1807,
+   2321
+  ],
+  "0.80+": [
+   1025,
+   1176
+  ]
+ },
+ "spain/laliga2 | throwins/h1/tot Under": {
+  "0.70": [
+   637,
+   863
+  ],
+  "0.80+": [
+   89,
+   104
+  ]
+ },
+ "switzerland/super-league | corners/ft/team Over": {
+  "0.70": [
+   1161,
+   1552
+  ],
+  "0.80+": [
+   1267,
+   1489
+  ]
+ },
+ "switzerland/super-league | corners/ft/team Under": {
+  "0.70": [
+   1106,
+   1437
+  ],
+  "0.80+": [
+   1203,
+   1382
+  ]
+ },
+ "switzerland/super-league | corners/ft/tot Over": {
+  "0.70": [
+   762,
+   982
+  ],
+  "0.80+": [
+   22,
+   33
+  ]
+ },
+ "switzerland/super-league | corners/ft/tot Under": {
+  "0.70": [
+   608,
+   813
+  ],
+  "0.80+": [
+   6,
+   9
+  ]
+ },
+ "switzerland/super-league | corners/h1/team Over": {
+  "0.70": [
+   690,
+   915
+  ],
+  "0.80+": [
+   1494,
+   1679
+  ]
+ },
+ "switzerland/super-league | corners/h1/team Under": {
+  "0.70": [
+   775,
+   1006
+  ],
+  "0.80+": [
+   1999,
+   2265
+  ]
+ },
+ "switzerland/super-league | corners/h1/tot Over": {
+  "0.70": [
+   408,
+   518
+  ],
+  "0.80+": [
+   567,
+   666
+  ]
+ },
+ "switzerland/super-league | corners/h1/tot Under": {
+  "0.70": [
+   627,
+   795
+  ],
+  "0.80+": [
+   112,
+   141
+  ]
+ },
+ "switzerland/super-league | offsides/ft/team Over": {
+  "0.70": [
+   630,
+   890
+  ],
+  "0.80+": [
+   726,
+   869
+  ]
+ },
+ "switzerland/super-league | offsides/ft/team Under": {
+  "0.70": [
+   631,
+   800
+  ],
+  "0.80+": [
+   2040,
+   2277
+  ]
+ },
+ "switzerland/super-league | offsides/ft/tot Over": {
+  "0.70": [
+   395,
+   543
+  ],
+  "0.80+": [
+   525,
+   633
+  ]
+ },
+ "switzerland/super-league | offsides/ft/tot Under": {
+  "0.70": [
+   393,
+   527
+  ],
+  "0.80+": [
+   934,
+   1062
+  ]
+ },
+ "switzerland/super-league | offsides/h1/team Over": {
+  "0.70": [
+   185,
+   288
+  ],
+  "0.80+": [
+   47,
+   66
+  ]
+ },
+ "switzerland/super-league | offsides/h1/team Under": {
+  "0.70": [
+   545,
+   693
+  ],
+  "0.80+": [
+   719,
+   847
+  ]
+ },
+ "switzerland/super-league | offsides/h1/tot Over": {
+  "0.70": [
+   311,
+   427
+  ],
+  "0.80+": [
+   365,
+   450
+  ]
+ },
+ "switzerland/super-league | offsides/h1/tot Under": {
+  "0.70": [
+   337,
+   447
+  ],
+  "0.80+": [
+   233,
+   278
+  ]
+ },
+ "switzerland/super-league | sot/ft/team Over": {
+  "0.70": [
+   1027,
+   1400
+  ],
+  "0.80+": [
+   2862,
+   3213
+  ]
+ },
+ "switzerland/super-league | sot/ft/team Under": {
+  "0.70": [
+   843,
+   1099
+  ],
+  "0.80+": [
+   752,
+   901
+  ]
+ },
+ "switzerland/super-league | sot/ft/tot Over": {
+  "0.70": [
+   741,
+   981
+  ],
+  "0.80+": [
+   1320,
+   1523
+  ]
+ },
+ "switzerland/super-league | sot/ft/tot Under": {
+  "0.70": [
+   520,
+   698
+  ],
+  "0.80+": [
+   43,
+   58
+  ]
+ },
+ "switzerland/super-league | sot/h1/team Over": {
+  "0.70": [
+   550,
+   738
+  ],
+  "0.80+": [
+   1417,
+   1622
+  ]
+ },
+ "switzerland/super-league | sot/h1/team Under": {
+  "0.70": [
+   666,
+   884
+  ],
+  "0.80+": [
+   956,
+   1147
+  ]
+ },
+ "switzerland/super-league | sot/h1/tot Over": {
+  "0.70": [
+   526,
+   678
+  ],
+  "0.80+": [
+   1094,
+   1225
+  ]
+ },
+ "switzerland/super-league | sot/h1/tot Under": {
+  "0.70": [
+   487,
+   670
+  ],
+  "0.80+": [
+   10,
+   15
+  ]
+ },
+ "switzerland/super-league | throwins/ft/team Over": {
+  "0.70": [
+   1224,
+   1626
+  ],
+  "0.80+": [
+   2420,
+   2767
+  ]
+ },
+ "switzerland/super-league | throwins/ft/team Under": {
+  "0.70": [
+   715,
+   979
+  ],
+  "0.80+": [
+   359,
+   419
+  ]
+ },
+ "switzerland/super-league | throwins/ft/tot Over": {
+  "0.70": [
+   818,
+   1079
+  ],
+  "0.80+": [
+   1374,
+   1599
+  ]
+ },
+ "switzerland/super-league | throwins/ft/tot Under": {
+  "0.70": [
+   465,
+   637
+  ],
+  "0.80+": [
+   306,
+   360
+  ]
+ },
+ "switzerland/super-league | throwins/h1/team Over": {
+  "0.70": [
+   1363,
+   1787
+  ],
+  "0.80+": [
+   921,
+   1075
+  ]
+ },
+ "switzerland/super-league | throwins/h1/team Under": {
+  "0.70": [
+   248,
+   364
+  ],
+  "0.80+": [
+   18,
+   23
+  ]
+ },
+ "switzerland/super-league | throwins/h1/tot Over": {
+  "0.70": [
+   992,
+   1240
+  ],
+  "0.80+": [
+   676,
+   793
+  ]
+ },
+ "switzerland/super-league | throwins/h1/tot Under": {
+  "0.70": [
+   182,
+   256
+  ],
+  "0.80+": [
+   23,
+   27
+  ]
+ },
+ "throwins/ft/team Over": {
+  "0.70": [
+   16296,
+   22535
+  ],
+  "0.75": [
+   17757,
+   23040
+  ],
+  "0.80": [
+   18248,
+   22057
+  ],
+  "0.85": [
+   16836,
+   19190
+  ],
+  "0.90+": [
+   15919,
+   17104
+  ]
+ },
+ "throwins/ft/team Over TEST": {
+  "0.70": [
+   5683,
+   7764
+  ],
+  "0.75": [
+   5978,
+   7726
+  ],
+  "0.80": [
+   5733,
+   6846
+  ],
+  "0.85": [
+   4752,
+   5387
+  ],
+  "0.90+": [
+   3163,
+   3382
+  ]
+ },
+ "throwins/ft/team Over train": {
+  "0.70": [
+   10613,
+   14771
+  ],
+  "0.75": [
+   11779,
+   15314
+  ],
+  "0.80": [
+   12515,
+   15211
+  ],
+  "0.85": [
+   12084,
+   13803
+  ],
+  "0.90+": [
+   12756,
+   13722
+  ]
+ },
+ "throwins/ft/team Under": {
+  "0.70": [
+   14749,
+   19888
+  ],
+  "0.75": [
+   14908,
+   18878
+  ],
+  "0.80": [
+   14471,
+   17085
+  ],
+  "0.85": [
+   11062,
+   12398
+  ],
+  "0.90+": [
+   5922,
+   6272
+  ]
+ },
+ "throwins/ft/team Under TEST": {
+  "0.70": [
+   5648,
+   7513
+  ],
+  "0.75": [
+   5864,
+   7373
+  ],
+  "0.80": [
+   5992,
+   7013
+  ],
+  "0.85": [
+   4710,
+   5252
+  ],
+  "0.90+": [
+   2416,
+   2544
+  ]
+ },
+ "throwins/ft/team Under train": {
+  "0.70": [
+   9101,
+   12375
+  ],
+  "0.75": [
+   9044,
+   11505
+  ],
+  "0.80": [
+   8479,
+   10072
+  ],
+  "0.85": [
+   6352,
+   7146
+  ],
+  "0.90+": [
+   3506,
+   3728
+  ]
+ },
+ "throwins/ft/tot Over": {
+  "0.70": [
+   9392,
+   12862
+  ],
+  "0.75": [
+   9362,
+   12036
+  ],
+  "0.80": [
+   9071,
+   10947
+  ],
+  "0.85": [
+   7988,
+   9110
+  ],
+  "0.90+": [
+   8799,
+   9444
+  ]
+ },
+ "throwins/ft/tot Over TEST": {
+  "0.70": [
+   3003,
+   4065
+  ],
+  "0.75": [
+   2823,
+   3566
+  ],
+  "0.80": [
+   2506,
+   2987
+  ],
+  "0.85": [
+   1926,
+   2158
+  ],
+  "0.90+": [
+   1338,
+   1431
+  ]
+ },
+ "throwins/ft/tot Over train": {
+  "0.70": [
+   6389,
+   8797
+  ],
+  "0.75": [
+   6539,
+   8470
+  ],
+  "0.80": [
+   6565,
+   7960
+  ],
+  "0.85": [
+   6062,
+   6952
+  ],
+  "0.90+": [
+   7461,
+   8013
+  ]
+ },
+ "throwins/ft/tot Under": {
+  "0.70": [
+   10320,
+   13919
+  ],
+  "0.75": [
+   10809,
+   13784
+  ],
+  "0.80": [
+   11277,
+   13417
+  ],
+  "0.85": [
+   10683,
+   12008
+  ],
+  "0.90+": [
+   10151,
+   10760
+  ]
+ },
+ "throwins/ft/tot Under TEST": {
+  "0.70": [
+   4058,
+   5384
+  ],
+  "0.75": [
+   4245,
+   5342
+  ],
+  "0.80": [
+   4704,
+   5508
+  ],
+  "0.85": [
+   4615,
+   5117
+  ],
+  "0.90+": [
+   4355,
+   4574
+  ]
+ },
+ "throwins/ft/tot Under train": {
+  "0.70": [
+   6262,
+   8535
+  ],
+  "0.75": [
+   6564,
+   8442
+  ],
+  "0.80": [
+   6573,
+   7909
+  ],
+  "0.85": [
+   6068,
+   6891
+  ],
+  "0.90+": [
+   5796,
+   6186
+  ]
+ },
+ "throwins/h1/team Over": {
+  "0.70": [
+   17219,
+   23440
+  ],
+  "0.75": [
+   15035,
+   19161
+  ],
+  "0.80": [
+   10454,
+   12486
+  ],
+  "0.85": [
+   5129,
+   5809
+  ],
+  "0.90+": [
+   1377,
+   1493
+  ]
+ },
+ "throwins/h1/team Over TEST": {
+  "0.70": [
+   5573,
+   7564
+  ],
+  "0.75": [
+   4459,
+   5713
+  ],
+  "0.80": [
+   2661,
+   3174
+  ],
+  "0.85": [
+   923,
+   1058
+  ],
+  "0.90+": [
+   112,
+   126
+  ]
+ },
+ "throwins/h1/team Over train": {
+  "0.70": [
+   11646,
+   15876
+  ],
+  "0.75": [
+   10576,
+   13448
+  ],
+  "0.80": [
+   7793,
+   9312
+  ],
+  "0.85": [
+   4206,
+   4751
+  ],
+  "0.90+": [
+   1265,
+   1367
+  ]
+ },
+ "throwins/h1/team Under": {
+  "0.70": [
+   11198,
+   15204
+  ],
+  "0.75": [
+   7771,
+   9763
+  ],
+  "0.80": [
+   3615,
+   4264
+  ],
+  "0.85": [
+   1034,
+   1147
+  ],
+  "0.90+": [
+   105,
+   112
+  ]
+ },
+ "throwins/h1/team Under TEST": {
+  "0.70": [
+   4515,
+   6085
+  ],
+  "0.75": [
+   3322,
+   4152
+  ],
+  "0.80": [
+   1470,
+   1717
+  ],
+  "0.85": [
+   436,
+   478
+  ],
+  "0.90+": [
+   29,
+   33
+  ]
+ },
+ "throwins/h1/team Under train": {
+  "0.70": [
+   6683,
+   9119
+  ],
+  "0.75": [
+   4449,
+   5611
+  ],
+  "0.80": [
+   2145,
+   2547
+  ],
+  "0.85": [
+   598,
+   669
+  ],
+  "0.90+": [
+   76,
+   79
+  ]
+ },
+ "throwins/h1/tot Over": {
+  "0.70": [
+   10675,
+   14125
+  ],
+  "0.75": [
+   9099,
+   11309
+  ],
+  "0.80": [
+   6624,
+   7718
+  ],
+  "0.85": [
+   3829,
+   4246
+  ],
+  "0.90+": [
+   1548,
+   1658
+  ]
+ },
+ "throwins/h1/tot Over TEST": {
+  "0.70": [
+   3231,
+   4265
+  ],
+  "0.75": [
+   2475,
+   3065
+  ],
+  "0.80": [
+   1527,
+   1778
+  ],
+  "0.85": [
+   634,
+   695
+  ],
+  "0.90+": [
+   103,
+   110
+  ]
+ },
+ "throwins/h1/tot Over train": {
+  "0.70": [
+   7444,
+   9860
+  ],
+  "0.75": [
+   6624,
+   8244
+  ],
+  "0.80": [
+   5097,
+   5940
+  ],
+  "0.85": [
+   3195,
+   3551
+  ],
+  "0.90+": [
+   1445,
+   1548
+  ]
+ },
+ "throwins/h1/tot Under": {
+  "0.70": [
+   9013,
+   12224
+  ],
+  "0.75": [
+   7242,
+   9102
+  ],
+  "0.80": [
+   4540,
+   5335
+  ],
+  "0.85": [
+   1747,
+   1931
+  ],
+  "0.90+": [
+   244,
+   258
+  ]
+ },
+ "throwins/h1/tot Under TEST": {
+  "0.70": [
+   3713,
+   4988
+  ],
+  "0.75": [
+   3168,
+   3934
+  ],
+  "0.80": [
+   2068,
+   2406
+  ],
+  "0.85": [
+   735,
+   799
+  ],
+  "0.90+": [
+   59,
+   62
+  ]
+ },
+ "throwins/h1/tot Under train": {
+  "0.70": [
+   5300,
+   7236
+  ],
+  "0.75": [
+   4074,
+   5168
+  ],
+  "0.80": [
+   2472,
+   2929
+  ],
+  "0.85": [
+   1012,
+   1132
+  ],
+  "0.90+": [
+   185,
+   196
+  ]
+ },
+ "turkey/super-lig | corners/ft/team Over": {
+  "0.70": [
+   1617,
+   2255
+  ],
+  "0.80+": [
+   1584,
+   1877
+  ]
+ },
+ "turkey/super-lig | corners/ft/team Under": {
+  "0.70": [
+   1702,
+   2154
+  ],
+  "0.80+": [
+   2184,
+   2450
+  ]
+ },
+ "turkey/super-lig | corners/ft/tot Over": {
+  "0.70": [
+   844,
+   1152
+  ],
+  "0.80+": [
+   14,
+   20
+  ]
+ },
+ "turkey/super-lig | corners/ft/tot Under": {
+  "0.70": [
+   1200,
+   1487
+  ],
+  "0.80+": [
+   79,
+   90
+  ]
+ },
+ "turkey/super-lig | corners/h1/team Over": {
+  "0.70": [
+   984,
+   1347
+  ],
+  "0.80+": [
+   2071,
+   2410
+  ]
+ },
+ "turkey/super-lig | corners/h1/team Under": {
+  "0.70": [
+   1174,
+   1503
+  ],
+  "0.80+": [
+   3157,
+   3521
+  ]
+ },
+ "turkey/super-lig | corners/h1/tot Over": {
+  "0.70": [
+   626,
+   822
+  ],
+  "0.80+": [
+   616,
+   761
+  ]
+ },
+ "turkey/super-lig | corners/h1/tot Under": {
+  "0.70": [
+   801,
+   1014
+  ],
+  "0.80+": [
+   358,
+   422
+  ]
+ },
+ "turkey/super-lig | offsides/ft/team Over": {
+  "0.70": [
+   950,
+   1271
+  ],
+  "0.80+": [
+   1579,
+   1863
+  ]
+ },
+ "turkey/super-lig | offsides/ft/team Under": {
+  "0.70": [
+   999,
+   1299
+  ],
+  "0.80+": [
+   2426,
+   2783
+  ]
+ },
+ "turkey/super-lig | offsides/ft/tot Over": {
+  "0.70": [
+   638,
+   852
+  ],
+  "0.80+": [
+   1285,
+   1450
+  ]
+ },
+ "turkey/super-lig | offsides/ft/tot Under": {
+  "0.70": [
+   593,
+   785
+  ],
+  "0.80+": [
+   883,
+   1043
+  ]
+ },
+ "turkey/super-lig | offsides/h1/team Over": {
+  "0.70": [
+   433,
+   647
+  ],
+  "0.80+": [
+   137,
+   178
+  ]
+ },
+ "turkey/super-lig | offsides/h1/team Under": {
+  "0.70": [
+   931,
+   1225
+  ],
+  "0.80+": [
+   696,
+   841
+  ]
+ },
+ "turkey/super-lig | offsides/h1/tot Over": {
+  "0.70": [
+   407,
+   519
+  ],
+  "0.80+": [
+   828,
+   975
+  ]
+ },
+ "turkey/super-lig | offsides/h1/tot Under": {
+  "0.70": [
+   485,
+   651
+  ],
+  "0.80+": [
+   134,
+   172
+  ]
+ },
+ "turkey/super-lig | sot/ft/team Over": {
+  "0.70": [
+   1499,
+   2056
+  ],
+  "0.80+": [
+   3851,
+   4345
+  ]
+ },
+ "turkey/super-lig | sot/ft/team Under": {
+  "0.70": [
+   1399,
+   1754
+  ],
+  "0.80+": [
+   1541,
+   1711
+  ]
+ },
+ "turkey/super-lig | sot/ft/tot Over": {
+  "0.70": [
+   1059,
+   1460
+  ],
+  "0.80+": [
+   1520,
+   1799
+  ]
+ },
+ "turkey/super-lig | sot/ft/tot Under": {
+  "0.70": [
+   996,
+   1273
+  ],
+  "0.80+": [
+   275,
+   317
+  ]
+ },
+ "turkey/super-lig | sot/h1/team Over": {
+  "0.70": [
+   913,
+   1204
+  ],
+  "0.80+": [
+   1860,
+   2148
+  ]
+ },
+ "turkey/super-lig | sot/h1/team Under": {
+  "0.70": [
+   1175,
+   1472
+  ],
+  "0.80+": [
+   1674,
+   1884
+  ]
+ },
+ "turkey/super-lig | sot/h1/tot Over": {
+  "0.70": [
+   877,
+   1159
+  ],
+  "0.80+": [
+   1408,
+   1579
+  ]
+ },
+ "turkey/super-lig | sot/h1/tot Under": {
+  "0.70": [
+   879,
+   1112
+  ],
+  "0.80+": [
+   99,
+   124
+  ]
+ },
+ "turkey/super-lig | throwins/ft/team Over": {
+  "0.70": [
+   1702,
+   2255
+  ],
+  "0.80+": [
+   1858,
+   2145
+  ]
+ },
+ "turkey/super-lig | throwins/ft/team Under": {
+  "0.70": [
+   1691,
+   2180
+  ],
+  "0.80+": [
+   1512,
+   1745
+  ]
+ },
+ "turkey/super-lig | throwins/ft/tot Over": {
+  "0.70": [
+   906,
+   1222
+  ],
+  "0.80+": [
+   645,
+   753
+  ]
+ },
+ "turkey/super-lig | throwins/ft/tot Under": {
+  "0.70": [
+   1225,
+   1582
+  ],
+  "0.80+": [
+   1561,
+   1782
+  ]
+ },
+ "turkey/super-lig | throwins/h1/team Over": {
+  "0.70": [
+   1558,
+   2091
+  ],
+  "0.80+": [
+   499,
+   593
+  ]
+ },
+ "turkey/super-lig | throwins/h1/team Under": {
+  "0.70": [
+   890,
+   1189
+  ],
+  "0.80+": [
+   110,
+   127
+  ]
+ },
+ "turkey/super-lig | throwins/h1/tot Over": {
+  "0.70": [
+   961,
+   1233
+  ],
+  "0.80+": [
+   258,
+   296
+  ]
+ },
+ "turkey/super-lig | throwins/h1/tot Under": {
+  "0.70": [
+   776,
+   1051
+  ],
+  "0.80+": [
+   149,
+   178
+  ]
+ }
+}

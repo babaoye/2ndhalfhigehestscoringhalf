@@ -191,6 +191,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--to", default=str(dt.date.today() + dt.timedelta(days=3)))
     ap.add_argument("--n", type=int, default=20)
+    ap.add_argument("--min-gap", type=float, default=0.04, help="model minus SportyBet chance, lower bound (user rule allows 0)")
     a = ap.parse_args()
     end = dt.datetime.combine(dt.date.fromisoformat(a.to), dt.time(23, 59)).timestamp()
     now = time.time() + 30 * 60
@@ -216,7 +217,7 @@ def main():
     with ThreadPoolExecutor(8) as ex:
         hist = dict(zip(uids, ex.map(team_history, uids)))
     cal = load_calib()
-    legs = []
+    legs, every = [], []  # every: ALL qualifying legs (several per game) so longshot.py can pick the best-TIER leg of a game
     for e, d in det:
         H, A = hist.get(e["homeTeamId"].split(":")[-1]) or [], hist.get(e["awayTeamId"].split(":")[-1]) or []
         if len(H) < 6 or len(A) < 6:
@@ -244,11 +245,12 @@ def main():
             po, pu = float(oc["Over"]["odds"]), float(oc["Under"]["odds"])
             fo = (1 / po) / (1 / po + 1 / pu)
             for side, price, pb, pmod in (("Over", po, fo, pm), ("Under", pu, 1 - fo, 1 - pm)):
-                if 1.20 <= price <= 1.70 and pmod >= 0.70 and 0.04 <= pmod - pb <= 0.15:
+                if 1.20 <= price <= 1.70 and pmod >= 0.70 and a.min_gap <= pmod - pb <= 0.15:
                     c = {"ko": dt.datetime.fromtimestamp(e["estimateStartTime"] / 1000, LAGOS).strftime("%Y-%m-%d %H:%M"),
                          "lg": e["_tour"], "game": f"{e['homeTeamName']} v {e['awayTeamName']}", "market": m.get("desc") or mid,
                          "stat": st, "pick": f"{side} {line:g}", "price": price, "book": pb, "model": pmod, "mu": mu,
                          "eventId": e["eventId"], "marketId": mid, "specifier": spec, "outcomeId": oc[side]["id"]}
+                    every.append(c)
                     if best is None or pmod - pb > best["model"] - best["book"]:
                         best = c
         if best:
@@ -261,6 +263,8 @@ def main():
               f"| book {r['book']:.0%} model {r['model']:.0%} (avg {r['mu']:.1f})")
     (HERE / "reports" / f"fb_stats_{dt.date.today()}.json").write_text(json.dumps(top, indent=1))
     (HERE / "reports" / f"fb_stats_all_{dt.date.today()}.json").write_text(json.dumps(legs, indent=1))
+    (HERE / "reports" / f"fb_stats_every_{dt.date.today()}.json").write_text(json.dumps(every, indent=1))
+    print(f"{len(every)} qualifying legs in all (several per game) -> fb_stats_every_{dt.date.today()}.json")
 
 
 if __name__ == "__main__":

@@ -8,6 +8,7 @@ Every price rechecked on SportyBet just before booking.
 """
 import csv, datetime as dt, json, math, re, sys, time
 from collections import defaultdict
+from pathlib import Path
 from book_batch import price_now, book
 
 TARGET = float(next((a for a in sys.argv[1:] if not a.startswith("-")), 400000))
@@ -61,8 +62,46 @@ def fs_tier(r):
     return (1 if est >= .82 else 2 if est >= .78 else None), est
 
 
+FLC = json.load(open("reports/fl_calib.json"))  # fl_backtest.py: live model2 replayed on 32k Flashscore matches, 22 leagues, FT + 1H
+FL_LG = dict(zip(FS_LG, ["england/championship", "england/premier-league", "italy/serie-b", "italy/serie-a", "spain/laliga2",
+                         "spain/laliga", "netherlands/eredivisie", "germany/bundesliga", "germany/2-bundesliga", "turkey/super-lig",
+                         "portugal/liga-portugal", "greece/super-league", "romania/superliga", "switzerland/super-league",
+                         "scotland/premiership", "japan/j1-league", "belgium/jupiler-pro-league", "norway/eliteserien",
+                         "france/ligue-1", "czech-republic/chance-liga", "poland/ekstraklasa", "denmark/superliga"]))
+MKL = {"177": ("corners", "h1", "tot"), "900302": ("corners", "h1", "team"), "900303": ("corners", "h1", "team"),
+       "900550": ("sot", "h1", "tot"), "900654": ("sot", "h1", "team"), "900655": ("sot", "h1", "team"),
+       "900396": ("offsides", "ft", "tot"), "900568": ("offsides", "ft", "team"), "900569": ("offsides", "ft", "team"),
+       "900769": ("throwins", "ft", "tot"), "900778": ("throwins", "ft", "team"), "900779": ("throwins", "ft", "team"),
+       "900782": ("throwins", "h1", "tot")}
+# fl_sr_compare.py (1,558 games in both feeds): corners identical, offsides 85-92% identical, 1H SOT 70% identical / 96%
+# within 1; throw-ins only 28% identical and Sportradar ~1.1 lower -> throw-ins capped at Tier 2 (SportyBet settles on Sportradar)
+FL_MAX_TIER2 = {"throwins"}
+
+
+def fl_tier(r):
+    """Flashscore calibration for the stat markets FootyStats could not test; same rule as fs_tier (pooled band, 200+
+    games, capped by the league's own 80%+ record with 150+ games)."""
+    key = MKL.get(str(r.get("marketId")))
+    slug = FL_LG.get(r.get("lg") or r.get("league") or "")
+    if not key or not slug or "model" not in r:
+        return None
+    k = f"{key[0]}/{key[1]}/{key[2]} {r['pick'].split()[0]}"
+    m = r["model"]
+    w, n = FLC.get(k, {}).get("0.90+" if m >= .90 else f"{math.floor(m * 20) / 20:.2f}", [0, 0])
+    if n < 200:
+        return None
+    est = w / n
+    lw, ln = FLC.get(f"{slug} | {k}", {}).get("0.80+", [0, 0])
+    if m >= .80 and ln >= 150:
+        est = min(est, lw / ln)
+    tier = 1 if est >= .82 else 2 if est >= .78 else None
+    if tier == 1 and key[0] in FL_MAX_TIER2:
+        tier = 2
+    return tier, est
+
+
 def tier_of(t, model, r=None):
-    fs = fs_tier(r) if r else None
+    fs = (fs_tier(r) or fl_tier(r)) if r else None
     if fs:
         return fs
     w, n = rec[t]
@@ -99,8 +138,13 @@ try:
 except FileNotFoundError:
     pass
 UNTESTED = re.compile(r"goal kick|throw|foul|free kick|saves", re.I)  # stat markets with no tracker record (typ() would misread them)
-for r in json.load(open(f"reports/fb_stats_all_{D}.json")):
+_every = Path(f"reports/fb_stats_every_{D}.json")  # all legs per game (fb_stats_picks.py 2026-12-20); add() keeps the best per game
+for r in json.load(open(_every if _every.exists() else f"reports/fb_stats_all_{D}.json")):
     if UNTESTED.search(r["market"]):
+        fl = fl_tier(r)  # throw-ins: only via the Flashscore backtest (no tracker record), max Tier 2
+        if fl and fl[0]:
+            add({**r, "now": r["price"], "type": f"football {MKL[r['marketId']][0]} {MKL[r['marketId']][1]} {MKL[r['marketId']][2]} {r['pick'].split()[0]}",
+                 "est": fl[1], "tier": fl[0], "sport": "football"})
         continue
     t = typ(r["market"] + " - " + r["pick"], r.get("league", ""), "football")
     if t == "football 1H match goals Over" and r["price"] > 1.35:

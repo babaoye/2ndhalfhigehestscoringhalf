@@ -2,20 +2,6 @@
  "code": null,
  "legs": [
   {
-   "ko": "2026-12-20 14:45",
-   "game": "Paris FC v Sochaux-Montbeliard",
-   "league": "France - Coupe de France",
-   "eventId": "sr:match:76735590",
-   "specifier": "",
-   "rule": "FAV 86%/394",
-   "pick": "Home win",
-   "marketId": "1",
-   "outcomeId": "1",
-   "now": 1.22,
-   "p": 0.7821799013773169,
-   "vet": "API-Football: Coupe de France"
-  },
-  {
    "ko": "2026-12-20 21:00",
    "game": "RC Deportivo de A Coruna v Real Madrid",
    "league": "Spain - LaLiga",
@@ -25,8 +11,8 @@
    "pick": "Away win",
    "marketId": "1",
    "outcomeId": "3",
-   "now": 1.23,
-   "p": 0.7958191445387083,
+   "now": 1.22,
+   "p": 0.8045385783667908,
    "vet": "API-Football: La Liga"
   }
  ]
