@@ -45,49 +45,49 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 
 | ID | Market | Coverage | Lines | Short | Min price | Tier 1 potential | Data needed | Free source | Our status |
 |---|---|---|---|---|---|---|---|---|---|
-| 219 | Winner (incl. overtime) | 100% | 1.0 | 0.4 | 1.40 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 225 | Over/Under (incl. overtime) # | 100% | 3.0 | 0.0 | 1.77 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1 | #X# | 100% | 1.0 | 0.4 | 1.46 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 68 | #st Half - Over/Under | 88% | 1.0 | 0.0 | 1.80 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 227 | HOME Over/Under (incl. overtime) # | 88% | 1.0 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 228 | AWAY Over/Under (incl. overtime) # | 88% | 1.0 | 0.0 | 1.81 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 47 | Half Time/Full Time | 88% | 1.0 | 0.4 | 1.71 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 64 | #st Half - Draw No Bet | 88% | 1.0 | 0.6 | 1.42 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 66 | #st Half - Asian Handicap | 88% | 1.0 | 0.0 | 1.80 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 83 | #nd Half - #X# | 88% | 1.0 | 0.3 | 1.64 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 229 | Odd/even (incl. overtime) | 88% | 1.0 | 0.0 | 1.70 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 616 | HOME odd/even (incl. overtime) | 88% | 1.0 | 0.0 | 1.87 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 617 | AWAY odd/even (incl. overtime) | 88% | 1.0 | 0.0 | 1.87 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 60 | #st Half - #X# | 75% | 1.0 | 0.3 | 1.60 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 223 | Handicap (incl. overtime) -# | 62% | 3.0 | 0.0 | 1.71 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1173 | Winner (including OT) & Total (including OT) | 50% | 1.0 | 0.0 | 2.80 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1174 | Handicap (including OT) & Total (including OT) | 50% | 1.0 | 0.0 | 3.33 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1175 | #st quarter #x# & #st quarter total | 50% | 1.0 | 0.0 | 3.55 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1176 | #st quarter handicap & #st quarter total | 50% | 1.0 | 0.0 | 2.72 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1177 | #st half #x# & #st half total | 50% | 1.0 | 0.0 | 3.00 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1178 | #st half handicap & #st half total | 50% | 1.0 | 0.0 | 3.23 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 74 | #st Half - Odd/Even | 50% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 220 | Will There be Overtime | 50% | 1.0 | 0.0 | 1.04 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 618 | #st half - HOME odd/even | 50% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 619 | #st half - AWAY odd/even | 50% | 1.0 | 0.0 | 1.84 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 914 | PLAYER(incl. overtime) | 50% | 2.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 915 | PLAYER(incl. overtime) | 50% | 2.0 | 0.0 | 1.75 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 916 | PLAYER(incl. overtime) | 50% | 2.0 | 0.5 | 1.48 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 917 | PLAYER(incl. overtime) | 50% | 2.8 | 0.0 | 1.75 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 918 | PLAYER(incl. overtime) | 50% | 5.2 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 919 | PLAYER(incl. overtime) | 50% | 11.8 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 920 | PLAYER(incl. overtime) | 50% | 11.5 | 0.5 | 1.46 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 931 | Total touchdowns (incl. overtime) | 50% | 1.0 | 0.0 | 1.75 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 932 | Total field goals made (incl. overtime) | 50% | 1.0 | 0.0 | 1.66 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1234 | Player To Score #st Touchdown (incl. Overtime) | 50% | 27.5 | 0.0 | 4.90 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 1235 | Player Touchdowns (incl. Overtime) | 50% | 27.2 | 0.8 | 1.82 | some | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 223 | Handicap (incl. overtime) # | 38% | 3.0 | 0.0 | 1.70 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 933 | Total turnovers (incl. overtime) | 38% | 1.0 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 934 | Total sacks (incl. overtime) | 38% | 1.0 | 0.0 | 1.77 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 919 | Metchie PLAYER(incl. overtime) | 12% | 1.0 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 920 | Metchie PLAYER(incl. overtime) | 12% | 1.0 | 1.0 | 1.43 | HIGH | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 919 | Harrison Jr., Marvin total receiving yards (incl. overtime) | 12% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
-| 920 | Harrison Jr., Marvin total receptions (incl. overtime) | 12% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl) | downloaded, not tested |
+| 219 | Winner (incl. overtime) | 100% | 1.0 | 0.4 | 1.40 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 225 | Over/Under (incl. overtime) # | 100% | 3.0 | 0.0 | 1.77 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1 | #X# | 100% | 1.0 | 0.4 | 1.46 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 68 | #st Half - Over/Under | 88% | 1.0 | 0.0 | 1.80 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 227 | HOME Over/Under (incl. overtime) # | 88% | 1.0 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 228 | AWAY Over/Under (incl. overtime) # | 88% | 1.0 | 0.0 | 1.81 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 47 | Half Time/Full Time | 88% | 1.0 | 0.4 | 1.71 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 64 | #st Half - Draw No Bet | 88% | 1.0 | 0.6 | 1.42 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 66 | #st Half - Asian Handicap | 88% | 1.0 | 0.0 | 1.80 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 83 | #nd Half - #X# | 88% | 1.0 | 0.3 | 1.64 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 229 | Odd/even (incl. overtime) | 88% | 1.0 | 0.0 | 1.70 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 616 | HOME odd/even (incl. overtime) | 88% | 1.0 | 0.0 | 1.87 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 617 | AWAY odd/even (incl. overtime) | 88% | 1.0 | 0.0 | 1.87 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 60 | #st Half - #X# | 75% | 1.0 | 0.3 | 1.60 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 223 | Handicap (incl. overtime) -# | 62% | 3.0 | 0.0 | 1.71 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1173 | Winner (including OT) & Total (including OT) | 50% | 1.0 | 0.0 | 2.80 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1174 | Handicap (including OT) & Total (including OT) | 50% | 1.0 | 0.0 | 3.33 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1175 | #st quarter #x# & #st quarter total | 50% | 1.0 | 0.0 | 3.55 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1176 | #st quarter handicap & #st quarter total | 50% | 1.0 | 0.0 | 2.72 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1177 | #st half #x# & #st half total | 50% | 1.0 | 0.0 | 3.00 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1178 | #st half handicap & #st half total | 50% | 1.0 | 0.0 | 3.23 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 74 | #st Half - Odd/Even | 50% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 220 | Will There be Overtime | 50% | 1.0 | 0.0 | 1.04 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 618 | #st half - HOME odd/even | 50% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 619 | #st half - AWAY odd/even | 50% | 1.0 | 0.0 | 1.84 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 914 | PLAYER(incl. overtime) | 50% | 2.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 915 | PLAYER(incl. overtime) | 50% | 2.0 | 0.0 | 1.75 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 916 | PLAYER(incl. overtime) | 50% | 2.0 | 0.5 | 1.48 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 917 | PLAYER(incl. overtime) | 50% | 2.8 | 0.0 | 1.75 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 918 | PLAYER(incl. overtime) | 50% | 5.2 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 919 | PLAYER(incl. overtime) | 50% | 11.8 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 920 | PLAYER(incl. overtime) | 50% | 11.5 | 0.5 | 1.46 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 931 | Total touchdowns (incl. overtime) | 50% | 1.0 | 0.0 | 1.75 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 932 | Total field goals made (incl. overtime) | 50% | 1.0 | 0.0 | 1.66 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1234 | Player To Score #st Touchdown (incl. Overtime) | 50% | 27.5 | 0.0 | 4.90 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 1235 | Player Touchdowns (incl. Overtime) | 50% | 27.2 | 0.8 | 1.82 | some | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 223 | Handicap (incl. overtime) # | 38% | 3.0 | 0.0 | 1.70 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 933 | Total turnovers (incl. overtime) | 38% | 1.0 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 934 | Total sacks (incl. overtime) | 38% | 1.0 | 0.0 | 1.77 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 919 | Metchie PLAYER(incl. overtime) | 12% | 1.0 | 0.0 | 1.83 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 920 | Metchie PLAYER(incl. overtime) | 12% | 1.0 | 1.0 | 1.43 | HIGH | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 919 | Harrison Jr., Marvin total receiving yards (incl. overtime) | 12% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
+| 920 | Harrison Jr., Marvin total receptions (incl. overtime) | 12% | 1.0 | 0.0 | 1.85 | none | play-by-play, player stats | nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet) | downloaded, not tested |
 
 ## Baseball
 
@@ -244,14 +244,14 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 816 | #st innings - HOME #st dismissal method (extended) | 81% | 1.0 | 0.3 | 1.65 | none | ball-by-ball wickets | Cricsheet | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+ |
 | 817 | #st innings - AWAY #st dismissal method (extended) | 81% | 1.0 | 0.2 | 1.60 | none | ball-by-ball wickets | Cricsheet | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+ |
 | 647 | Most fours | 77% | 1.0 | 0.2 | 1.65 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 700 | #st innings - any player to score # | 77% | 2.0 | 1.4 | 1.15 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 701 | Any player to score # | 77% | 2.0 | 0.4 | 1.07 | some | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 700 | #st innings - any player to score # | 77% | 2.0 | 1.4 | 1.15 | HIGH | batter innings | Cricsheet | ODI 1st-inns any 50 Yes: TESTED pass, not wired |
+| 701 | Any player to score # | 77% | 2.0 | 0.4 | 1.07 | some | batter innings | Cricsheet | ODI 1st-inns any 50 Yes: TESTED pass, not wired |
 | 356 | #st innings over # - HOME total | 74% | 11.3 | 0.2 | 1.50 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 357 | #st innings over # - AWAY total | 74% | 11.3 | 0.2 | 1.52 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - PLAYER | 74% | 9.9 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 638 | #st innings - PLAYER | 74% | 9.9 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
 | 641 | #st innings over # - HOME dismissal | 74% | 5.7 | 1.9 | 1.12 | HIGH | ball-by-ball wickets | Cricsheet | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+ |
 | 642 | #st innings over # - AWAY dismissal | 74% | 5.7 | 2.2 | 1.12 | HIGH | ball-by-ball wickets | Cricsheet | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+ |
-| 662 | #st innings - PLAYER# | 74% | 13.9 | 6.1 | 1.03 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 662 | #st innings - PLAYER# | 74% | 13.9 | 6.1 | 1.03 | HIGH | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
 | 702 | Top batter total | 74% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 674 | #st innings - HOME top batter | 71% | 1.0 | 0.0 | 3.30 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 675 | #st innings - AWAY top batter | 71% | 1.0 | 0.0 | 3.35 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
@@ -265,11 +265,11 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 670 | #st innings - HOME total in the highest scoring over | 55% | 1.0 | 0.0 | 1.75 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 671 | #st innings - AWAY total in the highest scoring over | 55% | 1.0 | 0.0 | 1.80 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 682 | Total in the highest scoring over | 55% | 1.0 | 0.0 | 1.80 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 351 | #st innings overs # to # - #x# | 45% | 1.0 | 0.2 | 1.58 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 351 | #st innings overs # to # - #x# | 45% | 1.0 | 0.2 | 1.58 | none | runs per over range (ball-by-ball) | Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet | not tested |
 | 695 | Total ducks | 42% | 1.0 | 0.5 | 1.45 | some | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 706 | #st innings - HOME total ducks | 42% | 1.0 | 0.0 | 1.65 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 707 | #st innings - AWAY total ducks | 39% | 1.0 | 0.0 | 1.67 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 685 | Player of the match | 32% | 1.0 | 0.0 | 5.60 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 685 | Player of the match | 32% | 1.0 | 0.0 | 5.60 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
 | 710 | Which team wins the coin toss and the match | 32% | 1.0 | 0.0 | 1.95 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 1131 | Both teams to score # | 26% | 7.8 | 1.6 | 1.22 | HIGH | innings totals | Cricsheet (tracking/cricket) | TESTED pass + WIRED (cricket_picks); edge mainly IPL |
 | 683 | Top batter | 23% | 1.0 | 0.0 | 3.70 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
@@ -278,8 +278,8 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 1137 | #st innings over # - #st delivery AWAY exact runs | 23% | 1.0 | 0.1 | 1.52 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 1146 | #st innings - race to # runs | 23% | 2.0 | 0.0 | 1.75 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 1220 | Total batsman milestones (#'s/#'s) | 23% | 1.0 | 0.1 | 2.25 | none | batter innings | Cricsheet | ODI 1st-inns any 50 Yes: TESTED pass, not wired |
-| 1229 | #st innings overs # to # - HOME total | 23% | 9.0 | 2.0 | 1.45 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 1230 | #st innings overs # to # - AWAY total | 23% | 9.0 | 1.9 | 1.42 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 1229 | #st innings overs # to # - HOME total | 23% | 9.0 | 2.0 | 1.45 | HIGH | runs per over range (ball-by-ball) | Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet | not tested |
+| 1230 | #st innings overs # to # - AWAY total | 23% | 9.0 | 1.9 | 1.42 | HIGH | runs per over range (ball-by-ball) | Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet | not tested |
 | 639 | Total fours | 19% | 1.0 | 0.0 | 1.83 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 640 | Total sixes | 19% | 1.0 | 0.0 | 1.80 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 655 | Total extras | 19% | 1.0 | 0.0 | 1.83 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
@@ -291,24 +291,24 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 667 | #st innings - AWAY total extras | 19% | 1.0 | 0.0 | 1.73 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 696 | Total wides | 19% | 1.0 | 0.0 | 1.80 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 697 | Total dismissals | 19% | 1.0 | 0.0 | 1.73 | none | ball-by-ball wickets | Cricsheet | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+ |
-| 709 | PLAYER | 19% | 9.0 | 0.0 | 1.75 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 709 | PLAYER | 19% | 9.0 | 0.0 | 1.75 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
 | 877 | #st innings - HOME total | 16% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
 | 878 | #st innings - AWAY total | 16% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Akash PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - Akash PLAYER# | 3% | 1.0 | 0.0 | 1.12 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Van PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Velookkara PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - Velookkara PLAYER# | 3% | 2.0 | 1.0 | 1.03 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Walter PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - du PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - Walter PLAYER# | 3% | 2.0 | 1.0 | 1.03 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - du PLAYER# | 3% | 2.0 | 1.0 | 1.03 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Akhter PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Sultana PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - Akhter PLAYER# | 3% | 1.0 | 0.0 | 1.14 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - Sultana PLAYER# | 3% | 1.0 | 1.0 | 1.16 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 638 | #st innings - Ali PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
-| 662 | #st innings - Ali PLAYER# | 3% | 1.0 | 1.0 | 1.18 | HIGH | ball-by-ball | Cricsheet | mostly single 50/50 lines: low Tier 1 potential |
+| 638 | #st innings - Akash PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - Akash PLAYER# | 3% | 1.0 | 0.0 | 1.12 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - Van PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - Velookkara PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - Velookkara PLAYER# | 3% | 2.0 | 1.0 | 1.03 | HIGH | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - Walter PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - du PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - Walter PLAYER# | 3% | 2.0 | 1.0 | 1.03 | HIGH | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - du PLAYER# | 3% | 2.0 | 1.0 | 1.03 | HIGH | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - Akhter PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - Sultana PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - Akhter PLAYER# | 3% | 1.0 | 0.0 | 1.14 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - Sultana PLAYER# | 3% | 1.0 | 1.0 | 1.16 | HIGH | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 638 | #st innings - Ali PLAYER | 3% | 1.0 | 0.0 | 1.85 | none | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
+| 662 | #st innings - Ali PLAYER# | 3% | 1.0 | 1.0 | 1.18 | HIGH | batter runs per innings | Cricsheet (tracking/cricket/cricket.db batters table) | not tested |
 
 ## Darts
 
@@ -316,31 +316,31 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 
 | ID | Market | Coverage | Lines | Short | Min price | Tier 1 potential | Data needed | Free source | Our status |
 |---|---|---|---|---|---|---|---|---|---|
-| 186 | Winner | 100% | 1.0 | 0.2 | 1.63 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 374 | #st set - correct score (in legs) | 100% | 1.0 | 0.0 | 4.20 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 381 | Most #s | 100% | 1.0 | 0.2 | 1.61 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 383 | #s handicap | 100% | 1.0 | 0.0 | 1.76 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 384 | Total #s | 100% | 7.0 | 3.8 | 1.12 | HIGH | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 385 | HOME total #s | 100% | 7.0 | 2.5 | 1.01 | HIGH | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 386 | AWAY total #s | 100% | 7.0 | 2.5 | 1.02 | HIGH | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 382 | #st player to score a # | 100% | 1.0 | 0.0 | 1.67 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 202 | #st set - winner | 100% | 1.0 | 0.0 | 1.73 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 314 | Total sets | 100% | 1.0 | 0.8 | 1.44 | some | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 371 | #st set - leg handicap | 100% | 1.0 | 0.5 | 1.52 | some | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 372 | #st set - total legs | 100% | 1.0 | 1.0 | 1.38 | HIGH | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 391 | set # leg # - any player to score a # | 100% | 1.0 | 0.5 | 1.62 | some | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 532 | Correct score (in sets) | 100% | 1.0 | 0.0 | 3.95 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1244 | King of the Oche (Match Treble) | 100% | 1.0 | 0.2 | 1.48 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1246 | Player with highest checkout | 100% | 1.0 | 0.0 | 1.82 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1248 | Highest checkout in match | 100% | 1.0 | 0.0 | 1.85 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1250 | Total # + checkouts | 100% | 1.0 | 0.0 | 1.73 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1252 | Match winner & highest checkout | 100% | 1.0 | 0.0 | 2.33 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1254 | Match winner & most #s | 100% | 1.0 | 0.0 | 1.97 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1260 | #st leg checkout total | 100% | 1.0 | 0.0 | 1.74 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1264 | # checkout in match | 100% | 1.0 | 0.0 | 1.02 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 188 | Set handicap # | 75% | 1.0 | 0.3 | 1.50 | some | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 1256 | Highest checkout & most #s | 75% | 1.0 | 0.0 | 1.84 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
-| 188 | Set handicap -# | 25% | 1.0 | 0.0 | 1.77 | none | 180s, checkouts | dartsdatabase (not collected) | not tested |
+| 186 | Winner | 100% | 1.0 | 0.2 | 1.63 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 374 | #st set - correct score (in legs) | 100% | 1.0 | 0.0 | 4.20 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 381 | Most #s | 100% | 1.0 | 0.2 | 1.61 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 383 | #s handicap | 100% | 1.0 | 0.0 | 1.76 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 384 | Total #s | 100% | 7.0 | 3.8 | 1.12 | HIGH | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 385 | HOME total #s | 100% | 7.0 | 2.5 | 1.01 | HIGH | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 386 | AWAY total #s | 100% | 7.0 | 2.5 | 1.02 | HIGH | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 382 | #st player to score a # | 100% | 1.0 | 0.0 | 1.67 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 202 | #st set - winner | 100% | 1.0 | 0.0 | 1.73 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 314 | Total sets | 100% | 1.0 | 0.8 | 1.44 | some | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 371 | #st set - leg handicap | 100% | 1.0 | 0.5 | 1.52 | some | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 372 | #st set - total legs | 100% | 1.0 | 1.0 | 1.38 | HIGH | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 391 | set # leg # - any player to score a # | 100% | 1.0 | 0.5 | 1.62 | some | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 532 | Correct score (in sets) | 100% | 1.0 | 0.0 | 3.95 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1244 | King of the Oche (Match Treble) | 100% | 1.0 | 0.2 | 1.48 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1246 | Player with highest checkout | 100% | 1.0 | 0.0 | 1.82 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1248 | Highest checkout in match | 100% | 1.0 | 0.0 | 1.85 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1250 | Total # + checkouts | 100% | 1.0 | 0.0 | 1.73 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1252 | Match winner & highest checkout | 100% | 1.0 | 0.0 | 2.33 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1254 | Match winner & most #s | 100% | 1.0 | 0.0 | 1.97 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1260 | #st leg checkout total | 100% | 1.0 | 0.0 | 1.74 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1264 | # checkout in match | 100% | 1.0 | 0.0 | 1.02 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 188 | Set handicap # | 75% | 1.0 | 0.3 | 1.50 | some | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 1256 | Highest checkout & most #s | 75% | 1.0 | 0.0 | 1.84 | none | 180s, checkouts per player | Flashscore darts / dartsdatabase (not collected) | not tested |
+| 188 | Set handicap -# | 25% | 1.0 | 0.0 | 1.77 | none | 180s, checkouts | Flashscore darts / dartsdatabase (not collected) | not tested |
 
 ## eBasketball
 
@@ -455,7 +455,7 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 32 | Away Team Clean Sheet | 80% | 1.0 | 0.6 | 1.23 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 23 | Home Team Goals | 79% | 1.0 | 0.0 | 2.53 | none | - | - | not tested |
 | 24 | Away Team Goals | 79% | 1.0 | 0.0 | 2.45 | none | - | - | not tested |
-| 30 | Teams to Score | 79% | 1.0 | 0.1 | 1.69 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 30 | Teams to Score | 79% | 1.0 | 0.1 | 1.69 | none | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
 | 450002 | Goal Bounds - Home | 78% | 1.0 | 1.5 | 1.11 | HIGH | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 450003 | Goal Bounds - Away | 78% | 1.0 | 1.4 | 1.09 | HIGH | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 450005 | Excluded Number of Goals - Home | 78% | 1.0 | 2.6 | 1.11 | HIGH | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
@@ -477,8 +477,8 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 93 | #nd Half - Exact Goals | 61% | 1.0 | 0.0 | 1.96 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 94 | #nd Half - Odd/Even | 61% | 1.0 | 0.0 | 1.78 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 52 | Highest Scoring Half | 61% | 1.0 | 0.0 | 2.10 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 56 | Home Team to Score In Both Halves | 61% | 1.0 | 0.6 | 1.28 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 57 | Away Team to Score In Both Halves | 61% | 1.0 | 0.6 | 1.19 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 56 | Home Team to Score In Both Halves | 61% | 1.0 | 0.6 | 1.28 | some | FT/HT scores | football-data, FootyStats | No side: TESTED + WIRED (gap_picks); Yes side: not tested |
+| 57 | Away Team to Score In Both Halves | 61% | 1.0 | 0.6 | 1.19 | some | FT/HT scores | football-data, FootyStats | No side: TESTED + WIRED (gap_picks); Yes side: not tested |
 | 63 | #st Half - Double Chance | 61% | 1.0 | 1.5 | 1.21 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 75 | #st Half - GG/NG | 61% | 1.0 | 0.8 | 1.20 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 76 | #st Half - Home Team Clean Sheet | 61% | 1.0 | 0.3 | 1.55 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
@@ -514,12 +514,12 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 60110 | Double Chance - #UP | 52% | 1.0 | 1.9 | 1.19 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 60200 | #X# - #UP | 51% | 1.0 | 0.4 | 1.48 | some | - | - | not tested |
 | 60100 | #X# - #UP | 51% | 1.0 | 0.2 | 1.85 | none | - | - | not tested |
-| 60010 | Any Team To Score # or More Goals in a Row | 51% | 1.0 | 0.2 | 1.61 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 60020 | Any Team To Score # or More Goals in a Row | 51% | 1.0 | 0.8 | 1.25 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 60011 | Home Team To Score # or More Goals in a Row | 51% | 1.0 | 0.4 | 1.46 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 60021 | Home Team To Score # or More Goals in a Row | 51% | 1.0 | 0.3 | 1.11 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 60012 | Away Team To Score # or More Goals in a Row | 51% | 1.0 | 0.6 | 1.31 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 60022 | Away Team To Score # or More Goals in a Row | 51% | 1.0 | 0.2 | 1.06 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 60010 | Any Team To Score # or More Goals in a Row | 51% | 1.0 | 0.2 | 1.61 | none | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
+| 60020 | Any Team To Score # or More Goals in a Row | 51% | 1.0 | 0.8 | 1.25 | some | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
+| 60011 | Home Team To Score # or More Goals in a Row | 51% | 1.0 | 0.4 | 1.46 | some | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
+| 60021 | Home Team To Score # or More Goals in a Row | 51% | 1.0 | 0.3 | 1.11 | some | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
+| 60012 | Away Team To Score # or More Goals in a Row | 51% | 1.0 | 0.6 | 1.31 | some | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
+| 60022 | Away Team To Score # or More Goals in a Row | 51% | 1.0 | 0.2 | 1.06 | none | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
 | 60300 | Any Team to lead by # Goal at any time | 51% | 1.0 | 0.0 | 1.03 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 60301 | Any Team to lead by # Goals at any time | 51% | 1.0 | 0.1 | 1.69 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 60302 | Any Team to lead by # Goals at any time | 51% | 1.0 | 0.7 | 1.19 | some | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
@@ -529,11 +529,11 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 60306 | Away Team to lead by # Goal at any time | 51% | 1.0 | 0.3 | 1.57 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 60307 | Away Team to lead by # Goals at any time | 51% | 1.0 | 0.5 | 1.18 | some | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 60308 | Away Team to lead by # Goals at any time | 51% | 1.0 | 0.1 | 1.05 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
-| 900041 | No Draw Both Teams To Score Yes/No | 51% | 1.0 | 0.4 | 1.49 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 900041 | No Draw Both Teams To Score Yes/No | 51% | 1.0 | 0.4 | 1.49 | some | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
 | 900042 | Half-time Double Chance & Total Goals | 50% | 1.0 | 0.0 | 1.91 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 900052 | #nd Half Away Team to Win to Nil | 50% | 1.0 | 0.6 | 1.21 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 900043 | #nd Half Double Chance & Total Goals | 50% | 1.0 | 0.0 | 2.05 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 900027 | Both Teams to Score in Both Halves Yes/No | 50% | 1.0 | 0.0 | 1.03 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 900027 | Both Teams to Score in Both Halves Yes/No | 50% | 1.0 | 0.0 | 1.03 | none | FT/HT scores + goal order (team-level, not player data) | football-data, FootyStats goal timings | not tested |
 | 12 | Home No Bet | 49% | 1.0 | 0.2 | 1.63 | none | - | - | not tested |
 | 13 | Away No Bet | 49% | 1.0 | 0.3 | 1.50 | some | - | - | not tested |
 | 33 | Home Team to Win to Nil | 48% | 1.0 | 0.5 | 1.22 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
@@ -593,186 +593,186 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 25 | Goal Range | 35% | 1.0 | 0.0 | 2.00 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 41 | Correct Score [#:#] | 26% | 1.0 | 0.0 | 6.50 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
 | 900984 | Goal in Both Halves | 15% | 1.0 | 0.3 | 1.57 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 900987 | Penalty Awarded | 14% | 1.0 | 1.0 | 1.32 | some | - | - | not tested |
-| 900300 | Home Team Total Corners | 12% | 4.8 | 2.5 | 1.22 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 900301 | Away Team Total Corners | 12% | 4.7 | 2.5 | 1.16 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 900302 | #st Half Home Team Corners | 12% | 4.6 | 2.1 | 1.09 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 900303 | #st Half Away Team Corners | 12% | 4.6 | 1.8 | 1.06 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 38 | #st Goalscorer | 11% | 1.0 | 0.0 | 5.80 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 39 | Last Goalscorer | 11% | 1.0 | 0.0 | 5.80 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 40 | Anytime Goalscorer | 11% | 1.0 | 0.0 | 2.55 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 166 | Corners - Over/Under | 11% | 4.1 | 1.6 | 1.30 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 177 | #st Half Corners - Over/Under | 11% | 3.0 | 1.3 | 1.36 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 162 | Corners - #X# | 10% | 1.0 | 0.2 | 1.67 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 165 | Corner Handicap | 10% | 2.9 | 0.1 | 1.50 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 169 | Corner Range | 10% | 1.0 | 0.0 | 2.35 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 170 | Home Corner Range | 10% | 1.0 | 0.0 | 2.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 171 | Away Corner Range | 10% | 1.0 | 0.0 | 2.70 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 172 | Odd/Even Corners | 10% | 1.0 | 0.0 | 1.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 173 | #st Half - Corner #X# | 10% | 1.0 | 0.0 | 1.88 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 176 | #st Half - Corner Handicap | 10% | 2.1 | 0.7 | 1.40 | some | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 180 | #st Half -Home Exact Corners | 10% | 1.0 | 0.0 | 2.60 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 181 | #st Half -Away Exact Corners | 10% | 1.0 | 0.0 | 2.15 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 182 | #st Half - Corner Range | 10% | 1.0 | 0.0 | 1.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 183 | #st Half - Odd/Even Corners | 10% | 1.0 | 0.0 | 1.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 163 | #st Corner | 10% | 1.0 | 0.0 | 1.68 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 164 | Last Corner | 10% | 1.0 | 0.1 | 1.66 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 174 | #st Half - #st Corner | 10% | 1.0 | 0.0 | 1.70 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 175 | #st Half - Last Corner | 10% | 1.0 | 0.0 | 1.70 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore/Sportradar (1H) | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested |
-| 900394 | Shots Over/Under | 10% | 8.2 | 4.4 | 1.21 | HIGH | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
+| 900987 | Penalty Awarded | 14% | 1.0 | 1.0 | 1.32 | some | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
+| 900300 | Home Team Total Corners | 12% | 4.8 | 2.5 | 1.22 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 900301 | Away Team Total Corners | 12% | 4.7 | 2.5 | 1.16 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 900302 | #st Half Home Team Corners | 12% | 4.6 | 2.1 | 1.09 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 900303 | #st Half Away Team Corners | 12% | 4.6 | 1.8 | 1.06 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 38 | #st Goalscorer | 11% | 1.0 | 0.0 | 5.80 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 39 | Last Goalscorer | 11% | 1.0 | 0.0 | 5.80 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 40 | Anytime Goalscorer | 11% | 1.0 | 0.0 | 2.55 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 166 | Corners - Over/Under | 11% | 4.1 | 1.6 | 1.30 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 177 | #st Half Corners - Over/Under | 11% | 3.0 | 1.3 | 1.36 | HIGH | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 162 | Corners - #X# | 10% | 1.0 | 0.2 | 1.67 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 165 | Corner Handicap | 10% | 2.9 | 0.1 | 1.50 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 169 | Corner Range | 10% | 1.0 | 0.0 | 2.35 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 170 | Home Corner Range | 10% | 1.0 | 0.0 | 2.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 171 | Away Corner Range | 10% | 1.0 | 0.0 | 2.70 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 172 | Odd/Even Corners | 10% | 1.0 | 0.0 | 1.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 173 | #st Half - Corner #X# | 10% | 1.0 | 0.0 | 1.88 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 176 | #st Half - Corner Handicap | 10% | 2.1 | 0.7 | 1.40 | some | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 180 | #st Half -Home Exact Corners | 10% | 1.0 | 0.0 | 2.60 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 181 | #st Half -Away Exact Corners | 10% | 1.0 | 0.0 | 2.15 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 182 | #st Half - Corner Range | 10% | 1.0 | 0.0 | 1.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 183 | #st Half - Odd/Even Corners | 10% | 1.0 | 0.0 | 1.85 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 163 | #st Corner | 10% | 1.0 | 0.0 | 1.68 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 164 | Last Corner | 10% | 1.0 | 0.1 | 1.66 | none | order of corners (which team takes the last one) | Sportradar match_timeline (~12 months) | not tested |
+| 174 | #st Half - #st Corner | 10% | 1.0 | 0.0 | 1.70 | none | corners FT + 1H, per team | FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk) |
+| 175 | #st Half - Last Corner | 10% | 1.0 | 0.0 | 1.70 | none | order of corners (which team takes the last one) | Sportradar match_timeline (~12 months) | not tested |
+| 900394 | Shots Over/Under | 10% | 8.2 | 4.4 | 1.21 | HIGH | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
 | 900393 | Shots on Target Over/Under | 10% | 8.2 | 3.3 | 1.05 | HIGH | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 900553 | Away Team Shots Over/Under | 10% | 5.0 | 2.4 | 1.28 | HIGH | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
+| 900553 | Away Team Shots Over/Under | 10% | 5.0 | 2.4 | 1.28 | HIGH | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
 | 900546 | Home Team Shots on Target Over/Under | 10% | 4.7 | 2.6 | 1.14 | HIGH | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
 | 900547 | Away Team Shots on Target Over/Under | 10% | 4.8 | 2.3 | 1.10 | HIGH | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 900552 | Home Team Shots Over/Under | 10% | 4.9 | 1.9 | 1.30 | HIGH | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
-| 800109 | Player Not to Score | 9% | 1.0 | 15.8 | 1.02 | HIGH | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 900552 | Home Team Shots Over/Under | 10% | 4.9 | 1.9 | 1.30 | HIGH | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
+| 800109 | Player Not to Score | 9% | 1.0 | 15.8 | 1.02 | HIGH | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
 | 800833 | GG or Over # Goals | 9% | 1.0 | 0.5 | 1.47 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 800063 | Match Cards | 9% | 1.0 | 1.3 | 1.19 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 800064 | Match Cards #st Half | 9% | 1.0 | 0.8 | 1.19 | some | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 800065 | Match Cards #nd Half | 9% | 1.0 | 1.1 | 1.19 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 800829 | Each Goalkeeper #+ Save in Each Half | 8% | 1.0 | 0.9 | 1.35 | some | - | - | not tested |
-| 800262 | Team Assists | 8% | 1.0 | 0.8 | 1.31 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 800063 | Match Cards | 9% | 1.0 | 1.3 | 1.19 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 800064 | Match Cards #st Half | 9% | 1.0 | 0.8 | 1.19 | some | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 800065 | Match Cards #nd Half | 9% | 1.0 | 1.1 | 1.19 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 800829 | Each Goalkeeper #+ Save in Each Half | 8% | 1.0 | 0.9 | 1.35 | some | team saves per half (one keeper plays 90 min in ~98% of games) | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: team-saves proxy, data on disk |
+| 800262 | Team Assists | 8% | 1.0 | 0.8 | 1.31 | some | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
 | 800097 | Player Fouls Won | 8% | 59.8 | 36.7 | 1.11 | HIGH | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 830101 | Most Player Goals | 8% | 1.0 | 0.0 | 4.52 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 830101 | Most Player Goals | 8% | 1.0 | 0.0 | 4.52 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
 | 830162 | Most Shots on Target | 7% | 1.0 | 0.0 | 2.25 | none | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 830230 | Most Shots | 7% | 1.0 | 0.0 | 1.85 | none | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
-| 830281 | Most Assists | 7% | 1.0 | 0.0 | 7.62 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 830289 | Most Goals + Assists | 7% | 1.0 | 0.0 | 4.10 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
+| 830230 | Most Shots | 7% | 1.0 | 0.0 | 1.85 | none | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
+| 830281 | Most Assists | 7% | 1.0 | 0.0 | 7.62 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 830289 | Most Goals + Assists | 7% | 1.0 | 0.0 | 4.10 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
 | 830291 | Most Fouls | 7% | 1.0 | 0.0 | 2.18 | none | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 830297 | Most Saves | 7% | 1.0 | 0.2 | 1.64 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 800201 | First to Score for their Team | 6% | 1.0 | 0.0 | 3.34 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800238 | Player to score in #st half | 6% | 1.0 | 0.0 | 3.84 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800239 | Player to score in #nd half | 6% | 1.0 | 0.0 | 3.18 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800251 | Player to score in both halves | 6% | 1.0 | 0.0 | 9.45 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800119 | Player To Be Sent Off | 6% | 1.0 | 0.0 | 16.93 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800118 | First Player Carded | 6% | 1.0 | 0.0 | 7.87 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 900617 | Posts and Crossbars Over/Under | 6% | 1.0 | 0.0 | 1.76 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 800296 | Player To Be Carded | 6% | 1.0 | 0.0 | 2.82 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 830297 | Most Saves | 7% | 1.0 | 0.2 | 1.64 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 800201 | First to Score for their Team | 6% | 1.0 | 0.0 | 3.34 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800238 | Player to score in #st half | 6% | 1.0 | 0.0 | 3.84 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800239 | Player to score in #nd half | 6% | 1.0 | 0.0 | 3.18 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800251 | Player to score in both halves | 6% | 1.0 | 0.0 | 9.45 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800119 | Player To Be Sent Off | 6% | 1.0 | 0.0 | 16.93 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800118 | First Player Carded | 6% | 1.0 | 0.0 | 7.87 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900617 | Posts and Crossbars Over/Under | 6% | 1.0 | 0.0 | 1.76 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 800296 | Player To Be Carded | 6% | 1.0 | 0.0 | 2.82 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
 | 800231 | Player shots on target outside box | 6% | 60.2 | 0.1 | 1.89 | none | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
 | 800233 | Player left foot shots on target | 6% | 60.2 | 0.4 | 1.49 | some | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
 | 800234 | Player right foot shots on target | 6% | 60.2 | 1.0 | 1.45 | some | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
 | 800285 | Player #st half shots on target | 6% | 60.2 | 0.0 | 1.72 | none | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
 | 800261 | Player #nd half shots on target | 6% | 60.2 | 0.4 | 1.56 | some | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 800280 | Player Offsides | 6% | 60.2 | 0.6 | 1.47 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 800280 | Player Offsides | 6% | 60.2 | 0.6 | 1.47 | some | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
 | 800291 | Player Fouls | 6% | 68.4 | 49.1 | 1.12 | HIGH | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 800297 | Player Saves | 6% | 8.2 | 7.4 | 1.21 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 800189 | To Score From Outside the Box | 6% | 1.0 | 0.0 | 6.31 | none | shots outside box | Flashscore (downloading) | not tested |
-| 800190 | To Score a Header | 6% | 1.0 | 0.0 | 5.77 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800191 | Player to Score Free-Kick | 6% | 1.0 | 0.0 | 20.55 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800236 | Player to score with left foot | 6% | 1.0 | 0.0 | 3.70 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800237 | Player to score with right foot | 6% | 1.0 | 0.0 | 3.24 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800290 | To Score and Assist | 6% | 1.0 | 0.0 | 8.27 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800249 | To score in first # mins | 6% | 1.0 | 0.0 | 15.00 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800054 | Match Shots Outside Box | 6% | 1.0 | 0.8 | 1.37 | some | shots outside box | Flashscore (downloading) | not tested |
-| 800123 | Match Penalty Scored | 6% | 1.0 | 0.0 | 3.46 | none | - | - | not tested |
+| 800297 | Player Saves | 6% | 8.2 | 7.4 | 1.21 | HIGH | team saves per half (one keeper plays 90 min in ~98% of games) | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: team-saves proxy, data on disk |
+| 800189 | To Score From Outside the Box | 6% | 1.0 | 0.0 | 6.31 | none | shots outside box | Flashscore 2026/27 only (no older seasons), Sportradar (~12 months) | not tested: no multi-season history yet |
+| 800190 | To Score a Header | 6% | 1.0 | 0.0 | 5.77 | none | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
+| 800191 | Player to Score Free-Kick | 6% | 1.0 | 0.0 | 20.55 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800236 | Player to score with left foot | 6% | 1.0 | 0.0 | 3.70 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800237 | Player to score with right foot | 6% | 1.0 | 0.0 | 3.24 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800290 | To Score and Assist | 6% | 1.0 | 0.0 | 8.27 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800249 | To score in first # mins | 6% | 1.0 | 0.0 | 15.00 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800054 | Match Shots Outside Box | 6% | 1.0 | 0.8 | 1.37 | some | shots outside box | Flashscore 2026/27 only (no older seasons), Sportradar (~12 months) | not tested: no multi-season history yet |
+| 800123 | Match Penalty Scored | 6% | 1.0 | 0.0 | 3.46 | none | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
 | 800287 | Team #nd half shots on target | 6% | 1.0 | 1.7 | 1.12 | HIGH | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 800289 | To Score or Assist | 6% | 1.0 | 0.3 | 1.79 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 800292 | Player Total Accurate Passes | 6% | 47.0 | 21.4 | 1.25 | HIGH | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 770 | Player assists (incl. overtime) | 6% | 34.9 | 0.0 | 3.75 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 775 | Player goals (incl. overtime) | 6% | 34.9 | 0.0 | 2.35 | none | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 776 | Player shots (incl. overtime) | 6% | 34.4 | 21.3 | 1.04 | HIGH | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
+| 800289 | To Score or Assist | 6% | 1.0 | 0.3 | 1.79 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 800292 | Player Total Accurate Passes | 6% | 47.0 | 21.4 | 1.25 | HIGH | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 770 | Player assists (incl. overtime) | 6% | 34.9 | 0.0 | 3.75 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 775 | Player goals (incl. overtime) | 6% | 34.9 | 0.0 | 2.35 | none | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 776 | Player shots (incl. overtime) | 6% | 34.4 | 21.3 | 1.04 | HIGH | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
 | 777 | Player shots on goal (incl. overtime) | 6% | 34.3 | 6.9 | 1.21 | HIGH | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 1191 | Player to be carded (incl. overtime) | 5% | 31.8 | 0.0 | 2.35 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 900396 | Offsides Over/Under | 5% | 4.9 | 2.3 | 1.08 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900568 | Home Team Offsides Over/Under | 5% | 2.9 | 1.5 | 1.16 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900569 | Away Team Offsides Over/Under | 5% | 3.0 | 1.7 | 1.17 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 1191 | Player to be carded (incl. overtime) | 5% | 31.8 | 0.0 | 2.35 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900396 | Offsides Over/Under | 5% | 4.9 | 2.3 | 1.08 | HIGH | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900568 | Home Team Offsides Over/Under | 5% | 2.9 | 1.5 | 1.16 | HIGH | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900569 | Away Team Offsides Over/Under | 5% | 3.0 | 1.7 | 1.17 | HIGH | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
 | 900342 | Fouls Over/Under | 4% | 2.4 | 0.6 | 1.76 | some | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
 | 900544 | Home Team Fouls Over/Under | 4% | 1.8 | 0.3 | 1.71 | some | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
 | 900545 | Away Team Fouls Over/Under | 4% | 1.8 | 0.2 | 1.72 | none | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 900320 | Shots #X# | 4% | 1.0 | 0.6 | 1.32 | some | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
+| 900320 | Shots #X# | 4% | 1.0 | 0.6 | 1.32 | some | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
 | 900318 | Shots on Target #X# | 4% | 1.0 | 0.4 | 1.58 | some | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 900986 | Goal Scored with a Header | 4% | 1.0 | 0.7 | 1.35 | some | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 900304 | Home Team Total Bookings | 4% | 4.9 | 1.5 | 1.04 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 900305 | Away Team Total Bookings | 4% | 4.9 | 1.4 | 1.04 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 900312 | Bookings Handicap | 4% | 5.0 | 2.3 | 1.10 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 900306 | #st Half Home Team Total Bookings | 4% | 3.0 | 0.8 | 1.03 | some | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 900307 | #st Half Away Team Total Bookings | 4% | 3.0 | 1.1 | 1.04 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 139 | Bookings - Over/Under | 4% | 4.9 | 2.2 | 1.12 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 136 | Bookings #X# | 4% | 1.0 | 0.0 | 2.05 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 137 | #st Booking | 4% | 1.0 | 0.0 | 1.71 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900986 | Goal Scored with a Header | 4% | 1.0 | 0.7 | 1.35 | some | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
+| 900304 | Home Team Total Bookings | 4% | 4.9 | 1.5 | 1.04 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900305 | Away Team Total Bookings | 4% | 4.9 | 1.4 | 1.04 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900312 | Bookings Handicap | 4% | 5.0 | 2.3 | 1.10 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900306 | #st Half Home Team Total Bookings | 4% | 3.0 | 0.8 | 1.03 | some | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 900307 | #st Half Away Team Total Bookings | 4% | 3.0 | 1.1 | 1.04 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 139 | Bookings - Over/Under | 4% | 4.9 | 2.2 | 1.12 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 136 | Bookings #X# | 4% | 1.0 | 0.0 | 2.05 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 137 | #st Booking | 4% | 1.0 | 0.0 | 1.71 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
 | 138 | Booking Points-Over/Under | 4% | 4.8 | 2.1 | 1.12 | HIGH | yellow/red cards | FootyStats, Sportradar | TESTED + WIRED (gap_picks) |
-| 142 | Exact Bookings | 4% | 1.0 | 0.1 | 2.07 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 143 | Home Exact Bookings | 4% | 1.0 | 0.1 | 2.12 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 144 | Away Exact Bookings | 4% | 1.0 | 0.0 | 2.58 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 152 | #st Half Bookings - Over/Under | 4% | 3.7 | 1.8 | 1.05 | HIGH | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 149 | #st Half - Bookings #X# | 4% | 1.0 | 0.0 | 2.27 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 150 | #st Half - #st Booking | 4% | 1.0 | 0.0 | 2.27 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 142 | Exact Bookings | 4% | 1.0 | 0.1 | 2.07 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 143 | Home Exact Bookings | 4% | 1.0 | 0.1 | 2.12 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 144 | Away Exact Bookings | 4% | 1.0 | 0.0 | 2.58 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 152 | #st Half Bookings - Over/Under | 4% | 3.7 | 1.8 | 1.05 | HIGH | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 149 | #st Half - Bookings #X# | 4% | 1.0 | 0.0 | 2.27 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 150 | #st Half - #st Booking | 4% | 1.0 | 0.0 | 2.27 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
 | 151 | #st Half - Total Booking Points | 4% | 3.7 | 1.8 | 1.05 | HIGH | yellow/red cards | FootyStats, Sportradar | TESTED + WIRED (gap_picks) |
-| 155 | #st Half - Exact Bookings | 4% | 1.0 | 0.0 | 2.57 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 156 | #st Half - Home Exact Bookings | 4% | 1.0 | 0.1 | 1.73 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 157 | #st Half - Away Exact Bookings | 4% | 1.0 | 0.0 | 1.89 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 778 | Player passes (incl. overtime) | 3% | 32.2 | 20.3 | 1.37 | HIGH | player-level stats + lineups | Sportradar lineups, Flashscore | not planned (player props rarely reach 82% at 1.20+) |
-| 780 | Player tackles (incl. overtime) | 3% | 33.2 | 11.3 | 1.19 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 146 | Sending Off | 3% | 1.0 | 0.6 | 1.15 | some | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 147 | Home Sending Off | 3% | 1.0 | 0.0 | 1.05 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 148 | Away Sending Off | 3% | 1.0 | 0.0 | 1.06 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 159 | #st Half - Sending Off | 3% | 1.0 | 0.0 | 1.02 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 160 | #st Half - Home Sending Off | 3% | 1.0 | 0.0 | 1.01 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
-| 161 | #st Half - Away Sending Off | 3% | 1.0 | 0.0 | 1.01 | none | cards per team/half | FootyStats, Sportradar | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 155 | #st Half - Exact Bookings | 4% | 1.0 | 0.0 | 2.57 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 156 | #st Half - Home Exact Bookings | 4% | 1.0 | 0.1 | 1.73 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 157 | #st Half - Away Exact Bookings | 4% | 1.0 | 0.0 | 1.89 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 778 | Player passes (incl. overtime) | 3% | 32.2 | 20.3 | 1.37 | HIGH | player-level stats + lineups + minutes | FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27 | not tested: needs a player-log collector (high effort) |
+| 780 | Player tackles (incl. overtime) | 3% | 33.2 | 11.3 | 1.19 | HIGH | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 146 | Sending Off | 3% | 1.0 | 0.6 | 1.15 | some | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 147 | Home Sending Off | 3% | 1.0 | 0.0 | 1.05 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 148 | Away Sending Off | 3% | 1.0 | 0.0 | 1.06 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 159 | #st Half - Sending Off | 3% | 1.0 | 0.0 | 1.02 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 160 | #st Half - Home Sending Off | 3% | 1.0 | 0.0 | 1.01 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
+| 161 | #st Half - Away Sending Off | 3% | 1.0 | 0.0 | 1.01 | none | cards per team/half | FootyStats, Sportradar, Flashscore (a missing card row means 0) | FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL |
 | 900550 | #st Half Shots On Target Over/Under | 3% | 1.1 | 0.0 | 1.74 | none | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 900580 | #st Half Offsides Over/Under | 3% | 1.7 | 0.6 | 1.40 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900538 | #st Half Substitutions Over/Under | 2% | 1.0 | 1.0 | 1.15 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 900614 | Tackles Over/Under | 2% | 1.4 | 0.0 | 1.76 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900615 | Home Team Tackles Over/Under | 2% | 1.2 | 0.0 | 1.74 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900616 | Away Team Tackles Over/Under | 2% | 1.2 | 0.0 | 1.73 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900670 | #st Half Offsides #X# | 2% | 1.0 | 0.0 | 2.08 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900674 | #st Half Home Team Offsides Over/Under | 2% | 1.3 | 0.6 | 1.43 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900675 | #st Half Away Team Offsides Over/Under | 2% | 1.2 | 0.4 | 1.59 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900570 | Offsides #X# | 2% | 1.0 | 0.2 | 1.67 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900580 | #st Half Offsides Over/Under | 3% | 1.7 | 0.6 | 1.40 | some | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900538 | #st Half Substitutions Over/Under | 2% | 1.0 | 1.0 | 1.15 | HIGH | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
+| 900614 | Tackles Over/Under | 2% | 1.4 | 0.0 | 1.76 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900615 | Home Team Tackles Over/Under | 2% | 1.2 | 0.0 | 1.74 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900616 | Away Team Tackles Over/Under | 2% | 1.2 | 0.0 | 1.73 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900670 | #st Half Offsides #X# | 2% | 1.0 | 0.0 | 2.08 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900674 | #st Half Home Team Offsides Over/Under | 2% | 1.3 | 0.6 | 1.43 | some | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900675 | #st Half Away Team Offsides Over/Under | 2% | 1.2 | 0.4 | 1.59 | some | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900570 | Offsides #X# | 2% | 1.0 | 0.2 | 1.67 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
 | 14 | Handicap  #:# | 2% | 1.6 | 0.6 | 1.50 | some | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 900053 | Correct Score | 2% | 1.0 | 0.0 | 6.70 | none | scores / goal times | football-data, FootyStats | skip: too unlikely to reach 82% |
-| 900622 | Goal Kicks Over/Under | 1% | 8.7 | 4.8 | 1.12 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900661 | #st Half Goal Kicks Over/Under | 1% | 2.0 | 0.5 | 1.54 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900769 | Throw-Ins Over/Under | 1% | 4.2 | 1.0 | 1.56 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900782 | #st Half Throw-Ins Over/Under | 1% | 1.2 | 0.0 | 1.77 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900623 | Home Team Goal Kicks Over/Under | 1% | 4.3 | 2.7 | 1.19 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900624 | Away Team Goal Kicks Over/Under | 1% | 4.8 | 2.7 | 1.25 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900778 | Home Team Throw-Ins Over/Under | 1% | 2.2 | 0.0 | 1.65 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900779 | Away Team Throw-Ins Over/Under | 1% | 2.0 | 0.0 | 1.62 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900622 | Goal Kicks Over/Under | 1% | 8.7 | 4.8 | 1.12 | HIGH | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900661 | #st Half Goal Kicks Over/Under | 1% | 2.0 | 0.5 | 1.54 | some | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900769 | Throw-Ins Over/Under | 1% | 4.2 | 1.0 | 1.56 | HIGH | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900782 | #st Half Throw-Ins Over/Under | 1% | 1.2 | 0.0 | 1.77 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900623 | Home Team Goal Kicks Over/Under | 1% | 4.3 | 2.7 | 1.19 | HIGH | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900624 | Away Team Goal Kicks Over/Under | 1% | 4.8 | 2.7 | 1.25 | HIGH | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900778 | Home Team Throw-Ins Over/Under | 1% | 2.2 | 0.0 | 1.65 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900779 | Away Team Throw-Ins Over/Under | 1% | 2.0 | 0.0 | 1.62 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
 | 16 | Asian Handicap  -# | 1% | 2.2 | 1.0 | 1.43 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 900618 | Posts and Crossbars #X# | 1% | 1.0 | 0.8 | 1.45 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900618 | Posts and Crossbars #X# | 1% | 1.0 | 0.8 | 1.45 | some | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
 | 900539 | Fouls #X# | 1% | 1.0 | 0.0 | 1.59 | none | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 900606 | Goal Scored by a Substitution | 1% | 1.0 | 0.7 | 1.38 | some | - | - | not tested |
-| 900680 | #st Half Shots #X# | 1% | 1.0 | 0.7 | 1.30 | some | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
-| 900556 | #st Half Shots Over/Under | 1% | 1.0 | 0.0 | 1.69 | none | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
+| 900606 | Goal Scored by a Substitution | 1% | 1.0 | 0.7 | 1.38 | some | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
+| 900680 | #st Half Shots #X# | 1% | 1.0 | 0.7 | 1.30 | some | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
+| 900556 | #st Half Shots Over/Under | 1% | 1.0 | 0.0 | 1.69 | none | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
 | 900652 | #st Half Shots On Target #X# | 1% | 1.0 | 0.3 | 1.48 | some | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 900834 | #st Half Posts and Crossbars #X# | 1% | 1.0 | 0.0 | 1.14 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900756 | #st Half Posts and Crossbars Over/Under | 1% | 1.0 | 1.0 | 1.18 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900834 | #st Half Posts and Crossbars #X# | 1% | 1.0 | 0.0 | 1.14 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900756 | #st Half Posts and Crossbars Over/Under | 1% | 1.0 | 1.0 | 1.18 | HIGH | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
 | 900647 | #st Half Fouls #X# | 1% | 1.0 | 0.0 | 1.81 | none | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
 | 900541 | #st Half Fouls Over/Under | 1% | 3.3 | 0.0 | 1.47 | none | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 900629 | Goal Kicks #X# | 1% | 1.0 | 0.7 | 1.28 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900663 | #st Half Goal Kicks #X# | 1% | 1.0 | 0.0 | 1.53 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900780 | Throw-Ins #X# | 1% | 1.0 | 0.7 | 1.40 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900791 | #st Half Throw-Ins #X# | 1% | 1.0 | 0.0 | 1.52 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900679 | #st Half Home Team Shots Over/Under | 1% | 1.3 | 0.0 | 1.71 | none | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
-| 900678 | #st Half Away Team Shots Over/Under | 1% | 1.0 | 0.0 | 1.73 | none | total shots INCL. blocked (SportyBet's count) | Sportradar (on+off+blocked), Flashscore | tested on the wrong definition (excl. blocked): NOT wired |
+| 900629 | Goal Kicks #X# | 1% | 1.0 | 0.7 | 1.28 | some | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900663 | #st Half Goal Kicks #X# | 1% | 1.0 | 0.0 | 1.53 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900780 | Throw-Ins #X# | 1% | 1.0 | 0.7 | 1.40 | some | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900791 | #st Half Throw-Ins #X# | 1% | 1.0 | 0.0 | 1.52 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900679 | #st Half Home Team Shots Over/Under | 1% | 1.3 | 0.0 | 1.71 | none | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
+| 900678 | #st Half Away Team Shots Over/Under | 1% | 1.0 | 0.0 | 1.73 | none | total shots INCL. blocked (SportyBet's count) | Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar | old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired |
 | 900654 | #st Half Home Team Shots on Target Over/Under | 1% | 1.0 | 0.0 | 1.63 | none | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
 | 900655 | #st Half Away Team Shots on Target Over/Under | 1% | 1.0 | 0.0 | 1.74 | none | SOT per team/half | FootyStats CSV, Sportradar, Flashscore | FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested |
-| 900619 | Home Team Posts and Crossbars Over/Under | 1% | 1.0 | 1.0 | 1.33 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900620 | Away Team Posts and Crossbars Over/Under | 1% | 1.0 | 0.3 | 1.14 | some | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900619 | Home Team Posts and Crossbars Over/Under | 1% | 1.0 | 1.0 | 1.33 | HIGH | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
+| 900620 | Away Team Posts and Crossbars Over/Under | 1% | 1.0 | 0.3 | 1.14 | some | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
 | 900686 | #st Half Home Team Fouls Over/Under | 1% | 2.0 | 0.3 | 1.53 | some | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
 | 900687 | #st Half Away Team Fouls Over/Under | 1% | 2.0 | 0.3 | 1.55 | some | fouls per team | FootyStats, Flashscore | TESTED: weak (match fouls Under fails by league); not wired |
-| 900795 | #st Half Home Team Throw-Ins Over/Under | 1% | 1.0 | 0.0 | 1.71 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900796 | #st Half Away Team Throw-Ins Over/Under | 1% | 1.0 | 0.0 | 1.76 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900795 | #st Half Home Team Throw-Ins Over/Under | 1% | 1.0 | 0.0 | 1.71 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900796 | #st Half Away Team Throw-Ins Over/Under | 1% | 1.0 | 0.0 | 1.76 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
 | 16 | Asian Handicap  # | 1% | 1.7 | 1.0 | 1.45 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 37 | #X# & Over/Under  # | 0% | 7.0 | 2.0 | 1.62 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 547 | Double Chance & Over/Under  # | 0% | 1.5 | 0.0 | 1.66 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 19 | Nottingham Over/Under | 0% | 4.0 | 2.0 | 1.04 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 69 | #st half - Nottingham Over/Under | 0% | 2.0 | 0.0 | 1.11 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 91 | #nd Half - Nottingham Over/Under | 0% | 3.0 | 1.0 | 1.02 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 900610 | Saves #X# | 0% | 1.0 | 0.0 | 1.64 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900609 | Saves Over/Under | 0% | 7.0 | 4.0 | 1.10 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900666 | #st Half Saves #X# | 0% | 1.0 | 0.0 | 1.89 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900669 | #st Half Saves Over/Under | 0% | 3.0 | 1.0 | 1.22 | HIGH | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900633 | #st Half Home Team Saves Over/Under | 0% | 1.0 | 0.0 | 1.52 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900634 | #st Half Away Team Saves Over/Under | 0% | 1.0 | 0.0 | 1.82 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
-| 900638 | #st Half Home Team Goal Kicks Over/Under | 0% | 1.0 | 0.0 | 1.75 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900610 | Saves #X# | 0% | 1.0 | 0.0 | 1.64 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900609 | Saves Over/Under | 0% | 7.0 | 4.0 | 1.10 | HIGH | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900666 | #st Half Saves #X# | 0% | 1.0 | 0.0 | 1.89 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900669 | #st Half Saves Over/Under | 0% | 3.0 | 1.0 | 1.22 | HIGH | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900633 | #st Half Home Team Saves Over/Under | 0% | 1.0 | 0.0 | 1.52 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900634 | #st Half Away Team Saves Over/Under | 0% | 1.0 | 0.0 | 1.82 | none | per-team counts FT + 1H | Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar | not tested: data on disk; compare with Sportradar (SportyBet settles on it) first |
+| 900638 | #st Half Home Team Goal Kicks Over/Under | 0% | 1.0 | 0.0 | 1.75 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
 | 20 | AWAY Rotterdam Over/Under | 0% | 4.0 | 1.0 | 1.02 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 70 | #st half - AWAY Rotterdam Over/Under | 0% | 2.0 | 0.0 | 1.08 | none | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
 | 92 | #nd Half - AWAY Rotterdam Over/Under | 0% | 3.0 | 1.0 | 1.01 | HIGH | FT/HT scores + pre-match 1X2 and O/U prices | football-data, FootyStats | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL |
-| 900639 | #st Half Away Team Goal Kicks Over/Under | 0% | 1.0 | 0.0 | 1.72 | none | per-team counts by half | Flashscore (downloading), Sportradar timelines | not tested: waiting on Flashscore data |
+| 900639 | #st Half Away Team Goal Kicks Over/Under | 0% | 1.0 | 0.0 | 1.72 | none | per-team counts by half | Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only | not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it |
 | 3 | To Win the Final | 0% | 1.0 | 1.0 | 1.40 | HIGH | - | - | not tested |
-| 122 | Will there be a penalty shootout | 0% | 1.0 | 0.0 | 1.09 | none | - | - | not tested |
+| 122 | Will there be a penalty shootout | 0% | 1.0 | 0.0 | 1.09 | none | match incidents with minutes (subs, penalties, goal type) | Flashscore incidents, Sportradar match_timeline | not tested |
 | 5 | Winning Method (whole round) | 0% | 1.0 | 0.0 | 1.78 | none | - | - | not tested |
 | 220 | Will There be Overtime | 0% | 1.0 | 1.0 | 1.27 | HIGH | - | - | not tested |
 | 112 | Overtime & Goal | 0% | 1.0 | 1.0 | 1.15 | HIGH | - | - | not tested |
@@ -843,19 +843,19 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 
 | ID | Market | Coverage | Lines | Short | Min price | Tier 1 potential | Data needed | Free source | Our status |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | #X# | 94% | 1.0 | 0.3 | 1.43 | some | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 18 | Over/Under | 85% | 1.4 | 0.0 | 1.75 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 10 | Double Chance | 82% | 1.0 | 0.7 | 1.06 | some | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 68 | #st Half - Over/Under | 79% | 1.0 | 0.0 | 1.73 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 19 | HOME Over/Under | 79% | 1.5 | 0.0 | 1.71 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 66 | #st Half - Asian Handicap | 79% | 1.5 | 0.0 | 1.70 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 26 | Odd/Even | 79% | 1.0 | 0.0 | 1.81 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 20 | AWAY Over/Under | 76% | 1.5 | 0.0 | 1.71 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 60 | #st Half - #X# | 73% | 1.0 | 0.3 | 1.58 | some | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 74 | #st Half - Odd/Even | 73% | 1.0 | 0.0 | 1.83 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 16 | Asian Handicap -# | 45% | 1.5 | 0.0 | 1.74 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 16 | Asian Handicap # | 36% | 1.3 | 0.0 | 1.75 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
-| 20 | AWAY Mont Blanc Handball Over/Under | 3% | 1.0 | 0.0 | 1.80 | none | scores + half scores | OddsPortal | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 1 | #X# | 94% | 1.0 | 0.3 | 1.43 | some | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 18 | Over/Under | 85% | 1.4 | 0.0 | 1.75 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 10 | Double Chance | 82% | 1.0 | 0.7 | 1.06 | some | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 68 | #st Half - Over/Under | 79% | 1.0 | 0.0 | 1.73 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 19 | HOME Over/Under | 79% | 1.5 | 0.0 | 1.71 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 66 | #st Half - Asian Handicap | 79% | 1.5 | 0.0 | 1.70 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 26 | Odd/Even | 79% | 1.0 | 0.0 | 1.81 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 20 | AWAY Over/Under | 76% | 1.5 | 0.0 | 1.71 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 60 | #st Half - #X# | 73% | 1.0 | 0.3 | 1.58 | some | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 74 | #st Half - Odd/Even | 73% | 1.0 | 0.0 | 1.83 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 16 | Asian Handicap -# | 45% | 1.5 | 0.0 | 1.74 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 16 | Asian Handicap # | 36% | 1.3 | 0.0 | 1.75 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
+| 20 | AWAY Mont Blanc Handball Over/Under | 3% | 1.0 | 0.0 | 1.80 | none | scores + half scores | OddsPortal op_backtest.db (3,802 games) | form model honest, but SportyBet offers single 50/50 lines: NOT wired |
 
 ## Ice Hockey
 
@@ -883,11 +883,11 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 | 446 | #st period - total | 27% | 1.0 | 0.0 | 1.75 | none | period scores | OddsPortal op_backtest.db | period Over 0.5 (2nd/3rd): TESTED pass, not wired |
 | 462 | #st period - odd/even | 27% | 1.0 | 0.0 | 1.78 | none | period scores | OddsPortal op_backtest.db | period Over 0.5 (2nd/3rd): TESTED pass, not wired |
 | 444 | #st period - #st goal | 23% | 1.0 | 0.0 | 2.15 | none | period scores | OddsPortal op_backtest.db | period Over 0.5 (2nd/3rd): TESTED pass, not wired |
-| 719 | Player Saves (incl. overtime) | 1% | 1.0 | 1.0 | 1.28 | HIGH | player shots/saves/points | NHL API (downloading, tracking/nhl) | not tested yet |
-| 768 | Player points (incl. overtime) | 1% | 18.0 | 2.0 | 1.18 | HIGH | player shots/saves/points | NHL API (downloading, tracking/nhl) | not tested yet |
-| 770 | Player assists (incl. overtime) | 1% | 18.0 | 0.0 | 1.51 | none | player shots/saves/points | NHL API (downloading, tracking/nhl) | not tested yet |
-| 775 | Player goals (incl. overtime) | 1% | 37.0 | 0.0 | 1.77 | none | player shots/saves/points | NHL API (downloading, tracking/nhl) | not tested yet |
-| 777 | Player shots on goal (incl. overtime) | 1% | 17.0 | 4.0 | 1.23 | HIGH | player shots/saves/points | NHL API (downloading, tracking/nhl) | not tested yet |
+| 719 | Player Saves (incl. overtime) | 1% | 1.0 | 1.0 | 1.28 | HIGH | player shots/saves/points | NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26) | not tested: data on disk |
+| 768 | Player points (incl. overtime) | 1% | 18.0 | 2.0 | 1.18 | HIGH | player shots/saves/points | NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26) | not tested: data on disk |
+| 770 | Player assists (incl. overtime) | 1% | 18.0 | 0.0 | 1.51 | none | player shots/saves/points | NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26) | not tested: data on disk |
+| 775 | Player goals (incl. overtime) | 1% | 37.0 | 0.0 | 1.77 | none | player shots/saves/points | NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26) | not tested: data on disk |
+| 777 | Player shots on goal (incl. overtime) | 1% | 17.0 | 4.0 | 1.23 | HIGH | player shots/saves/points | NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26) | not tested: data on disk |
 | 19 | Hamilton Hammers Over/Under | 1% | 3.0 | 2.0 | 1.24 | HIGH | regular-time goals per team | OddsPortal, NHL API | team/match totals: TESTED + WIRED (hk_tier) |
 | 19 | EC HOME Over/Under | 1% | 3.0 | 2.0 | 1.24 | HIGH | regular-time goals per team | OddsPortal, NHL API | team/match totals: TESTED + WIRED (hk_tier) |
 | 20 | EHC Chur Over/Under | 1% | 3.0 | 2.0 | 1.20 | HIGH | regular-time goals per team | OddsPortal, NHL API | team/match totals: TESTED + WIRED (hk_tier) |
@@ -908,30 +908,30 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 
 | ID | Market | Coverage | Lines | Short | Min price | Tier 1 potential | Data needed | Free source | Our status |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | #X# | 100% | 1.0 | 0.4 | 1.38 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 14 | Handicap #:# | 94% | 4.4 | 2.3 | 1.20 | HIGH | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 10 | Double Chance | 94% | 1.0 | 0.5 | 1.02 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 11 | Draw No Bet | 94% | 1.0 | 0.5 | 1.33 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 26 | Odd/Even | 94% | 1.0 | 0.0 | 1.84 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 60 | #st Half - #X# | 94% | 1.0 | 0.4 | 1.57 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 406 | Winner (incl. overtime and penalties) | 94% | 1.0 | 0.5 | 1.33 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 16 | Asian Handicap -# | 78% | 4.4 | 2.2 | 1.28 | HIGH | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 15 | Winning Margin | 67% | 1.0 | 0.2 | 2.63 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 66 | #st Half - Asian Handicap | 67% | 3.0 | 2.0 | 1.31 | HIGH | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 64 | #st Half - Draw No Bet | 67% | 1.0 | 0.3 | 1.46 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 470 | #st half - winning margin | 67% | 1.0 | 0.0 | 3.48 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 74 | #st Half - Odd/Even | 67% | 1.0 | 0.0 | 1.01 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 47 | Half Time/Full Time | 67% | 1.0 | 0.3 | 1.70 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 563 | Race to # points | 56% | 1.0 | 0.3 | 1.51 | some | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 16 | Asian Handicap # | 50% | 3.7 | 1.3 | 1.30 | HIGH | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 18 | Over/Under | 28% | 4.2 | 1.0 | 1.44 | HIGH | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 19 | HOME Over/Under | 28% | 1.0 | 0.0 | 1.82 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 20 | AWAY Over/Under | 22% | 1.0 | 0.0 | 1.80 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 52 | Highest Scoring Half | 17% | 1.0 | 0.0 | 1.87 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 68 | #st Half - Over/Under | 6% | 3.0 | 2.0 | 1.30 | HIGH | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 69 | #st half - HOME Over/Under | 6% | 1.0 | 0.0 | 1.86 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 70 | #st half - AWAY Over/Under | 6% | 1.0 | 0.0 | 1.75 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
-| 20 | Tochigi Honda Heat Over/Under | 6% | 1.0 | 0.0 | 1.83 | none | scores + half scores | OddsPortal | single 50/50 lines expected: NOT wired |
+| 1 | #X# | 100% | 1.0 | 0.4 | 1.38 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 14 | Handicap #:# | 94% | 4.4 | 2.3 | 1.20 | HIGH | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 10 | Double Chance | 94% | 1.0 | 0.5 | 1.02 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 11 | Draw No Bet | 94% | 1.0 | 0.5 | 1.33 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 26 | Odd/Even | 94% | 1.0 | 0.0 | 1.84 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 60 | #st Half - #X# | 94% | 1.0 | 0.4 | 1.57 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 406 | Winner (incl. overtime and penalties) | 94% | 1.0 | 0.5 | 1.33 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 16 | Asian Handicap -# | 78% | 4.4 | 2.2 | 1.28 | HIGH | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 15 | Winning Margin | 67% | 1.0 | 0.2 | 2.63 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 66 | #st Half - Asian Handicap | 67% | 3.0 | 2.0 | 1.31 | HIGH | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 64 | #st Half - Draw No Bet | 67% | 1.0 | 0.3 | 1.46 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 470 | #st half - winning margin | 67% | 1.0 | 0.0 | 3.48 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 74 | #st Half - Odd/Even | 67% | 1.0 | 0.0 | 1.01 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 47 | Half Time/Full Time | 67% | 1.0 | 0.3 | 1.70 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 563 | Race to # points | 56% | 1.0 | 0.3 | 1.51 | some | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 16 | Asian Handicap # | 50% | 3.7 | 1.3 | 1.30 | HIGH | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 18 | Over/Under | 28% | 4.2 | 1.0 | 1.44 | HIGH | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 19 | HOME Over/Under | 28% | 1.0 | 0.0 | 1.82 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 20 | AWAY Over/Under | 22% | 1.0 | 0.0 | 1.80 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 52 | Highest Scoring Half | 17% | 1.0 | 0.0 | 1.87 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 68 | #st Half - Over/Under | 6% | 3.0 | 2.0 | 1.30 | HIGH | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 69 | #st half - HOME Over/Under | 6% | 1.0 | 0.0 | 1.86 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 70 | #st half - AWAY Over/Under | 6% | 1.0 | 0.0 | 1.75 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
+| 20 | Tochigi Honda Heat Over/Under | 6% | 1.0 | 0.0 | 1.83 | none | scores + half scores | OddsPortal op_backtest.db (1,071 games) | form-only test to do: NOT wired |
 
 ## Snooker
 
@@ -1029,47 +1029,47 @@ Re-run monthly. Edit the KNOWLEDGE table in the script, not this file.
 
 | ID | Market | Coverage | Lines | Short | Min price | Tier 1 potential | Data needed | Free source | Our status |
 |---|---|---|---|---|---|---|---|---|---|
-| 186 | Winner | 100% | 1.0 | 0.5 | 1.28 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 311 | #st set - odd/even | 95% | 1.0 | 0.0 | 1.58 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 26 | Odd/Even | 93% | 1.0 | 0.0 | 1.83 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 202 | #st set - winner | 76% | 1.0 | 0.4 | 1.46 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 309 | #st set - point handicap | 75% | 1.4 | 0.1 | 1.72 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 196 | Exact sets | 75% | 1.0 | 0.0 | 2.35 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 199 | Correct Score | 75% | 1.0 | 0.1 | 2.92 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 201 | Double result (#st set/match) | 75% | 1.0 | 0.3 | 1.69 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 238 | Total points | 66% | 3.1 | 0.0 | 1.73 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 237 | Point handicap | 62% | 3.1 | 0.2 | 1.62 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 310 | #st set - total points | 59% | 2.6 | 0.1 | 1.50 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 192 | HOME to win a set | 59% | 1.0 | 0.3 | 1.11 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 19 | HOME Over/Under | 59% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 314 | Total sets | 58% | 1.9 | 1.4 | 1.31 | HIGH | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 193 | AWAY to win a set | 54% | 1.0 | 0.3 | 1.11 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 20 | AWAY Over/Under | 54% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 188 | Set handicap -# | 32% | 1.0 | 0.2 | 1.57 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 188 | Set handicap # | 26% | 1.0 | 0.1 | 1.66 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 202 | #nd set - winner | 21% | 1.0 | 0.4 | 1.49 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 202 | #rd set - winner | 21% | 1.0 | 0.4 | 1.48 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 202 | #th set - winner | 21% | 2.0 | 0.5 | 1.48 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 850 | HOME to win exactly # set | 21% | 1.0 | 0.5 | 1.16 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 852 | HOME to win exactly # sets | 21% | 1.0 | 0.3 | 1.12 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 525 | Will there be a #th set | 18% | 1.0 | 0.7 | 1.41 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 526 | Will there be a #th set | 18% | 1.0 | 0.8 | 1.34 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 851 | AWAY to win exactly # set | 18% | 1.0 | 0.6 | 1.17 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 853 | AWAY to win exactly # sets | 18% | 1.0 | 0.4 | 1.10 | some | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 306 | How many sets will be decided by extra points | 8% | 1.0 | 0.3 | 1.54 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 193 | Jastrzebie Barkom to win a set | 1% | 1.0 | 0.0 | 1.47 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 851 | Jastrzebie Barkom to win exactly # set | 1% | 1.0 | 1.0 | 1.34 | HIGH | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 853 | Jastrzebie Barkom to win exactly # sets | 1% | 1.0 | 0.0 | 1.13 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 20 | Jastrzebie Barkom Over/Under | 1% | 1.0 | 0.0 | 1.83 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 193 | Volley Lube to win a set | 1% | 1.0 | 0.0 | 1.01 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 851 | Volley Lube to win exactly # set | 1% | 1.0 | 0.0 | 1.01 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 853 | Volley Lube to win exactly # sets | 1% | 1.0 | 0.0 | 1.03 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 20 | Volley Lube Over/Under | 1% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 193 | Volley Goats Mitteldeutschland to win a set | 1% | 1.0 | 1.0 | 1.22 | HIGH | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 851 | Volley Goats Mitteldeutschland to win exactly # set | 1% | 1.0 | 1.0 | 1.22 | HIGH | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 853 | Volley Goats Mitteldeutschland to win exactly # sets | 1% | 1.0 | 0.0 | 1.13 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 20 | Volley Goats Mitteldeutschland Over/Under | 1% | 1.0 | 0.0 | 1.81 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 193 | Grottazzolina Volley to win a set | 1% | 1.0 | 0.0 | 1.09 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 20 | Grottazzolina Volley Over/Under | 1% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 193 | Sancor Seguros Volei Londrina to win a set | 1% | 1.0 | 1.0 | 1.25 | HIGH | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
-| 20 | Sancor Seguros Volei Londrina Over/Under | 1% | 1.0 | 0.0 | 1.81 | none | set scores | OddsPortal | odds-based tests untrusted (in-play closing prices): NOT wired |
+| 186 | Winner | 100% | 1.0 | 0.5 | 1.28 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 311 | #st set - odd/even | 95% | 1.0 | 0.0 | 1.58 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 26 | Odd/Even | 93% | 1.0 | 0.0 | 1.83 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 202 | #st set - winner | 76% | 1.0 | 0.4 | 1.46 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 309 | #st set - point handicap | 75% | 1.4 | 0.1 | 1.72 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 196 | Exact sets | 75% | 1.0 | 0.0 | 2.35 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 199 | Correct Score | 75% | 1.0 | 0.1 | 2.92 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 201 | Double result (#st set/match) | 75% | 1.0 | 0.3 | 1.69 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 238 | Total points | 66% | 3.1 | 0.0 | 1.73 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 237 | Point handicap | 62% | 3.1 | 0.2 | 1.62 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 310 | #st set - total points | 59% | 2.6 | 0.1 | 1.50 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 192 | HOME to win a set | 59% | 1.0 | 0.3 | 1.11 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 19 | HOME Over/Under | 59% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 314 | Total sets | 58% | 1.9 | 1.4 | 1.31 | HIGH | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 193 | AWAY to win a set | 54% | 1.0 | 0.3 | 1.11 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 20 | AWAY Over/Under | 54% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 188 | Set handicap -# | 32% | 1.0 | 0.2 | 1.57 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 188 | Set handicap # | 26% | 1.0 | 0.1 | 1.66 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 202 | #nd set - winner | 21% | 1.0 | 0.4 | 1.49 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 202 | #rd set - winner | 21% | 1.0 | 0.4 | 1.48 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 202 | #th set - winner | 21% | 2.0 | 0.5 | 1.48 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 850 | HOME to win exactly # set | 21% | 1.0 | 0.5 | 1.16 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 852 | HOME to win exactly # sets | 21% | 1.0 | 0.3 | 1.12 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 525 | Will there be a #th set | 18% | 1.0 | 0.7 | 1.41 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 526 | Will there be a #th set | 18% | 1.0 | 0.8 | 1.34 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 851 | AWAY to win exactly # set | 18% | 1.0 | 0.6 | 1.17 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 853 | AWAY to win exactly # sets | 18% | 1.0 | 0.4 | 1.10 | some | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 306 | How many sets will be decided by extra points | 8% | 1.0 | 0.3 | 1.54 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 193 | Jastrzebie Barkom to win a set | 1% | 1.0 | 0.0 | 1.47 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 851 | Jastrzebie Barkom to win exactly # set | 1% | 1.0 | 1.0 | 1.34 | HIGH | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 853 | Jastrzebie Barkom to win exactly # sets | 1% | 1.0 | 0.0 | 1.13 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 20 | Jastrzebie Barkom Over/Under | 1% | 1.0 | 0.0 | 1.83 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 193 | Volley Lube to win a set | 1% | 1.0 | 0.0 | 1.01 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 851 | Volley Lube to win exactly # set | 1% | 1.0 | 0.0 | 1.01 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 853 | Volley Lube to win exactly # sets | 1% | 1.0 | 0.0 | 1.03 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 20 | Volley Lube Over/Under | 1% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 193 | Volley Goats Mitteldeutschland to win a set | 1% | 1.0 | 1.0 | 1.22 | HIGH | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 851 | Volley Goats Mitteldeutschland to win exactly # set | 1% | 1.0 | 1.0 | 1.22 | HIGH | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 853 | Volley Goats Mitteldeutschland to win exactly # sets | 1% | 1.0 | 0.0 | 1.13 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 20 | Volley Goats Mitteldeutschland Over/Under | 1% | 1.0 | 0.0 | 1.81 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 193 | Grottazzolina Volley to win a set | 1% | 1.0 | 0.0 | 1.09 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 20 | Grottazzolina Volley Over/Under | 1% | 1.0 | 0.0 | 1.82 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 193 | Sancor Seguros Volei Londrina to win a set | 1% | 1.0 | 1.0 | 1.25 | HIGH | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |
+| 20 | Sancor Seguros Volei Londrina Over/Under | 1% | 1.0 | 0.0 | 1.81 | none | set scores | OddsPortal op_backtest.db (3,872 games) | odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired |

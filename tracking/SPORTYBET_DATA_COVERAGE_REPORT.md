@@ -2,7 +2,7 @@
 
 * **Date:** 2026-12-20
 * **Source Census:** `tracking/SPORTYBET_MARKETS.md` (21 sports, live snapshot from `oddsportal_bt/sporty_census.py`)
-* **Related Drift Audit:** `2026-12-20_DRIFT_REPORT.md`
+* **Related Drift Audit:** `tracking/2026-12-20_DRIFT_REPORT.md` (its SPORTYBET_MARKETS.md items were fixed on 2026-12-20)
 
 ---
 

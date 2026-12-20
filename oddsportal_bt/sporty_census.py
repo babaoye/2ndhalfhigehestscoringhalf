@@ -9,6 +9,7 @@ market list, and records per market:
 plus, from the KNOWLEDGE rules below: data needed to model + settle it, free source, and our status.
 
   python sporty_census.py          -> reports/sporty_census.json + tracking/SPORTYBET_MARKETS.md
+  python sporty_census.py --doc    rewrite the .md from the saved census after editing KNOWLEDGE (no download)
 Re-run monthly (markets change); keep KNOWLEDGE in step with tracking/TESTED_MARKETS.md.
 """
 import collections, datetime as dt, json, re, statistics as S, time
@@ -33,18 +34,24 @@ def sport_list():
 # (sport or "*", regex on the normalised market name) -> (data needed, free source, status). First match wins.
 KNOWLEDGE = [
     ("Football", r"shots on target|shots on goal", "SOT per team/half", "FootyStats CSV, Sportradar, Flashscore", "FT SOT: TESTED + WIRED (fb_stats_picks). 1H SOT: not tested"),
-    ("Football", r"shots outside|outside the box", "shots outside box", "Flashscore (downloading)", "not tested"),
-    ("Football", r"\bshots\b", "total shots INCL. blocked (SportyBet's count)", "Sportradar (on+off+blocked), Flashscore", "tested on the wrong definition (excl. blocked): NOT wired"),
-    ("Football", r"corner", "corners FT + 1H, per team", "FootyStats (FT), Flashscore/Sportradar (1H)", "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"),
+    ("Football", r"shots outside|outside the box", "shots outside box", "Flashscore 2026/27 only (no older seasons), Sportradar (~12 months)", "not tested: no multi-season history yet"),
+    ("Football", r"\bshots\b", "total shots INCL. blocked (SportyBet's count)", "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar", "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"),
+    ("Football", r"last corner", "order of corners (which team takes the last one)", "Sportradar match_timeline (~12 months)", "not tested"),
+    ("Football", r"corner", "corners FT + 1H, per team", "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar", "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"),
     ("Football", r"booking points", "yellow/red cards", "FootyStats, Sportradar", "TESTED + WIRED (gap_picks)"),
-    ("Football", r"booking|cards|sending off|carded", "cards per team/half", "FootyStats, Sportradar", "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"),
+    ("Football", r"booking|cards|sending off|carded", "cards per team/half", "FootyStats, Sportradar, Flashscore (a missing card row means 0)", "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"),
     ("Football", r"foul", "fouls per team", "FootyStats, Flashscore", "TESTED: weak (match fouls Under fails by league); not wired"),
-    ("Football", r"goal kick|throw|offside|saves|tackle|posts|crossbar", "per-team counts by half", "Flashscore (downloading), Sportradar timelines", "not tested: waiting on Flashscore data"),
-    ("Football", r"player|goalscorer|scorer|assist|to score|header|free.kick|first player|anytime", "player-level stats + lineups", "Sportradar lineups, Flashscore", "not planned (player props rarely reach 82% at 1.20+)"),
+    ("Football", r"each goalkeeper|player saves", "team saves per half (one keeper plays 90 min in ~98% of games)", "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar", "not tested: team-saves proxy, data on disk"),
+    ("Football", r"goal kick|tackle|posts|crossbar", "per-team counts by half", "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only", "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"),
+    ("Football", r"throw|offside|saves", "per-team counts FT + 1H", "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar", "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"),
+    ("Football", r"substitution|penalty|header", "match incidents with minutes (subs, penalties, goal type)", "Flashscore incidents, Sportradar match_timeline", "not tested"),
+    ("Football", r"team to score in both halves", "FT/HT scores", "football-data, FootyStats", "No side: TESTED + WIRED (gap_picks); Yes side: not tested"),
+    ("Football", r"teams to score|in a row|no draw both teams|both teams to score in both halves", "FT/HT scores + goal order (team-level, not player data)", "football-data, FootyStats goal timings", "not tested"),
+    ("Football", r"player|goalscorer|scorer|assist|to score|free.kick|first player|anytime", "player-level stats + lineups + minutes", "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27", "not tested: needs a player-log collector (high effort)"),
     ("Football", r"correct score|exact|multiscores|ht/ft|half time/full time|halftime/fulltime|winning margin|goal range|goal bounds|excluded|when will|minute|1up|2up|never down|in a row|lead by", "scores / goal times", "football-data, FootyStats", "skip: too unlikely to reach 82%"),
     ("Football", r"early goals", "goal minutes", "FootyStats goal timings", "different from the tested market: NOT wired"),
     ("Football", r"double chance|draw no bet|handicap|1x2|either half|both halves|to nil|clean sheet|score in both|gg|both teams|multigoals|odd/even|over/under|highest scoring half|win both", "FT/HT scores + pre-match 1X2 and O/U prices", "football-data, FootyStats", "DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL"),
-    ("Ice Hockey", r"player", "player shots/saves/points", "NHL API (downloading, tracking/nhl)", "not tested yet"),
+    ("Ice Hockey", r"player", "player shots/saves/points", "NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26)", "not tested: data on disk"),
     ("Ice Hockey", r"period", "period scores", "OddsPortal op_backtest.db", "period Over 0.5 (2nd/3rd): TESTED pass, not wired"),
     ("Ice Hockey", r"over/under|total", "regular-time goals per team", "OddsPortal, NHL API", "team/match totals: TESTED + WIRED (hk_tier)"),
     ("Ice Hockey", r"gg/ng|handicap|double chance|1x2|winner", "scores + odds", "OddsPortal", "GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no edge"),
@@ -53,21 +60,23 @@ KNOWLEDGE = [
     ("Tennis", r"winner", "match odds", "tennis-data", "favourites: small edge, loses at SportyBet prices"),
     ("Cricket", r"both teams to score", "innings totals", "Cricsheet (tracking/cricket)", "TESTED pass + WIRED (cricket_picks); edge mainly IPL"),
     ("Cricket", r"dismissal", "ball-by-ball wickets", "Cricsheet", "T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+"),
-    ("Cricket", r"any player to score 50|milestone", "batter innings", "Cricsheet", "ODI 1st-inns any 50 Yes: TESTED pass, not wired"),
+    ("Cricket", r"any player to score|milestone", "batter innings", "Cricsheet", "ODI 1st-inns any 50 Yes: TESTED pass, not wired"),
+    ("Cricket", r"overs # to #", "runs per over range (ball-by-ball)", "Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet", "not tested"),
+    ("Cricket", r"PLAYER", "batter runs per innings", "Cricsheet (tracking/cricket/cricket.db batters table)", "not tested"),
     ("Cricket", r".", "ball-by-ball", "Cricsheet", "mostly single 50/50 lines: low Tier 1 potential"),
     ("Basketball", r".", "box scores", "OddsPortal, API-Basketball archive", "totals + favourites FAILED out of sample"),
-    ("Handball", r".", "scores + half scores", "OddsPortal", "form model honest, but SportyBet offers single 50/50 lines: NOT wired"),
-    ("Volleyball", r".", "set scores", "OddsPortal", "odds-based tests untrusted (in-play closing prices): NOT wired"),
-    ("Rugby", r".", "scores + half scores", "OddsPortal", "single 50/50 lines expected: NOT wired"),
-    ("American Football", r".", "play-by-play, player stats", "nflverse (tracking/nfl)", "downloaded, not tested"),
-    ("Darts", r".", "180s, checkouts", "dartsdatabase (not collected)", "not tested"),
+    ("Handball", r".", "scores + half scores", "OddsPortal op_backtest.db (3,802 games)", "form model honest, but SportyBet offers single 50/50 lines: NOT wired"),
+    ("Volleyball", r".", "set scores", "OddsPortal op_backtest.db (3,872 games)", "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"),
+    ("Rugby", r".", "scores + half scores", "OddsPortal op_backtest.db (1,071 games)", "form-only test to do: NOT wired"),
+    ("American Football", r".", "play-by-play, player stats", "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)", "downloaded, not tested"),
+    ("Darts", r"180|checkout", "180s, checkouts per player", "Flashscore darts / dartsdatabase (not collected)", "not tested"),
+    ("Darts", r".", "180s, checkouts", "Flashscore darts / dartsdatabase (not collected)", "not tested"),
     ("Table Tennis", r".", "set/point scores", "OddsPortal (not collected), Flashscore", "not tested: mostly winner/handicap/totals"),
     ("Boxing", r".", "fight results incl. method and round", "BoxRec (login), Wikipedia", "not tested: winner-type markets"),
     ("MMA", r".", "fight results incl. method and round", "UFCStats.com (free)", "not tested: winner-type markets"),
     ("Snooker", r".", "frame scores", "CueTracker (free)", "not tested"),
     ("Baseball", r".", "inning scores", "Retrosheet / MLB Stats API (free)", "not tested (off-season)"),
     ("Futsal", r".", "scores", "Flashscore", "not tested"),
-    ("Darts", r"180|checkout", "180s, checkouts per player", "dartsdatabase (not collected)", "not tested"),
     ("ESport Dota", r".", "map results, kills, towers", "OpenDota API (free)", "not tested"),
     ("eSoccer", r".", "console-game results", "none reliable", "VIRTUAL: not modellable, never Tier 1"),
     ("eBasketball", r".", "console-game results", "none reliable", "VIRTUAL: not modellable, never Tier 1"),
@@ -176,7 +185,13 @@ def write_doc(C):
 
 
 if __name__ == "__main__":
-    C = census()
+    if "--doc" in __import__("sys").argv:  # re-label the saved census with the current KNOWLEDGE rules, no re-download
+        C = json.loads((HERE / "reports" / "sporty_census.json").read_text())
+        for sport, d in C.items():
+            for m in d["markets"]:
+                m["know"] = know(sport, m["name"])
+    else:
+        C = census()
     (HERE / "reports" / "sporty_census.json").write_text(json.dumps(C, indent=1))
     write_doc(C)
     print("written", DOC)

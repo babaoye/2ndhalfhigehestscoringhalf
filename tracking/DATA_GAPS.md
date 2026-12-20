@@ -54,13 +54,13 @@ All paths are relative to the project folder `2ndhalfhigehestscoringhalf/`.
 
 | # | Data | Folder | Status |
 |---|---|---|---|
-| B1/B2 | **Flashscore** match stats: goal kicks, throw-ins, offsides, 1H/2H corners, shots, saves, xG | `oddsportal_bt/flashscore.db`, with the raw cache in `oddsportal_bt/cache_fs/` | **Downloading** (`flashscore_client.py collect-batch1`) |
-| B1 | Sportradar match timelines (backup source, last 12 months only) | `tracking/sportradar/timelines/` | Not started |
+| B1/B2 | **Flashscore** match stats: goal kicks, throw-ins, offsides, 1H/2H corners, shots, saves, xG | `oddsportal_bt/flashscore.db`, with the raw cache in `oddsportal_bt/cache_fs/` | **Downloading** (`flashscore_client.py`). Older seasons (2022/23–2025/26) have corners, shots incl. blocked, throw-ins, offsides, saves, fouls (FT + 1H) but **no** goal kicks, tackles, woodwork or shots outside the box; only 2026/27 has those. A missing yellow-card row means 0 cards. SportyBet settles on Sportradar: compare 100 games before trusting a Flashscore-trained market |
+| B1 | Sportradar match timelines (backup source, last 12 months only) | `tracking/sportradar_results/` (daily, from 2026-12-20, `sr_results.py`) + `oddsportal_bt/cache_sr/` (5,093 `match_detailsextended` files already on disk, with goal kicks) | **Running daily** |
 | B3 | Understat xG and shots | `tracking/understat/` | Not started (Flashscore xG may cover it) |
-| B4 | NHL API boxscores and player stats, 2023/24–2025/26 | `tracking/nhl/` (`nhl_boxscores.db` + `cache_boxscores/`) | **Downloading** (`collect_nhl_boxscores.py`) |
+| B4 | NHL API boxscores and player stats, 2023/24–2025/26 | `tracking/nhl/` (`nhl_boxscores.db` + `cache_boxscores/`) | **Downloaded**: 3,936 games. Player props not tested yet |
 | B5 | MoneyPuck shot CSVs | `tracking/moneypuck/` | Not started |
 | B6 | Cricsheet ball-by-ball (BBL, BPL, CPL, Hundred, IPL…) | `tracking/cricket/` (zips in `zips/`, parsed into `cricket.db`) | **Downloaded**: 12,804 matches, 25,586 innings (IPL, BBL, T20I, ODI, PSL, CPL, BPL, Hundred). Tested and wired (see TESTED_MARKETS.md). Only "both teams to score X" (T20) passes on SportyBet-priced markets, and it is mainly an IPL market |
-| B7 | nflverse games and player stats 2019–2024 | `tracking/nfl/` | **Downloaded** (12 MB) |
+| B7 | nflverse games and player stats 2019–2024 | `tracking/nfl/` | **Downloaded** (12 MB). `player_stats_2025.csv` not published by nflverse yet (404) |
 | B8 | OddsPortal volleyball | `oddsportal_bt/op_backtest.db` (sport = volleyball) | **Downloaded and tested**: 3,872 matches (see TESTED_MARKETS.md) |
 | B9 | OddsPortal handball | `oddsportal_bt/op_backtest.db` (sport = handball) | **Downloaded and tested**: 3,802 matches (see TESTED_MARKETS.md) |
 | B10 | OddsPortal rugby union | `oddsportal_bt/op_backtest.db` (sport = rugby-union) | **Downloaded and tested**: 1,071 matches, 4 competitions; the United Rugby Championship has no archive (see TESTED_MARKETS.md) |

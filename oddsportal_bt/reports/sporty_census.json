@@ -13,7 +13,7 @@
     "example": "Winner (incl. overtime) []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -27,7 +27,7 @@
     "example": "Over/Under (incl. overtime) 54.5 [total=54.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -41,7 +41,7 @@
     "example": "1X2 []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -55,7 +55,7 @@
     "example": "1st Half - Over/Under [total=27.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -69,7 +69,7 @@
     "example": "Carolina Panthers Over/Under (incl. overtime) 25.5 [total=25.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -83,7 +83,7 @@
     "example": "Cincinnati Bengals Over/Under (incl. overtime) 29.5 [total=29.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -97,7 +97,7 @@
     "example": "Half Time/Full Time []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -111,7 +111,7 @@
     "example": "1st Half - Draw No Bet []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -125,7 +125,7 @@
     "example": "1st Half - Asian Handicap [hcp=2.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -139,7 +139,7 @@
     "example": "2nd Half - 1X2 []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -153,7 +153,7 @@
     "example": "Odd/even (incl. overtime) []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -167,7 +167,7 @@
     "example": "Carolina Panthers odd/even (incl. overtime) []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -181,7 +181,7 @@
     "example": "Cincinnati Bengals odd/even (incl. overtime) []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -195,7 +195,7 @@
     "example": "1st Half - 1X2 []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -209,7 +209,7 @@
     "example": "Handicap (incl. overtime) -14.5 [hcp=-14.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -223,7 +223,7 @@
     "example": "Winner (including OT) & Total (including OT) [total=55.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -237,7 +237,7 @@
     "example": "Handicap (including OT) & Total (including OT) [total=55.5|hcp=3.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -251,7 +251,7 @@
     "example": "1st quarter 1x2 & 1st quarter total [total=10.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -265,7 +265,7 @@
     "example": "1st quarter handicap & 1st quarter total [total=10.5|hcp=0.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -279,7 +279,7 @@
     "example": "1st half 1x2 & 1st half total [total=27.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -293,7 +293,7 @@
     "example": "1st half handicap & 1st half total [total=27.5|hcp=2.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -307,7 +307,7 @@
     "example": "1st Half - Odd/Even []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -321,7 +321,7 @@
     "example": "Will There be Overtime []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -335,7 +335,7 @@
     "example": "1st half - Carolina Panthers odd/even []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -349,7 +349,7 @@
     "example": "1st half - Cincinnati Bengals odd/even []",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -363,7 +363,7 @@
     "example": "Young, Bryce total passing yards (incl. overtime) [total=259.5|player=sr:player:2613331]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -377,7 +377,7 @@
     "example": "Young, Bryce total pass completions (incl. overtime) [total=21.5|player=sr:player:2613331]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -391,7 +391,7 @@
     "example": "Young, Bryce total passing touchdowns (incl. overtime) [total=1.5|player=sr:player:2613331]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -405,7 +405,7 @@
     "example": "Perine, Samaje total carries (incl. overtime) [total=6.5|player=sr:player:1130059]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -419,7 +419,7 @@
     "example": "Burrow, Joe total rushing yards (incl. overtime) [total=9.5|player=sr:player:1218002]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -433,7 +433,7 @@
     "example": "Perine, Samaje total receiving yards (incl. overtime) [total=5.5|player=sr:player:1130059]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -447,7 +447,7 @@
     "example": "Gesicki, Mike total receptions (incl. overtime) [total=1.5|player=sr:player:1218868]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -461,7 +461,7 @@
     "example": "Total touchdowns (incl. overtime) [total=6.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -475,7 +475,7 @@
     "example": "Total field goals made (incl. overtime) [total=3.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -489,7 +489,7 @@
     "example": "Player To Score 1st Touchdown (incl. Overtime) [variant=pre:playerprops:71516148:1130059]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -503,7 +503,7 @@
     "example": "Player Touchdowns (incl. Overtime) [variant=pre:playerprops:71516148:1130059]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -517,7 +517,7 @@
     "example": "Handicap (incl. overtime) 2.5 [hcp=2.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -531,7 +531,7 @@
     "example": "Total turnovers (incl. overtime) [total=2.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -545,7 +545,7 @@
     "example": "Total sacks (incl. overtime) [total=5.5]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -559,7 +559,7 @@
     "example": "Metchie III, John total receiving yards (incl. overtime) [total=5.5|player=sr:player:1692769]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -573,7 +573,7 @@
     "example": "Metchie III, John total receptions (incl. overtime) [total=0.5|player=sr:player:1692769]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -587,7 +587,7 @@
     "example": "Harrison Jr., Marvin total receiving yards (incl. overtime) [total=27.5|player=sr:player:2152030]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    },
@@ -601,7 +601,7 @@
     "example": "Harrison Jr., Marvin total receptions (incl. overtime) [total=2.5|player=sr:player:2152030]",
     "know": [
      "play-by-play, player stats",
-     "nflverse (tracking/nfl)",
+     "nflverse (tracking/nfl: 2019-2024; 2025 player file not published yet)",
      "downloaded, not tested"
     ]
    }
@@ -2430,9 +2430,9 @@
     "minp": 1.15,
     "example": "1st innings - any player to score 50 [milestone=50|inningnr=1|maxovers=20]",
     "know": [
-     "ball-by-ball",
+     "batter innings",
      "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "ODI 1st-inns any 50 Yes: TESTED pass, not wired"
     ]
    },
    {
@@ -2444,9 +2444,9 @@
     "minp": 1.07,
     "example": "Any player to score 50 [milestone=50|maxovers=20]",
     "know": [
-     "ball-by-ball",
+     "batter innings",
      "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "ODI 1st-inns any 50 Yes: TESTED pass, not wired"
     ]
    },
    {
@@ -2486,9 +2486,9 @@
     "minp": 1.85,
     "example": "1st innings - Donald, Aneurin total [total=18.5|inningnr=1|maxovers=20|player=sr:player:731804]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -2528,9 +2528,9 @@
     "minp": 1.03,
     "example": "1st innings - Marsh, Mitchell to score 50 [milestone=50|inningnr=1|maxovers=20|player=sr:player:648048]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -2724,9 +2724,9 @@
     "minp": 1.5750000000000002,
     "example": "1st innings overs 0 to 6 - 1x2 [overnr=6|inningnr=1]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "runs per over range (ball-by-ball)",
+     "Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet",
+     "not tested"
     ]
    },
    {
@@ -2780,9 +2780,9 @@
     "minp": 5.6,
     "example": "Player of the match [type=prematch]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -2906,9 +2906,9 @@
     "minp": 1.45,
     "example": "1st innings overs 0 to 6 - Perth Scorchers total [overnr=6|total=48.5|inningnr=1|maxovers=20]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "runs per over range (ball-by-ball)",
+     "Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet",
+     "not tested"
     ]
    },
    {
@@ -2920,9 +2920,9 @@
     "minp": 1.42,
     "example": "1st innings overs 0 to 6 - Hobart Hurricanes total [overnr=6|total=45.5|inningnr=1|maxovers=20]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "runs per over range (ball-by-ball)",
+     "Cricsheet zips on disk (tracking/cricket/zips); overs table not built yet",
+     "not tested"
     ]
    },
    {
@@ -3088,9 +3088,9 @@
     "minp": 1.75,
     "example": "McDermott, Ben total player performance [total=23.5|maxovers=20|player=sr:player:737792]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3130,9 +3130,9 @@
     "minp": 1.85,
     "example": "1st innings - Akash Senaratne, Waduwalage Duleepa total [total=17.5|inningnr=1|maxovers=50|player=sr:player:2158024]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3144,9 +3144,9 @@
     "minp": 1.12,
     "example": "1st innings - Akash Senaratne, Waduwalage Duleepa to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:2158024]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3158,9 +3158,9 @@
     "minp": 1.85,
     "example": "1st innings - Van Lingen, Michael total [total=25.5|inningnr=1|maxovers=50|player=sr:player:2141826]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3172,9 +3172,9 @@
     "minp": 1.85,
     "example": "1st innings - Velookkara Anto, Clinton total [total=20.5|inningnr=1|maxovers=50|player=sr:player:2364091]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3186,9 +3186,9 @@
     "minp": 1.03,
     "example": "1st innings - Velookkara Anto, Clinton to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:2364091]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3200,9 +3200,9 @@
     "minp": 1.85,
     "example": "1st innings - Walter Sekhukhune, Kabelo total [total=20.5|inningnr=1|maxovers=50|player=sr:player:735772]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3214,9 +3214,9 @@
     "minp": 1.85,
     "example": "1st innings - du Toit, Christiaan total [total=18.5|inningnr=1|maxovers=50|player=sr:player:2039559]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3228,9 +3228,9 @@
     "minp": 1.03,
     "example": "1st innings - Walter Sekhukhune, Kabelo to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:735772]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3242,9 +3242,9 @@
     "minp": 1.03,
     "example": "1st innings - du Toit, Christiaan to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:2039559]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3256,9 +3256,9 @@
     "minp": 1.85,
     "example": "1st innings - Akhter Supta, Sharmin total [total=19.5|inningnr=1|maxovers=50|player=sr:player:725308]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3270,9 +3270,9 @@
     "minp": 1.85,
     "example": "1st innings - Sultana Joty, Nigar total [total=20.5|inningnr=1|maxovers=50|player=sr:player:973331]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3284,9 +3284,9 @@
     "minp": 1.14,
     "example": "1st innings - Akhter Supta, Sharmin to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:725308]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3298,9 +3298,9 @@
     "minp": 1.16,
     "example": "1st innings - Sultana Joty, Nigar to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:973331]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3312,9 +3312,9 @@
     "minp": 1.85,
     "example": "1st innings - Ali Siddiqi, Muneeba total [total=20.5|inningnr=1|maxovers=50|player=sr:player:973415]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    },
    {
@@ -3326,9 +3326,9 @@
     "minp": 1.18,
     "example": "1st innings - Ali Siddiqi, Muneeba to score 50 [milestone=50|inningnr=1|maxovers=50|player=sr:player:973415]",
     "know": [
-     "ball-by-ball",
-     "Cricsheet",
-     "mostly single 50/50 lines: low Tier 1 potential"
+     "batter runs per innings",
+     "Cricsheet (tracking/cricket/cricket.db batters table)",
+     "not tested"
     ]
    }
   ]
@@ -3347,7 +3347,7 @@
     "example": "Winner []",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3361,7 +3361,7 @@
     "example": "1st set - correct score (in legs) [setnr=1|variant=sr:correct_score:bestof:5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3375,7 +3375,7 @@
     "example": "Most 180s []",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3389,7 +3389,7 @@
     "example": "180s handicap [hcp=0.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3403,7 +3403,7 @@
     "example": "Total 180s [total=3.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3417,7 +3417,7 @@
     "example": "Dekker, Cor total 180s [total=0.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3431,7 +3431,7 @@
     "example": "White, Ian total 180s [total=0.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3445,7 +3445,7 @@
     "example": "1st player to score a 180 [xth=1]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3459,7 +3459,7 @@
     "example": "1st set - winner [setnr=1]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3473,7 +3473,7 @@
     "example": "Total sets [total=4.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3487,7 +3487,7 @@
     "example": "1st set - leg handicap [setnr=1|hcp=1.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3501,7 +3501,7 @@
     "example": "1st set - total legs [setnr=1|total=4.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3515,7 +3515,7 @@
     "example": "set 1 leg 1 - any player to score a 180 [setnr=1|legnr=1]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3529,7 +3529,7 @@
     "example": "Correct score (in sets) [variant=sr:correct_score:bestof:5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3543,7 +3543,7 @@
     "example": "King of the Oche (Match Treble) []",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3556,8 +3556,8 @@
     "minp": 1.82,
     "example": "Player with highest checkout []",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3570,8 +3570,8 @@
     "minp": 1.85,
     "example": "Highest checkout in match [total=120.5]",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3584,8 +3584,8 @@
     "minp": 1.73,
     "example": "Total 100 + checkouts [total=1.5|points=100]",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3598,8 +3598,8 @@
     "minp": 2.325,
     "example": "Match winner & highest checkout []",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3613,7 +3613,7 @@
     "example": "Match winner & most 180s []",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3626,8 +3626,8 @@
     "minp": 1.74,
     "example": "1st leg checkout total [total=40.5|legnr=1]",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3640,8 +3640,8 @@
     "minp": 1.025,
     "example": "170 checkout in match []",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3655,7 +3655,7 @@
     "example": "Set handicap 1.5 [hcp=1.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3668,8 +3668,8 @@
     "minp": 1.84,
     "example": "Highest checkout & most 180s []",
     "know": [
-     "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "180s, checkouts per player",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    },
@@ -3683,7 +3683,7 @@
     "example": "Set handicap -1.5 [hcp=-1.5]",
     "know": [
      "180s, checkouts",
-     "dartsdatabase (not collected)",
+     "Flashscore darts / dartsdatabase (not collected)",
      "not tested"
     ]
    }
@@ -4832,9 +4832,9 @@
     "minp": 1.6949999999999998,
     "example": "Teams to Score []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5140,9 +5140,9 @@
     "minp": 1.28,
     "example": "Home Team to Score In Both Halves []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores",
+     "football-data, FootyStats",
+     "No side: TESTED + WIRED (gap_picks); Yes side: not tested"
     ]
    },
    {
@@ -5154,9 +5154,9 @@
     "minp": 1.19,
     "example": "Away Team to Score In Both Halves []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores",
+     "football-data, FootyStats",
+     "No side: TESTED + WIRED (gap_picks); Yes side: not tested"
     ]
    },
    {
@@ -5658,9 +5658,9 @@
     "minp": 1.61,
     "example": "Any Team To Score 2 or More Goals in a Row []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5672,9 +5672,9 @@
     "minp": 1.25,
     "example": "Any Team To Score 3 or More Goals in a Row []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5686,9 +5686,9 @@
     "minp": 1.46,
     "example": "Home Team To Score 2 or More Goals in a Row []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5700,9 +5700,9 @@
     "minp": 1.11,
     "example": "Home Team To Score 3 or More Goals in a Row []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5714,9 +5714,9 @@
     "minp": 1.31,
     "example": "Away Team To Score 2 or More Goals in a Row []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5728,9 +5728,9 @@
     "minp": 1.06,
     "example": "Away Team To Score 3 or More Goals in a Row []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5868,9 +5868,9 @@
     "minp": 1.49,
     "example": "No Draw Both Teams To Score Yes/No []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -5924,9 +5924,9 @@
     "minp": 1.03,
     "example": "Both Teams to Score in Both Halves Yes/No []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "FT/HT scores + goal order (team-level, not player data)",
+     "football-data, FootyStats goal timings",
+     "not tested"
     ]
    },
    {
@@ -6764,8 +6764,8 @@
     "minp": 1.32,
     "example": "Penalty Awarded []",
     "know": [
-     "-",
-     "-",
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
      "not tested"
     ]
    },
@@ -6779,8 +6779,8 @@
     "example": "Home Team Total Corners [total=4.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6793,8 +6793,8 @@
     "example": "Away Team Total Corners [total=1.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6807,8 +6807,8 @@
     "example": "1st Half Home Team Corners [total=1.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6821,8 +6821,8 @@
     "example": "1st Half Away Team Corners [total=0.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6834,9 +6834,9 @@
     "minp": 5.8,
     "example": "1st Goalscorer [goalnr=1|type=prematch]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -6848,9 +6848,9 @@
     "minp": 5.8,
     "example": "Last Goalscorer [type=prematch]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -6862,9 +6862,9 @@
     "minp": 2.55,
     "example": "Anytime Goalscorer [type=prematch]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -6877,8 +6877,8 @@
     "example": "Corners - Over/Under [total=7.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6891,8 +6891,8 @@
     "example": "1st Half Corners - Over/Under [total=3.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6905,8 +6905,8 @@
     "example": "Corners - 1X2 []",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6919,8 +6919,8 @@
     "example": "Corner Handicap [hcp=-4.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6933,8 +6933,8 @@
     "example": "Corner Range [variant=sr:point_range:12+]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6947,8 +6947,8 @@
     "example": "Home Corner Range [variant=sr:point_range:7+]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6961,8 +6961,8 @@
     "example": "Away Corner Range [variant=sr:point_range:7+]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6975,8 +6975,8 @@
     "example": "Odd/Even Corners []",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -6989,8 +6989,8 @@
     "example": "1st Half - Corner 1X2 []",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7003,8 +7003,8 @@
     "example": "1st Half - Corner Handicap [hcp=-2.5]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7017,8 +7017,8 @@
     "example": "1st Half -Home Exact Corners []",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7031,8 +7031,8 @@
     "example": "1st Half -Away Exact Corners []",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7045,8 +7045,8 @@
     "example": "1st Half - Corner Range [variant=sr:point_range:7+_2]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7059,8 +7059,8 @@
     "example": "1st Half - Odd/Even Corners []",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7073,8 +7073,8 @@
     "example": "1st Corner [cornernr=1]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7086,9 +7086,9 @@
     "minp": 1.66,
     "example": "Last Corner []",
     "know": [
-     "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "order of corners (which team takes the last one)",
+     "Sportradar match_timeline (~12 months)",
+     "not tested"
     ]
    },
    {
@@ -7101,8 +7101,8 @@
     "example": "1st Half - 1st Corner [cornernr=1]",
     "know": [
      "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "FootyStats (FT), Flashscore flashscore.db (FT + 1H, 5 seasons), Sportradar",
+     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested (data on disk)"
     ]
    },
    {
@@ -7114,9 +7114,9 @@
     "minp": 1.7,
     "example": "1st Half - Last Corner []",
     "know": [
-     "corners FT + 1H, per team",
-     "FootyStats (FT), Flashscore/Sportradar (1H)",
-     "FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H corners, corner handicap/range: not tested"
+     "order of corners (which team takes the last one)",
+     "Sportradar match_timeline (~12 months)",
+     "not tested"
     ]
    },
    {
@@ -7129,8 +7129,8 @@
     "example": "Shots Over/Under [total=24.5]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -7157,8 +7157,8 @@
     "example": "Away Team Shots Over/Under [total=6.5]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -7199,8 +7199,8 @@
     "example": "Home Team Shots Over/Under [total=17.5]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -7212,9 +7212,9 @@
     "minp": 1.02,
     "example": "Player Not to Score []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7241,7 +7241,7 @@
     "example": "Match Cards []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -7255,7 +7255,7 @@
     "example": "Match Cards 1st Half []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -7269,7 +7269,7 @@
     "example": "Match Cards 2nd Half []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -7282,9 +7282,9 @@
     "minp": 1.3450000000000002,
     "example": "Each Goalkeeper 1+ Save in Each Half []",
     "know": [
-     "-",
-     "-",
-     "not tested"
+     "team saves per half (one keeper plays 90 min in ~98% of games)",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: team-saves proxy, data on disk"
     ]
    },
    {
@@ -7296,9 +7296,9 @@
     "minp": 1.3050000000000002,
     "example": "Team Assists []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7324,9 +7324,9 @@
     "minp": 4.52,
     "example": "Most Player Goals [pair=2300-22529]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7353,8 +7353,8 @@
     "example": "Most Shots [pair=24461-22961]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -7366,9 +7366,9 @@
     "minp": 7.625,
     "example": "Most Assists [pair=34014-22529]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7380,9 +7380,9 @@
     "minp": 4.1,
     "example": "Most Goals + Assists [pair=45025-19799]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7408,9 +7408,9 @@
     "minp": 1.64,
     "example": "Most Saves [pair=20526-5994]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -7422,9 +7422,9 @@
     "minp": 3.34,
     "example": "First to Score for their Team []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7436,9 +7436,9 @@
     "minp": 3.84,
     "example": "Player to score in 1st half []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7450,9 +7450,9 @@
     "minp": 3.18,
     "example": "Player to score in 2nd half []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7464,9 +7464,9 @@
     "minp": 9.45,
     "example": "Player to score in both halves []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7478,9 +7478,9 @@
     "minp": 16.93,
     "example": "Player To Be Sent Off []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7493,7 +7493,7 @@
     "example": "First Player Carded []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -7507,8 +7507,8 @@
     "example": "Posts and Crossbars Over/Under [total=0.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -7521,7 +7521,7 @@
     "example": "Player To Be Carded []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -7604,9 +7604,9 @@
     "minp": 1.47,
     "example": "Player Offsides [variant=pre:playerprops:72221502:48480]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -7632,9 +7632,9 @@
     "minp": 1.205,
     "example": "Player Saves [variant=pre:playerprops:72221502:31867]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "team saves per half (one keeper plays 90 min in ~98% of games)",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: team-saves proxy, data on disk"
     ]
    },
    {
@@ -7647,8 +7647,8 @@
     "example": "To Score From Outside the Box []",
     "know": [
      "shots outside box",
-     "Flashscore (downloading)",
-     "not tested"
+     "Flashscore 2026/27 only (no older seasons), Sportradar (~12 months)",
+     "not tested: no multi-season history yet"
     ]
    },
    {
@@ -7660,9 +7660,9 @@
     "minp": 5.77,
     "example": "To Score a Header []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
+     "not tested"
     ]
    },
    {
@@ -7674,9 +7674,9 @@
     "minp": 20.545,
     "example": "Player to Score Free-Kick []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7688,9 +7688,9 @@
     "minp": 3.7,
     "example": "Player to score with left foot []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7702,9 +7702,9 @@
     "minp": 3.2350000000000003,
     "example": "Player to score with right foot []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7716,9 +7716,9 @@
     "minp": 8.27,
     "example": "To Score and Assist []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7730,9 +7730,9 @@
     "minp": 15.004999999999999,
     "example": "To score in first 10 mins []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7745,8 +7745,8 @@
     "example": "Match Shots Outside Box []",
     "know": [
      "shots outside box",
-     "Flashscore (downloading)",
-     "not tested"
+     "Flashscore 2026/27 only (no older seasons), Sportradar (~12 months)",
+     "not tested: no multi-season history yet"
     ]
    },
    {
@@ -7758,8 +7758,8 @@
     "minp": 3.455,
     "example": "Match Penalty Scored []",
     "know": [
-     "-",
-     "-",
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
      "not tested"
     ]
    },
@@ -7786,9 +7786,9 @@
     "minp": 1.7850000000000001,
     "example": "To Score or Assist []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7800,9 +7800,9 @@
     "minp": 1.25,
     "example": "Player Total Accurate Passes [variant=pre:playerprops:72221502:48480]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7814,9 +7814,9 @@
     "minp": 3.75,
     "example": "Player assists (incl. overtime) [variant=pre:playerprops:72221502:48480]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7828,9 +7828,9 @@
     "minp": 2.35,
     "example": "Player goals (incl. overtime) [variant=pre:playerprops:72221502:48480]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -7843,8 +7843,8 @@
     "example": "Player shots (incl. overtime) [variant=pre:playerprops:72221502:48480]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -7871,7 +7871,7 @@
     "example": "Player to be carded (incl. overtime) [variant=pre:playerprops:72221502:48480]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -7884,9 +7884,9 @@
     "minp": 1.08,
     "example": "Offsides Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -7898,9 +7898,9 @@
     "minp": 1.16,
     "example": "Home Team Offsides Over/Under [total=0.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -7912,9 +7912,9 @@
     "minp": 1.17,
     "example": "Away Team Offsides Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -7969,8 +7969,8 @@
     "example": "Shots 1X2 []",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -7996,9 +7996,9 @@
     "minp": 1.35,
     "example": "Goal Scored with a Header []",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
+     "not tested"
     ]
    },
    {
@@ -8011,7 +8011,7 @@
     "example": "Home Team Total Bookings [total=0.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8025,7 +8025,7 @@
     "example": "Away Team Total Bookings [total=0.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8039,7 +8039,7 @@
     "example": "Bookings Handicap [hcp=-1.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8053,7 +8053,7 @@
     "example": "1st Half Home Team Total Bookings [total=0.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8067,7 +8067,7 @@
     "example": "1st Half Away Team Total Bookings [total=0.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8081,7 +8081,7 @@
     "example": "Bookings - Over/Under [total=1.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8095,7 +8095,7 @@
     "example": "Bookings 1X2 []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8109,7 +8109,7 @@
     "example": "1st Booking [bookingnr=1]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8137,7 +8137,7 @@
     "example": "Exact Bookings []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8151,7 +8151,7 @@
     "example": "Home Exact Bookings []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8165,7 +8165,7 @@
     "example": "Away Exact Bookings []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8179,7 +8179,7 @@
     "example": "1st Half Bookings - Over/Under [total=0.5]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8193,7 +8193,7 @@
     "example": "1st Half - Bookings 1X2 []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8207,7 +8207,7 @@
     "example": "1st Half - 1st Booking [bookingnr=1]",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8235,7 +8235,7 @@
     "example": "1st Half - Exact Bookings []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8249,7 +8249,7 @@
     "example": "1st Half - Home Exact Bookings []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8263,7 +8263,7 @@
     "example": "1st Half - Away Exact Bookings []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8276,9 +8276,9 @@
     "minp": 1.37,
     "example": "Player passes (incl. overtime) [variant=pre:playerprops:72221502:48480]",
     "know": [
-     "player-level stats + lineups",
-     "Sportradar lineups, Flashscore",
-     "not planned (player props rarely reach 82% at 1.20+)"
+     "player-level stats + lineups + minutes",
+     "FBref/Understat player match logs (top leagues), Flashscore lineups 2026/27",
+     "not tested: needs a player-log collector (high effort)"
     ]
    },
    {
@@ -8291,8 +8291,8 @@
     "example": "Player tackles (incl. overtime) [variant=pre:playerprops:72221502:48480]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8305,7 +8305,7 @@
     "example": "Sending Off []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8319,7 +8319,7 @@
     "example": "Home Sending Off []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8333,7 +8333,7 @@
     "example": "Away Sending Off []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8347,7 +8347,7 @@
     "example": "1st Half - Sending Off []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8361,7 +8361,7 @@
     "example": "1st Half - Home Sending Off []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8375,7 +8375,7 @@
     "example": "1st Half - Away Sending Off []",
     "know": [
      "cards per team/half",
-     "FootyStats, Sportradar",
+     "FootyStats, Sportradar, Flashscore (a missing card row means 0)",
      "FT + 1H team bookings: TESTED + WIRED; 2H match cards: TESTED + WIRED; 1H match bookings Over: FAIL"
     ]
    },
@@ -8402,9 +8402,9 @@
     "minp": 1.4,
     "example": "1st Half Offsides Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8416,9 +8416,9 @@
     "minp": 1.15,
     "example": " 1st Half Substitutions Over/Under [total=0.5]",
     "know": [
-     "FT/HT scores + pre-match 1X2 and O/U prices",
-     "football-data, FootyStats",
-     "DC, AH +1.5, win either half, win to nil No, score both halves No, 2H O/U, multigoals 1-5/1-6: TESTED + WIRED (gap_picks); team/1H goals O/U: WIRED; GG/NG, HSH: FAIL"
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
+     "not tested"
     ]
    },
    {
@@ -8431,8 +8431,8 @@
     "example": "Tackles Over/Under [total=32.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8445,8 +8445,8 @@
     "example": "Home Team Tackles Over/Under [total=16.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8459,8 +8459,8 @@
     "example": "Away Team Tackles Over/Under [total=16.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8472,9 +8472,9 @@
     "minp": 2.08,
     "example": "1st Half Offsides 1X2 []",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8486,9 +8486,9 @@
     "minp": 1.43,
     "example": "1st Half Home Team Offsides Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8500,9 +8500,9 @@
     "minp": 1.59,
     "example": "1st Half Away Team Offsides Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8514,9 +8514,9 @@
     "minp": 1.665,
     "example": "Offsides 1X2 []",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8557,8 +8557,8 @@
     "example": "Goal Kicks Over/Under [total=11.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8571,8 +8571,8 @@
     "example": "1st Half Goal Kicks Over/Under [total=7.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8584,9 +8584,9 @@
     "minp": 1.56,
     "example": "Throw-Ins Over/Under [total=35.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8598,9 +8598,9 @@
     "minp": 1.77,
     "example": "1st Half Throw-Ins Over/Under [total=18.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8613,8 +8613,8 @@
     "example": "Home Team Goal Kicks Over/Under [total=3.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8627,8 +8627,8 @@
     "example": "Away Team Goal Kicks Over/Under [total=7.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8640,9 +8640,9 @@
     "minp": 1.65,
     "example": "Home Team Throw-Ins Over/Under [total=17.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8654,9 +8654,9 @@
     "minp": 1.625,
     "example": "Away Team Throw-Ins Over/Under [total=18.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8683,8 +8683,8 @@
     "example": "Posts and Crossbars 1X2 []",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8710,8 +8710,8 @@
     "minp": 1.38,
     "example": "Goal Scored by a Substitution []",
     "know": [
-     "-",
-     "-",
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
      "not tested"
     ]
    },
@@ -8725,8 +8725,8 @@
     "example": "1st Half Shots 1X2 []",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -8739,8 +8739,8 @@
     "example": "1st Half Shots Over/Under [total=13.5]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -8767,8 +8767,8 @@
     "example": "1st Half Posts and Crossbars 1X2 []",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8781,8 +8781,8 @@
     "example": "1st Half Posts and Crossbars Over/Under [total=0.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8823,8 +8823,8 @@
     "example": "Goal Kicks 1X2 []",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8837,8 +8837,8 @@
     "example": "1st Half Goal Kicks 1X2 []",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8850,9 +8850,9 @@
     "minp": 1.4,
     "example": "Throw-Ins 1X2 []",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8864,9 +8864,9 @@
     "minp": 1.52,
     "example": "1st Half Throw-Ins 1X2 []",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -8879,8 +8879,8 @@
     "example": "1st Half Home Team Shots Over/Under [total=7.5]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -8893,8 +8893,8 @@
     "example": "1st Half Away Team Shots Over/Under [total=5.5]",
     "know": [
      "total shots INCL. blocked (SportyBet's count)",
-     "Sportradar (on+off+blocked), Flashscore",
-     "tested on the wrong definition (excl. blocked): NOT wired"
+     "Flashscore flashscore.db (5 seasons, FT + 1H, blocked included), Sportradar",
+     "old test used the wrong definition (excl. blocked): retest on Flashscore, NOT wired"
     ]
    },
    {
@@ -8935,8 +8935,8 @@
     "example": "Home Team Posts and Crossbars Over/Under [total=0.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8949,8 +8949,8 @@
     "example": "Away Team Posts and Crossbars Over/Under [total=0.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -8990,9 +8990,9 @@
     "minp": 1.71,
     "example": "1st Half Home Team Throw-Ins Over/Under [total=8.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9004,9 +9004,9 @@
     "minp": 1.76,
     "example": "1st Half Away Team Throw-Ins Over/Under [total=7.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9102,9 +9102,9 @@
     "minp": 1.64,
     "example": "Saves 1X2 []",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9116,9 +9116,9 @@
     "minp": 1.1,
     "example": "Saves Over/Under [total=4.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9130,9 +9130,9 @@
     "minp": 1.89,
     "example": "1st Half Saves 1X2 []",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9144,9 +9144,9 @@
     "minp": 1.22,
     "example": "1st Half Saves Over/Under [total=2.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9158,9 +9158,9 @@
     "minp": 1.52,
     "example": "1st Half Home Team Saves Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9172,9 +9172,9 @@
     "minp": 1.82,
     "example": "1st Half Away Team Saves Over/Under [total=1.5]",
     "know": [
-     "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "per-team counts FT + 1H",
+     "Flashscore flashscore.db (5 seasons, FT + 1H), Sportradar",
+     "not tested: data on disk; compare with Sportradar (SportyBet settles on it) first"
     ]
    },
    {
@@ -9187,8 +9187,8 @@
     "example": "1st Half Home Team Goal Kicks Over/Under [total=2.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -9243,8 +9243,8 @@
     "example": "1st Half Away Team Goal Kicks Over/Under [total=3.5]",
     "know": [
      "per-team counts by half",
-     "Flashscore (downloading), Sportradar timelines",
-     "not tested: waiting on Flashscore data"
+     "Sportradar match_detailsextended (cache_sr: 5,093 games, ~12 months) + Flashscore 2026/27 only",
+     "not tested: Flashscore has no history before 2026/27; daily Sportradar saver builds it"
     ]
    },
    {
@@ -9270,8 +9270,8 @@
     "minp": 1.09,
     "example": "Will there be a penalty shootout []",
     "know": [
-     "-",
-     "-",
+     "match incidents with minutes (subs, penalties, goal type)",
+     "Flashscore incidents, Sportradar match_timeline",
      "not tested"
     ]
    },
@@ -10178,7 +10178,7 @@
     "example": "1X2 []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10192,7 +10192,7 @@
     "example": "Over/Under [total=57.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10206,7 +10206,7 @@
     "example": "Double Chance []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10220,7 +10220,7 @@
     "example": "1st Half - Over/Under [total=28.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10234,7 +10234,7 @@
     "example": "Dunkerque HB Over/Under [total=28.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10248,7 +10248,7 @@
     "example": "1st Half - Asian Handicap [hcp=0.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10262,7 +10262,7 @@
     "example": "Odd/Even []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10276,7 +10276,7 @@
     "example": "Saran Loiret Handball Over/Under [total=29.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10290,7 +10290,7 @@
     "example": "1st Half - 1X2 []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10304,7 +10304,7 @@
     "example": "1st Half - Odd/Even []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10318,7 +10318,7 @@
     "example": "Asian Handicap -2.5 [hcp=-2.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10332,7 +10332,7 @@
     "example": "Asian Handicap 0.5 [hcp=0.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    },
@@ -10346,7 +10346,7 @@
     "example": "Chambery Savoie Mont Blanc Handball Over/Under [total=30.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
+     "OddsPortal op_backtest.db (3,802 games)",
      "form model honest, but SportyBet offers single 50/50 lines: NOT wired"
     ]
    }
@@ -10646,8 +10646,8 @@
     "example": "Player Saves (incl. overtime) [variant=pre:playerprops:72909986:1582626]",
     "know": [
      "player shots/saves/points",
-     "NHL API (downloading, tracking/nhl)",
-     "not tested yet"
+     "NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26)",
+     "not tested: data on disk"
     ]
    },
    {
@@ -10660,8 +10660,8 @@
     "example": "Player points (incl. overtime) [variant=pre:playerprops:72909986:88036]",
     "know": [
      "player shots/saves/points",
-     "NHL API (downloading, tracking/nhl)",
-     "not tested yet"
+     "NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26)",
+     "not tested: data on disk"
     ]
    },
    {
@@ -10674,8 +10674,8 @@
     "example": "Player assists (incl. overtime) [variant=pre:playerprops:72909986:88036]",
     "know": [
      "player shots/saves/points",
-     "NHL API (downloading, tracking/nhl)",
-     "not tested yet"
+     "NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26)",
+     "not tested: data on disk"
     ]
    },
    {
@@ -10688,8 +10688,8 @@
     "example": "Player goals (incl. overtime) [variant=pre:playerprops:72909986:43012]",
     "know": [
      "player shots/saves/points",
-     "NHL API (downloading, tracking/nhl)",
-     "not tested yet"
+     "NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26)",
+     "not tested: data on disk"
     ]
    },
    {
@@ -10702,8 +10702,8 @@
     "example": "Player shots on goal (incl. overtime) [variant=pre:playerprops:72909986:181243]",
     "know": [
      "player shots/saves/points",
-     "NHL API (downloading, tracking/nhl)",
-     "not tested yet"
+     "NHL API: downloaded (tracking/nhl/nhl_boxscores.db, 3,936 games 2023/24-2025/26)",
+     "not tested: data on disk"
     ]
    },
    {
@@ -10812,8 +10812,8 @@
     "example": "1X2 []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10826,8 +10826,8 @@
     "example": "Handicap 0:4 [hcp=0:4]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10840,8 +10840,8 @@
     "example": "Double Chance []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10854,8 +10854,8 @@
     "example": "Draw No Bet []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10868,8 +10868,8 @@
     "example": "Odd/Even []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10882,8 +10882,8 @@
     "example": "1st Half - 1X2 []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10896,8 +10896,8 @@
     "example": "Winner (incl. overtime and penalties) []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10910,8 +10910,8 @@
     "example": "Asian Handicap -16.5 [hcp=-16.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10924,8 +10924,8 @@
     "example": "Winning Margin [variant=sr:winning_margin:15+]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10938,8 +10938,8 @@
     "example": "1st Half - Asian Handicap [hcp=-7.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10952,8 +10952,8 @@
     "example": "1st Half - Draw No Bet []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10966,8 +10966,8 @@
     "example": "1st half - winning margin [variant=sr:winning_margin:15+]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10980,8 +10980,8 @@
     "example": "1st Half - Odd/Even []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -10994,8 +10994,8 @@
     "example": "Half Time/Full Time []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11008,8 +11008,8 @@
     "example": "Race to 10 points [pointnr=10]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11022,8 +11022,8 @@
     "example": "Asian Handicap 1.5 [hcp=1.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11036,8 +11036,8 @@
     "example": "Over/Under [total=50.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11050,8 +11050,8 @@
     "example": "Bristol Bears Over/Under [total=37.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11064,8 +11064,8 @@
     "example": "Harlequins FC Over/Under [total=20.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11078,8 +11078,8 @@
     "example": "Highest Scoring Half []",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11092,8 +11092,8 @@
     "example": "1st Half - Over/Under [total=23.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11106,8 +11106,8 @@
     "example": "1st half - Bristol Bears Over/Under [total=17.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11120,8 +11120,8 @@
     "example": "1st half - Harlequins FC Over/Under [total=10.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    },
    {
@@ -11134,8 +11134,8 @@
     "example": "Tochigi Honda Heat Over/Under [total=35.5]",
     "know": [
      "scores + half scores",
-     "OddsPortal",
-     "single 50/50 lines expected: NOT wired"
+     "OddsPortal op_backtest.db (1,071 games)",
+     "form-only test to do: NOT wired"
     ]
    }
   ]
@@ -12046,8 +12046,8 @@
     "example": "Winner []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12060,8 +12060,8 @@
     "example": "1st set - odd/even [setnr=1]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12074,8 +12074,8 @@
     "example": "Odd/Even []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12088,8 +12088,8 @@
     "example": "1st set - winner [setnr=1]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12102,8 +12102,8 @@
     "example": "1st set - point handicap [setnr=1|hcp=2.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12116,8 +12116,8 @@
     "example": "Exact sets [variant=sr:exact_sets:bestof:5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12130,8 +12130,8 @@
     "example": "Correct Score [variant=sr:correct_score:bestof:5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12144,8 +12144,8 @@
     "example": "Double result (1st set/match) []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12158,8 +12158,8 @@
     "example": "Total points [total=134.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12172,8 +12172,8 @@
     "example": "Point handicap [hcp=-18.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12186,8 +12186,8 @@
     "example": "1st set - total points [setnr=1|total=44.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12200,8 +12200,8 @@
     "example": "Dinamo-Lo to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12214,8 +12214,8 @@
     "example": "Dinamo-Lo Over/Under [total=88.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12228,8 +12228,8 @@
     "example": "Total sets [total=3.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12242,8 +12242,8 @@
     "example": "Belogorie Belgorod to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12256,8 +12256,8 @@
     "example": "Belogorie Belgorod Over/Under [total=95.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12270,8 +12270,8 @@
     "example": "Set handicap -1.5 [hcp=-1.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12284,8 +12284,8 @@
     "example": "Set handicap 1.5 [hcp=1.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12298,8 +12298,8 @@
     "example": "2nd set - winner [setnr=2]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12312,8 +12312,8 @@
     "example": "3rd set - winner [setnr=3]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12326,8 +12326,8 @@
     "example": "4th set - winner [setnr=4]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12340,8 +12340,8 @@
     "example": "Dinamo-Lo to win exactly 1 set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12354,8 +12354,8 @@
     "example": "Dinamo-Lo to win exactly 2 sets []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12368,8 +12368,8 @@
     "example": "Will there be a 4th set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12382,8 +12382,8 @@
     "example": "Will there be a 5th set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12396,8 +12396,8 @@
     "example": "Belogorie Belgorod to win exactly 1 set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12410,8 +12410,8 @@
     "example": "Belogorie Belgorod to win exactly 2 sets []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12424,8 +12424,8 @@
     "example": "How many sets will be decided by extra points [variant=sr:decided_by_extra_points:bestof:5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12438,8 +12438,8 @@
     "example": "Jastrzebie Barkom to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12452,8 +12452,8 @@
     "example": "Jastrzebie Barkom to win exactly 1 set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12466,8 +12466,8 @@
     "example": "Jastrzebie Barkom to win exactly 2 sets []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12480,8 +12480,8 @@
     "example": "Jastrzebie Barkom Over/Under [total=81.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12494,8 +12494,8 @@
     "example": "Volley Lube to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12508,8 +12508,8 @@
     "example": "Volley Lube to win exactly 1 set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12522,8 +12522,8 @@
     "example": "Volley Lube to win exactly 2 sets []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12536,8 +12536,8 @@
     "example": "Volley Lube Over/Under [total=80.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12550,8 +12550,8 @@
     "example": "Volley Goats Mitteldeutschland to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12564,8 +12564,8 @@
     "example": "Volley Goats Mitteldeutschland to win exactly 1 set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12578,8 +12578,8 @@
     "example": "Volley Goats Mitteldeutschland to win exactly 2 sets []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12592,8 +12592,8 @@
     "example": "Volley Goats Mitteldeutschland Over/Under [total=88.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12606,8 +12606,8 @@
     "example": "Grottazzolina Volley to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12620,8 +12620,8 @@
     "example": "Grottazzolina Volley Over/Under [total=94.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12634,8 +12634,8 @@
     "example": "Sancor Seguros Volei Londrina to win a set []",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    },
    {
@@ -12648,8 +12648,8 @@
     "example": "Sancor Seguros Volei Londrina Over/Under [total=87.5]",
     "know": [
      "set scores",
-     "OddsPortal",
-     "odds-based tests untrusted (in-play closing prices): NOT wired"
+     "OddsPortal op_backtest.db (3,872 games)",
+     "odds-based tests untrusted (in-play closing prices); form-only test to do: NOT wired"
     ]
    }
   ]

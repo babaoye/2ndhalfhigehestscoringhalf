@@ -59,14 +59,24 @@ python ../oddsportal_bt/tier_status.py      # check live progress of the day's t
 ```
 `LS_DATE=YYYY-MM-DD` makes longshot.py read another day's files. Check each script's docstring for options.
 
-## Archiving (see tracking/ARCHIVE_PLAN.md)
-- `oddsportal_bt/sporty_archive.py` saves every SportyBet market and price (planned for 09:00 and 17:00 daily) to tracking/sportybet_archive/.
-- To build: `sr_results.py` saves Sportradar results and timelines daily. Sportradar keeps only about 12 months, so days not saved are lost.
-- `tracking/archive.py` saves API-Football odds weekly (that API keeps them about 7 days).
+## Archiving (see tracking/ARCHIVE_PLAN.md): runs automatically via Windows Task Scheduler
+| Task | Time (Lagos) | Script | Saves to | Check |
+|---|---|---|---|---|
+| SportyBet price archive 0900 / 1700 | 09:00, 17:00 | `oddsportal_bt/run_sporty_archive.cmd` → `sporty_archive.py` | tracking/sportybet_archive/ | `python sporty_archive.py status`, `sporty_archive_log.txt` |
+| Sportradar results saver 0600 | 06:00 | `oddsportal_bt/run_sr_results.cmd` → `sr_results.py` | tracking/sportradar_results/ | `python sr_results.py status`, `sr_results_log.txt` |
+
+The PC must be on (a missed run starts when it wakes). The tasks live in Windows, not in git: on a new computer
+run `pwsh -File oddsportal_bt\setup_schedules.ps1` once to create them.
+Prices + Sportradar results join on the same id (SportyBet eventId = Sportradar match id), giving a backtest of ANY
+market at SportyBet's real prices after 2–3 months. Sportradar keeps only ~12 months, so days not saved are lost.
+`tracking/archive.py` saves API-Football odds weekly (that API keeps them about 7 days).
+`python sporty_census.py` monthly (markets change); `--doc` rewrites the .md after editing its KNOWLEDGE rules.
 
 ## New computer setup
 1. `git clone https://github.com/babaoye/2ndhalfhigehestscoringhalf.git`
 2. Install Python 3.10+ and run `pip install -r requirements.txt`.
 3. Create `.env` in the project root with `API_KEYS=...` and `ODDS_API_KEY=...` (the user has the keys).
 4. Restore the data folders from the user's backup (oddsportal_bt/cache*, *.db, tracking data folders), or re-download
-   them with the collect_* / *_backtest scripts. The SportyBet price archive cannot be re-downloaded, so back it up.
+   them with the collect_* / *_backtest scripts. The SportyBet price archive and Sportradar results cannot be
+   re-downloaded later, so back up tracking/sportybet_archive/ and tracking/sportradar_results/ regularly.
+5. `pwsh -File oddsportal_bt\setup_schedules.ps1` to start the daily data collection.

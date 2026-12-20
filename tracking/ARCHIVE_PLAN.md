@@ -19,8 +19,8 @@ Sportradar keeps only about 12 months of history. Anything we don't save is lost
 
 | # | What | Script | Folder | When | Status |
 |---|---|---|---|---|---|
-| A1 | Every market and price for games starting within 14 h, every real sport | `oddsportal_bt/sporty_archive.py` | `tracking/sportybet_archive/YYYY-MM-DD/HHMM_<sport>.jsonl.gz` | 2× a day (09:00, 17:00 Lagos) | Built, tested. **Not scheduled yet** |
-| A2 | Result details for every archived game: score, half scores, timeline (goals, cards, corners by minute), team stats | `oddsportal_bt/sr_results.py` (to build) via Sportradar `match_detailsextended` + `match_timeline` | `tracking/sportradar_results/YYYY-MM-DD.jsonl.gz` | Daily 06:00, for yesterday's games | **To build** |
+| A1 | Every market and price for games starting within 14 h, every real sport | `oddsportal_bt/sporty_archive.py` | `tracking/sportybet_archive/YYYY-MM-DD/HHMM_<sport>.jsonl.gz` | 2× a day (09:00, 17:00 Lagos) | **Running** since 2026-12-20: Windows tasks "SportyBet price archive 0900" / "1700" (`run_sporty_archive.cmd`, log `sporty_archive_log.txt`). Check: `python sporty_archive.py status` |
+| A2 | Result details for every archived game: score, half scores, timeline (goals, cards, corners by minute), team stats | `oddsportal_bt/sr_results.py` via Sportradar `match_detailsextended` + `match_timeline` | `tracking/sportradar_results/YYYY-MM-DD.jsonl.gz` | Daily 06:00, retries unfinished games for 5 days | **Running** since 2026-12-20: Windows task "Sportradar results saver 0600" (`run_sr_results.cmd`, log `sr_results_log.txt`). Check: `python sr_results.py status` |
 | A3 | Market list census (what SportyBet offers, how short the prices are) | `oddsportal_bt/sporty_census.py` | `tracking/SPORTYBET_MARKETS.md`, `oddsportal_bt/reports/sporty_census.json` | Monthly | Done 2026-12-20 |
 | A4 | Settled picks and tickets | `tracking/track.py` | `tracking/picks_log.csv` | Every booking | Running |
 
@@ -102,7 +102,7 @@ Sportradar keeps only about 12 months of history. Anything we don't save is lost
 ### Ice Hockey: 146 games, 28 market types, 15 with Tier 1 potential
 - **Team and match totals:** wired (`hk_tier`).
 - **GG, AH home +1.5, DC 1X:** passed, not wired. **Next.**
-- **Player shots, points, saves:** need NHL player box scores. The NHL API is in `tracking/nhl`, downloading (other session). Not tested.
+- **Player shots, points, saves:** need NHL player box scores. Downloaded: `tracking/nhl/nhl_boxscores.db`, 3,936 games 2023/24–2025/26 with skaters and goalies. Not tested yet.
 - **Archive:** A1 + A2.
 
 ### MMA: 12 fights, 3 market types
@@ -145,8 +145,8 @@ Sportradar keeps only about 12 months of history. Anything we don't save is lost
 
 ## 4. Order of work
 
-1. **Schedule A1** (`sporty_archive.py`) 2× a day. Every day not archived is lost.
-2. **Build and schedule A2** (`sr_results.py`). Sportradar results for every game in A1.
+1. ~~Schedule A1~~ **Done 2026-12-20** (09:00 and 17:00 daily).
+2. ~~Build and schedule A2~~ **Done 2026-12-20** (06:00 daily). Also: extract goal kicks from the 5,093 `cache_sr/match_detailsextended_*.json` already on disk.
 3. **Wire the passes that are waiting:** hockey (GG, AH +1.5, DC 1X) and tennis (1st set Over 7.5, favourite markets).
 4. **Football "team or over" combos and total shots** (from A2, correct definition).
 5. **After 2–3 months of A1 + A2:** retest volleyball, rugby, handball, basketball ladders, darts 180s and table tennis points at real SportyBet prices.

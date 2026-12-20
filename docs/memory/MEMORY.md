@@ -2,3 +2,4 @@
 - [Calculated-risk plan](calculated-risk-plan.md) — tiers never mixed: one Tier 1 ticket, one Tier 2 ticket, no game on two tickets
 - [Football-data calibration](fd-calibration.md) — which leg types passed large backtests (football, NHL, EU hockey, tennis, FootyStats EPL); basketball failed
 - [Sportradar free history](sportradar-free-history.md) — free no-login match timelines (cards/corners/goal kicks by minute), ~12 months back
+- [Data collection schedule](data-collection-schedule.md) — daily SportyBet price + Sportradar result saving (Task Scheduler), portability setup, next tests
