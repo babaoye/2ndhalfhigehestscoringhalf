@@ -4,12 +4,14 @@
        + team season summaries                                               -> tracking/moneypuck/teams_{YYYY}.csv
   B12  TennisMyLife ATP main-tour matches with serve stats (aces, double faults,
        break points), 2018 -> now (Challenger files are already on disk)    -> tracking/tdata/tml/{YYYY}.csv
+  B12  TennisMyLife WTA matches with the same serve stats, 2018 -> now        -> tracking/tdata/tml/{YYYY}_wta.csv
+       (Jeff Sackmann's tennis_wta GitHub repo no longer exists, checked 2026-12-20)
   B7   nflverse weekly player stats 2025 (new release name stats_player)    -> tracking/nfl/stats_player_week_2025.csv
   B3   Understat: site was down on 2026-12-20 ("We will come back soon"); `understat` only checks if it is back.
 
 Files are saved exactly as downloaded. Finished past seasons are skipped if already on disk; the current
 season's files are always re-downloaded. Usage (from oddsportal_bt/):
-  python collect_free_gaps.py [moneypuck] [tml] [nfl] [understat]     (no argument = all)
+  python collect_free_gaps.py [moneypuck] [tml] [wta] [nfl] [understat]     (no argument = all)
 """
 from __future__ import annotations
 
@@ -62,6 +64,12 @@ def tml() -> None:
         print(fetch(f"https://stats.tennismylife.org/data/{y}.csv", out / f"{y}.csv", refresh=y >= TODAY.year - 1), flush=True)
 
 
+def wta() -> None:
+    out = TRACK / "tdata" / "tml"
+    for y in range(2018, TODAY.year + 1):
+        print(fetch(f"https://stats.tennismylife.org/data/{y}_wta.csv", out / f"{y}_wta.csv", refresh=y >= TODAY.year - 1), flush=True)
+
+
 def nfl() -> None:
     out = TRACK / "nfl"
     print(fetch("https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.csv",
@@ -75,7 +83,7 @@ def understat() -> None:
 
 
 if __name__ == "__main__":
-    jobs = {"moneypuck": moneypuck, "tml": tml, "nfl": nfl, "understat": understat}
+    jobs = {"moneypuck": moneypuck, "tml": tml, "wta": wta, "nfl": nfl, "understat": understat}
     for name in (sys.argv[1:] or list(jobs)):
         print(f"== {name}", flush=True)
         jobs[name]()

@@ -39,6 +39,7 @@ Flashscore downloads (2026-12-20, the user asked for "all the data_gaps we need 
 - Understat was down on 2026-12-20, so B3 is still open.
 - Baseball (user asked 2026-12-20): oddsportal_bt/collect_baseball.py -> tracking/baseball/, MLB + winter leagues (LMP, LVBP, LIDOM, ABL) 2015–26, 41,373 games with inning scores. SportyBet baseball lines looked 50/50-only in the off-season census.
 
+- 2026-12-20 evening (user asked): Sportradar 12-month football backfill started with oddsportal_bt/collect_sr_history.py -> tracking/sportradar_history/ (22 leagues first, then 120 more). WTA serve stats were added (tdata/tml/{YYYY}_wta.csv). Extra Flashscore football leagues are handled by the other session's collect_fs_more_leagues.py, which writes into flashscore.db. Watch: backtests that read every league in flashscore.db will change.
 Next tests the user wants pursued:
 - NHL player props (data on disk).
 - Goal kicks from the 5,093 cache_sr files.

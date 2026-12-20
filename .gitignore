@@ -31,6 +31,7 @@ tracking/darts/
 tracking/moneypuck/
 tracking/understat/
 tracking/baseball/
+tracking/sportradar_history/
 tracking/archive/
 tracking/sportybet_archive/
 tracking/*_log.txt
