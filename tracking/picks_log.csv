@@ -759,8 +759,8 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-18,mixed,2026-12-19 18:30,Germany - BBL,,Niners Chemnitz v Baskets Oldenburg,Niners Chemnitz Over/Under (incl. overtime) 89.5 - Under 89.5,1.62,,,sr:match:73451918,227,total=89.5,13,XP5TF6,LOST
 2026-12-18,mixed,2026-12-19 18:30,Spain - LaLiga 2,,Real Sociedad San Sebastian B v Cordoba CF,Real Sociedad San Sebastian B Over/Under - Under 2.5,1.20,,,sr:match:72477706,19,total=2.5,13,XP5TF6,WON
 2026-12-18,mixed,2026-12-19 19:00,Spain - Primera FEB,,Club Ourense Baloncesto Sad v Albacete Basket,Albacete Basket Over/Under (incl. overtime) 73.5 - Over 73.5,1.58,,,sr:match:73575366,228,total=73.5,12,XP5TF6,WON
-2026-12-18,mixed,2026-12-19 20:30,Italy - Serie A,,Pallacanestro Cantu v Aquila Basket Trento,Pallacanestro Cantu Over/Under (incl. overtime) 87.5 - Under 87.5,1.61,,,sr:match:73432230,227,total=87.5,13,XP5TF6,
-2026-12-18,mixed,2026-12-19 21:00,Brazil - NBB,,Caxias Do Sul v Sao Jose dos Campos,Sao Jose dos Campos Over/Under (incl. overtime) 72.5 - Over 72.5,1.54,,,sr:match:74320876,228,total=72.5,12,XP5TF6,
+2026-12-18,mixed,2026-12-19 20:30,Italy - Serie A,,Pallacanestro Cantu v Aquila Basket Trento,Pallacanestro Cantu Over/Under (incl. overtime) 87.5 - Under 87.5,1.61,,,sr:match:73432230,227,total=87.5,13,XP5TF6,LOST
+2026-12-18,mixed,2026-12-19 21:00,Brazil - NBB,,Caxias Do Sul v Sao Jose dos Campos,Sao Jose dos Campos Over/Under (incl. overtime) 72.5 - Over 72.5,1.54,,,sr:match:74320876,228,total=72.5,12,XP5TF6,WON
 2026-12-18,mixed,2026-12-18 18:30,Finland - Liiga,,Tappara Tampere v KalPa Hockey,Tappara Tampere Over/Under - Under 4.5,1.27,,,sr:match:72116712,19,total=4.5,13,N7XBHC,WON
 2026-12-18,mixed,2026-12-18 19:00,Rugby Union - Pro D2,,Uson Nevers v Provence Rugby,Over/Under - Under 60.5,1.46,,,sr:match:72876442,18,total=60.5,13,N7XBHC,WON
 2026-12-18,mixed,2026-12-18 19:15,Austria - ICE Hockey League,,Red Bull Salzburg v Black Wings Linz,Red Bull Salzburg Over/Under - Under 4.5,1.24,,,sr:match:73238930,19,total=4.5,13,N7XBHC,WON
@@ -804,8 +804,8 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-18,mixed,2026-12-19 15:00,Russia - KHL,,Shanghai Dragons v Spartak Moscow,Over/Under - Under 6.5,1.35,,,sr:match:72166836,18,total=6.5,13,WJM3AV,WON
 2026-12-18,mixed,2026-12-19 16:00,Finland - Liiga,,Vaasan Sport v Karpat Oulu,Karpat Oulu Over/Under - Under 3.5,1.37,,,sr:match:72116722,20,total=3.5,13,WJM3AV,WON
 2026-12-18,mixed,2026-12-19 18:00,Sweden - SHL,,Malmo IF v Skelleftea AIK,Malmo IF Over/Under - Under 3.5,1.27,,,sr:match:71696692,19,total=3.5,13,WJM3AV,WON
-2026-12-18,mixed,2026-12-19 19:45,Switzerland - National League,,HC Davos v SC Rapperswil-Jona Lakers,HC Davos Over/Under - Under 4.5,1.28,,,sr:match:72123682,19,total=4.5,13,WJM3AV,
-2026-12-18,mixed,2026-12-19 19:45,Switzerland - National League,,HC Lausanne v HC Lugano,HC Lausanne Over/Under - Under 3.5,1.48,,,sr:match:72123688,19,total=3.5,13,WJM3AV,
+2026-12-18,mixed,2026-12-19 19:45,Switzerland - National League,,HC Davos v SC Rapperswil-Jona Lakers,HC Davos Over/Under - Under 4.5,1.28,,,sr:match:72123682,19,total=4.5,13,WJM3AV,WON
+2026-12-18,mixed,2026-12-19 19:45,Switzerland - National League,,HC Lausanne v HC Lugano,HC Lausanne Over/Under - Under 3.5,1.48,,,sr:match:72123688,19,total=3.5,13,WJM3AV,LOST
 2026-12-18,mixed,2026-12-18 18:00,Poland - Polska Hokej Liga,,TMH Polonia Bytom v KH Zaglebie Sosnowiec,KH Zaglebie Sosnowiec Over/Under - Under 3.5,1.41,,,sr:match:73739578,20,total=3.5,13,WKUQ20,WON
 2026-12-18,mixed,2026-12-18 19:00,USA - NHL,,Ottawa Senators v Chicago Blackhawks,Chicago Blackhawks Over/Under - Under 2.5,1.48,,,sr:match:72909974,20,total=2.5,13,WKUQ20,LOST
 2026-12-18,mixed,2026-12-18 19:00,Sweden - Allsvenskan,,Almtuna IS v Kalmar HC,Kalmar HC Over/Under - Under 4.5,1.34,,,sr:match:72005374,20,total=4.5,13,WKUQ20,WON
@@ -820,8 +820,8 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-18,mixed,2026-12-19 14:00,Spain - LaLiga,,Sevilla v Racing Santander,1st Half Home Team Corners - Over 1.5,1.26,,,sr:match:72478802,900302,total=1.5,30,WKUQ20,WON
 2026-12-18,mixed,2026-12-19 16:00,Scotland - Premiership,,Motherwell FC v Dundee FC,1st Half Home Team Corners - Over 1.5,1.31,,,sr:match:72201784,900302,total=1.5,30,WKUQ20,LOST
 2026-12-18,mixed,2026-12-19 19:30,Germany - Pro A,,Artland Dragons v Crailsheim Merlins,Artland Dragons Over/Under (incl. overtime) 81.5 - Under 81.5,1.53,,,sr:match:72658584,227,total=81.5,13,WKUQ20,WON
-2026-12-18,mixed,2026-12-19 20:30,Italy - Serie A2,,Basket Mestre 1958 v AS Pistoia Basket 2000,Basket Mestre 1958 Over/Under (incl. overtime) 78.5 - Under 78.5,1.51,,,sr:match:73432904,227,total=78.5,13,WKUQ20,
-2026-12-18,mixed,2026-12-19 20:30,Switzerland - Super League,,Basel v FC Zurich,1st half - Basel Over/Under - Under 1.5,1.20,,,sr:match:74379896,69,total=1.5,13,WKUQ20,
+2026-12-18,mixed,2026-12-19 20:30,Italy - Serie A2,,Basket Mestre 1958 v AS Pistoia Basket 2000,Basket Mestre 1958 Over/Under (incl. overtime) 78.5 - Under 78.5,1.51,,,sr:match:73432904,227,total=78.5,13,WKUQ20,WON
+2026-12-18,mixed,2026-12-19 20:30,Switzerland - Super League,,Basel v FC Zurich,1st half - Basel Over/Under - Under 1.5,1.20,,,sr:match:74379896,69,total=1.5,13,WKUQ20,LOST
 2026-12-18,mixed,2026-12-18 16:10,"Challenger - ATP Challenger Blumenau, Brazil Men Singles",,"Boscardin Dias, Pedro v Kicker, Nicolas",Total games 24.5 - Under 24.5,1.52,,,sr:match:77651826,189,total=24.5,13,G85Y8F,LOST
 2026-12-18,mixed,2026-12-18 17:00,"Challenger - ATP Challenger Blumenau, Brazil Men Singles",,"Guillen Meza, Alvaro v Rodriguez Taverna, Santiago",Total games 24.5 - Under 24.5,1.55,,,sr:match:77651824,189,total=24.5,13,G85Y8F,WON
 2026-12-18,mixed,2026-12-18 17:00,"Challenger - ATP Challenger La Paz 2, Bolivia Men Singles",,"Fernandez, Bruno v Ambrogi, Luciano Emanuel",Total games 24.5 - Under 24.5,1.51,,,sr:match:77651972,189,total=24.5,13,G85Y8F,LOST
@@ -839,7 +839,7 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-18,mixed,2026-12-19 14:00,Turkiye - Super Lig,,Istanbul BB v Erzurumspor FK,1st Half Home Team Corners - Over 1.5,1.30,,,sr:match:72723398,900302,total=1.5,30,G85Y8F,WON
 2026-12-18,mixed,2026-12-19 15:00,Romania - Superliga,,FC Petrolul Ploiesti v SC FC Voluntari,1st Half Home Team Corners - Over 1.5,1.31,,,sr:match:72388168,900302,total=1.5,30,G85Y8F,WON
 2026-12-18,mixed,2026-12-19 18:30,Greece - Super League,,Asteras Tripolis v PAOK,1st half - PAOK Over/Under - Under 1.5,1.21,,,sr:match:72936190,70,total=1.5,13,G85Y8F,WON
-2026-12-18,mixed,2026-12-19 21:00,Netherlands - Eredivisie,,FC Utrecht v SC Heerenveen,1st Half Home Team Corners - Under 3.5,1.32,,,sr:match:72041322,900302,total=3.5,31,G85Y8F,
+2026-12-18,mixed,2026-12-19 21:00,Netherlands - Eredivisie,,FC Utrecht v SC Heerenveen,1st Half Home Team Corners - Under 3.5,1.32,,,sr:match:72041322,900302,total=3.5,31,G85Y8F,WON
 2026-12-19,mixed,2026-12-19 13:30,England - Championship,,Bristol City v Cardiff City,1st Half Away Team Total Bookings - Under 1.5,1.26,,,sr:match:72340178,900307,total=1.5,31,J5819S,WON
 2026-12-19,mixed,2026-12-19 14:00,Spain - LaLiga,,Sevilla v Racing Santander,1st Half Home Team Total Bookings - Under 1.5,1.30,,,sr:match:72478802,900306,total=1.5,31,J5819S,WON
 2026-12-19,mixed,2026-12-19 14:00,Spain - LaLiga 2,,CE Sabadell FC v Las Palmas,CE Sabadell FC Over/Under - Under 2.5,1.21,,,sr:match:72477708,19,total=2.5,13,J5819S,WON
@@ -847,8 +847,8 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-19,mixed,2026-12-19 16:00,Rugby Union - English Premiership,,Gloucester Rugby v Saracens FC,Over/Under - Under 63.5,1.44,,,sr:match:73241062,18,total=63.5,13,J5819S,WON
 2026-12-19,mixed,2026-12-19 18:00,Switzerland - Super League,,Lausanne-Sport v FC St. Gallen 1879,FC St. Gallen 1879 Over/Under - Under 2.5,1.31,,,sr:match:74379886,20,total=2.5,13,J5819S,WON
 2026-12-19,mixed,2026-12-19 18:30,Spain - LaLiga,,Osasuna v Villarreal,1st Half Home Team Total Bookings - Under 1.5,1.36,,,sr:match:72478798,900306,total=1.5,31,J5819S,LOST
-2026-12-19,mixed,2026-12-19 20:30,Switzerland - Super League,,Basel v FC Zurich,Basel Over/Under - Under 2.5,1.27,,,sr:match:74379896,19,total=2.5,13,J5819S,
-2026-12-19,mixed,2026-12-19 21:00,Spain - LaLiga,,Barcelona v Real Sociedad,Barcelona Over/Under - Under 4.5,1.34,,,sr:match:72478794,19,total=4.5,13,J5819S,
+2026-12-19,mixed,2026-12-19 20:30,Switzerland - Super League,,Basel v FC Zurich,Basel Over/Under - Under 2.5,1.27,,,sr:match:74379896,19,total=2.5,13,J5819S,LOST
+2026-12-19,mixed,2026-12-19 21:00,Spain - LaLiga,,Barcelona v Real Sociedad,Barcelona Over/Under - Under 4.5,1.34,,,sr:match:72478794,19,total=4.5,13,J5819S,WON
 2026-12-19,mixed,2026-12-20 09:00,Australia - A-League,,Adelaide United FC v Newcastle United Jets,Newcastle United Jets Over/Under - Under 2.5,1.27,,,sr:match:72897470,20,total=2.5,13,J5819S,
 2026-12-19,mixed,2026-12-20 19:30,Germany - Bundesliga,,Schalke v Borussia M´gladbach,Schalke Over/Under - Under 2.5,1.29,,,sr:match:72513396,19,total=2.5,13,J5819S,
 2026-12-19,mixed,2026-12-19 14:30,Rugby Union - Top 14,,Lyon Ou v RC Toulonnais,Over/Under - Under 58.5,1.44,,,sr:match:72875964,18,total=58.5,13,YN7LB8,WON
@@ -870,24 +870,24 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-19,mixed,2026-12-19 18:30,Rugby Union - United Rugby Championship,,Leinster v Glasgow Warriors,Over/Under - Under 54.5,1.47,,,sr:match:72871804,18,total=54.5,13,YN7LB8,WON
 2026-12-19,mixed,2026-12-19 18:30,Norway - EHL,,Frisk Asker v Vaalerenga IF Oslo,Frisk Asker Over/Under - Under 3.5,1.28,,,sr:match:72122262,19,total=3.5,13,YN7LB8,LOST
 2026-12-19,mixed,2026-12-19 18:40,France - Division 1,,Valenciennes v CS Villard-De-Lans,CS Villard-De-Lans Over/Under - Under 3.5,1.37,,,sr:match:73738204,20,total=3.5,13,YN7LB8,WON
-2026-12-19,mixed,2026-12-19 19:00,USA - NHL,,Florida Panthers v Calgary Flames,Calgary Flames Over/Under - Under 3.5,1.26,,,sr:match:72909990,20,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 19:45,Switzerland - National League,,EV Zug v SCL Tigers Langnau,Over/Under - Under 7.5,1.30,,,sr:match:72123690,18,total=7.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 19:45,Switzerland - National League,,Geneve-Servette HC v HC Fribourg-Gotteron,Over/Under - Under 7.5,1.22,,,sr:match:72123684,18,total=7.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 20:00,England - Elite League,,Fife Flyers v Guildford Flames,Guildford Flames Over/Under - Under 3.5,1.44,,,sr:match:72730946,20,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 20:00,England - Elite League,,Nottingham Panthers v Dundee Stars,Dundee Stars Over/Under - Under 2.5,1.34,,,sr:match:72730950,20,total=2.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 20:00,France - Division 1,,Meudon Hockey Club v CSG Strasbourg,Meudon Hockey Club Over/Under - Under 4.5,1.28,,,sr:match:73738206,19,total=4.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 20:30,France - Division 1,,Morzine-Avoriaz v HC Cholet Dogs,Morzine-Avoriaz Over/Under - Under 4.5,1.28,,,sr:match:73738208,19,total=4.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 20:30,International - Alps Hockey League,,HC Gherdeina v EC Die Adler Kitzbuhel,HC Gherdeina Over/Under - Under 4.5,1.22,,,sr:match:73579958,19,total=4.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-19 22:00,USA - AHL,,Charlotte Checkers v Springfield Thunderbirds,Charlotte Checkers Over/Under - Under 3.5,1.41,,,sr:match:72734944,19,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Washington Capitals v St. Louis Blues,Over/Under - Under 7.5,1.39,,,sr:match:72909978,18,total=7.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Toronto Maple Leafs v Tampa Bay Lightning,Over/Under - Under 7.5,1.30,,,sr:match:72909976,18,total=7.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Iowa Wild v Lehigh Valley Phantoms,Lehigh Valley Phantoms Over/Under - Under 3.5,1.36,,,sr:match:72734428,20,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Minnesota Wild v Montreal Canadiens,Over/Under - Under 7.5,1.27,,,sr:match:72909982,18,total=7.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Hershey Bears v Wilkes-Barre/Scranton Penguins,Wilkes-Barre/Scranton Penguins Over/Under - Under 3.5,1.27,,,sr:match:72734948,20,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 01:05,USA - AHL,,Providence Bruins v Hartford Wolf Pack,Hartford Wolf Pack Over/Under - Under 3.5,1.25,,,sr:match:72734956,20,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 02:00,USA - AHL,,Texas Stars v Chicago Wolves,Texas Stars Over/Under - Under 3.5,1.36,,,sr:match:72734430,19,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 03:00,USA - AHL,,Henderson Silver Knights v Ontario Reign,Ontario Reign Over/Under - Under 3.5,1.26,,,sr:match:72733846,20,total=3.5,13,YN7LB8,
-2026-12-19,mixed,2026-12-20 04:00,USA - NHL,,Vancouver Canucks v San Jose Sharks,San Jose Sharks Over/Under - Under 4.5,1.40,,,sr:match:72909986,20,total=4.5,13,YN7LB8,
+2026-12-19,mixed,2026-12-19 19:00,USA - NHL,,Florida Panthers v Calgary Flames,Calgary Flames Over/Under - Under 3.5,1.26,,,sr:match:72909990,20,total=3.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-19 19:45,Switzerland - National League,,EV Zug v SCL Tigers Langnau,Over/Under - Under 7.5,1.30,,,sr:match:72123690,18,total=7.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-19 19:45,Switzerland - National League,,Geneve-Servette HC v HC Fribourg-Gotteron,Over/Under - Under 7.5,1.22,,,sr:match:72123684,18,total=7.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-19 20:00,England - Elite League,,Fife Flyers v Guildford Flames,Guildford Flames Over/Under - Under 3.5,1.44,,,sr:match:72730946,20,total=3.5,13,YN7LB8,LOST
+2026-12-19,mixed,2026-12-19 20:00,England - Elite League,,Nottingham Panthers v Dundee Stars,Dundee Stars Over/Under - Under 2.5,1.34,,,sr:match:72730950,20,total=2.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-19 20:00,France - Division 1,,Meudon Hockey Club v CSG Strasbourg,Meudon Hockey Club Over/Under - Under 4.5,1.28,,,sr:match:73738206,19,total=4.5,13,YN7LB8,LOST
+2026-12-19,mixed,2026-12-19 20:30,France - Division 1,,Morzine-Avoriaz v HC Cholet Dogs,Morzine-Avoriaz Over/Under - Under 4.5,1.28,,,sr:match:73738208,19,total=4.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-19 20:30,International - Alps Hockey League,,HC Gherdeina v EC Die Adler Kitzbuhel,HC Gherdeina Over/Under - Under 4.5,1.22,,,sr:match:73579958,19,total=4.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-19 22:00,USA - AHL,,Charlotte Checkers v Springfield Thunderbirds,Charlotte Checkers Over/Under - Under 3.5,1.41,,,sr:match:72734944,19,total=3.5,13,YN7LB8,LOST
+2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Washington Capitals v St. Louis Blues,Over/Under - Under 7.5,1.39,,,sr:match:72909978,18,total=7.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Toronto Maple Leafs v Tampa Bay Lightning,Over/Under - Under 7.5,1.30,,,sr:match:72909976,18,total=7.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Iowa Wild v Lehigh Valley Phantoms,Lehigh Valley Phantoms Over/Under - Under 3.5,1.36,,,sr:match:72734428,20,total=3.5,13,YN7LB8,LOST
+2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Minnesota Wild v Montreal Canadiens,Over/Under - Under 7.5,1.27,,,sr:match:72909982,18,total=7.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Hershey Bears v Wilkes-Barre/Scranton Penguins,Wilkes-Barre/Scranton Penguins Over/Under - Under 3.5,1.27,,,sr:match:72734948,20,total=3.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 01:05,USA - AHL,,Providence Bruins v Hartford Wolf Pack,Hartford Wolf Pack Over/Under - Under 3.5,1.25,,,sr:match:72734956,20,total=3.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 02:00,USA - AHL,,Texas Stars v Chicago Wolves,Texas Stars Over/Under - Under 3.5,1.36,,,sr:match:72734430,19,total=3.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 03:00,USA - AHL,,Henderson Silver Knights v Ontario Reign,Ontario Reign Over/Under - Under 3.5,1.26,,,sr:match:72733846,20,total=3.5,13,YN7LB8,WON
+2026-12-19,mixed,2026-12-20 04:00,USA - NHL,,Vancouver Canucks v San Jose Sharks,San Jose Sharks Over/Under - Under 4.5,1.40,,,sr:match:72909986,20,total=4.5,13,YN7LB8,WON
 2026-12-19,mixed,2026-12-20 13:00,Russia - VHL,,Toros Neftekamsk v CSK VVS Samara,Toros Neftekamsk Over/Under - Under 4.5,1.24,,,sr:match:73708814,19,total=4.5,13,YN7LB8,
 2026-12-19,mixed,2026-12-20 14:00,Germany - DEL,,Eisbaren Berlin v ERC Ingolstadt,Eisbaren Berlin Over/Under - Under 4.5,1.37,,,sr:match:72484266,19,total=4.5,13,YN7LB8,
 2026-12-19,mixed,2026-12-20 14:00,Germany - DEL,,Augsburger Panther v Fischtown Pinguins,Fischtown Pinguins Over/Under - Under 3.5,1.37,,,sr:match:72484268,20,total=3.5,13,YN7LB8,
@@ -919,9 +919,9 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-19,mixed,2026-12-19 18:00,Czechia - NBL,,BK Decin v BK Hradec Kralove,BK Decin Over/Under (incl. overtime) 93.5 - Under 93.5,1.58,,,sr:match:72627154,227,total=93.5,13,QYXXQP,WON
 2026-12-19,mixed,2026-12-19 19:00,Spain - Primera FEB,,Club Ourense Baloncesto Sad v Albacete Basket,Albacete Basket Over/Under (incl. overtime) 72.5 - Over 72.5,1.58,,,sr:match:73575366,228,total=72.5,12,QYXXQP,WON
 2026-12-19,mixed,2026-12-19 19:00,Slovakia - Extraliga,,BC Prievidza v BK Iskra Svit,BK Iskra Svit Over/Under (incl. overtime) 72.5 - Over 72.5,1.51,,,sr:match:77467766,228,total=72.5,12,QYXXQP,WON
-2026-12-19,mixed,2026-12-19 20:30,Italy - Serie A,,Pallacanestro Cantu v Aquila Basket Trento,Aquila Basket Trento Over/Under (incl. overtime) 82.5 - Over 82.5,1.60,,,sr:match:73432230,228,total=82.5,12,QYXXQP,
-2026-12-19,mixed,2026-12-19 20:30,International - BNXT League,,Leuven Bears v Cb Liege,Leuven Bears Over/Under (incl. overtime) 84.5 - Under 84.5,1.58,,,sr:match:72319284,227,total=84.5,13,QYXXQP,
-2026-12-19,mixed,2026-12-19 20:30,International - BNXT League,,Kangoeroes Basket Mechelen v Spirou Charleroi,Spirou Charleroi Over/Under (incl. overtime) 80.5 - Over 80.5,1.51,,,sr:match:72319286,228,total=80.5,12,QYXXQP,
+2026-12-19,mixed,2026-12-19 20:30,Italy - Serie A,,Pallacanestro Cantu v Aquila Basket Trento,Aquila Basket Trento Over/Under (incl. overtime) 82.5 - Over 82.5,1.60,,,sr:match:73432230,228,total=82.5,12,QYXXQP,WON
+2026-12-19,mixed,2026-12-19 20:30,International - BNXT League,,Leuven Bears v Cb Liege,Leuven Bears Over/Under (incl. overtime) 84.5 - Under 84.5,1.58,,,sr:match:72319284,227,total=84.5,13,QYXXQP,WON
+2026-12-19,mixed,2026-12-19 20:30,International - BNXT League,,Kangoeroes Basket Mechelen v Spirou Charleroi,Spirou Charleroi Over/Under (incl. overtime) 80.5 - Over 80.5,1.51,,,sr:match:72319286,228,total=80.5,12,QYXXQP,WON
 2026-12-19,mixed,2026-12-20 12:30,Spain - Primera FEB,,Granada v Menorca Basquet,Granada Over/Under (incl. overtime) 81.5 - Under 81.5,1.62,,,sr:match:73575360,227,total=81.5,13,QYXXQP,
 2026-12-19,mixed,2026-12-20 15:00,Germany - BBL,,Baskets Bonn v Skyliners Frankfurt,Skyliners Frankfurt Over/Under (incl. overtime) 78.5 - Over 78.5,1.61,,,sr:match:73451924,228,total=78.5,12,QYXXQP,
 2026-12-19,mixed,2026-12-20 15:00,Brazil - NBB,,Sesi/Franca BC SP v Fortaleza Basquete Cearense,Sesi/Franca BC SP Over/Under (incl. overtime) 91.5 - Under 91.5,1.58,,,sr:match:74320878,227,total=91.5,13,QYXXQP,
@@ -958,16 +958,16 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-19,football,2026-12-20 16:00,Belgium - Pro League,,St. Truidense VV v KV Kortrijk,St. Truidense VV Over/Under - Under 3.5,1.25,,,sr:match:72366508,19,total=3.5,13,WP490U,
 2026-12-19,mixed,2026-12-19 19:00,Slovakia - Extraliga,,Spisska Nova Ves v Mhk 32 Liptovsky Mikulas,Mhk 32 Liptovsky Mikulas Over/Under - Over 1.5,1.29,,,sr:match:72710026,20,total=1.5,12,MM4K5F,WON
 2026-12-19,mixed,2026-12-19 19:45,Switzerland - National League,,HC Ambri-Piotta v ZSC Lions Zurich,HC Ambri-Piotta Over/Under - Over 1.5,1.34,,,sr:match:72123678,19,total=1.5,12,MM4K5F,WON
-2026-12-19,mixed,2026-12-19 22:00,USA - AHL,,Toronto Marlies v Laval Rocket,Toronto Marlies Over/Under - Over 1.5,1.24,,,sr:match:72734946,19,total=1.5,12,MM4K5F,
-2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Cleveland Monsters v Syracuse Crunch,Syracuse Crunch Over/Under - Over 1.5,1.21,,,sr:match:72734952,20,total=1.5,12,MM4K5F,
-2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Belleville Senators v Utica Comets,Utica Comets Over/Under - Over 1.5,1.23,,,sr:match:72734954,20,total=1.5,12,MM4K5F,
-2026-12-19,mixed,2026-12-20 03:00,USA - AHL,,San Diego Gulls v Coachella Valley Firebirds,San Diego Gulls Over/Under - Over 1.5,1.20,,,sr:match:72733844,19,total=1.5,12,MM4K5F,
+2026-12-19,mixed,2026-12-19 22:00,USA - AHL,,Toronto Marlies v Laval Rocket,Toronto Marlies Over/Under - Over 1.5,1.24,,,sr:match:72734946,19,total=1.5,12,MM4K5F,WON
+2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Cleveland Monsters v Syracuse Crunch,Syracuse Crunch Over/Under - Over 1.5,1.21,,,sr:match:72734952,20,total=1.5,12,MM4K5F,WON
+2026-12-19,mixed,2026-12-20 01:00,USA - AHL,,Belleville Senators v Utica Comets,Utica Comets Over/Under - Over 1.5,1.23,,,sr:match:72734954,20,total=1.5,12,MM4K5F,LOST
+2026-12-19,mixed,2026-12-20 03:00,USA - AHL,,San Diego Gulls v Coachella Valley Firebirds,San Diego Gulls Over/Under - Over 1.5,1.20,,,sr:match:72733844,19,total=1.5,12,MM4K5F,WON
 2026-12-19,mixed,2026-12-20 14:00,Finland - Liiga,,Jokerit Helsinki v SaiPa Lappeenranta,SaiPa Lappeenranta Over/Under - Over 1.5,1.23,,,sr:match:72116726,20,total=1.5,12,MM4K5F,
 2026-12-19,mixed,2026-12-21 09:00,Australia - A-League,,Macarthur FC v Central Coast Mariners,1st Half Home Team Corners - Over 1.5,1.29,,,sr:match:72897472,900302,total=1.5,30,MM4K5F,
 2026-12-19,mixed,2026-12-21 19:00,Romania - Superliga,,CS Universitatea Craiova v ASC Otelul Galati,Home Team Total Corners - Under 7.5,1.43,,,sr:match:72388172,900300,total=7.5,31,MM4K5F,
 2026-12-19,mixed,2026-12-21 20:30,Spain - LaLiga 2,,RC Celta Fortuna v Club Deportivo Eldense,RC Celta Fortuna Over/Under - Over 0.5,1.28,,,sr:match:72477702,19,total=0.5,12,MM4K5F,
 2026-12-19,mixed,2026-12-22 19:45,Portugal - Liga Portugal,,Braga v Academico de Viseu FC,1st Half Home Team Corners - Over 1.5,1.23,,,sr:match:72531078,900302,total=1.5,30,MM4K5F,
-2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Toronto Maple Leafs v Tampa Bay Lightning,Tampa Bay Lightning Over/Under - Under 4.5,1.25,,,sr:match:72909976,20,total=4.5,13,LZ3QR8,
+2026-12-19,mixed,2026-12-20 01:00,USA - NHL,,Toronto Maple Leafs v Tampa Bay Lightning,Tampa Bay Lightning Over/Under - Under 4.5,1.25,,,sr:match:72909976,20,total=4.5,13,LZ3QR8,LOST
 2026-12-19,mixed,2026-12-20 14:00,Switzerland - Super League,,FC Vaduz v Lugano,1st half - Lugano Over/Under - Under 1.5,1.24,,,sr:match:74379898,70,total=1.5,13,LZ3QR8,
 2026-12-19,mixed,2026-12-22 17:46,Russia - KHL,,Spartak Moscow v HC Dynamo Moscow,Spartak Moscow Over/Under - Under 3.5,1.28,,,sr:match:72166854,19,total=3.5,13,LZ3QR8,
 2026-12-19,mixed,2026-12-20 14:30,Netherlands - Eredivisie,,SC Cambuur v FC Groningen,Away Team Shots on Target Over/Under - Under 7.5,1.20,,,sr:match:72041334,900547,total=7.5,13,TR68TK,
@@ -993,3 +993,124 @@ logged,sport,kickoff_lagos,league,tier,game,pick,odds,p_sportybet,evidence,event
 2026-12-20,mixed,2026-12-20 21:00,Spain - LaLiga 2,,CD Castellon v Granada,2nd Half - Over/Under - Over 0.5,1.20,,,sr:match:72477700,90,total=0.5,12,V64MXD,
 2026-12-20,mixed,2026-12-21 18:00,Turkiye - Super Lig,,Trabzonspor v Kocaelispor,Double Chance - Home or Away,1.20,,,sr:match:72723394,10,,10,V64MXD,
 2026-12-20,mixed,2026-12-21 21:00,Spain - LaLiga,,Athletic Bilbao v Betis,2nd Half - Over/Under - Over 0.5,1.21,,,sr:match:72478788,90,total=0.5,12,V64MXD,
+2026-12-20,mixed,2026-12-20 11:30,Turkiye - 1. Lig,,Istanbulspor AS v Sivasspor,Asian Handicap -1.5 - Away (+1.5),1.24,,,sr:match:72735996,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 11:45,"Spain Amateur - Tercera Federacion, Group 7",,CD Mostoles URJC v Las Rozas CF,Double Chance - Home or Draw,1.22,,,sr:match:73581436,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:00,Portugal - Liga Portugal 2,,FC Vizela v FC Penafiel,2nd Half - Over/Under - Over 0.5,1.25,,,sr:match:72531752,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:00,Kenya - Premier League,,Kakamega Homeboyz v Nairobi United FC,Home Team to Win to Nil - No,1.24,,,sr:match:74057034,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:00,"Spain Amateur - Tercera Federacion, Group 9",,UD Almeria B v UD Torre Del Mar,Double Chance - Home or Draw,1.21,,,sr:match:73583016,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:15,Netherlands - Eredivisie,,NEC Nijmegen v ADO Den Haag,Home Team to Win Either Half - Yes,1.24,,,sr:match:72041330,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:30,"Italy - Serie C, Group C",,Inter Milano U23 v S.S.D. Casarano Calcio,Double Chance - Home or Draw,1.22,,,sr:match:73294934,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:30,India - Indian Super League,,Sporting Club Delhi v Churchill Brothers SC,Home Team to Win to Nil - No,1.23,,,sr:match:75110568,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 12:45,"Spain Amateur - Tercera Federacion, Group 11",,CD Constancia v SD Formentera,Double Chance - Home or Draw,1.22,,,sr:match:73584798,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:00,Saudi Arabia - Second Division,,AL Rawdhah v AL Hada,Asian Handicap -1.5 - Away (+1.5),1.24,,,sr:match:73775144,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:00,England - National League,,FC Halifax Town v Solihull Moors FC,Double Chance - Home or Draw,1.21,,,sr:match:72740952,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:00,"Spain Amateur - Tercera Federacion, Group 12",,CD Mensajero v Lanzarote UD,Double Chance - Home or Draw,1.21,,,sr:match:73585868,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:00,Hungary - NB I,,Budapest Honved FC v WKW ETO FC Gyor,Asian Handicap 1.5 - Home (+1.5),1.23,,,sr:match:72302742,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:20,Saudi Arabia - Second Division,,AL Lewaa Club v AL Nojoom FC,Asian Handicap -1.5 - Away (+1.5),1.28,,,sr:match:73775150,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:30,Belgium - Pro League,,Standard Liege v RSC Anderlecht,Home Team Shots on Target Over/Under - Over 2.5,1.24,,,sr:match:72366522,900546,total=2.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:30,Germany - 2. Bundesliga,,Hannover 96 v 1 FC Kaiserslautern,Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:72514056,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:30,Germany - 2. Bundesliga,,Darmstadt v Greuther Furth,Asian Handicap -1.5 - Away (+1.5),1.22,,,sr:match:72514058,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:30,Malawi - Super League,,Creck SC v Chitipa United,Double Chance - Home or Draw,1.21,,,sr:match:70381798,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 13:45,Greece - Super League 2,,Panserraikos FC v GS Marko,Home Team to Score In Both Halves - No,1.24,,,sr:match:74172614,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:00,Kenya - Premier League,,Leopards SC v Mathare United FC,Asian Handicap -1.5 - Away (+1.5),1.26,,,sr:match:74057042,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:00,Tunisia - Ligue 1,,JS Omrane v ES Hammam Sousse,Double Chance - Home or Draw,1.23,,,sr:match:77733592,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:00,England - League Two,,Colchester United v Fleetwood Town,2nd Half - Over/Under - Over 0.5,1.24,,,sr:match:72342480,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:00,Turkiye - 1. Lig,,Igdir FK v Van Spor FK,2nd Half - Over/Under - Over 0.5,1.23,,,sr:match:72735988,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:30,"Italy - Serie C, Group B",,Perugia Calcio Spa v Atalanta BC U23,Asian Handicap -1.5 - Away (+1.5),1.23,,,sr:match:73294186,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:30,"Italy - Serie C, Group C",,Catania FC v Calcio Foggia,2nd Half - Over/Under - Over 0.5,1.24,,,sr:match:73294928,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:30,"Spain Amateur - Tercera Federacion, Group 12",,UD Las Palmas C v CD Marino,Double Chance - Home or Draw,1.22,,,sr:match:73585880,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:30,"Italy - Serie C, Group A",,Pro Vercelli 1892 v US Albinoleffe,Home Team to Score In Both Halves - No,1.23,,,sr:match:73293446,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:30,"Italy - Serie C, Group A",,US Folgore Caratese v ACD Ospitaletto,Asian Handicap 1.5 - Home (+1.5),1.23,,,sr:match:73293440,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-20 14:45,France - Coupe de France,,Lyon v Nancy-Lorraine,2nd Half - Over/Under - Over 0.5,1.20,,,sr:match:76735580,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:00,England - Premier League,,Nottingham Forest v Everton,2nd Half - Over/Under - Over 0.5,1.29,,,sr:match:72221512,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:00,England - Premier League,,Brighton v Ipswich Town,Booking Points-Over/Under - Over 25.5,1.23,,,sr:match:72221502,138,total=25.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:00,Italy - Serie B,,US Catanzaro v SS Arezzo,2nd Half - Over/Under - Over 0.5,1.26,,,sr:match:73093246,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:00,Portugal - Liga Portugal 2,,Leixoes SC v SC Farense,2nd Half - Over/Under - Over 0.5,1.25,,,sr:match:72531742,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:00,England - National League,,Wealdstone FC v Barrow AFC,Home Team to Score In Both Halves - No,1.24,,,sr:match:72740954,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:00,India - Indian Super League,,Odisha FC v Kerala Blasters FC,Asian Handicap 1.5 - Home (+1.5),1.23,,,sr:match:75110570,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-20 15:15,Hungary - NB I,,Kisvarda FC v MTK Budapest,Home Team to Score In Both Halves - No,1.23,,,sr:match:72302736,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 16:00,Romania - Superliga,,FC Uta Arad v FC Universitatea Cluj,1st Half Home Team Corners - Under 3.5,1.35,,,sr:match:72388164,900302,total=3.5,31,G5BFN5,
+2026-12-20,mixed,2026-12-20 16:00,Cyprus - 1st Division,,AC Omonia Nicosia v Aris Limassol,Asian Handicap -1.5 - Away (+1.5),1.26,,,sr:match:73160542,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 16:15,Spain - LaLiga,,Celta v Atletico Madrid,Booking Points-Over/Under - Over 25.5,1.24,,,sr:match:72478790,138,total=25.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 16:15,Spain - LaLiga 2,,Tenerife CD v Real Oviedo,Home Team to Win to Nil - No,1.23,,,sr:match:72477712,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 16:30,Qatar - QSL Cup,,Muaither SC v Qatar SC,Home Team to Score In Both Halves - No,1.26,,,sr:match:77464084,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 16:30,Ivory Coast - Ligue 1,,Inova Sca v OFC Adiake,Double Chance - Home or Draw,1.23,,,sr:match:77911264,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:00,Germany - DEL 2,,Ravensburg Towerstars v EC Bad Nauheim,Ravensburg Towerstars Over/Under - Under 4.5,1.31,,,sr:match:72677736,19,total=4.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:00,International Clubs - CAF Confederations Cup,,AS Real Bamako v Black Bulls FC,Asian Handicap -1.5 - Away (+1.5),1.20,,,sr:match:76163480,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:00,Saudi Arabia - Super Cup,,Al Nassr Club v Al-Kholood,2nd Half - Al Nassr Club Over/Under - Under 2.5,1.20,,,sr:match:75719560,91,total=2.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:00,International Clubs - CAF Confederations Cup,,AL Ahly SC (EGY) v Raja Casablanca Athletic,2nd Half - Over/Under - Over 0.5,1.25,,,sr:match:76163418,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:00,Turkiye - 1. Lig,,Muglaspor v Ankara Keciorengucu,Asian Handicap 1.5 - Home (+1.5),1.24,,,sr:match:72736006,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:15,Italy - Serie B,,Palermo FC v Virtus Entella,Home Team to Win Either Half - Yes,1.23,,,sr:match:73093258,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,France - Coupe de France,,US Pays de Saint Omer v Racing Besancon,2nd Half - Over/Under - Under 2.5,1.21,,,sr:match:76735576,90,total=2.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,France - Coupe de France,,Endoume v Football Bourg-En-Bresse Peronnas 01,2nd Half - Over/Under - Over 0.5,1.20,,,sr:match:76735524,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,"Italy - Serie C, Group A",,Treviso FBC 1993 v AC Carpi,Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:73293450,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,Hungary - NB I,,Puskas Akademia FC Felcsut v Zalaegerszeg TE,Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:72302738,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,France - Coupe de France,,FC Fleury 91 v US Concarneau,2nd Half - Over/Under - Over 0.5,1.26,,,sr:match:76735562,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,"Italy - Serie C, Group C",,Giugliano Calcio 1928 v Cavese 1919,2nd Half - Over/Under - Over 0.5,1.24,,,sr:match:73294932,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 17:30,England - Premier League,,Arsenal v Man Utd,Home Team to Win Either Half - Yes,1.20,,,sr:match:72221496,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:00,England - Elite League,,Belfast Giants v Manchester Storm,Belfast Giants Over/Under - Under 4.5,1.33,,,sr:match:72730954,19,total=4.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:00,Cyprus - 1st Division,,AEL Limassol v APOEL Nikosia,2nd Half - Over/Under - Over 0.5,1.24,,,sr:match:73160544,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:15,France - Ligue Magnus,,Grenoble Bruleurs de Loups v HC Amiens Somme,HC Amiens Somme Over/Under - Under 2.5,1.24,,,sr:match:72178242,20,total=2.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:15,Spain - Primera Federacion,,Merida AD v CD Extremadura,Home Team to Score In Both Halves - No,1.25,,,sr:match:72559334,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:30,England - Elite League,,Coventry Blaze v Glasgow Clan,Glasgow Clan Over/Under - Over 1.5,1.30,,,sr:match:72730956,20,total=1.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:30,Spain - LaLiga 2,,Sporting Gijon v Leganes,Asian Handicap -1.5 - Away (+1.5),1.26,,,sr:match:72477710,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:30,Spain - LaLiga,,Getafe v Levante,Home Team to Win to Nil - No,1.24,,,sr:match:72478796,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 18:30,Greece - Super League,,Aris Thessaloniki v AEK Athens,Double Chance - Draw or Away,1.23,,,sr:match:72936192,10,,11,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:00,England - Elite League,,Guildford Flames v Nottingham Panthers,Guildford Flames Over/Under - Under 3.5,1.26,,,sr:match:72730958,19,total=3.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:00,Portugal - Liga Portugal,,Estrela Amadora v Maritimo Madeira,Asian Handicap -1.5 - Away (+1.5),1.26,,,sr:match:72531074,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:00,Romania - Superliga,,FC Dinamo Bucuresti 1948 v Rapid Bucuresti 1923,Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:72388166,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:00,USA - NHL,,Boston Bruins v Philadelphia Flyers,Philadelphia Flyers Over/Under - Over 1.5,1.22,,,sr:match:72910004,20,total=1.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:00,Portugal - Liga Portugal 2,,SCU Torreense v CD Feirense,2nd Half - Over/Under - Over 0.5,1.26,,,sr:match:72531750,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:00,Morocco - Botola Pro D1,,Renaissance Zemamra v Kawkab Athletic Club of Marrakech,Home Team to Win to Nil - No,1.23,,,sr:match:77867114,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:15,Belgium - Pro League,,KVC Westerlo v Gent,Home Team to Score In Both Halves - No,1.25,,,sr:match:72366518,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 19:30,Germany - 3. Liga,,Fortuna D v Rot-Weiss Essen,Home Team to Score In Both Halves - No,1.23,,,sr:match:72680370,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 20:05,France - Ligue Magnus,,Chamonix Mont-Blanc Pionieers v Bordeaux GHC,Chamonix Mont-Blanc Pionieers Over/Under - Over 1.5,1.30,,,sr:match:72178248,19,total=1.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-20 21:00,Argentina - Primera B,,Arsenal de Sarandi v Deportivo Camioneros,Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:77618894,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 21:00,USA - AHL,,Hartford Wolf Pack v Providence Bruins,Providence Bruins Over/Under - Under 4.5,1.22,,,sr:match:72734960,20,total=4.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-20 21:00,Jamaica - Premier League,,Mount Pleasant FC v Tru-Juice FC,Asian Handicap -1.5 - Away (+1.5),1.24,,,sr:match:77467336,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-20 21:00,Jamaica - Premier League,,Cavalier FC v Dunbeholden FC,Double Chance - Home or Draw,1.21,,,sr:match:77467338,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-20 21:30,Portugal - Liga Portugal,,Santa Clara Azores v Vitoria SC Guimaraes,Home Team to Win to Nil - No,1.24,,,sr:match:72531086,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-20 22:05,USA - AHL,,Colorado Eagles v Tucson Roadrunners,Colorado Eagles Over/Under - Over 1.5,1.28,,,sr:match:72734182,19,total=1.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-21 01:00,USA - NHL,,New Jersey Devils v Nashville Predators,Nashville Predators Over/Under - Under 3.5,1.42,,,sr:match:72909994,20,total=3.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-21 01:00,Guatemala - Liga Nacional,,CSD Municipal v CSD Xelaju MC,Home Team to Win Either Half - Yes,1.22,,,sr:match:77822624,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-21 02:00,USA - AHL,,Coachella Valley Firebirds v San Diego Gulls,San Diego Gulls Over/Under - Over 1.5,1.22,,,sr:match:72733852,20,total=1.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-21 09:00,Australia - A-League,,Macarthur FC v Central Coast Mariners,Double Chance - Home or Draw,1.22,,,sr:match:72897472,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-21 09:30,Indonesia - Super League,,Adhyaksa Farmel FC v PSM Makassar,Home Team to Score In Both Halves - No,1.23,,,sr:match:73576794,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-21 12:00,Vietnam - V-League 1,,Bac Ninh v Dong A Thanh Hoa,2nd Half - Over/Under - Over 0.5,1.23,,,sr:match:74090582,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-21 12:00,Vietnam - V-League 1,,Hai Phong FC v Cong an TP Ho Chi Minh,2nd Half - Over/Under - Over 0.5,1.23,,,sr:match:74090580,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-21 14:00,Ethiopia - Premier League,,Negelle Arsi v Welwalo Adigrat,Double Chance - Home or Draw,1.23,,,sr:match:77631008,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-21 14:00,Greece - Super League 2,,Asteras Tripolis B v Panionios Athens,Double Chance - Draw or Away,1.23,,,sr:match:74172612,10,,11,G5BFN5,
+2026-12-20,mixed,2026-12-21 14:00,Greece - Super League 2,,Pas Pyrgos v Panthrakikos FC Komotini,Double Chance - Home or Draw,1.21,,,sr:match:74172626,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-21 14:00,Russia - VHL,,Omskie Kryliya v Sokol Krasnoyarsk,Sokol Krasnoyarsk Over/Under - Over 0.5,1.22,,,sr:match:73708816,20,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-21 14:30,Russia - VHL,,Zauralye Kurgan v Metallurg Novokuznetsk,Over/Under - Under 5.5,1.35,,,sr:match:73708820,18,total=5.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-21 15:00,India - Indian Super League,,Mumbai City v Inter Kashi FC,2nd Half - Over/Under - Over 0.5,1.23,,,sr:match:75110572,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-21 18:00,Saudi Arabia - Saudi Pro League,,Al-Ittihad Club v Al-Shabab FC (SA),Asian Handicap -1.5 - Away (+1.5),1.27,,,sr:match:75598888,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-21 18:00,Turkiye - 1. Lig,,Manisa Futbol Kulubu v Sariyer SK,Home Team to Win to Nil - No,1.25,,,sr:match:72736000,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-21 18:00,Norway - Eliteserien,,HamKam v Kongsvinger IL Toppfotball,Double Chance - Home or Draw,1.22,,,sr:match:77795022,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-21 19:30,Israel - Premier League,,Maccabi Haifa FC v Maccabi Tel Aviv FC,Double Chance - Draw or Away,1.24,,,sr:match:72225496,10,,11,G5BFN5,
+2026-12-20,mixed,2026-12-21 20:30,Spain - LaLiga 2,,RC Celta Fortuna v Club Deportivo Eldense,Home Team to Score In Both Halves - No,1.24,,,sr:match:72477702,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-22 09:30,Indonesia - Super League,,Psim Yogyakarta v Garuda Yaksa,Asian Handicap -1.5 - Away (+1.5),1.27,,,sr:match:73576798,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-22 15:00,India - Indian Super League,,FC Goa v Mohun Bagan Super Giant,Asian Handicap 1.5 - Home (+1.5),1.25,,,sr:match:75110578,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-22 16:00,Egypt - Premier League,,Asyut Petroleum v Al Sharqiya Enppi,Asian Handicap 1.5 - Home (+1.5),1.26,,,sr:match:73463776,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-22 19:00,Portugal - Liga Portugal 2,,UD Leiria v FC Felgueiras 1932,Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:72531740,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-22 19:00,Egypt - Premier League,,National Bank of Egypt SC v El Qanah FC,Double Chance - Home or Draw,1.21,,,sr:match:73463782,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-22 19:45,Portugal - Liga Portugal,,Braga v Academico de Viseu FC,Home Team to Win Either Half - Yes,1.23,,,sr:match:72531078,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-22 20:00,England - EFL Trophy,,Wycombe Wanderers v Arsenal U21,Home Team to Win Either Half - Yes,1.22,,,sr:match:77192604,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-22 20:00,England - EFL Trophy,,Notts County v Blackpool FC,Home Team to Win to Nil - No,1.23,,,sr:match:77192592,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-22 21:00,Italy - Supercoppa,,Inter v Lazio,Double Chance - Home or Draw,1.22,,,sr:match:75360192,10,,9,G5BFN5,
+2026-12-20,mixed,2026-12-23 09:30,Indonesia - Super League,,Madura United v Persita Tangerang,Home Team to Score In Both Halves - No,1.24,,,sr:match:73576808,56,,76,G5BFN5,
+2026-12-20,mixed,2026-12-23 13:50,United Arab Emirates - Arabian Gulf League,,Hatta SC v Dubai United FC,Asian Handicap 1.5 - Home (+1.5),1.27,,,sr:match:75174780,16,hcp=1.5,1714,G5BFN5,
+2026-12-20,mixed,2026-12-23 16:00,Greece - Greece Cup,,AE Kifisia FC v PAE PS Kalamata,2nd Half - Over/Under - Over 0.5,1.25,,,sr:match:77434980,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-23 16:00,Greece - Greece Cup,,OFI Crete v Asteras Tripolis,Asian Handicap -1.5 - Away (+1.5),1.23,,,sr:match:77434976,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-23 17:30,Russia - KHL,,Neftekhimik Nizhnekamsk v Salavat Yulaev UFA,Neftekhimik Nizhnekamsk Over/Under - Over 1.5,1.25,,,sr:match:72166862,19,total=1.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-23 18:00,Greece - Greece Cup,,PAOK v AE Larissa FC,2nd Half - PAOK Over/Under - Under 2.5,1.22,,,sr:match:77434974,91,total=2.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-23 19:00,Egypt - Premier League,,Zamalek SC v Talaea El Gaish,Asian Handicap -1.5 - Away (+1.5),1.24,,,sr:match:73463788,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-23 19:00,Greece - Super League,,Olympiacos v AEK Athens,2nd Half - Over/Under - Over 0.5,1.25,,,sr:match:77501824,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-23 19:00,Portugal - Liga Portugal 2,,Portimonense SC v Lusitania FC Lourosa,Home Team to Win to Nil - No,1.24,,,sr:match:72531746,33,,76,G5BFN5,
+2026-12-20,mixed,2026-12-23 20:45,Scotland - Championship,,Ayr United FC v Greenock Morton FC,2nd Half - Over/Under - Under 2.5,1.20,,,sr:match:72202782,90,total=2.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-23 20:45,Scotland - League 1,,Ross County FC v Montrose FC,2nd Half - Ross County FC Over/Under - Under 2.5,1.24,,,sr:match:72204034,91,total=2.5,13,G5BFN5,
+2026-12-20,mixed,2026-12-23 20:45,Scotland - League 1,,Alloa Athletic FC v East Fife FC,Asian Handicap -1.5 - Away (+1.5),1.24,,,sr:match:72204026,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-23 20:45,Scotland - League 2,,Stranraer FC v Annan Athletic FC,Home Team to Win Either Half - Yes,1.20,,,sr:match:72204390,50,,74,G5BFN5,
+2026-12-20,mixed,2026-12-23 21:15,Portugal - Liga Portugal 2,,CD Tondela v SL Benfica B,Asian Handicap -1.5 - Away (+1.5),1.27,,,sr:match:72531748,16,hcp=-1.5,1715,G5BFN5,
+2026-12-20,mixed,2026-12-24 19:00,Egypt - Premier League,,Ceramica Cleopatra v AL Ahly SC (EGY),2nd Half - Over/Under - Over 0.5,1.27,,,sr:match:73463794,90,total=0.5,12,G5BFN5,
+2026-12-20,mixed,2026-12-25 16:35,United Arab Emirates - Arabian Gulf League,,Shabab Al Ahli Dubai v Al Wahda FC (UAE),Asian Handicap -1.5 - Away (+1.5),1.25,,,sr:match:75174788,16,hcp=-1.5,1715,G5BFN5,

@@ -189,9 +189,15 @@ TIER = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--tier=")), 
 pool = {k: r for k, r in pool.items() if r.get("tier") and (not SPORTS or r.get("sport") in SPORTS) and (not TIER or r["tier"] == TIER)}
 if TIER:  # each game on one ticket only: skip games already on another ticket booked today
     taken = set()
-    for f in __import__("glob").glob(f"reports/tier*_ticket_{D}.json"):
-        if f"tier{TIER}_" not in f:
-            taken |= {r["eventId"] for r in json.load(open(f))["legs"]}
+    # every BOOKED ticket file of the day (tier0/1/2_ticket, tier1_all, tier1_combined ...), any tier, except this
+    # run's own output; an unbooked dry run (code None) does not block games
+    for f in __import__("glob").glob(f"reports/tier*_{D}.json"):
+        if f.replace("\\", "/").endswith(f"tier{TIER}_ticket_{D}.json"):
+            continue
+        t = json.load(open(f))
+        if t.get("code") or t.get("codes"):
+            taken |= {r["eventId"] for r in t["legs"]}
+    print(f"skipping {len(taken)} games already on booked tickets")
     pool = {k: r for k, r in pool.items() if k not in taken}
 legs = list(pool.values())
 for r in legs:
