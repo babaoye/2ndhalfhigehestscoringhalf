@@ -76,10 +76,12 @@ def init_db() -> sqlite3.Connection:
 
 
 def discover_season_game_ids(sess: requests.Session, season: int) -> List[int]:
-    """Walk weekly `/schedule/{YYYY-MM-DD}` for a regular NHL season (Oct -> Apr)."""
+    """Walk weekly `/schedule/{YYYY-MM-DD}` for a regular NHL season. Oct -> end of July, so late regular-season games
+    (2021/22 ended 29 Apr; COVID 2020/21 ran Jan -> May, 2019/20 resumed in Aug for playoffs only) are not cut off;
+    gameType == 2 keeps regular season only."""
     y1 = season // 10000
     start = dt.date(y1, 10, 1)
-    end = min(dt.date(y1 + 1, 4, 25), dt.date.today())
+    end = min(dt.date(y1 + 1, 7, 31), dt.date.today())
     cur = start
     seen = set()
     ids: List[int] = []

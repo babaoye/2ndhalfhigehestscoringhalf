@@ -128,3 +128,14 @@ Flashscore stat markets (2026-12-20):
   - It drops 3 legs whose price fell below 1.20.
   - Builder: book_tier1_all.py.
 - Details are in tracking/TESTED_MARKETS.md.
+
+NHL player props (2026-12-20):
+- Data: nhl_props_backtest.py on 10,348 games, 2018/19–2026/27.
+- Tier 1 passes:
+  - shots on goal 2+ at a model chance of 85%+
+  - goalie saves 16+ (from 80%), 18+ and 20+ (from 85%)
+- Points, assists, shots 3+, and saves 22+ and above: not Tier 1.
+- Live picker: nhl_props_picks.py, which longshot.py reads.
+- Structural finding on 20 Dec: props at 85%+ are priced 1.11–1.18, below the 1.20 floor, and SportyBet's own probability is close to ours there.
+- Props carry about 27% margin (the outcome field `probability` is SportyBet's no-margin chance).
+- Data facts are in [[sportybet-settlement-rules]].

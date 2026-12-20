@@ -54,7 +54,7 @@ All paths are relative to the project folder `2ndhalfhigehestscoringhalf/`.
 
 | # | Data | Folder | Status |
 |---|---|---|---|
-| B1/B2 | **Flashscore** match stats: goal kicks, throw-ins, offsides, 1H/2H corners, shots, saves, xG | `oddsportal_bt/flashscore.db`, with the raw cache in `oddsportal_bt/cache_fs/` | **Downloading** (`flashscore_client.py`). Older seasons (2022/23–2025/26) have corners, shots incl. blocked, throw-ins, offsides, saves, fouls (FT + 1H) but **no** goal kicks, tackles, woodwork or shots outside the box; only 2026/27 has those. A missing yellow-card row means 0 cards. SportyBet settles on Sportradar: compare 100 games before trusting a Flashscore-trained market |
+| B1/B2 | **Flashscore** match stats: goal kicks, throw-ins, offsides, 1H/2H corners, shots, saves, xG | `oddsportal_bt/flashscore.db`, with the raw cache in `oddsportal_bt/cache_fs/` | **Done** for 22 leagues × 2022/23–2026/27 (every played game has stats, except 29 Turkey 2022/23 games awarded after the earthquake, which have none). Re-run `python flashscore_client.py collect-all --seasons current` to add this season's new games. Older seasons (2022/23–2025/26) have corners, shots incl. blocked, throw-ins, offsides, saves, fouls (FT + 1H) but **no** goal kicks, tackles, woodwork or shots outside the box; only 2026/27 has those. A missing yellow-card row means 0 cards. SportyBet settles on Sportradar: compare 100 games before trusting a Flashscore-trained market |
 | B1 | Sportradar match timelines (backup source, last 12 months only) | `tracking/sportradar_results/` (daily, from 2026-12-20, `sr_results.py`) + `oddsportal_bt/cache_sr/` (5,093 `match_detailsextended` files already on disk, with goal kicks) | **Running daily** |
 | B3 | Understat xG and shots | `tracking/understat/` | Not started (Flashscore xG may cover it) |
 | B4 | NHL API boxscores and player stats, 2023/24–2025/26 | `tracking/nhl/` (`nhl_boxscores.db` + `cache_boxscores/`) | **Downloaded**: 3,936 games. Player props not tested yet |
@@ -64,7 +64,7 @@ All paths are relative to the project folder `2ndhalfhigehestscoringhalf/`.
 | B8 | OddsPortal volleyball | `oddsportal_bt/op_backtest.db` (sport = volleyball) | **Downloaded and tested**: 3,872 matches (see TESTED_MARKETS.md) |
 | B9 | OddsPortal handball | `oddsportal_bt/op_backtest.db` (sport = handball) | **Downloaded and tested**: 3,802 matches (see TESTED_MARKETS.md) |
 | B10 | OddsPortal rugby union | `oddsportal_bt/op_backtest.db` (sport = rugby-union) | **Downloaded and tested**: 1,071 matches, 4 competitions; the United Rugby Championship has no archive (see TESTED_MARKETS.md) |
-| B11 | Darts match stats | `tracking/darts/` | Not started |
+| B11 | **Flashscore darts** stats per player, for the match and each set: average, 180s, 140+, 100+, checkouts, checkouts 100+, highest checkout, legs won | `tracking/darts/darts_fs.db` (raw JSON in `tracking/darts/cache_fs/`) | **Downloading** (`oddsportal_bt/collect_darts_fs.py`, started 20 Dec). PDC TV majors (11 events) + Players Championship floor events 1–34, editions 2017/18 → now. Flashscore keeps no darts stats before 2017/18. Stats come from GraphQL `dts` with providerId=7, and players are matched by the feed's JA/JB ids. Targets SportyBet Total 180s (384), player total 180s (385/386), 1st set total legs (372) |
 | B12 | TennisMyLife serve stats | `tracking/tdata/tml/` | Not started |
 
 **Results always go to the same places:**

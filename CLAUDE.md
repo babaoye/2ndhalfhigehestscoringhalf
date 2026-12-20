@@ -49,6 +49,7 @@ python tiers.py              # fixed-threshold tiers -> reports/booked_tiers_{da
 python fav_t1.py             # Tier 1 favourites
 python fb_stats_picks.py     # football stat legs -> fb_stats_all_{date}.json
 python sports_model.py       # hockey (and other sports) -> {sport}_picks_{date}.json
+python nhl_props_picks.py --update   # NHL player props (shots 2+, goalie saves) -> nhl_props_picks_{date}.json
 python tennis_model.py       # tennis_picks_{date}.json
 python gap_picks.py          # backtest-passed extra football markets
 python cricket_picks.py      # T20 legs (IPL season mainly)

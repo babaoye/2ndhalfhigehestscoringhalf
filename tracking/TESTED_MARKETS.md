@@ -267,3 +267,35 @@ Rules a leg must meet:
 - `longshot.py` `fl_tier()` uses the leg's band in `fl_calib`, capped by the league's own 80%+ record (150+ games). It covers market ids 177, 900302/3 (1H corners), 900550, 900654/5 (1H SOT), 900396, 900568/9 (offsides) and 900769, 900778/9, 900782 (throw-ins, Tier 2 max).
 - `fb_stats_picks.py` now also writes `fb_stats_every_{date}.json`: every qualifying leg of a game, not just one per game. `longshot.py` reads it, so a game's best-tier leg is used. `--min-gap 0` applies the user's 0–15-point rule.
 - Goal kicks, tackles, woodwork and shots outside the box are not tested: Flashscore has them for the current season only.
+
+
+## NHL player props (tested 20 Dec 2026, `oddsportal_bt/nhl_props_backtest.py` → `reports/nhl_props_calib.json`)
+
+**Data:** `tracking/nhl/nhl_boxscores.db`, NHL API box scores, 10,348 regular-season games from 2018/19 to 2026/27 so far. The download was checked against the real schedules: 1,271 / 1,082 (COVID) / 868 (56-game season) / 1,312 per season.
+- **Fit:** the model was fitted on 2018/19–2024/25.
+- **TEST:** 2025/26 plus 2026/27 so far, never used in fitting.
+
+**Verified, not assumed:**
+- Box-score shots on goal include overtime and exclude the shootout. This was checked shot by shot against the NHL play-by-play.
+- SportyBet's rule: "If a goalie does not start the game, the bet will be voided." The test therefore counts only the goalie who started.
+- SportyBet's rules say nothing about skaters who don't play. The picker therefore only takes skaters who played their team's last game.
+- The outcome field `probability` is SportyBet's no-margin chance: it sums to 1.000 on 1X2 and totals. Props carry about 27% margin.
+
+**Results (the pass rule, with the TEST games pooled from the threshold band up):**
+
+| Market | Tier 1 from model band | Real win rate at 85–90% / 90%+ |
+|---|---|---|
+| Shots on goal 2+ | 0.85 | 85.9% of 5,626 / 90.8% of 2,056 (TEST 84.1% / 90.2%) |
+| Goalie saves 16+ | 0.80 | 88.0% / 95.3% |
+| Goalie saves 18+ | 0.85 | 88.2% / 92.9% |
+| Goalie saves 20+ | 0.85 | 85.4% / 91.0% |
+| Saves 22+, saves 24+, shots 3+ | none: Tier 2 at most | too few TEST games or too few games at 85%+ |
+| Points 1+ | none | 187 games at 85%+ (under 200) |
+| Assists 1+ | FAIL | the model is overconfident |
+
+**Live (`nhl_props_picks.py`, first run 20 Dec):**
+- 0 legs.
+- Selections priced 1.20 or more get a model chance below 70% (93 of 107).
+- The selections that would reach Tier 1 are priced 1.11–1.18, below the 1.20 floor.
+- No goalie-saves markets were offered on the 9 games.
+- The picker runs daily, so a Tier 1 leg is booked whenever one appears at 1.20 or more.

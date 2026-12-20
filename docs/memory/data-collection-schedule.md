@@ -29,6 +29,12 @@ The other session's reports are tracking/SPORTYBET_DATA_COVERAGE_REPORT.md and t
 - A missing card row in Flashscore means 0 cards.
 - Flashscore's terms forbid scraping. This was flagged to the user.
 
+Flashscore downloads (2026-12-20, the user asked for "all the data_gaps we need from Flashscore"):
+- Football is complete: 22 leagues × 2022/23–2026/27 in oddsportal_bt/flashscore.db. Top up with `flashscore_client.py collect-all --seasons current`.
+- Darts (B11) collector: oddsportal_bt/collect_darts_fs.py -> tracking/darts/darts_fs.db. PDC TV majors + Players Championship 1–34, from 2017/18 (Flashscore keeps no older darts stats).
+- Darts stats need GraphQL `dts` with providerId=7 (football uses 101), and players are matched by the feed's JA/JB ids, not PX/PY.
+- Target markets: SportyBet Total 180s (lines 3.5–9.5), player total 180s (0.5–6.5), 1st set total legs. Not backtested yet.
+
 Next tests the user wants pursued:
 - NHL player props (data on disk).
 - Goal kicks from the 5,093 cache_sr files.

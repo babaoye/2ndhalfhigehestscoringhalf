@@ -171,6 +171,9 @@ class FSMatchRecord:
     away_ht: Optional[int] = None
     home_2h: Optional[int] = None
     away_2h: Optional[int] = None
+    # Participant ids under JA/JB: the ids used by the stats feed for darts (football keeps PX/PY above)
+    home_pid: Optional[str] = None
+    away_pid: Optional[str] = None
     stats_source: str = ""
     # Nested period stats (home & away for overall, 1h, 2h)
     home_ft: Optional[Dict[str, Any]] = None
@@ -224,6 +227,8 @@ def parse_delimited_feed_matches(feed_text: str, sport: str = "football", league
                 away_ht=_to_int(kv.get("BB")),
                 home_2h=_to_int(kv.get("BC")),
                 away_2h=_to_int(kv.get("BD")),
+                home_pid=kv.get("JA"),
+                away_pid=kv.get("JB"),
             )
         )
     return matches

@@ -1,0 +1,40 @@
+[
+ {
+  "ko": "2026-12-20 23:00",
+  "lg": "USA - NHL",
+  "game": "Winnipeg Jets v Dallas Stars",
+  "market": "Player shots on goal (incl. overtime)",
+  "pick": "Johnston, Wyatt 2+",
+  "price": 1.15,
+  "book": 0.8115,
+  "model": 0.8201139263040078,
+  "mu": 3.3433703055449895,
+  "est": 0.8074311214590609,
+  "tier": 2,
+  "type": "hockey player sog 2+",
+  "sport": "hockey",
+  "eventId": "sr:match:72910010",
+  "marketId": "777",
+  "specifier": "variant=pre:playerprops:72910010:2174712",
+  "outcomeId": "pre:playerprops:72910010:2174712:2"
+ },
+ {
+  "ko": "2026-12-21 00:00",
+  "lg": "USA - NHL",
+  "game": "Buffalo Sabres v Los Angeles Kings",
+  "market": "Player shots on goal (incl. overtime)",
+  "pick": "Laferriere, Alex 2+",
+  "price": 1.17,
+  "book": 0.7816,
+  "model": 0.8451522157396736,
+  "mu": 3.5739059940146793,
+  "est": 0.8074311214590609,
+  "tier": 2,
+  "type": "hockey player sog 2+",
+  "sport": "hockey",
+  "eventId": "sr:match:72910008",
+  "marketId": "777",
+  "specifier": "variant=pre:playerprops:72910008:2056465",
+  "outcomeId": "pre:playerprops:72910008:2056465:2"
+ }
+]
