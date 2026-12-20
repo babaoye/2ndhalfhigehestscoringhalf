@@ -1,0 +1,34 @@
+[
+ {
+  "ko": "2026-12-06 21:05",
+  "lg": "Rugby Union - Top 14",
+  "game": "RC Toulonnais v Union Bordeaux Begles",
+  "market": "Over/Under",
+  "stat": "ft/tot",
+  "pick": "Under 63.5",
+  "price": 1.46,
+  "book": 0.6403940886699508,
+  "model": 0.7681092819338335,
+  "mu": 45.978743909749554,
+  "eventId": "sr:match:72875950",
+  "marketId": "18",
+  "specifier": "total=63.5",
+  "outcomeId": "13"
+ },
+ {
+  "ko": "2026-12-06 16:00",
+  "lg": "Rugby Union - English Premiership",
+  "game": "Sale Sharks v Exeter RC Chiefs",
+  "market": "Over/Under",
+  "stat": "ft/tot",
+  "pick": "Under 64.5",
+  "price": 1.49,
+  "book": 0.6265664160401003,
+  "model": 0.7344586809843292,
+  "mu": 49.90745327607839,
+  "eventId": "sr:match:73241056",
+  "marketId": "18",
+  "specifier": "total=64.5",
+  "outcomeId": "13"
+ }
+]

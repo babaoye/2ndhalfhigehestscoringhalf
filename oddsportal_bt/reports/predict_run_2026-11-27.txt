@@ -1,0 +1,241 @@
+232 upcoming games
+# Football predictions 2026-11-27 .. 2026-11-29
+
+Chances come from the sharpest bookmaker prices with the margin removed (the most accurate public forecast). They tell you what is LIKELY, not what is good value: over 4 seasons, betting blindly on likely outcomes lost money. Only rows marked **BET** match the rule that made a profit (favourite 70-90% on the sharp price).
+
+| Kick-off | League | Match | Home % | Draw % | Away % | Most likely | Double chance | O2.5 % | Source | |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Fri 27 18:00 | turkey/super-lig | Alanyaspor vs Konyaspor | 34% | 31% | 35% | Konyaspor | 12 69% | 42% | sharp |  |
+| Fri 27 18:00 | turkey/super-lig | Rizespor vs Kasimpasa | 50% | 26% | 25% | Rizespor | 1X 75% | 57% | sharp |  |
+| Fri 27 18:00 | nigeria/npfl | Shooting vs Rivers United | 49% | 31% | 21% | Shooting | 1X 79% | 39% | avg |  |
+| Fri 27 18:30 | germany/2-bundesliga | Bochum vs Darmstadt | 60% | 22% | 18% | Bochum | 1X 82% | 57% | sharp |  |
+| Fri 27 18:30 | germany/2-bundesliga | Heidenheim vs Nurnberg | 43% | 25% | 32% | Heidenheim | 12 75% | 66% | sharp |  |
+| Fri 27 19:00 | portugal/liga-portugal-2 | Feirense vs Portimonense | 27% | 31% | 43% | Portimonense | X2 73% | 41% | sharp |  |
+| Fri 27 19:00 | denmark/superliga | Sonderjyske vs Brondby | 21% | 23% | 57% | Brondby | X2 79% | 59% | sharp |  |
+| Fri 27 19:00 | france/coupe-de-france | Cannes vs Le Puy-en-Velay | 40% | 29% | 31% | Cannes | 12 71% | 46% | sharp |  |
+| Fri 27 19:30 | austria/bundesliga | Grazer AK vs Altach | 28% | 29% | 43% | Altach | X2 72% | 51% | sharp |  |
+| Fri 27 20:00 | netherlands/eredivisie | Groningen vs Willem II | 77% | 15% | 9% | Groningen | 1X 91% | 67% | sharp | **BET** |
+| Fri 27 20:00 | netherlands/eerste-divisie | NAC Breda vs Den Bosch | 69% | 17% | 14% | NAC Breda | 1X 86% | 75% | sharp |  |
+| Fri 27 20:00 | netherlands/eerste-divisie | Jong Ajax vs Heracles | 14% | 17% | 68% | Heracles | X2 86% | 74% | sharp |  |
+| Fri 27 20:00 | netherlands/eerste-divisie | Maastricht vs Jong PSV | 46% | 24% | 30% | Maastricht | 12 76% | 65% | sharp |  |
+| Fri 27 20:00 | france/coupe-de-france | Saint-Omer vs Caen | 11% | 14% | 74% | Caen | X2 89% | 57% | avg |  |
+| Fri 27 20:00 | france/coupe-de-france | USLPV vs Valenciennes | 31% | 24% | 45% | Valenciennes | 12 76% | 56% | avg |  |
+| Fri 27 20:30 | germany/bundesliga | Werder Bremen vs B. Monchengladbach | 57% | 23% | 20% | Werder Bremen | 1X 80% | 62% | sharp |  |
+| Fri 27 20:30 | spain/laliga2 | Leganes vs Sabadell | 40% | 32% | 28% | Leganes | 1X 72% | 39% | sharp |  |
+| Fri 27 20:45 | italy/serie-a | Venezia vs Bologna | 31% | 30% | 39% | Bologna | 12 70% | 45% | sharp |  |
+| Fri 27 20:45 | france/ligue-1 | Brest vs Paris FC | 27% | 28% | 45% | Paris FC | X2 73% | 50% | sharp |  |
+| Fri 27 20:45 | belgium/jupiler-pro-league | Leuven vs Kortrijk | 46% | 26% | 28% | Leuven | 12 74% | 57% | sharp |  |
+| Fri 27 21:00 | england/premier-league | Nottingham vs Chelsea | 39% | 28% | 33% | Nottingham | 12 72% | 53% | sharp |  |
+| Fri 27 21:00 | spain/laliga | Levante vs Racing Santander | 47% | 24% | 29% | Levante | 12 76% | 68% | sharp |  |
+| Fri 27 21:00 | england/championship | Southampton vs Middlesbrough | 29% | 26% | 45% | Middlesbrough | 12 74% | 61% | sharp |  |
+| Fri 27 21:15 | portugal/liga-portugal | Maritimo vs Nacional | 44% | 31% | 25% | Maritimo | 1X 75% | 41% | sharp |  |
+| Sat 28 00:00 | brazil/serie-a-betano | Fluminense vs Cruzeiro | 50% | 26% | 24% | Fluminense | 1X 76% | 55% | sharp |  |
+| Sat 28 02:00 | usa/mls | Columbus Crew vs Inter Miami | 41% | 24% | 35% | Columbus Crew | 12 76% | 68% | sharp |  |
+| Sat 28 04:00 | usa/mls | Real Salt Lake vs Vancouver Whitecaps | 34% | 27% | 40% | Vancouver Whitecaps | 12 73% | 60% | sharp |  |
+| Sat 28 06:00 | japan/j1-league | Kyoto vs Cerezo Osaka | 39% | 26% | 35% | Kyoto | 12 74% | 54% | sharp |  |
+| Sat 28 06:00 | japan/j1-league | Shimizu S-Pulse vs Urawa Reds | 22% | 27% | 51% | Urawa Reds | X2 78% | 49% | sharp |  |
+| Sat 28 06:00 | japan/j2-league | Omiya Ardija vs Imabari | 59% | 22% | 19% | Omiya Ardija | 1X 81% | 63% | sharp |  |
+| Sat 28 07:00 | japan/j1-league | Vissel Kobe vs Chiba | 60% | 23% | 17% | Vissel Kobe | 1X 83% | 53% | sharp |  |
+| Sat 28 07:00 | japan/j1-league | Kashima Antlers vs Okayama | 53% | 26% | 21% | Kashima Antlers | 1X 79% | 50% | sharp |  |
+| Sat 28 08:00 | japan/j1-league | Kashiwa Reysol vs Sanfrecce Hiroshima | 32% | 25% | 43% | Sanfrecce Hiroshima | 12 75% | 57% | sharp |  |
+| Sat 28 12:00 | portugal/liga-portugal-2 | AFS vs Leixoes | 28% | 28% | 44% | Leixoes | 12 72% | 49% | sharp |  |
+| Sat 28 13:00 | germany/2-bundesliga | SG Dynamo Dresden vs St. Pauli | 35% | 26% | 39% | St. Pauli | 12 74% | 56% | sharp |  |
+| Sat 28 13:00 | germany/2-bundesliga | Hertha Berlin vs Karlsruher SC | 68% | 19% | 13% | Hertha Berlin | 1X 87% | 70% | sharp |  |
+| Sat 28 13:00 | germany/2-bundesliga | Holstein Kiel vs Kaiserslautern | 40% | 27% | 33% | Holstein Kiel | 12 73% | 55% | sharp |  |
+| Sat 28 13:30 | england/championship | Blackburn vs Charlton | 48% | 27% | 25% | Blackburn | 1X 75% | 48% | sharp |  |
+| Sat 28 13:30 | england/championship | Lincoln vs Wolves | 15% | 22% | 63% | Wolves | X2 85% | 54% | sharp |  |
+| Sat 28 13:30 | england/championship | Preston vs Norwich | 21% | 24% | 54% | Norwich | X2 79% | 60% | sharp |  |
+| Sat 28 13:30 | england/league-one | Peterborough vs Cambridge Utd | 41% | 26% | 34% | Peterborough | 12 74% | 59% | sharp |  |
+| Sat 28 13:30 | england/league-one | MK Dons vs Notts County | 51% | 25% | 25% | MK Dons | 1X 75% | 55% | sharp |  |
+| Sat 28 13:30 | england/league-two | Bristol Rovers vs Tranmere | 49% | 28% | 24% | Bristol Rovers | 1X 76% | 49% | sharp |  |
+| Sat 28 13:30 | england/league-two | Exeter vs Crawley | 51% | 26% | 23% | Exeter | 1X 77% | 49% | sharp |  |
+| Sat 28 13:30 | france/coupe-de-france | OCPAM vs Reims | 10% | 16% | 75% | Reims | X2 90% | 60% | avg |  |
+| Sat 28 14:00 | spain/laliga | Betis vs Rayo Vallecano | 60% | 22% | 18% | Betis | 1X 82% | 61% | sharp |  |
+| Sat 28 14:00 | turkey/super-lig | Samsunspor vs Genclerbirligi | 52% | 27% | 21% | Samsunspor | 1X 79% | 51% | sharp |  |
+| Sat 28 14:00 | spain/laliga2 | Las Palmas vs Andorra | 46% | 27% | 26% | Las Palmas | 1X 74% | 53% | sharp |  |
+| Sat 28 14:00 | france/coupe-de-france | Tremblay vs Red Star | 5% | 10% | 84% | Red Star | X2 95% | 68% | avg |  |
+| Sat 28 15:00 | italy/serie-a | Frosinone vs Parma | 65% | 19% | 16% | Frosinone | 1X 84% | 70% | sharp |  |
+| Sat 28 15:00 | italy/serie-b | Ascoli vs Entella | 51% | 27% | 22% | Ascoli | 1X 78% | 48% | sharp |  |
+| Sat 28 15:00 | italy/serie-b | Carrarese vs Juve Stabia | 44% | 30% | 25% | Carrarese | 1X 75% | 47% | sharp |  |
+| Sat 28 15:00 | italy/serie-b | Empoli vs Verona | 21% | 26% | 52% | Verona | X2 79% | 53% | sharp |  |
+| Sat 28 15:00 | portugal/liga-portugal-2 | Chaves vs Tondela | 26% | 29% | 45% | Tondela | X2 74% | 46% | sharp |  |
+| Sat 28 15:00 | france/coupe-de-france | Epinal vs Amiens | 28% | 28% | 45% | Amiens | X2 72% | 43% | avg |  |
+| Sat 28 15:30 | germany/bundesliga | FC Koln vs Elversberg | 49% | 25% | 26% | FC Koln | 12 75% | 59% | sharp |  |
+| Sat 28 15:30 | germany/bundesliga | Hamburger SV vs Bayern Munich | 9% | 14% | 77% | Bayern Munich | X2 91% | 72% | sharp | **BET** |
+| Sat 28 15:30 | germany/bundesliga | Mainz vs Union Berlin | 65% | 20% | 15% | Mainz | 1X 85% | 62% | sharp |  |
+| Sat 28 15:30 | germany/bundesliga | Paderborn vs Schalke | 37% | 28% | 35% | Paderborn | 12 72% | 54% | sharp |  |
+| Sat 28 16:00 | england/premier-league | Manchester Utd vs Brentford | 45% | 25% | 30% | Manchester Utd | 12 75% | 62% | sharp |  |
+| Sat 28 16:00 | england/premier-league | Leeds vs Coventry | 65% | 21% | 14% | Leeds | 1X 86% | 56% | sharp |  |
+| Sat 28 16:00 | belgium/jupiler-pro-league | Westerlo vs RAAL La Louviere | 49% | 26% | 25% | Westerlo | 1X 75% | 55% | sharp |  |
+| Sat 28 16:00 | scotland/premiership | Aberdeen vs Dundee FC | 51% | 24% | 25% | Aberdeen | 12 76% | 58% | sharp |  |
+| Sat 28 16:00 | scotland/premiership | Dundee Utd vs St Johnstone | 57% | 22% | 21% | Dundee Utd | 1X 79% | 63% | sharp |  |
+| Sat 28 16:00 | scotland/premiership | Rangers vs Falkirk | 77% | 15% | 9% | Rangers | 1X 91% | 70% | sharp | **BET** |
+| Sat 28 16:00 | scotland/premiership | St. Mirren vs Kilmarnock | 43% | 26% | 31% | St. Mirren | 12 74% | 58% | sharp |  |
+| Sat 28 16:00 | england/championship | Birmingham vs Bolton | 63% | 21% | 15% | Birmingham | 1X 85% | 61% | sharp |  |
+| Sat 28 16:00 | england/championship | West Brom vs Bristol City | 57% | 24% | 18% | West Brom | 1X 82% | 51% | sharp |  |
+| Sat 28 16:00 | england/championship | Millwall vs Burnley | 45% | 26% | 29% | Millwall | 12 74% | 57% | sharp |  |
+| Sat 28 16:00 | england/championship | Derby vs Watford | 42% | 29% | 29% | Derby | 12 71% | 48% | sharp |  |
+| Sat 28 16:00 | england/championship | Wrexham vs Portsmouth | 44% | 30% | 26% | Wrexham | 1X 74% | 41% | sharp |  |
+| Sat 28 16:00 | england/championship | QPR vs Sheffield Utd | 47% | 27% | 27% | QPR | 12 73% | 53% | sharp |  |
+| Sat 28 16:00 | england/championship | West Ham vs Stoke | 57% | 22% | 20% | West Ham | 1X 80% | 56% | sharp |  |
+| Sat 28 16:00 | england/league-one | AFC Wimbledon vs Barnsley | 35% | 26% | 39% | Barnsley | 12 74% | 62% | sharp |  |
+| Sat 28 16:00 | england/league-one | Stevenage vs Blackpool | 52% | 26% | 22% | Stevenage | 1X 78% | 52% | sharp |  |
+| Sat 28 16:00 | england/league-one | Wycombe vs Bradford City | 41% | 28% | 30% | Wycombe | 12 72% | 51% | sharp |  |
+| Sat 28 16:00 | england/league-one | Bromley vs Burton | 41% | 27% | 32% | Bromley | 12 73% | 52% | sharp |  |
+| Sat 28 16:00 | england/league-one | Leicester vs Mansfield | 62% | 21% | 17% | Leicester | 1X 83% | 66% | sharp |  |
+| Sat 28 16:00 | england/league-one | Stockport County vs Leyton Orient | 68% | 19% | 13% | Stockport County | 1X 87% | 65% | sharp |  |
+| Sat 28 16:00 | england/league-one | Luton vs Oxford Utd | 54% | 24% | 22% | Luton | 1X 78% | 60% | sharp |  |
+| Sat 28 16:00 | england/league-one | Wigan vs Plymouth | 37% | 27% | 36% | Wigan | 12 73% | 56% | sharp |  |
+| Sat 28 16:00 | england/league-one | Sheffield Wed vs Reading | 43% | 25% | 32% | Sheffield Wed | 12 75% | 57% | sharp |  |
+| Sat 28 16:00 | england/league-two | Fleetwood vs Accrington | 44% | 28% | 27% | Fleetwood | 1X 73% | 50% | sharp |  |
+| Sat 28 16:00 | england/league-two | Rochdale vs Barnet | 24% | 24% | 52% | Barnet | 12 76% | 59% | sharp |  |
+| Sat 28 16:00 | england/league-two | Shrewsbury vs Cheltenham | 51% | 27% | 22% | Shrewsbury | 1X 78% | 47% | sharp |  |
+| Sat 28 16:00 | england/league-two | Swindon vs Chesterfield | 24% | 23% | 53% | Chesterfield | 12 77% | 59% | sharp |  |
+| Sat 28 16:00 | england/league-two | Colchester vs York City | 32% | 27% | 41% | York City | 12 73% | 58% | sharp |  |
+| Sat 28 16:00 | england/league-two | Crewe vs Grimsby | 30% | 26% | 44% | Grimsby | 12 74% | 58% | sharp |  |
+| Sat 28 16:00 | england/league-two | Salford vs Gillingham | 65% | 21% | 14% | Salford | 1X 86% | 58% | sharp |  |
+| Sat 28 16:00 | england/league-two | Port Vale vs Newport | 50% | 28% | 23% | Port Vale | 1X 77% | 47% | sharp |  |
+| Sat 28 16:00 | england/league-two | Walsall vs Northampton | 40% | 28% | 32% | Walsall | 12 72% | 51% | sharp |  |
+| Sat 28 16:00 | england/league-two | Rotherham vs Oldham | 35% | 29% | 36% | Oldham | 12 71% | 50% | sharp |  |
+| Sat 28 16:15 | spain/laliga | Malaga vs Ath Bilbao | 19% | 25% | 56% | Ath Bilbao | X2 81% | 52% | sharp |  |
+| Sat 28 16:15 | spain/laliga2 | Albacete vs Tenerife | 45% | 29% | 25% | Albacete | 1X 75% | 45% | sharp |  |
+| Sat 28 16:15 | spain/laliga2 | Eldense vs Girona | 29% | 30% | 41% | Girona | X2 71% | 47% | sharp |  |
+| Sat 28 16:30 | netherlands/eredivisie | Excelsior vs Telstar | 47% | 27% | 26% | Excelsior | 1X 74% | 56% | sharp |  |
+| Sat 28 16:30 | portugal/liga-portugal | Arouca vs Rio Ave | 57% | 25% | 18% | Arouca | 1X 82% | 49% | sharp |  |
+| Sat 28 16:30 | portugal/liga-portugal | Moreirense vs Santa Clara | 31% | 31% | 38% | Santa Clara | X2 69% | 40% | sharp |  |
+| Sat 28 16:30 | netherlands/eerste-divisie | FC Emmen vs Helmond | 25% | 39% | 36% | Draw | X2 75% | 55% | sharp |  |
+| Sat 28 16:30 | portugal/liga-portugal-2 | SC Farense vs Leiria | 44% | 27% | 28% | SC Farense | 12 73% | 53% | sharp |  |
+| Sat 28 17:00 | turkey/super-lig | Gaziantep vs Amedspor | 28% | 25% | 47% | Amedspor | 12 75% | 58% | sharp |  |
+| Sat 28 17:00 | austria/bundesliga | Austria Vienna vs Wolfsberger AC | 56% | 24% | 20% | Austria Vienna | 1X 80% | 56% | sharp |  |
+| Sat 28 17:00 | france/coupe-de-france | Feurs vs Annecy | 13% | 19% | 68% | Annecy | X2 87% | 59% | avg |  |
+| Sat 28 17:00 | france/coupe-de-france | Biesheim vs Besancon | 45% | 29% | 26% | Biesheim | 1X 74% | 45% | avg |  |
+| Sat 28 17:15 | france/ligue-1 | Angers vs Lens | 20% | 24% | 56% | Lens | X2 80% | 56% | sharp |  |
+| Sat 28 17:15 | italy/serie-b | L.R. Vicenza vs Cesena | 34% | 30% | 36% | Cesena | 12 70% | 48% | sharp |  |
+| Sat 28 18:00 | italy/serie-a | Torino vs Lazio | 28% | 28% | 44% | Lazio | X2 72% | 51% | sharp |  |
+| Sat 28 18:00 | switzerland/super-league | Grasshoppers vs Basel | 33% | 24% | 43% | Basel | 12 76% | 65% | sharp |  |
+| Sat 28 18:00 | switzerland/super-league | Vaduz vs Zurich | 41% | 23% | 36% | Vaduz | 12 77% | 70% | sharp |  |
+| Sat 28 18:00 | france/coupe-de-france | Chambly vs Avranches | 44% | 29% | 27% | Chambly | 1X 73% | 45% | avg |  |
+| Sat 28 18:00 | france/coupe-de-france | Bourg en Bresse vs Thionville | 34% | 30% | 36% | Thionville | 12 70% | 47% | sharp |  |
+| Sat 28 18:00 | france/coupe-de-france | Nimes vs Grenoble | 34% | 27% | 38% | Grenoble | 12 73% | 50% | sharp |  |
+| Sat 28 18:00 | france/coupe-de-france | Saint-Pryve vs Selongey | 50% | 29% | 21% | Saint-Pryve | 1X 79% | 46% | avg |  |
+| Sat 28 18:15 | belgium/jupiler-pro-league | Cercle Brugge KSV vs KV Mechelen | 48% | 26% | 26% | Cercle Brugge KSV | 1X 74% | 56% | sharp |  |
+| Sat 28 18:30 | england/premier-league | Ipswich vs Aston Villa | 27% | 25% | 48% | Aston Villa | 12 75% | 61% | sharp |  |
+| Sat 28 18:30 | spain/laliga | Elche vs Atl. Madrid | 14% | 20% | 66% | Atl. Madrid | X2 86% | 61% | sharp |  |
+| Sat 28 18:30 | germany/bundesliga | Stuttgart vs Eintracht Frankfurt | 52% | 22% | 26% | Stuttgart | 12 78% | 76% | sharp |  |
+| Sat 28 18:30 | spain/laliga2 | Eibar vs Burgos CF | 52% | 28% | 20% | Eibar | 1X 80% | 45% | sharp |  |
+| Sat 28 18:30 | usa/mls | Charlotte vs Chicago Fire | 36% | 24% | 40% | Chicago Fire | 12 76% | 70% | sharp |  |
+| Sat 28 18:30 | france/coupe-de-france | US Castanet vs Pau FC | 10% | 18% | 72% | Pau FC | X2 90% | 56% | avg |  |
+| Sat 28 18:45 | netherlands/eredivisie | PSV vs G.A. Eagles | 78% | 13% | 9% | PSV | 1X 91% | 80% | sharp | **BET** |
+| Sat 28 18:45 | scotland/premiership | Motherwell vs Hibernian | 36% | 27% | 37% | Hibernian | 12 73% | 56% | sharp |  |
+| Sat 28 19:00 | portugal/liga-portugal | Academico Viseu vs Alverca | 37% | 30% | 33% | Academico Viseu | 12 70% | 47% | sharp |  |
+| Sat 28 19:00 | portugal/liga-portugal-2 | Sporting CP B vs Amarante | 47% | 28% | 25% | Sporting CP B | 1X 75% | 45% | sharp |  |
+| Sat 28 19:00 | portugal/liga-portugal-2 | Lusitania FC vs Vizela | 42% | 28% | 30% | Lusitania FC | 12 72% | 46% | sharp |  |
+| Sat 28 19:00 | france/coupe-de-france | St Etienne vs Villefranche | 77% | 14% | 9% | St Etienne | 1X 91% | 59% | avg |  |
+| Sat 28 19:30 | italy/serie-b | Palermo vs Benevento | 51% | 26% | 24% | Palermo | 1X 76% | 57% | sharp |  |
+| Sat 28 19:30 | austria/bundesliga | A. Lustenau vs SK Rapid | 11% | 17% | 72% | SK Rapid | X2 89% | 67% | sharp | **BET** |
+| Sat 28 20:00 | france/coupe-de-france | Vannes vs Concarneau | 31% | 31% | 38% | Concarneau | 12 69% | 52% | sharp |  |
+| Sat 28 20:30 | germany/2-bundesliga | VfL Osnabruck vs Hannover | 33% | 27% | 40% | Hannover | 12 73% | 57% | sharp |  |
+| Sat 28 20:30 | switzerland/super-league | Servette vs Lausanne | 47% | 26% | 27% | Servette | 12 74% | 54% | sharp |  |
+| Sat 28 20:30 | usa/mls | Houston Dynamo vs San Jose Earthquakes | 47% | 25% | 27% | Houston Dynamo | 12 75% | 59% | sharp |  |
+| Sat 28 20:45 | italy/serie-a | Inter vs Genoa | 76% | 16% | 8% | Inter | 1X 92% | 63% | sharp | **BET** |
+| Sat 28 20:45 | france/ligue-1 | Le Havre vs Strasbourg | 30% | 27% | 43% | Strasbourg | 12 73% | 55% | sharp |  |
+| Sat 28 20:45 | france/ligue-1 | Le Mans vs Lille | 26% | 28% | 47% | Lille | X2 74% | 45% | sharp |  |
+| Sat 28 20:45 | france/ligue-1 | PSG vs Lorient | 81% | 12% | 7% | PSG | 1X 93% | 67% | sharp | **BET** |
+| Sat 28 20:45 | france/ligue-1 | Nice vs Troyes | 57% | 24% | 19% | Nice | 1X 81% | 57% | sharp |  |
+| Sat 28 20:45 | belgium/jupiler-pro-league | Charleroi vs Beveren | 63% | 21% | 16% | Charleroi | 1X 84% | 59% | sharp |  |
+| Sat 28 20:45 | belgium/jupiler-pro-league | Lommel SK vs Waregem | 35% | 26% | 40% | Waregem | 12 74% | 61% | sharp |  |
+| Sat 28 21:00 | spain/laliga | Real Madrid vs Alaves | 87% | 9% | 4% | Real Madrid | 1X 96% | 74% | sharp | **BET** |
+| Sat 28 21:00 | netherlands/eredivisie | Cambuur vs Sparta Rotterdam | 45% | 23% | 31% | Cambuur | 12 77% | 68% | sharp |  |
+| Sat 28 21:00 | spain/laliga2 | Valladolid vs Real Sociedad B | 55% | 24% | 22% | Valladolid | 1X 78% | 58% | sharp |  |
+| Sat 28 21:30 | portugal/liga-portugal | Vitoria Guimaraes vs Estrela | 58% | 24% | 18% | Vitoria Guimaraes | 1X 82% | 53% | sharp |  |
+| Sat 28 22:30 | usa/mls | Philadelphia Union vs New England Revolution | 61% | 20% | 18% | Philadelphia Union | 1X 82% | 66% | sharp |  |
+| Sun 29 00:00 | argentina/liga-profesional | Velez Sarsfield vs Independiente | 44% | 31% | 25% | Velez Sarsfield | 1X 75% | 42% | sharp |  |
+| Sun 29 00:30 | usa/mls | FC Cincinnati vs Nashville SC | 29% | 25% | 47% | Nashville SC | 12 75% | 65% | sharp |  |
+| Sun 29 01:00 | brazil/serie-a-betano | Botafogo RJ vs Bahia | 46% | 25% | 29% | Botafogo RJ | 12 75% | 61% | sharp |  |
+| Sun 29 02:00 | argentina/liga-profesional | Instituto vs River Plate | 25% | 32% | 43% | River Plate | X2 75% | 36% | sharp |  |
+| Sun 29 02:30 | usa/mls | Los Angeles FC vs St. Louis City | 60% | 21% | 19% | Los Angeles FC | 1X 81% | 64% | sharp |  |
+| Sun 29 04:30 | usa/mls | Portland Timbers vs FC Dallas | 45% | 23% | 32% | Portland Timbers | 12 77% | 68% | sharp |  |
+| Sun 29 05:00 | japan/j2-league | Vanraure vs Fujieda MYFC | 46% | 29% | 25% | Vanraure | 1X 75% | 45% | sharp |  |
+| Sun 29 06:00 | japan/j1-league | Yokohama F. Marinos vs FC Tokyo | 19% | 24% | 57% | FC Tokyo | X2 81% | 53% | sharp |  |
+| Sun 29 06:00 | japan/j1-league | Mito vs V-Varen Nagasaki | 35% | 30% | 35% | V-Varen Nagasaki | 12 70% | 46% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Albirex Niigata vs Kofu | 56% | 25% | 18% | Albirex Niigata | 1X 82% | 51% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Blaublitz vs Yokohama FC | 22% | 27% | 51% | Yokohama FC | X2 78% | 48% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Iwata vs Tochigi City | 58% | 22% | 20% | Iwata | 1X 80% | 62% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Vegalta Sendai vs Montedio Yamagata | 64% | 22% | 14% | Vegalta Sendai | 1X 86% | 56% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Oita Trinita vs Tokushima | 35% | 31% | 35% | Tokushima | 12 69% | 43% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Tegevajaro Miyazaki vs Sagan Tosu | 39% | 30% | 31% | Tegevajaro Miyazaki | 12 70% | 45% | sharp |  |
+| Sun 29 06:00 | japan/j2-league | Shonan Bellmare vs Toyama | 38% | 25% | 38% | Shonan Bellmare | 12 75% | 60% | sharp |  |
+| Sun 29 07:00 | japan/j1-league | Nagoya Grampus vs Avispa Fukuoka | 53% | 26% | 21% | Nagoya Grampus | 1X 79% | 46% | sharp |  |
+| Sun 29 07:00 | japan/j1-league | Kawasaki Frontale vs Gamba Osaka | 49% | 23% | 27% | Kawasaki Frontale | 12 77% | 63% | sharp |  |
+| Sun 29 07:00 | japan/j2-league | Iwaki vs Hokkaido Consadole Sapporo | 47% | 27% | 26% | Iwaki | 1X 74% | 51% | sharp |  |
+| Sun 29 08:00 | japan/j1-league | Machida vs Verdy | 62% | 25% | 13% | Machida | 1X 87% | 43% | sharp |  |
+| Sun 29 11:30 | turkey/super-lig | Corum vs Kocaelispor | 49% | 27% | 23% | Corum | 1X 77% | 49% | sharp |  |
+| Sun 29 12:00 | portugal/liga-portugal-2 | Penafiel vs Benfica B | 47% | 24% | 28% | Penafiel | 12 76% | 53% | sharp |  |
+| Sun 29 12:15 | netherlands/eredivisie | Den Haag vs Utrecht | 35% | 26% | 39% | Utrecht | 12 74% | 60% | sharp |  |
+| Sun 29 12:15 | netherlands/eerste-divisie | FC Volendam vs Eindhoven FC | 58% | 21% | 21% | FC Volendam | 12 79% | 70% | sharp |  |
+| Sun 29 12:30 | italy/serie-a | Udinese vs Fiorentina | 30% | 28% | 42% | Fiorentina | 12 72% | 56% | sharp |  |
+| Sun 29 13:00 | england/premier-league | Everton vs Liverpool | 20% | 25% | 55% | Liverpool | X2 80% | 57% | sharp |  |
+| Sun 29 13:00 | england/championship | Swansea vs Cardiff | 47% | 24% | 29% | Swansea | 12 76% | 63% | sharp |  |
+| Sun 29 13:30 | belgium/jupiler-pro-league | St. Truiden vs Genk | 40% | 24% | 35% | St. Truiden | 12 76% | 62% | sharp |  |
+| Sun 29 13:30 | germany/2-bundesliga | Greuther Furth vs Arminia Bielefeld | 29% | 27% | 44% | Arminia Bielefeld | 12 73% | 55% | sharp |  |
+| Sun 29 13:30 | germany/2-bundesliga | Braunschweig vs Wolfsburg | 25% | 22% | 53% | Wolfsburg | 12 78% | 67% | sharp |  |
+| Sun 29 13:30 | germany/2-bundesliga | Magdeburg vs Cottbus | 60% | 20% | 20% | Magdeburg | 12 80% | 69% | sharp |  |
+| Sun 29 14:00 | spain/laliga | Valencia vs Osasuna | 44% | 30% | 25% | Valencia | 1X 75% | 41% | sharp |  |
+| Sun 29 14:00 | turkey/super-lig | Eyupspor vs Basaksehir | 13% | 18% | 68% | Basaksehir | X2 87% | 60% | sharp |  |
+| Sun 29 14:00 | spain/laliga2 | Granada CF vs Ceuta | 63% | 22% | 15% | Granada CF | 1X 85% | 56% | sharp |  |
+| Sun 29 14:00 | switzerland/super-league | Luzern vs Lugano | 34% | 23% | 42% | Lugano | 12 77% | 67% | sharp |  |
+| Sun 29 14:00 | denmark/superliga | Randers FC vs Horsens | 42% | 26% | 32% | Randers FC | 12 74% | 54% | sharp |  |
+| Sun 29 14:00 | denmark/superliga | Lyngby vs Viborg | 27% | 24% | 49% | Viborg | 12 76% | 62% | sharp |  |
+| Sun 29 14:30 | netherlands/eredivisie | Feyenoord vs Ajax | 43% | 24% | 33% | Feyenoord | 12 76% | 68% | sharp |  |
+| Sun 29 14:30 | netherlands/eredivisie | Sittard vs Heerenveen | 26% | 24% | 49% | Heerenveen | 12 76% | 61% | sharp |  |
+| Sun 29 14:30 | austria/bundesliga | Ried vs Hartberg | 43% | 25% | 32% | Ried | 12 75% | 61% | sharp |  |
+| Sun 29 14:30 | austria/bundesliga | Sturm Graz vs Tirol | 60% | 22% | 18% | Sturm Graz | 1X 82% | 62% | sharp |  |
+| Sun 29 15:00 | italy/serie-a | Sassuolo vs Napoli | 19% | 22% | 59% | Napoli | X2 81% | 60% | sharp |  |
+| Sun 29 15:00 | france/ligue-1 | Auxerre vs Marseille | 26% | 25% | 49% | Marseille | 12 75% | 58% | sharp |  |
+| Sun 29 15:00 | italy/serie-b | Sudtirol vs Mantova | 33% | 29% | 38% | Mantova | 12 71% | 52% | sharp |  |
+| Sun 29 15:00 | italy/serie-b | Modena vs Padova | 66% | 21% | 13% | Modena | 1X 87% | 57% | sharp |  |
+| Sun 29 15:00 | portugal/liga-portugal-2 | Felgueiras vs FC Porto B | 49% | 28% | 24% | Felgueiras | 1X 76% | 55% | avg |  |
+| Sun 29 15:05 | england/premier-league | Fulham vs Bournemouth | 34% | 28% | 38% | Bournemouth | 12 72% | 54% | sharp |  |
+| Sun 29 15:05 | england/premier-league | Brighton vs Newcastle | 61% | 22% | 17% | Brighton | 1X 83% | 63% | sharp |  |
+| Sun 29 15:05 | england/premier-league | Crystal Palace vs Hull | 50% | 25% | 25% | Crystal Palace | 1X 75% | 55% | sharp |  |
+| Sun 29 15:05 | england/premier-league | Sunderland vs Tottenham | 25% | 28% | 47% | Tottenham | X2 75% | 48% | sharp |  |
+| Sun 29 15:30 | germany/bundesliga | Freiburg vs RB Leipzig | 35% | 24% | 41% | RB Leipzig | 12 76% | 64% | sharp |  |
+| Sun 29 16:00 | belgium/jupiler-pro-league | Antwerp vs Anderlecht | 26% | 24% | 50% | Anderlecht | 12 76% | 58% | sharp |  |
+| Sun 29 16:00 | scotland/premiership | Hearts vs Celtic | 27% | 23% | 50% | Celtic | 12 77% | 64% | sharp |  |
+| Sun 29 16:00 | denmark/superliga | FC Copenhagen vs Midtjylland | 47% | 26% | 27% | FC Copenhagen | 12 74% | 57% | sharp |  |
+| Sun 29 16:15 | spain/laliga | Dep. A Coruna vs Barcelona | 8% | 12% | 80% | Barcelona | X2 92% | 78% | sharp | **BET** |
+| Sun 29 16:15 | spain/laliga2 | Mallorca vs Castellon | 41% | 28% | 31% | Mallorca | 12 72% | 52% | sharp |  |
+| Sun 29 16:30 | switzerland/super-league | Sion vs Young Boys | 40% | 23% | 37% | Sion | 12 77% | 71% | sharp |  |
+| Sun 29 16:30 | switzerland/super-league | Thun vs St. Gallen | 31% | 23% | 46% | St. Gallen | 12 77% | 67% | sharp |  |
+| Sun 29 16:45 | netherlands/eredivisie | Zwolle vs AZ Alkmaar | 18% | 20% | 62% | AZ Alkmaar | X2 82% | 65% | sharp |  |
+| Sun 29 16:45 | netherlands/eerste-divisie | Roda vs De Graafschap | 44% | 25% | 31% | Roda | 12 75% | 62% | sharp |  |
+| Sun 29 17:00 | turkey/super-lig | Fenerbahce vs Erzurumspor | 77% | 15% | 7% | Fenerbahce | 1X 93% | 61% | sharp | **BET** |
+| Sun 29 17:00 | austria/bundesliga | Salzburg vs LASK | 41% | 23% | 36% | Salzburg | 12 77% | 66% | sharp |  |
+| Sun 29 17:15 | france/ligue-1 | Toulouse vs Rennes | 38% | 26% | 36% | Toulouse | 12 74% | 57% | sharp |  |
+| Sun 29 17:15 | italy/serie-b | Sampdoria vs Cremonese | 35% | 30% | 35% | Sampdoria | 12 70% | 45% | sharp |  |
+| Sun 29 17:30 | england/premier-league | Arsenal vs Manchester City | 49% | 26% | 25% | Arsenal | 1X 75% | 54% | sharp |  |
+| Sun 29 17:30 | germany/bundesliga | Hoffenheim vs Augsburg | 55% | 21% | 24% | Hoffenheim | 12 79% | 74% | sharp |  |
+| Sun 29 18:00 | italy/serie-a | AS Roma vs Monza | 81% | 13% | 6% | AS Roma | 1X 94% | 72% | sharp | **BET** |
+| Sun 29 18:00 | denmark/superliga | Silkeborg vs Aarhus | 26% | 24% | 50% | Aarhus | 12 76% | 58% | sharp |  |
+| Sun 29 18:30 | spain/laliga | Celta Vigo vs Villarreal | 35% | 27% | 38% | Villarreal | 12 73% | 55% | sharp |  |
+| Sun 29 18:30 | belgium/jupiler-pro-league | St. Liege vs Club Brugge KV | 17% | 20% | 63% | Club Brugge KV | X2 83% | 68% | sharp |  |
+| Sun 29 18:30 | spain/laliga2 | Cadiz CF vs Cordoba | 31% | 25% | 44% | Cordoba | 12 75% | 62% | sharp |  |
+| Sun 29 19:00 | portugal/liga-portugal | Gil Vicente vs Estoril | 53% | 26% | 20% | Gil Vicente | 1X 80% | 49% | sharp |  |
+| Sun 29 19:15 | belgium/jupiler-pro-league | Royale Union SG vs Gent | 66% | 21% | 13% | Royale Union SG | 1X 87% | 55% | sharp |  |
+| Sun 29 19:30 | germany/bundesliga | Dortmund vs Bayer Leverkusen | 45% | 24% | 31% | Dortmund | 12 76% | 65% | sharp |  |
+| Sun 29 19:30 | italy/serie-b | Arezzo vs Pisa | 24% | 26% | 50% | Pisa | X2 76% | 50% | sharp |  |
+| Sun 29 20:00 | netherlands/eredivisie | Nijmegen vs Twente | 25% | 22% | 52% | Twente | 12 78% | 69% | sharp |  |
+| Sun 29 20:00 | brazil/serie-a-betano | Coritiba vs Flamengo RJ | 22% | 21% | 56% | Flamengo RJ | 12 79% | 55% | sharp |  |
+| Sun 29 20:00 | brazil/serie-a-betano | Vitoria vs Santos | 30% | 27% | 43% | Santos | 12 73% | 52% | sharp |  |
+| Sun 29 20:45 | italy/serie-a | Como vs Juventus | 49% | 27% | 25% | Como | 1X 75% | 52% | sharp |  |
+| Sun 29 20:45 | france/ligue-1 | Lyon vs Monaco | 40% | 28% | 32% | Lyon | 12 72% | 48% | sharp |  |
+| Sun 29 21:00 | spain/laliga | Real Sociedad vs Sevilla | 46% | 26% | 28% | Real Sociedad | 12 74% | 54% | sharp |  |
+| Sun 29 21:00 | spain/laliga2 | Almeria vs Gijon | 57% | 24% | 19% | Almeria | 1X 81% | 53% | sharp |  |
+| Sun 29 21:00 | argentina/liga-profesional | Rosario Central vs Barracas Central | 66% | 24% | 10% | Rosario Central | 1X 90% | 44% | sharp |  |
+| Sun 29 21:30 | portugal/liga-portugal | FC Porto vs Sporting CP | 50% | 28% | 22% | FC Porto | 1X 78% | 51% | sharp |  |
+| Sun 29 22:30 | brazil/serie-a-betano | Mirassol vs Athletico-PR | 47% | 26% | 27% | Mirassol | 12 74% | 54% | sharp |  |
+| Sun 29 22:30 | brazil/serie-a-betano | Internacional vs Bragantino | 49% | 26% | 26% | Internacional | 12 74% | 54% | sharp |  |
+| Sun 29 22:30 | brazil/serie-a-betano | Corinthians vs Gremio | 59% | 23% | 18% | Corinthians | 1X 82% | 51% | sharp |  |
+| Sun 29 23:30 | brazil/serie-a-betano | Atletico-MG vs Vasco | 37% | 27% | 36% | Atletico-MG | 12 73% | 52% | sharp |  |
+
+written: C:\Users\GLOBAL T AND T PROG\Downloads\allprojects\2ndhalfhigehestscoringhalf\oddsportal_bt\reports\predictions_2026-11-27.md

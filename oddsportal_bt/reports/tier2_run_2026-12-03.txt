@@ -1,0 +1,20 @@
+32 Odds API leagues
+15 favourites at 70-90% (Odds API credits left: 436)
+
+  OK @ 1.22   Thu 03 18:30 saudi_arabia_pro_league    Al-Hilal v Diriyah Club -> Al-Hilal (80% Pinnacle, avg 1.17) | OK Pro League
+  OK @ 1.25   Fri 04 16:15 saudi_arabia_pro_league    Al-Ahli v Al-Faisaly KSA FC -> Al-Ahli (77% Pinnacle, avg 1.22) | OK Pro League
+  OK @ 1.17   Fri 04 21:15 portugal_primeira_liga     Sporting Lisbon v CS Maritimo -> Sporting Lisbon (84% Pinnacle, avg 1.13) | OK Primeira Liga
+  already booked    Sat 05 13:30 efl_champ                  Middlesbrough v Derby County -> Middlesbrough (76% Pinnacle, avg 1.23)
+  OK @ 1.27   Sat 05 16:00 norway_eliteserien         Aalesund v Bodø/Glimt -> Bodø/Glimt (77% Pinnacle, avg 1.21) | pending (outside free window)
+  already booked    Sat 05 16:00 spl                        Celtic v St Johnstone -> Celtic (79% Pinnacle, avg 1.18)
+  OK @ 1.18   Sat 05 16:30 portugal_primeira_liga     Nacional v Benfica -> Benfica (82% Pinnacle, avg 1.15) | pending (outside free window)
+  already booked    Sat 05 20:45 italy_serie_a              Napoli v Lecce -> Napoli (73% Pinnacle, avg 1.32)
+  OK @ 1.18   Sat 05 21:00 spain_la_liga              Barcelona v Celta Vigo -> Barcelona (83% Pinnacle, avg 1.15) | pending (outside free window)
+  already booked    Sun 06 14:00 denmark_superliga          FC Midtjylland v Silkeborg IF -> FC Midtjylland (75% Pinnacle, avg 1.26)
+  already booked    Sun 06 14:00 turkey_super_league        Besiktas JK v Samsunspor -> Besiktas JK (77% Pinnacle, avg 1.22)
+  already booked    Sun 06 16:30 switzerland_superleague    FC St Gallen v Grasshopper Zürich -> FC St Gallen (71% Pinnacle, avg 1.32)
+  OK @ 1.20   Sun 06 18:30 greece_super_league        PAOK Thessaloniki v Volos FC -> PAOK Thessaloniki (80% Pinnacle, avg 1.16) | pending (outside free window)
+  OK @ 1.36   Sun 06 19:30 germany_liga3              Alemannia Aachen v TSV Havelse -> Alemannia Aachen (70% Pinnacle, avg 1.31) | pending (outside free window)
+  already booked    Sun 06 20:45 italy_serie_a              AC Milan v Parma -> AC Milan (79% Pinnacle, avg 1.20)
+
+8 Tier 2 legs

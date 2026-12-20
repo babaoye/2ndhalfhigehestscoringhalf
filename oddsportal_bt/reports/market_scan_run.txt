@@ -1,0 +1,1367 @@
+250 SportyBet games in the modelled leagues
+  25/250 games priced
+  50/250 games priced
+  75/250 games priced
+  100/250 games priced
+  125/250 games priced
+  175/250 games priced
+  200/250 games priced
+  225/250 games priced
+
+73268 priced outcomes. Per market: SportyBet margin vs our chances, and how often an outcome looks like value
+                                          market outcomes  avg EV  EV>+5%  EV>+10%
+             70 1st half - Stoke City Over/Under        4   -4.1%      0%       0%
+                       64 1st Half - Draw No Bet      460   -4.8%      1%       0%
+                          20 NK Celje Over/Under        6   -4.9%     17%      17%
+                    20 Rayo Vallecano Over/Under        6   -5.0%      0%       0%
+                       86 2nd Half - Draw No Bet      460   -5.4%      2%       0%
+                   20 Fagiano Okayama Over/Under        6   -5.9%     17%       0%
+                         19 Marseille Over/Under       10   -6.2%      0%       0%
+                        20 Stoke City Over/Under        6   -6.2%      0%       0%
+           92 2nd Half - Garuda Yaksa Over/Under        2   -6.3%      0%       0%
+                             19 Mainz Over/Under       10   -6.4%      0%       0%
+                          74 1st Half - Odd/Even      460   -6.4%      1%       0%
+                                     26 Odd/Even      490   -6.5%      2%       1%
+                          94 2nd Half - Odd/Even      460   -6.5%      1%       0%
+               20 Nacional da Madeira Over/Under        6   -6.7%      0%       0%
+             92 2nd Half - Namungo FC Over/Under        2   -6.8%      0%       0%
+    92 2nd Half - Nacional da Madeira Over/Under        4   -6.8%      0%       0%
+                     63 1st Half - Double Chance      690   -6.8%      0%       0%
+                 20 Willem II Tilburg Over/Under        6   -6.8%      0%       0%
+                     85 2nd Half - Double Chance      690   -6.9%      0%       0%
+                 20 Genclerbirligi SK Over/Under        6   -6.9%     17%       0%
+    91 2nd Half - Trethomas Bluebirds Over/Under        2   -7.0%      0%       0%
+                              20 Lens Over/Under       10   -7.0%      0%       0%
+                    19 Viktoria Plzen Over/Under        6   -7.0%      0%       0%
+                            20 Wolves Over/Under       10   -7.1%      0%       0%
+                20 Santa Clara Azores Over/Under        8   -7.2%     12%       0%
+                        20 Wiliete SC Over/Under        4   -7.2%     25%       0%
+                      20 Union Berlin Over/Under        6   -7.2%      0%       0%
+                             95 2nd Half - GG/NG      460   -7.2%      2%       0%
+                        59 Both Halves Under 1.5      460   -7.3%      2%       0%
+                                        29 GG/NG      490   -7.3%      2%       0%
+                   20 KKS Lech Poznan Over/Under        6   -7.3%     17%       0%
+                    19 Kashiwa Reysol Over/Under        8   -7.3%      0%       0%
+           70 1st half - Garuda Yaksa Over/Under        2   -7.4%      0%       0%
+     70 1st half - Santa Clara Azores Over/Under        4   -7.4%      0%       0%
+        70 1st half - Fagiano Okayama Over/Under        4   -7.5%      0%       0%
+                           857 Draw or Under 2.5      418   -7.5%      1%       0%
+                     19 Moreirense FC Over/Under        6   -7.6%      0%       0%
+                              20 Safa Over/Under        6   -7.6%      0%       0%
+                  20 Bolton Wanderers Over/Under        6   -7.7%      0%       0%
+                                           1 1X2      735   -7.7%      7%       2%
+         91 2nd Half - Llantwit Major Over/Under        2   -7.7%      0%       0%
+          91 2nd Half - Pamba Jiji SC Over/Under        2   -7.7%      0%       0%
+                          19 FC Vaduz Over/Under        6   -7.8%      0%       0%
+                                  11 Draw No Bet      490   -7.8%      1%       0%
+         70 1st half - Rayo Vallecano Over/Under        4   -7.8%      0%       0%
+         92 2nd Half - Java United FC Over/Under        2   -7.8%      0%       0%
+      92 2nd Half - Charlton Athletic Over/Under        4   -7.8%      0%       0%
+                        20 PSS Sleman Over/Under        2   -7.8%      0%       0%
+               92 2nd Half - FK Kapaz Over/Under        2   -7.8%      0%       0%
+               54 Away Team Highest Scoring Half      690   -7.8%      4%       1%
+          91 2nd Half - Jong KRC Genk Over/Under        2   -7.8%      0%       0%
+         92 2nd Half - Rayo Vallecano Over/Under        4   -7.8%      0%       0%
+                               60 1st Half - 1X2      690   -7.9%      2%       1%
+                                  861 Draw or GG      418   -7.9%      1%       0%
+                     864 Draw or Any Clean Sheet      418   -7.9%      1%       0%
+               92 2nd Half - NK Celje Over/Under        4   -7.9%      0%       0%
+         91 2nd Half - Viktoria Plzen Over/Under        4   -7.9%      0%       0%
+         19 Patro Eisden Maasmechelen Over/Under        2   -7.9%      0%       0%
+                   20 Athletic Bilbao Over/Under       10   -8.0%      0%       0%
+                                10 Double Chance      735   -8.0%      0%       0%
+            20 RSC Anderlecht Futures Over/Under        2   -8.0%      0%       0%
+                 19 FC Urartu Yerevan Over/Under        2   -8.0%      0%       0%
+                       20 Dewa United Over/Under        2   -8.0%      0%       0%
+        91 2nd Half - Carmarthen Town Over/Under        2   -8.0%      0%       0%
+                       19 Bali United Over/Under        2   -8.0%      0%       0%
+               53 Home Team Highest Scoring Half      690   -8.0%      3%       0%
+69 1st half - Patro Eisden Maasmechelen Over/Und        2   -8.0%      0%       0%
+                  91 2nd Half - Mainz Over/Under        6   -8.1%      0%       0%
+                      19 Bala Town FC Over/Under        2   -8.1%      0%       0%
+                   19 Psim Yogyakarta Over/Under        2   -8.1%      0%       0%
+               19 Trethomas Bluebirds Over/Under        2   -8.1%      0%       0%
+                    19 Llantwit Major Over/Under        2   -8.1%      0%       0%
+                      19 Denbigh Town Over/Under        2   -8.1%      0%       0%
+                         20 Cesena FC Over/Under        6   -8.1%      0%       0%
+                     19 Jong KRC Genk Over/Under        2   -8.1%      0%       0%
+           91 2nd Half - Denbigh Town Over/Under        2   -8.2%      0%       0%
+            19 Caerphilly Athletic FC Over/Under        2   -8.2%      0%       0%
+                         52 Highest Scoring Half      690   -8.2%      2%       0%
+                     19 Madura United Over/Under        2   -8.2%      0%       0%
+                865 Away Team or Any Clean Sheet      418   -8.2%      1%       0%
+                          19 Club NXT Over/Under        2   -8.2%      0%       0%
+                      19 FC Groningen Over/Under       10   -8.2%      0%       0%
+                     20 Treowen Stars Over/Under        2   -8.2%      0%       0%
+                         20 KAS Eupen Over/Under        2   -8.2%      0%       0%
+            69 1st half - Bali United Over/Under        2   -8.2%      0%       0%
+                        90 2nd Half - Over/Under     2174   -8.3%      2%       0%
+                   20 Ynyshir Albions Over/Under        2   -8.3%      0%       0%
+    91 2nd Half - Balestier Khalsa FC Over/Under        2   -8.3%      0%       0%
+             76 1st Half - Home Team Clean Sheet      460   -8.3%      2%       0%
+                       19 Southampton Over/Under        8   -8.3%     12%      12%
+              20 Leyton Orient London Over/Under        6   -8.4%      0%       0%
+         70 1st half - FC Alverca SAD Over/Under        4   -8.4%      0%       0%
+                863 Home Team or Any Clean Sheet      418   -8.4%      1%       0%
+                70 1st half - Chelsea Over/Under        4   -8.4%      0%       0%
+                     20 Caerau Ely FC Over/Under        2   -8.4%      0%       0%
+              91 2nd Half - Marseille Over/Under        6   -8.5%      0%       0%
+           19 Grasshopper Club Zurich Over/Under        6   -8.5%      0%       0%
+               19 Aberystwyth Town FC Over/Under        2   -8.5%      0%       0%
+            20 ACS Champions FC Arges Over/Under        6   -8.5%      0%       0%
+          70 1st half - Treowen Stars Over/Under        2   -8.5%      0%       0%
+                   19 Persija Jakarta Over/Under        2   -8.5%      0%       0%
+             19 Isenmulang Kalteng FC Over/Under        2   -8.5%      0%       0%
+     92 2nd Half - Pontardawe Town FC Over/Under        2   -8.5%      0%       0%
+    92 2nd Half - FC Van Charentsavan Over/Under        2   -8.6%      0%       0%
+             77 1st Half - Away Team Clean Sheet      460   -8.6%      0%       0%
+                               83 2nd Half - 1X2      690   -8.6%      4%       1%
+                 20 Hougang United FC Over/Under        2   -8.6%     50%       0%
+        92 2nd Half - Athletic Bilbao Over/Under        6   -8.6%      0%       0%
+                   20 Persijap Jepara Over/Under        2   -8.6%      0%       0%
+                   19 Newport City FC Over/Under        2   -8.6%      0%       0%
+                          20 FK Kapaz Over/Under        2   -8.6%      0%       0%
+     19 CPD Dinas Bangor City 1876 FC Over/Under        2   -8.6%      0%       0%
+              91 2nd Half - Afan Lido Over/Under        2   -8.6%      0%       0%
+           69 1st half - Gaziantep FK Over/Under        4   -8.6%      0%       0%
+        92 2nd Half - KKS Lech Poznan Over/Under        4   -8.7%      0%       0%
+               20 Araz Nakhchivan PFK Over/Under        2   -8.7%      0%       0%
+                   19 Jong FC Utrecht Over/Under        6   -8.7%      0%       0%
+         70 1st half - Al Ittifaq BHR Over/Under        2   -8.7%      0%       0%
+     20 Koninklijke Lierse Sportkring Over/Under        2   -8.7%      0%       0%
+                   92 2nd Half - Safa Over/Under        2   -8.7%      0%       0%
+                      20 Garuda Yaksa Over/Under        2   -8.7%     50%       0%
+                     19 Sabah Masazir Over/Under        2   -8.7%      0%       0%
+                              19 Aali Over/Under        2   -8.7%      0%       0%
+             96 2nd Half - Home Team Clean Sheet      460   -8.7%      1%       0%
+                          20 MC Alger Over/Under        4   -8.7%      0%       0%
+                       19 Turan Tovuz Over/Under        2   -8.7%      0%       0%
+              70 1st half - Konyaspor Over/Under        4   -8.7%      0%       0%
+      92 2nd Half - Mold Alexandra FC Over/Under        2   -8.7%      0%       0%
+                      20 Pure Swansea Over/Under        2   -8.7%      0%       0%
+                20 Brickfield Rangers Over/Under        2   -8.7%      0%       0%
+    92 2nd Half - Sanfrecce Hiroshima Over/Under        6   -8.7%      0%       0%
+             70 1st half - PSS Sleman Over/Under        2   -8.8%      0%       0%
+       92 2nd Half - Bolton Wanderers Over/Under        4   -8.8%      0%       0%
+                        20 SCR Altach Over/Under        6   -8.8%      0%       0%
+                         19 VVV Venlo Over/Under        6   -8.8%      0%       0%
+                         19 Malaga CF Over/Under        6   -8.8%      0%       0%
+                 20 Al-Ahli SC Manama Over/Under        2   -8.8%      0%       0%
+                70 1st half - Zira FK Over/Under        2   -8.8%      0%       0%
+              69 1st half - Afan Lido Over/Under        2   -8.8%      0%       0%
+             91 2nd Half - East Riffa Over/Under        2   -8.8%      0%       0%
+91 2nd Half - CPD Dinas Bangor City 1876 FC Over        2   -8.8%      0%       0%
+      70 1st half - Hougang United FC Over/Under        2   -8.8%      0%       0%
+            70 1st half - Manama Club Over/Under        2   -8.8%      0%       0%
+                       20 Tenerife CD Over/Under        6   -8.9%      0%       0%
+       70 1st half - FC Shirak Gyumri Over/Under        2   -8.9%      0%       0%
+               19 Balestier Khalsa FC Over/Under        2   -8.9%      0%       0%
+                             19 Celta Over/Under        6   -8.9%      0%       0%
+                  20 PFC Levski Sofia Over/Under        6   -8.9%      0%       0%
+            92 2nd Half - Manama Club Over/Under        2   -8.9%      0%       0%
+                   92 2nd Half - Lens Over/Under        6   -8.9%      0%       0%
+       70 1st half - Bolton Wanderers Over/Under        4   -8.9%      0%       0%
+           92 2nd Half - Parma Calcio Over/Under        4   -8.9%      0%       0%
+         92 2nd Half - Baglan Dragons Over/Under        2   -8.9%      0%       0%
+        70 1st half - Pontypridd Town Over/Under        2   -8.9%      0%       0%
+91 2nd Half - Patro Eisden Maasmechelen Over/Und        2   -8.9%      0%       0%
+             97 2nd Half - Away Team Clean Sheet      460   -8.9%      0%       0%
+        70 1st half - Ynyshir Albions Over/Under        2   -9.0%      0%       0%
+   91 2nd Half - Royal Francs Borains Over/Under        2   -9.0%      0%       0%
+ 70 1st half - RSC Anderlecht Futures Over/Under        2   -9.0%      0%       0%
+      70 1st half - Mold Alexandra FC Over/Under        2   -9.0%      0%       0%
+        92 2nd Half - Pontypridd Town Over/Under        2   -9.0%      0%       0%
+              69 1st half - Imisli FK Over/Under        2   -9.0%      0%       0%
+                         19 Afan Lido Over/Under        2   -9.0%      0%       0%
+92 2nd Half - Koninklijke Lierse Sportkring Over        2   -9.0%      0%       0%
+                      900984 Goal in Both Halves      222   -9.0%      1%       0%
+                   91 2nd Half - Aali Over/Under        2   -9.0%      0%       0%
+           70 1st half - Pure Swansea Over/Under        2   -9.0%      0%       0%
+                            19 Angers Over/Under        6   -9.0%      0%       0%
+92 2nd Half - Bhayangkara Presisi Lampung FC Ove        2   -9.0%      0%       0%
+            91 2nd Half - Cavalier FC Over/Under        2   -9.0%      0%       0%
+          69 1st half - Madura United Over/Under        2   -9.0%      0%       0%
+      70 1st half - Genclerbirligi SK Over/Under        4   -9.0%      0%       0%
+70 1st half - Koninklijke Lierse Sportkring Over        2   -9.0%      0%       0%
+          69 1st half - Pamba Jiji SC Over/Under        2   -9.0%      0%       0%
+           91 2nd Half - Malkiya Club Over/Under        2   -9.0%      0%       0%
+            70 1st half - Dewa United Over/Under        2   -9.0%      0%       0%
+              69 1st half - FC Syunik Over/Under        2   -9.0%      0%       0%
+                   70 1st half - Lens Over/Under        6   -9.0%      0%       0%
+    70 1st half - FC Van Charentsavan Over/Under        2   -9.1%      0%       0%
+         70 1st half - Java United FC Over/Under        2   -9.1%      0%       0%
+               69 1st half - Club NXT Over/Under        2   -9.1%      0%       0%
+             70 1st half - Namungo FC Over/Under        2   -9.1%      0%       0%
+   69 1st half - Royal Francs Borains Over/Under        2   -9.1%      0%       0%
+       92 2nd Half - FC Shirak Gyumri Over/Under        2   -9.1%      0%       0%
+             91 2nd Half - Sitra Club Over/Under        2   -9.1%      0%       0%
+          91 2nd Half - Llanelli Town Over/Under        2   -9.1%      0%       0%
+                   70 1st half - Safa Over/Under        2   -9.1%      0%       0%
+                    20 Mansfield Town Over/Under        6   -9.1%      0%       0%
+          70 1st half - Caerau Ely FC Over/Under        2   -9.1%      0%       0%
+           69 1st half - Denbigh Town Over/Under        2   -9.1%      0%       0%
+                     19 Llanelli Town Over/Under        2   -9.1%      0%       0%
+    70 1st half - Araz Nakhchivan PFK Over/Under        2   -9.1%      0%       0%
+             92 2nd Half - PSS Sleman Over/Under        2   -9.2%      0%       0%
+                       93 2nd Half - Exact Goals      690   -9.2%      3%       1%
+                   20 Heracles Almelo Over/Under        6   -9.2%     17%       0%
+       92 2nd Half - Jeugd KAA Gent B Over/Under        2   -9.2%      0%       0%
+        70 1st half - Portmore United Over/Under        2   -9.2%      0%       0%
+         69 1st half - Llantwit Major Over/Under        2   -9.2%      0%       0%
+      92 2nd Half - Al-Ahli SC Manama Over/Under        2   -9.2%      0%       0%
+           69 1st half - PSM Makassar Over/Under        2   -9.2%      0%       0%
+                            858 Away or Over 2.5      418   -9.2%      2%       0%
+           91 2nd Half - PSM Makassar Over/Under        2   -9.2%      0%       0%
+        69 1st half - Psim Yogyakarta Over/Under        2   -9.2%      0%       0%
+                 20 Mold Alexandra FC Over/Under        2   -9.2%      0%       0%
+                  91 2nd Half - Celta Over/Under        4   -9.2%      0%       0%
+                      19 Leeds United Over/Under       10   -9.2%      0%       0%
+     70 1st half - Brickfield Rangers Over/Under        2   -9.2%      0%       0%
+                 70 1st half - Wolves Over/Under        6   -9.2%      0%       0%
+              70 1st half - KAS Eupen Over/Under        2   -9.2%      0%       0%
+                70 1st half - Caersws Over/Under        2   -9.2%      0%       0%
+                20 Pontardawe Town FC Over/Under        2   -9.2%      0%       0%
+                20 Urawa Red Diamonds Over/Under        8   -9.3%      0%       0%
+                  20 FC Shirak Gyumri Over/Under        2   -9.3%      0%       0%
+     70 1st half - Pontardawe Town FC Over/Under        2   -9.3%      0%       0%
+          91 2nd Half - Sabah Masazir Over/Under        2   -9.3%      0%       0%
+                           859 Away or Under 2.5      418   -9.3%      0%       0%
+      92 2nd Half - Hougang United FC Over/Under        2   -9.3%      0%       0%
+        69 1st half - Newport City FC Over/Under        2   -9.3%      0%       0%
+               19 Maccabi Tel Aviv FC Over/Under        6   -9.3%      0%       0%
+         69 1st half - Kashiwa Reysol Over/Under        4   -9.3%      0%       0%
+   92 2nd Half - Tanjong Pagar United Over/Under        2   -9.3%      0%       0%
+                        68 1st Half - Over/Under     2156   -9.3%      1%       0%
+              19 Royal Francs Borains Over/Under        2   -9.3%      0%       0%
+                      20 Portadown FC Over/Under        6   -9.4%      0%       0%
+               70 1st half - FK Kapaz Over/Under        2   -9.4%      0%       0%
+            20 FC Chernomorets Odessa Over/Under        4   -9.4%      0%       0%
+        69 1st half - Carmarthen Town Over/Under        2   -9.4%      0%       0%
+69 1st half - CPD Dinas Bangor City 1876 FC Over        2   -9.4%      0%       0%
+    69 1st half - Aberystwyth Town FC Over/Under        2   -9.4%      0%       0%
+                   19 Carmarthen Town Over/Under        2   -9.4%      0%       0%
+                       20 Mumbai City Over/Under        6   -9.4%      0%       0%
+                             75 1st Half - GG/NG      460   -9.4%      1%       0%
+                92 2nd Half - Caersws Over/Under        2   -9.4%      0%       0%
+             69 1st half - Sitra Club Over/Under        2   -9.4%      0%       0%
+                          19 Elche CF Over/Under        6   -9.4%      0%       0%
+ 69 1st half - Caerphilly Athletic FC Over/Under        2   -9.4%      0%       0%
+           69 1st half - Bala Town FC Over/Under        2   -9.4%      0%       0%
+                             20 Milan Over/Under        8   -9.4%      0%       0%
+                 92 2nd Half - Wolves Over/Under        6   -9.4%      0%       0%
+                            856 Draw or Over 2.5      418   -9.4%      1%       0%
+    69 1st half - Balestier Khalsa FC Over/Under        2   -9.4%      0%       0%
+                         20 Konyaspor Over/Under        8   -9.4%      0%       0%
+           91 2nd Half - Leeds United Over/Under        6   -9.5%      0%       0%
+        92 2nd Half - Persijap Jepara Over/Under        2   -9.5%      0%       0%
+               70 1st half - Al Riffa Over/Under        2   -9.5%      0%       0%
+       69 1st half - Neftchi Baku PFC Over/Under        2   -9.5%      0%       0%
+      69 1st half - FC Urartu Yerevan Over/Under        2   -9.5%      0%       0%
+                      19 KF Malisheva Over/Under        2   -9.5%      0%       0%
+                    20 Al Ittifaq BHR Over/Under        6   -9.5%      0%       0%
+          69 1st half - Jong KRC Genk Over/Under        2   -9.5%      0%       0%
+                 20 FK Akron Tolyatti Over/Under        6   -9.5%      0%       0%
+  91 2nd Half - Isenmulang Kalteng FC Over/Under        2   -9.6%      0%       0%
+           92 2nd Half - Huddersfield Over/Under        6   -9.6%      0%       0%
+                      855 Home Team or Under 2.5      418   -9.6%      1%       0%
+                 91 2nd Half - Angers Over/Under        4   -9.6%      0%       0%
+                92 2nd Half - Norwich Over/Under        6   -9.6%      0%       0%
+          92 2nd Half - Caerau Ely FC Over/Under        2   -9.6%      0%       0%
+                         20 Barnet FC Over/Under        6   -9.6%      0%       0%
+        70 1st half - Persijap Jepara Over/Under        2   -9.6%      0%       0%
+                    20 Java United FC Over/Under        2   -9.6%      0%       0%
+                92 2nd Half - Zira FK Over/Under        2   -9.6%      0%       0%
+                70 1st half - Norwich Over/Under        6   -9.6%      0%       0%
+                  70 1st half - Milan Over/Under        4   -9.7%     25%       0%
+         92 2nd Half - Al Ittifaq BHR Over/Under        2   -9.7%      0%       0%
+       92 2nd Half - Middlesbrough FC Over/Under        6   -9.7%      0%       0%
+                     20 Persepolis FC Over/Under        2   -9.7%      0%       0%
+      92 2nd Half - Willem II Tilburg Over/Under        4   -9.7%      0%       0%
+          91 2nd Half - Madura United Over/Under        2   -9.7%      0%       0%
+                        19 Sitra Club Over/Under        2   -9.7%      0%       0%
+    69 1st half - Trethomas Bluebirds Over/Under        2   -9.7%      0%       0%
+ 91 2nd Half - Caerphilly Athletic FC Over/Under        2   -9.7%      0%       0%
+          69 1st half - Sabah Masazir Over/Under        2   -9.7%      0%       0%
+             69 1st half - East Riffa Over/Under        2   -9.7%      0%       0%
+                        20 Namungo FC Over/Under        6   -9.7%      0%       0%
+              91 2nd Half - Imisli FK Over/Under        2   -9.8%      0%       0%
+            69 1st half - Turan Tovuz Over/Under        2   -9.8%      0%       0%
+  69 1st half - Isenmulang Kalteng FC Over/Under        2   -9.8%      0%       0%
+          69 1st half - Moreirense FC Over/Under        4   -9.8%     25%       0%
+                          20 CFR Cluj Over/Under        6   -9.8%      0%       0%
+                         19 Imisli FK Over/Under        6   -9.8%      0%       0%
+                     19 Chennaiyin FC Over/Under        6   -9.8%      0%       0%
+           70 1st half - Cerezo Osaka Over/Under        4   -9.8%      0%       0%
+              91 2nd Half - FC Syunik Over/Under        2   -9.8%      0%       0%
+                          20 Africain Over/Under        6   -9.8%      0%       0%
+            69 1st half - Cavalier FC Over/Under        2   -9.8%      0%       0%
+                                   18 Over/Under     3766   -9.8%      2%       1%
+   70 1st half - Tanjong Pagar United Over/Under        2   -9.8%      0%       0%
+             91 2nd Half - Venezia FC Over/Under        4   -9.8%      0%       0%
+               19 Peterborough United Over/Under        8   -9.8%      0%       0%
+                     20 Al-Taawoun FC Over/Under        6   -9.8%      0%       0%
+          70 1st half - Sheffield Utd Over/Under        4   -9.8%      0%       0%
+                         19 FC Syunik Over/Under        6   -9.8%      0%       0%
+                  19 Blackburn Rovers Over/Under        8   -9.8%      0%       0%
+                             20 Lazio Over/Under        8   -9.8%      0%       0%
+          69 1st half - Llanelli Town Over/Under        2   -9.9%      0%       0%
+           69 1st half - Malkiya Club Over/Under        2   -9.9%      0%       0%
+                           20 Norwich Over/Under       10   -9.9%      0%       0%
+                   19 AL Tadamon Sour Over/Under        2   -9.9%      0%       0%
+    20 Bhayangkara Presisi Lampung FC Over/Under        2   -9.9%      0%       0%
+      92 2nd Half - Genclerbirligi SK Over/Under        4   -9.9%      0%       0%
+                    19 Grazer AK 1902 Over/Under        6   -9.9%      0%       0%
+        91 2nd Half - Psim Yogyakarta Over/Under        2   -9.9%      0%       0%
+               91 2nd Half - Club NXT Over/Under        2   -9.9%      0%       0%
+               69 1st half - Salzburg Over/Under        6   -9.9%      0%       0%
+                         19 NAC Breda Over/Under        6   -9.9%      0%       0%
+                       854 Home Team or Over 2.5      418   -9.9%      1%       0%
+                  20 AC Goianiense GO Over/Under        6   -9.9%      0%       0%
+                   19 SC FC Voluntari Over/Under        6   -9.9%      0%       0%
+                   19 Crewe Alexandra Over/Under        6  -10.0%      0%       0%
+        92 2nd Half - Fagiano Okayama Over/Under        4  -10.0%      0%       0%
+        70 1st half - Athletic Bilbao Over/Under        6  -10.0%      0%       0%
+                    19 Real Salt Lake Over/Under        8  -10.0%      0%       0%
+                      19 PSM Makassar Over/Under        2  -10.0%      0%       0%
+                         19 FK Buxoro Over/Under        2  -10.0%      0%       0%
+       91 2nd Half - Al Ahli Saudi FC Over/Under        6  -10.0%      0%       0%
+             20 FK Vojvodina Novi Sad Over/Under        6  -10.0%      0%       0%
+      70 1st half - Al-Ahli SC Manama Over/Under        2  -10.0%      0%       0%
+                   20 PAE PS Kalamata Over/Under        6  -10.1%      0%       0%
+                          20 KF Llapi Over/Under        2  -10.1%      0%       0%
+          91 2nd Half - Werder Bremen Over/Under        6  -10.1%      0%       0%
+                    19 Real Native FC Over/Under        2  -10.1%      0%       0%
+                          20 Lions FC Over/Under        2  -10.1%      0%       0%
+                    19 Aluminium Arak Over/Under        2  -10.1%      0%       0%
+                70 1st half - Schalke Over/Under        4  -10.1%      0%       0%
+              91 2nd Half - Frosinone Over/Under        6  -10.1%      0%       0%
+               20 PFK Mash AL Mubarek Over/Under        2  -10.1%      0%       0%
+                     19 AFC Wimbledon Over/Under        8  -10.1%      0%       0%
+                  19 Ballymena United Over/Under        6  -10.1%      0%       0%
+                  91 2nd Half - Betis Over/Under        6  -10.1%      0%       0%
+              20 Panaitolikos Agrinio Over/Under        6  -10.1%      0%       0%
+           91 2nd Half - FC Groningen Over/Under        6  -10.1%      0%       0%
+                 51 Away Team to Win Either Half      418  -10.2%      1%       0%
+                         20 FC Vizela Over/Under        6  -10.2%      0%       0%
+    92 2nd Half - Araz Nakhchivan PFK Over/Under        2  -10.2%      0%       0%
+69 1st half - Geylang International FC Over/Unde        2  -10.2%      0%       0%
+                   19 Shrewsbury Town Over/Under        6  -10.2%      0%       0%
+                        20 FC Andorra Over/Under        6  -10.2%      0%       0%
+        69 1st half - Sao Paulo FC SP Over/Under        6  -10.2%      0%       0%
+                          20 Al Riffa Over/Under        2  -10.2%      0%       0%
+            56 Home Team to Score In Both Halves      460  -10.2%      0%       0%
+         70 1st half - Baglan Dragons Over/Under        2  -10.2%      0%       0%
+                      20 Grimsby Town Over/Under        6  -10.3%      0%       0%
+              91 2nd Half - Leicester Over/Under        6  -10.3%      0%       0%
+                      19 Coleraine FC Over/Under        6  -10.3%      0%       0%
+        92 2nd Half - Ynyshir Albions Over/Under        2  -10.3%      0%       0%
+           92 2nd Half - Union Berlin Over/Under        4  -10.3%      0%       0%
+                  19 Carrarese Calcio Over/Under        6  -10.3%      0%       0%
+             20 Churchill Brothers SC Over/Under        6  -10.3%      0%       0%
+                      20 Blackpool FC Over/Under        6  -10.3%      0%       0%
+                70 1st half - Watford Over/Under        4  -10.3%      0%       0%
+                    20 Baglan Dragons Over/Under        2  -10.3%      0%       0%
+                   19 Kashima Antlers Over/Under       10  -10.3%      0%       0%
+                         19 Frosinone Over/Under       10  -10.4%      0%       0%
+                             20 Basel Over/Under        6  -10.4%      0%       0%
+                    19 Bristol Rovers Over/Under        6  -10.4%      0%       0%
+               69 1st half - Elche CF Over/Under        4  -10.4%      0%       0%
+            20 Pretoria University FC Over/Under        2  -10.4%      0%       0%
+           20 Kelantan Red Warrior FC Over/Under        2  -10.4%      0%       0%
+                       71 1st Half - Exact Goals      920  -10.4%      5%       1%
+                         19 Paderborn Over/Under        8  -10.4%      0%       0%
+               19 Ethiopian Coffee SC Over/Under        2  -10.4%      0%       0%
+            91 2nd Half - Turan Tovuz Over/Under        2  -10.4%      0%       0%
+       70 1st half - Bayer Leverkusen Over/Under        6  -10.4%      0%       0%
+        91 2nd Half - Newport City FC Over/Under        2  -10.4%      0%       0%
+                             19 Betis Over/Under       10  -10.5%      0%       0%
+                     20 Coventry City Over/Under        6  -10.5%      0%       0%
+                    20 Vitesse Arnhem Over/Under        6  -10.5%      0%       0%
+              19 FK Partizan Belgrade Over/Under        6  -10.5%      0%       0%
+                      19 Gaziantep FK Over/Under        8  -10.5%      0%       0%
+                    20 Almere City FC Over/Under        6  -10.5%      0%       0%
+        69 1st half - Persija Jakarta Over/Under        2  -10.5%      0%       0%
+                           20 Watford Over/Under        8  -10.5%      0%       0%
+                   19 Jong AZ Alkmaar Over/Under        6  -10.5%      0%       0%
+              92 2nd Half - KAS Eupen Over/Under        2  -10.5%      0%       0%
+    91 2nd Half - Aberystwyth Town FC Over/Under        2  -10.5%      0%       0%
+91 2nd Half - Geylang International FC Over/Unde        2  -10.6%      0%       0%
+                        19 Nottingham Over/Under        8  -10.6%      0%       0%
+                         19 FC Arouca Over/Under       10  -10.6%      0%       0%
+                          20 Larne FC Over/Under        6  -10.6%      0%       0%
+                     20 Halaba Ketema Over/Under        2  -10.6%      0%       0%
+                20 Cardiff Draconians Over/Under        2  -10.6%      0%       0%
+     70 1st half - Cardiff Draconians Over/Under        2  -10.6%      0%       0%
+ 92 2nd Half - RSC Anderlecht Futures Over/Under        2  -10.6%      0%       0%
+       92 2nd Half - PFC Levski Sofia Over/Under        4  -10.6%      0%       0%
+                      20 RKC Waalwijk Over/Under        6  -10.6%      0%       0%
+                   20 Atletico Madrid Over/Under       10  -10.6%      0%       0%
+               19 Sheffield Wednesday Over/Under        8  -10.7%      0%       0%
+                       20 Manama Club Over/Under        6  -10.7%      0%       0%
+              91 2nd Half - FC Arouca Over/Under        6  -10.7%      0%       0%
+70 1st half - Bhayangkara Presisi Lampung FC Ove        2  -10.7%      0%       0%
+                      20 Cerezo Osaka Over/Under        8  -10.7%      0%       0%
+                    19 MVV Maastricht Over/Under        6  -10.7%      0%       0%
+     20 Hapoel Ironi Kiryat Shmona FC Over/Under        6  -10.7%      0%       0%
+                  91 2nd Half - Luton Over/Under        6  -10.7%     17%       0%
+                          19 FC Emmen Over/Under        6  -10.7%      0%       0%
+                 50 Home Team to Win Either Half      418  -10.7%      0%       0%
+               91 2nd Half - Salzburg Over/Under        6  -10.7%      0%       0%
+                         20 Burgos CF Over/Under        6  -10.7%      0%       0%
+          19 Geylang International FC Over/Under        6  -10.7%      0%       0%
+        91 2nd Half - Birmingham City Over/Under        6  -10.8%      0%       0%
+                         20 UD Leiria Over/Under        6  -10.8%      0%       0%
+                      20 York City FC Over/Under        6  -10.8%      0%       0%
+                        19 Bromley FC Over/Under        8  -10.8%      0%       0%
+                  19 Fotbal Club FCSB Over/Under        6  -10.8%      0%       0%
+                        20 FC Imabari Over/Under        6  -10.8%      0%       0%
+   91 2nd Half - West Bromwich Albion Over/Under        6  -10.9%      0%       0%
+                  20 Dungannon Swifts Over/Under        6  -10.9%      0%       0%
+                  20 Racing Santander Over/Under        8  -10.9%      0%       0%
+  69 1st half - Academico de Viseu FC Over/Under        4  -10.9%      0%       0%
+                19 Ascoli Calcio 1898 Over/Under        6  -10.9%      0%       0%
+                    19 FK Kokand 1912 Over/Under        2  -10.9%      0%       0%
+                    20 Virtus Entella Over/Under        6  -10.9%      0%       0%
+      91 2nd Half - FC Urartu Yerevan Over/Under        2  -10.9%      0%       0%
+                   20 FK Radnicki Nis Over/Under        6  -10.9%      0%       0%
+                  19 Al Ahli Saudi FC Over/Under       10  -11.0%      0%       0%
+        92 2nd Half - Portmore United Over/Under        2  -11.0%      0%       0%
+                            20 Girona Over/Under        6  -11.0%      0%       0%
+                19 Limavady United FC Over/Under        6  -11.0%      0%       0%
+                         58 Both Halves Over 1.5      460  -11.0%      1%       0%
+                         20 FC Zurich Over/Under        6  -11.0%      0%       0%
+                      19 Lincoln City Over/Under        6  -11.0%      0%       0%
+              19 West Bromwich Albion Over/Under       10  -11.0%      0%       0%
+                     19 Werder Bremen Over/Under       10  -11.0%      0%       0%
+                           20 Benfica Over/Under       10  -11.0%      0%       0%
+          20 Malavan Bandar Anzali FC Over/Under        2  -11.0%      0%       0%
+               19 FC Livyi Bereh Kyiv Over/Under        6  -11.0%      0%       0%
+                             862 Away Team or GG      418  -11.0%      1%       0%
+       92 2nd Half - Bayer Leverkusen Over/Under        6  -11.0%      0%       0%
+                      20 Hibernian FC Over/Under        8  -11.0%      0%       0%
+     20 ACS Sepsi OSK Sfantu Gheorghe Over/Under        6  -11.0%      0%       0%
+                      19 Ipswich Town Over/Under        8  -11.0%      0%       0%
+  69 1st half - Ferencvarosi Budapest Over/Under        6  -11.1%      0%       0%
+        19 FC Corvinul Hunedoara 1921 Over/Under        6  -11.1%      0%       0%
+     92 2nd Half - Cardiff Draconians Over/Under        2  -11.1%      0%       0%
+                   19 Hapoel Haifa FC Over/Under        6  -11.1%      0%       0%
+                20 FC Farul Constanta Over/Under        6  -11.1%      0%       0%
+              91 2nd Half - Malaga CF Over/Under        4  -11.1%      0%       0%
+                       20 Juve Stabia Over/Under        6  -11.1%      0%       0%
+            92 2nd Half - Broendby IF Over/Under        6  -11.1%      0%       0%
+     92 2nd Half - Brickfield Rangers Over/Under        2  -11.1%      0%       0%
+                         19 Stuttgart Over/Under       10  -11.1%      0%       0%
+               20 Eintracht Frankfurt Over/Under        8  -11.2%     25%      25%
+                  19 Kyoto Sanga F.C. Over/Under        8  -11.2%      0%       0%
+       92 2nd Half - Maccabi Haifa FC Over/Under        6  -11.2%      0%       0%
+               20 FC Van Charentsavan Over/Under        6  -11.2%      0%       0%
+                   19 FK Austria Wien Over/Under        6  -11.2%      0%       0%
+                        20 Leixoes SC Over/Under        6  -11.2%      0%       0%
+        91 2nd Half - Persija Jakarta Over/Under        2  -11.2%      0%       0%
+                  20 FC Zorya Luhansk Over/Under        6  -11.2%      0%       0%
+                      20 Bristol City Over/Under        6  -11.3%      0%       0%
+            92 2nd Half - Dewa United Over/Under        2  -11.3%      0%       0%
+         69 1st half - Viktoria Plzen Over/Under        4  -11.3%      0%       0%
+                   19 Birmingham City Over/Under       10  -11.3%      0%       0%
+                   20 Oldham Athletic Over/Under        6  -11.3%      0%       0%
+                       19 KFC Komarno Over/Under        6  -11.3%      0%       0%
+           91 2nd Half - Bala Town FC Over/Under        2  -11.3%      0%       0%
+                   69 1st half - Aali Over/Under        2  -11.3%      0%       0%
+                 19 Albacete Balompie Over/Under        6  -11.3%      0%       0%
+          92 2nd Half - Bayern Munich Over/Under        6  -11.3%      0%       0%
+             91 2nd Half - Samsunspor Over/Under        6  -11.3%      0%       0%
+                   19 RB Omiya Ardija Over/Under        6  -11.3%      0%       0%
+             92 2nd Half - Stoke City Over/Under        4  -11.3%      0%       0%
+                           20 Schalke Over/Under        8  -11.3%      0%       0%
+                           20 Burnley Over/Under        8  -11.3%     12%       0%
+                    20 Ironi Tiberias Over/Under        6  -11.3%      0%       0%
+                  20 Portimonense SAD Over/Under        6  -11.4%      0%       0%
+                   19 Shimizu S-Pulse Over/Under        6  -11.4%      0%       0%
+                        19 Las Palmas Over/Under        6  -11.4%      0%       0%
+                      19 Rochdale AFC Over/Under        6  -11.4%      0%       0%
+           92 2nd Half - Pure Swansea Over/Under        2  -11.4%      0%       0%
+       91 2nd Half - Neftchi Baku PFC Over/Under        2  -11.4%      0%       0%
+             69 1st half - Heidenheim Over/Under        6  -11.4%      0%       0%
+               70 1st half - NK Celje Over/Under        4  -11.4%      0%       0%
+        92 2nd Half - Atletico Madrid Over/Under        6  -11.4%      0%       0%
+                20 Accrington Stanley Over/Under        6  -11.4%      0%       0%
+      92 2nd Half - FC Ararat-Armenia Over/Under        4  -11.4%      0%       0%
+                   20 Kolos Kovalivka Over/Under        6  -11.4%      0%       0%
+             69 1st half - Olympiacos Over/Under        4  -11.4%      0%       0%
+                         19 Paykan FC Over/Under        2  -11.4%      0%       0%
+                            19 Empoli Over/Under        6  -11.4%      0%       0%
+                    20 MFK Ruzomberok Over/Under        6  -11.4%      0%       0%
+                           20 Caersws Over/Under        2  -11.5%      0%       0%
+                70 1st half - Bologna Over/Under        4  -11.5%      0%       0%
+          91 2nd Half - PSV Eindhoven Over/Under        6  -11.5%     17%       0%
+      91 2nd Half - Besiktas Istanbul Over/Under        6  -11.5%      0%       0%
+                          19 Salzburg Over/Under       10  -11.5%     10%      10%
+               91 2nd Half - West Ham Over/Under        6  -11.5%      0%       0%
+                      19 L.R. Vicenza Over/Under        6  -11.5%      0%       0%
+            91 2nd Half - Bali United Over/Under        2  -11.5%      0%       0%
+                   20 Cliftonville FC Over/Under        6  -11.5%      0%       0%
+                 19 Colchester United Over/Under        6  -11.5%      0%       0%
+                 91 2nd Half - Hertha Over/Under        6  -11.6%      0%       0%
+                 91 2nd Half - Torino Over/Under        4  -11.6%      0%       0%
+                  20 Maccabi Haifa FC Over/Under        6  -11.6%      0%       0%
+                  20 JEF United Chiba Over/Under        6  -11.6%      0%       0%
+                      19 FC Dordrecht Over/Under        6  -11.6%      0%       0%
+                69 1st half - Levante Over/Under        6  -11.6%      0%       0%
+           70 1st half - Union Berlin Over/Under        4  -11.6%      0%       0%
+                 20 Maghreb AS de Fes Over/Under        4  -11.6%      0%       0%
+            57 Away Team to Score In Both Halves      460  -11.6%      0%       0%
+                  19 Neftchi Baku PFC Over/Under        6  -11.6%      0%       0%
+              19 Broadmeadow Magic FC Over/Under        2  -11.6%      0%       0%
+                92 2nd Half - Benfica Over/Under        6  -11.7%      0%       0%
+     92 2nd Half - Santa Clara Azores Over/Under        6  -11.7%      0%       0%
+                92 2nd Half - Burnley Over/Under        6  -11.7%     17%       0%
+       69 1st half - Maritimo Madeira Over/Under        4  -11.7%      0%       0%
+           92 2nd Half - Al Hilal SFC Over/Under        6  -11.7%      0%       0%
+                              24 Away Team Goals      980  -11.7%      4%       2%
+                             19 Brest Over/Under        8  -11.7%      0%       0%
+              91 2nd Half - Stuttgart Over/Under        6  -11.7%      0%       0%
+                   20 Pontypridd Town Over/Under        2  -11.7%      0%       0%
+              69 1st half - Marseille Over/Under        6  -11.7%      0%       0%
+            20 Kheybar Khorramabad FC Over/Under        2  -11.8%      0%       0%
+              69 1st half - Frosinone Over/Under        6  -11.8%      0%       0%
+              20 Foolad KHouzestan FC Over/Under        2  -11.8%      0%       0%
+                   19 Vila Nova FC GO Over/Under        6  -11.8%      0%       0%
+                       19 Exeter City Over/Under        6  -11.8%      0%       0%
+                91 2nd Half - Rangers Over/Under        6  -11.8%      0%       0%
+                     20 Hellas Verona Over/Under        6  -11.8%      0%       0%
+                         20 FC Diarra Over/Under        2  -11.8%      0%       0%
+        91 2nd Half - Shimizu S-Pulse Over/Under        4  -11.8%      0%       0%
+                        20 CD Tondela Over/Under        6  -11.8%      0%       0%
+                        31 Home Team Clean Sheet      490  -11.8%      0%       0%
+       92 2nd Half - JEF United Chiba Over/Under        4  -11.8%      0%       0%
+                      20 Huddersfield Over/Under       10  -11.8%      0%       0%
+    91 2nd Half - Queens Park Rangers Over/Under        6  -11.8%      0%       0%
+          92 2nd Half - Treowen Stars Over/Under        2  -11.9%      0%       0%
+            92 2nd Half - Barnsley FC Over/Under        6  -11.9%     33%       0%
+         69 1st half - Union Gilloise Over/Under        6  -11.9%      0%       0%
+                      20 FC Den Bosch Over/Under        6  -11.9%      0%       0%
+                  20 Rivers United FC Over/Under        6  -11.9%      0%       0%
+        91 2nd Half - RB Omiya Ardija Over/Under        6  -11.9%      0%       0%
+                 19 Slovan Bratislava Over/Under        6  -11.9%      0%       0%
+                    19 Fleetwood Town Over/Under        6  -11.9%      0%       0%
+                70 1st half - Burnley Over/Under        4  -11.9%      0%       0%
+    70 1st half - Nacional da Madeira Over/Under        4  -12.0%      0%       0%
+                     19 Sporting CP B Over/Under        6  -12.0%      0%       0%
+                     19 Al-Faisaly FC Over/Under        8  -12.0%      0%       0%
+                 91 2nd Half - Bochum Over/Under        6  -12.0%      0%       0%
+                           19 Leganes Over/Under        6  -12.0%      0%       0%
+                    20 FC Alverca SAD Over/Under        8  -12.0%      0%       0%
+      91 2nd Half - Preston North End Over/Under        4  -12.0%      0%       0%
+                        20 Al Ahed FC Over/Under        2  -12.0%      0%       0%
+                 20 RFK Akhmat Grozny Over/Under        6  -12.0%      0%       0%
+  91 2nd Half - Ferencvarosi Budapest Over/Under        6  -12.0%      0%       0%
+                20 Tranmere Rovers FC Over/Under        6  -12.0%      0%       0%
+                  69 1st half - Betis Over/Under        6  -12.0%      0%       0%
+                    19 FC Dynamo Kyiv Over/Under        6  -12.0%      0%       0%
+            70 1st half - Broendby IF Over/Under        6  -12.0%      0%       0%
+                             19 Luton Over/Under       10  -12.0%      0%       0%
+          69 1st half - PSV Eindhoven Over/Under        6  -12.0%      0%       0%
+      70 1st half - Willem II Tilburg Over/Under        4  -12.1%      0%       0%
+                     20 Kaizer Chiefs Over/Under        6  -12.1%      0%       0%
+                  20 Clube do Remo PA Over/Under        6  -12.1%      0%       0%
+                   20 Portmore United Over/Under        6  -12.1%      0%       0%
+                     20 Helmond Sport Over/Under        6  -12.1%     17%      17%
+                 20 Xorazm Fk Urganch Over/Under        2  -12.1%      0%       0%
+                 20 Mamelodi Sundowns Over/Under        6  -12.1%      0%       0%
+          20 DAC 1904 Dunajska Streda Over/Under        6  -12.2%      0%       0%
+                       20 Barnsley FC Over/Under        8  -12.2%     12%       0%
+                        20 MSK Zilina Over/Under        6  -12.2%      0%       0%
+               91 2nd Half - Elche CF Over/Under        4  -12.2%      0%       0%
+         91 2nd Half - Crystal Palace Over/Under        6  -12.2%      0%       0%
+                      20 TS Galaxy FC Over/Under        6  -12.2%     17%       0%
+            92 2nd Half - Aston Villa Over/Under        6  -12.3%      0%       0%
+                     20 Bayern Munich Over/Under       10  -12.3%     10%       0%
+          92 2nd Half - Al Nassr Club Over/Under        6  -12.3%      0%       0%
+              69 1st half - Stuttgart Over/Under        6  -12.3%      0%       0%
+                           20 Bologna Over/Under        8  -12.3%      0%       0%
+             69 1st half - Alanyaspor Over/Under        4  -12.3%      0%       0%
+           91 2nd Half - Salford City Over/Under        6  -12.3%      0%       0%
+                  20 Bayer Leverkusen Over/Under       10  -12.3%      0%       0%
+             19 Ferencvarosi Budapest Over/Under       10  -12.3%      0%       0%
+                           20 Chelsea Over/Under        8  -12.3%      0%       0%
+92 2nd Half - Amed Sportif Faaliyetler Over/Unde        6  -12.3%      0%       0%
+               19 FK IMT Novi Beograd Over/Under        6  -12.4%      0%       0%
+               92 2nd Half - Al Riffa Over/Under        2  -12.4%      0%       0%
+                          20 Paris FC Over/Under        8  -12.4%      0%       0%
+                  19 Maritimo Madeira Over/Under        8  -12.4%      0%       0%
+                      19 Hamburger SV Over/Under        6  -12.4%     17%       0%
+           92 2nd Half - FC St. Pauli Over/Under        6  -12.4%      0%       0%
+           70 1st half - Huddersfield Over/Under        6  -12.4%      0%       0%
+                       19 Vissel Kobe Over/Under       10  -12.4%      0%       0%
+       70 1st half - Jeugd KAA Gent B Over/Under        2  -12.4%     50%       0%
+            70 1st half - Aston Villa Over/Under        6  -12.4%      0%       0%
+               19 Stockport County FC Over/Under       10  -12.4%      0%       0%
+                  69 1st half - Mainz Over/Under        6  -12.5%      0%       0%
+                      19 Malkiya Club Over/Under        6  -12.5%      0%       0%
+                          19 West Ham Over/Under       10  -12.5%      0%       0%
+                       20 Aston Villa Over/Under       10  -12.5%      0%       0%
+                             19 Eibar Over/Under        6  -12.5%      0%       0%
+        91 2nd Half - Hapoel Haifa FC Over/Under        6  -12.5%      0%       0%
+             91 2nd Half - Nottingham Over/Under        6  -12.5%      0%       0%
+    91 2nd Half - Stockport County FC Over/Under        6  -12.5%      0%       0%
+ 92 2nd Half - Vancouver Whitecaps FC Over/Under        6  -12.5%      0%       0%
+                  19 Doncaster Rovers Over/Under        6  -12.6%      0%       0%
+              20 Tanjong Pagar United Over/Under        6  -12.6%      0%       0%
+        70 1st half - KKS Lech Poznan Over/Under        4  -12.6%      0%       0%
+                      20 FC St. Pauli Over/Under        8  -12.6%      0%       0%
+           69 1st half - FC Groningen Over/Under        6  -12.6%      0%       0%
+                         19 Port Vale Over/Under        6  -12.6%      0%       0%
+                         19 Leicester Over/Under       10  -12.6%      0%       0%
+           92 2nd Half - RKC Waalwijk Over/Under        6  -12.6%      0%       0%
+                       20 Linfield FC Over/Under        6  -12.6%      0%       0%
+              19 FC Petrolul Ploiesti Over/Under        6  -12.6%      0%       0%
+      69 1st half - Besiktas Istanbul Over/Under        6  -12.7%      0%       0%
+                    20 Wolfsberger AC Over/Under        6  -12.7%      0%       0%
+          91 2nd Half - Moreirense FC Over/Under        4  -12.7%      0%       0%
+           69 1st half - Ipswich Town Over/Under        4  -12.7%      0%       0%
+                      33 Home Team to Win to Nil      418  -12.7%      1%       0%
+                  20 Jeugd KAA Gent B Over/Under        2  -12.7%      0%       0%
+                         20 Bangor FC Over/Under        6  -12.7%      0%       0%
+          91 2nd Half - Dundee United Over/Under        6  -12.7%      0%       0%
+     19 Hapoel Ramat Gan Givatayim FC Over/Under        6  -12.7%      0%       0%
+                     19 PSV Eindhoven Over/Under       10  -12.7%     30%      20%
+    69 1st half - Stockport County FC Over/Under        6  -12.7%      0%       0%
+                20 Jong PSV Eindhoven Over/Under        6  -12.7%      0%       0%
+           92 2nd Half - Diriyah Club Over/Under        6  -12.7%      0%       0%
+                     20 Sheffield Utd Over/Under        8  -12.7%      0%       0%
+         20 FK Zenit Saint Petersburg Over/Under        8  -12.8%      0%       0%
+                      20 Parma Calcio Over/Under        8  -12.8%      0%       0%
+           92 2nd Half - Chicago Fire Over/Under        6  -12.8%      0%       0%
+                         20 Brentford Over/Under        8  -12.8%      0%       0%
+           91 2nd Half - Coleraine FC Over/Under        6  -12.8%      0%       0%
+        92 2nd Half - Go Ahead Eagles Over/Under        4  -12.8%      0%       0%
+        69 1st half - Birmingham City Over/Under        6  -12.8%      0%       0%
+              91 2nd Half - Paderborn Over/Under        6  -12.8%      0%       0%
+         19 MFk Dukla Banska Bystrica Over/Under        6  -12.8%      0%       0%
+                  19 Rotherham United Over/Under        6  -12.9%      0%       0%
+        91 2nd Half - Kashima Antlers Over/Under        6  -12.9%      0%       0%
+              19 Lusitania FC Lourosa Over/Under        6  -12.9%      0%       0%
+                      19 Glentoran FC Over/Under        6  -12.9%      0%       0%
+                 19 Shams Azar Qazvin Over/Under        2  -12.9%      0%       0%
+                     19 Pamba Jiji SC Over/Under        6  -12.9%      0%       0%
+      70 1st half - RFK Akhmat Grozny Over/Under        4  -12.9%      0%       0%
+                              23 Home Team Goals      980  -12.9%      3%       1%
+             69 1st half - Al Qadsiah Over/Under        6  -12.9%      0%       0%
+                      19 Salford City Over/Under        6  -12.9%      0%       0%
+                   19 Stellenbosch FC Over/Under        6  -12.9%      0%       0%
+          19 FK Zeleziarne Podbrezova Over/Under        6  -12.9%      0%       0%
+                 20 FK Mladost Lucani Over/Under        6  -12.9%      0%       0%
+             91 2nd Half - Al Qadsiah Over/Under        6  -12.9%      0%       0%
+                   19 Carrick Rangers Over/Under        6  -13.0%      0%       0%
+                        19 Samsunspor Over/Under       10  -13.0%      0%       0%
+            1179 1st Half Result or Match Result      627  -13.0%      0%       0%
+                   19 AVS Futebol SAD Over/Under        6  -13.0%      0%       0%
+            19 Esteghlal Khuzestan FC Over/Under        2  -13.0%      0%       0%
+             92 2nd Half - MSK Zilina Over/Under        6  -13.0%      0%       0%
+                   20 Cheltenham Town Over/Under        6  -13.0%      0%       0%
+                    20 Newport County Over/Under        6  -13.0%      0%       0%
+                     20 Kilmarnock FC Over/Under        8  -13.0%      0%       0%
+                  20 Middlesbrough FC Over/Under       10  -13.1%     20%      10%
+    69 1st half - Maccabi Tel Aviv FC Over/Under        6  -13.1%      0%       0%
+                       19 Cavalier FC Over/Under        6  -13.1%      0%       0%
+       20 FK Radnicki 1923 Kragujevac Over/Under        6  -13.1%      0%       0%
+                           20 TOP Oss Over/Under        6  -13.1%      0%       0%
+               91 2nd Half - FC Emmen Over/Under        6  -13.1%      0%       0%
+                     19 Holstein Kiel Over/Under        8  -13.1%      0%       0%
+                 19 Young Africans SC Over/Under        6  -13.1%      0%       0%
+                 69 1st half - Hertha Over/Under        6  -13.1%      0%       0%
+               20 Sanfrecce Hiroshima Over/Under       10  -13.1%      0%       0%
+                20 Hapoel Tel Aviv FC Over/Under       10  -13.2%      0%       0%
+                             860 Home Team or GG      418  -13.2%      0%       0%
+                 19 Besiktas Istanbul Over/Under       10  -13.2%      0%       0%
+               19 Jong Ajax Amsterdam Over/Under        6  -13.2%      0%       0%
+                        19 Zamalek SC Over/Under        6  -13.2%      0%       0%
+                      20 Crawley Town Over/Under        6  -13.2%      0%       0%
+             70 1st half - SC Telstar Over/Under        4  -13.2%      0%       0%
+          20 Amed Sportif Faaliyetler Over/Under       10  -13.2%      0%       0%
+                         19 Cukaricki Over/Under        6  -13.2%      0%       0%
+                   19 Bnei Sakhnin FC Over/Under        6  -13.3%      0%       0%
+         92 2nd Half - Inter Miami CF Over/Under        6  -13.3%      0%       0%
+           70 1st half - Diriyah Club Over/Under        6  -13.3%      0%       0%
+                    19 Brunei DPMM FC Over/Under        2  -13.4%     50%       0%
+                        19 AmaZulu FC Over/Under        6  -13.4%      0%       0%
+        91 2nd Half - Jong AZ Alkmaar Over/Under        6  -13.4%      0%       0%
+              70 1st half - Barnet FC Over/Under        6  -13.4%      0%       0%
+                     19 AS Bakaridjan Over/Under        2  -13.4%      0%       0%
+                69 1st half - Rangers Over/Under        6  -13.4%      0%       0%
+                       19 CD Feirense Over/Under        6  -13.4%      0%       0%
+                70 1st half - Benfica Over/Under        6  -13.4%      0%       0%
+                     20 Real Sociedad Over/Under        8  -13.5%      0%       0%
+           91 2nd Half - Stevenage FC Over/Under        6  -13.5%      0%       0%
+                         20 FK Kosice Over/Under        6  -13.5%      0%       0%
+                    20 1 FC Nuremberg Over/Under        8  -13.5%      0%       0%
+                     19 AE Kifisia FC Over/Under        8  -13.5%      0%       0%
+          70 1st half - Real Sociedad Over/Under        4  -13.5%      0%       0%
+        92 2nd Half - Heracles Almelo Over/Under        6  -13.5%      0%       0%
+        70 1st half - Atletico Madrid Over/Under        6  -13.5%      0%       0%
+   70 1st half - Leyton Orient London Over/Under        4  -13.6%      0%       0%
+      69 1st half - Preston North End Over/Under        4  -13.6%      0%       0%
+                    20 CE Sabadell FC Over/Under        6  -13.6%      0%       0%
+            92 2nd Half - Bournemouth Over/Under        6  -13.6%      0%       0%
+              91 2nd Half - NAC Breda Over/Under        6  -13.7%      0%       0%
+                            19 Hertha Over/Under       10  -13.7%      0%       0%
+                       20 Broendby IF Over/Under       10  -13.7%      0%       0%
+               19 FK Radnik Surdulica Over/Under        6  -13.7%      0%       0%
+                  69 1st half - Brest Over/Under        4  -13.7%      0%       0%
+              69 1st half - NAC Breda Over/Under        6  -13.7%      0%       0%
+                     19 Al-Ittifaq FC Over/Under        6  -13.7%      0%       0%
+              69 1st half - Leicester Over/Under        6  -13.7%      0%       0%
+                 20 FC Ararat-Armenia Over/Under        6  -13.7%      0%       0%
+          70 1st half - Bayern Munich Over/Under        6  -13.8%      0%       0%
+              92 2nd Half - Barnet FC Over/Under        6  -13.8%      0%       0%
+    91 2nd Half - Excelsior Rotterdam Over/Under        6  -13.8%      0%       0%
+           92 2nd Half - York City FC Over/Under        6  -13.8%      0%       0%
+             20 Hapoel Be`er Sheva FC Over/Under        6  -13.8%      0%       0%
+              70 1st half - Brentford Over/Under        4  -13.9%      0%       0%
+         91 2nd Half - Union Gilloise Over/Under        6  -13.9%      0%       0%
+                      19 Crusaders FC Over/Under        6  -13.9%      0%       0%
+                     19 Motherwell FC Over/Under        8  -13.9%      0%       0%
+                 20 Charlton Athletic Over/Under        8  -13.9%      0%       0%
+             92 2nd Half - Rio Ave FC Over/Under        4  -13.9%      0%       0%
+        91 2nd Half - FK Austria Wien Over/Under        6  -13.9%      0%       0%
+         91 2nd Half - FK Rubin Kazan Over/Under        6  -13.9%      0%       0%
+                91 2nd Half - Man Utd Over/Under        6  -13.9%      0%       0%
+                  91 2nd Half - Brest Over/Under        6  -13.9%      0%       0%
+            19 FC Baltika Kaliningrad Over/Under        8  -13.9%      0%       0%
+            19 Maccabi Petah Tikva FC Over/Under        6  -13.9%      0%       0%
+    91 2nd Half - Maccabi Tel Aviv FC Over/Under        6  -13.9%      0%       0%
+          92 2nd Half - Coventry City Over/Under        4  -13.9%      0%       0%
+                            19 Bochum Over/Under       10  -13.9%      0%       0%
+            91 2nd Half - Vissel Kobe Over/Under        6  -13.9%      0%       0%
+       91 2nd Half - Kyoto Sanga F.C. Over/Under        6  -14.0%      0%       0%
+        91 2nd Half - Sao Paulo FC SP Over/Under        6  -14.0%      0%       0%
+                      20 Diriyah Club Over/Under       10  -14.0%      0%       0%
+                        20 Rio Ave FC Over/Under        6  -14.0%      0%       0%
+                    19 FK Rubin Kazan Over/Under        8  -14.1%      0%       0%
+                   19 Sao Paulo FC SP Over/Under       10  -14.1%      0%       0%
+    70 1st half - Sanfrecce Hiroshima Over/Under        6  -14.1%      0%       0%
+                        20 Milford FC Over/Under        6  -14.1%      0%       0%
+                         19 GD Chaves Over/Under        6  -14.1%      0%       0%
+                     19 Dundee United Over/Under       10  -14.1%      0%       0%
+                       19 Pyramids FC Over/Under        6  -14.1%      0%       0%
+   91 2nd Half - FK Partizan Belgrade Over/Under        6  -14.1%      0%       0%
+                        32 Away Team Clean Sheet      490  -14.1%      0%       0%
+        69 1st half - Kashima Antlers Over/Under        6  -14.1%      0%       0%
+           92 2nd Half - Grimsby Town Over/Under        6  -14.2%      0%       0%
+           91 2nd Half - Hamburger SV Over/Under        4  -14.2%      0%       0%
+                   20 Go Ahead Eagles Over/Under        6  -14.2%     17%       0%
+                  20 Cambridge United Over/Under        8  -14.2%      0%       0%
+     70 1st half - Hapoel Tel Aviv FC Over/Under        6  -14.2%      0%       0%
+     92 2nd Half - Hapoel Tel Aviv FC Over/Under        6  -14.2%      0%       0%
+                  20 Asteras Tripolis Over/Under        8  -14.2%      0%       0%
+         91 2nd Half - Real Salt Lake Over/Under        6  -14.2%      0%       0%
+         92 2nd Half - Vitesse Arnhem Over/Under        6  -14.2%      0%       0%
+                       20 Bournemouth Over/Under       10  -14.2%      0%       0%
+                       19 CSKA Moscow Over/Under        8  -14.2%      0%       0%
+                    20 FK Macva Sabac Over/Under        6  -14.2%      0%       0%
+       70 1st half - SV 07 Elversberg Over/Under        4  -14.2%      0%       0%
+                      19 Derby County Over/Under        8  -14.3%      0%       0%
+70 1st half - Amed Sportif Faaliyetler Over/Unde        6  -14.3%      0%       0%
+              92 2nd Half - FC Zurich Over/Under        6  -14.3%      0%       0%
+                91 2nd Half - Levante Over/Under        6  -14.3%      0%       0%
+                        19 Olympiacos Over/Under        8  -14.3%      0%       0%
+             19 Academico de Viseu FC Over/Under        8  -14.3%      0%       0%
+   69 1st half - FK Partizan Belgrade Over/Under        6  -14.3%      0%       0%
+                    19 Dynamo Dresden Over/Under        8  -14.4%      0%       0%
+    91 2nd Half - FK IMT Novi Beograd Over/Under        6  -14.4%      0%       0%
+            19 Club Deportivo Eldense Over/Under        6  -14.4%      0%       0%
+                    19 Union Gilloise Over/Under       10  -14.4%      0%       0%
+         69 1st half - Crystal Palace Over/Under        6  -14.4%      0%       0%
+                       19 Millwall FC Over/Under       10  -14.4%      0%       0%
+           70 1st half - Parma Calcio Over/Under        4  -14.4%      0%       0%
+                        19 Alanyaspor Over/Under        8  -14.4%      0%       0%
+            92 2nd Half - Linfield FC Over/Under        6  -14.4%      0%       0%
+    91 2nd Half - Oud-Heverlee Leuven Over/Under        6  -14.4%      0%       0%
+         92 2nd Half - Almere City FC Over/Under        6  -14.4%      0%       0%
+                        19 SC Farense Over/Under        6  -14.4%      0%       0%
+       92 2nd Half - Asteras Tripolis Over/Under        6  -14.4%      0%       0%
+           91 2nd Half - Lincoln City Over/Under        4  -14.4%      0%       0%
+         91 2nd Half - Bristol Rovers Over/Under        6  -14.4%      0%       0%
+            69 1st half - Vissel Kobe Over/Under        6  -14.5%      0%       0%
+                       20 Amarante FC Over/Under        6  -14.5%      0%       0%
+          92 2nd Half - Kilmarnock FC Over/Under        6  -14.5%      0%       0%
+                           55 1st/2nd Half GG/NG      836  -14.5%      3%       3%
+                          19 FK Zemun Over/Under        6  -14.5%      0%       0%
+92 2nd Half - FK Zenit Saint Petersburg Over/Und        6  -14.5%      0%       0%
+               19 Queens Park Rangers Over/Under       10  -14.5%      0%       0%
+ 91 2nd Half - FC Baltika Kaliningrad Over/Under        6  -14.5%      0%       0%
+                     19 Columbus Crew Over/Under       10  -14.5%      0%       0%
+               19 Excelsior Rotterdam Over/Under       10  -14.5%      0%       0%
+        91 2nd Half - Caykur Rizespor Over/Under        6  -14.6%      0%       0%
+          70 1st half - Coventry City Over/Under        4  -14.6%      0%       0%
+           92 2nd Half - Bristol City Over/Under        4  -14.6%      0%       0%
+                        19 Venezia FC Over/Under        8  -14.6%      0%       0%
+                  92 2nd Half - Basel Over/Under        6  -14.6%      0%       0%
+               69 1st half - FC Vaduz Over/Under        6  -14.7%      0%       0%
+         70 1st half - Almere City FC Over/Under        6  -14.7%      0%       0%
+              69 1st half - FC Arouca Over/Under        6  -14.7%      0%       0%
+                    19 Inter Kashi FC Over/Under        6  -14.7%      0%       0%
+          70 1st half - Al Nassr Club Over/Under        6  -14.7%      0%       0%
+                  69 1st half - Celta Over/Under        4  -14.7%      0%       0%
+      91 2nd Half - Slovan Bratislava Over/Under        6  -14.7%      0%       0%
+                           19 Levante Over/Under       10  -14.7%      0%       0%
+      92 2nd Half - Mamelodi Sundowns Over/Under        6  -14.7%      0%       0%
+        92 2nd Half - Cliftonville FC Over/Under        6  -14.7%      0%       0%
+                        19 Heidenheim Over/Under       10  -14.7%      0%       0%
+                           19 Rangers Over/Under       10  -14.7%      0%       0%
+           70 1st half - Bristol City Over/Under        4  -14.7%      0%       0%
+      69 1st half - GNK Dinamo Zagreb Over/Under        4  -14.8%      0%       0%
+70 1st half - DAC 1904 Dunajska Streda Over/Unde        6  -14.8%      0%       0%
+                        19 Al Qadsiah Over/Under       10  -14.8%      0%       0%
+  92 2nd Half - Churchill Brothers SC Over/Under        6  -14.9%      0%       0%
+                       20 Al-Fayha FC Over/Under        6  -14.9%      0%       0%
+        91 2nd Half - Al-Ittihad Club Over/Under        6  -14.9%      0%       0%
+               91 2nd Half - Aberdeen Over/Under        6  -14.9%      0%       0%
+     70 1st half - Kasimpasa Istanbul Over/Under        4  -14.9%      0%       0%
+  92 2nd Half - Hapoel Be`er Sheva FC Over/Under        4  -14.9%      0%       0%
+    91 2nd Half - Peterborough United Over/Under        6  -15.0%      0%       0%
+         92 2nd Half - 1 FC Nuremberg Over/Under        6  -15.0%      0%       0%
+       69 1st half - Fotbal Club FCSB Over/Under        6  -15.0%      0%       0%
+               91 2nd Half - FC Vaduz Over/Under        6  -15.0%      0%       0%
+               20 Borussia M´gladbach Over/Under        8  -15.0%      0%       0%
+       70 1st half - Maccabi Haifa FC Over/Under        6  -15.0%      0%       0%
+         91 2nd Half - MVV Maastricht Over/Under        6  -15.0%      0%       0%
+          91 2nd Half - Kruger United Over/Under        4  -15.0%      0%       0%
+     92 2nd Half - Urawa Red Diamonds Over/Under        6  -15.0%      0%       0%
+           70 1st half - Al Hilal SFC Over/Under        6  -15.0%      0%       0%
+                     20 Al Nassr Club Over/Under       10  -15.0%      0%       0%
+                69 1st half - Man Utd Over/Under        6  -15.0%      0%       0%
+      69 1st half - Slovan Bratislava Over/Under        6  -15.0%      0%       0%
+                           19 Al-Hazm Over/Under        6  -15.0%      0%       0%
+                 69 1st half - Angers Over/Under        4  -15.0%      0%       0%
+       70 1st half - Middlesbrough FC Over/Under        6  -15.1%      0%       0%
+                     19 Kruger United Over/Under        6  -15.1%      0%       0%
+          91 2nd Half - Columbus Crew Over/Under        6  -15.1%      0%       0%
+     91 2nd Half - Ascoli Calcio 1898 Over/Under        6  -15.1%      0%       0%
+         92 2nd Half - MFK Ruzomberok Over/Under        6  -15.1%      0%       0%
+       91 2nd Half - Fotbal Club FCSB Over/Under        6  -15.1%      0%       0%
+   69 1st half - West Bromwich Albion Over/Under        6  -15.1%      0%       0%
+                           19 Cologne Over/Under       10  -15.1%      0%       0%
+                  69 1st half - Luton Over/Under        6  -15.1%      0%       0%
+                               15 Winning Margin     1463  -15.2%      8%       4%
+          91 2nd Half - Al-Faisaly FC Over/Under        6  -15.2%      0%       0%
+                91 2nd Half - Cologne Over/Under        6  -15.2%      0%       0%
+                      20 Al Hilal SFC Over/Under       10  -15.2%      0%       0%
+                   19 Caykur Rizespor Over/Under       10  -15.2%      0%       0%
+      70 1st half - Charlton Athletic Over/Under        4  -15.2%      0%       0%
+    70 1st half - Borussia M´gladbach Over/Under        4  -15.2%      0%       0%
+                 19 Preston North End Over/Under        8  -15.2%      0%       0%
+              91 2nd Half - VVV Venlo Over/Under        6  -15.2%      0%       0%
+                      19 Charlotte FC Over/Under       10  -15.2%      0%       0%
+                            19 Torino Over/Under        8  -15.2%      0%       0%
+       69 1st half - Kyoto Sanga F.C. Over/Under        6  -15.2%      0%       0%
+   70 1st half - Panaitolikos Agrinio Over/Under        4  -15.2%      0%       0%
+              70 1st half - Burgos CF Over/Under        4  -15.2%      0%       0%
+      70 1st half - Mamelodi Sundowns Over/Under        6  -15.3%      0%       0%
+        91 2nd Half - Shrewsbury Town Over/Under        6  -15.3%      0%       0%
+             91 2nd Half - Bromley FC Over/Under        6  -15.3%      0%       0%
+         91 2nd Half - FC Dynamo Kyiv Over/Under        6  -15.3%      0%       0%
+                 19 GNK Dinamo Zagreb Over/Under        8  -15.3%      0%       0%
+         92 2nd Half - FC Alverca SAD Over/Under        6  -15.3%      0%       0%
+                           20 Zira FK Over/Under        6  -15.3%      0%       0%
+                        19 East Riffa Over/Under        6  -15.3%      0%       0%
+                 69 1st half - Torino Over/Under        4  -15.4%      0%       0%
+                        19 Al-Kholood Over/Under        8  -15.4%      0%       0%
+                92 2nd Half - Bologna Over/Under        6  -15.4%      0%       0%
+                           36 Over/Under & GG/NG      836  -15.4%      2%       1%
+              92 2nd Half - Konyaspor Over/Under        6  -15.4%      0%       0%
+  91 2nd Half - FC Universitatea Cluj Over/Under        6  -15.4%      0%       0%
+          69 1st half - Werder Bremen Over/Under        6  -15.4%      0%       0%
+              69 1st half - Paderborn Over/Under        6  -15.5%      0%       0%
+          91 2nd Half - Motherwell FC Over/Under        6  -15.5%      0%       0%
+  92 2nd Half - FK Vojvodina Novi Sad Over/Under        6  -15.5%      0%       0%
+            20 Vancouver Whitecaps FC Over/Under       10  -15.5%      0%       0%
+                         37 1X2 & Over/Under 2.5     1254  -15.5%      6%       3%
+                  20 SV 07 Elversberg Over/Under        8  -15.5%      0%       0%
+    69 1st half - Peterborough United Over/Under        6  -15.5%      0%       0%
+       92 2nd Half - Cambridge United Over/Under        6  -15.5%      0%       0%
+        70 1st half - Heracles Almelo Over/Under        6  -15.6%      0%       0%
+                  92 2nd Half - Milan Over/Under        6  -15.6%      0%       0%
+           91 2nd Half - Ipswich Town Over/Under        6  -15.6%      0%       0%
+                        20 SC Telstar Over/Under        8  -15.6%      0%       0%
+                     20 Gillingham FC Over/Under        6  -15.7%      0%       0%
+           91 2nd Half - Charlotte FC Over/Under        6  -15.7%      0%       0%
+       91 2nd Half - Chippa United FC Over/Under        4  -15.7%      0%       0%
+                  19 Fluminense FC RJ Over/Under        8  -15.7%      0%       0%
+          69 1st half - AE Kifisia FC Over/Under        6  -15.7%      0%       0%
+                         37 1X2 & Over/Under 3.5     1254  -15.7%      5%       3%
+              91 2nd Half - Cukaricki Over/Under        6  -15.7%      0%       0%
+                 69 1st half - Bochum Over/Under        6  -15.7%      0%       0%
+69 1st half - Esperance Sportive de Tunis Over/U        6  -15.7%      0%       0%
+           91 2nd Half - KVC Westerlo Over/Under        6  -15.7%      0%       0%
+91 2nd Half - Esperance Sportive de Tunis Over/U        6  -15.7%      0%       0%
+        70 1st half - FK Radnicki Nis Over/Under        4  -15.8%      0%       0%
+          69 1st half - Dundee United Over/Under        6  -15.8%      0%       0%
+       91 2nd Half - Fluminense FC RJ Over/Under        6  -15.8%      0%       0%
+                     20 Karlsruher SC Over/Under        8  -15.8%      0%       0%
+             91 2nd Half - Heidenheim Over/Under        6  -15.8%      0%       0%
+  70 1st half - FK Vojvodina Novi Sad Over/Under        6  -15.8%      0%       0%
+         91 2nd Half - Dynamo Dresden Over/Under        6  -15.8%      0%       0%
+                  92 2nd Half - Lazio Over/Under        6  -15.8%      0%       0%
+             91 2nd Half - Olympiacos Over/Under        6  -15.8%      0%       0%
+                     98 2nd Half - Correct Score     2070  -15.8%     10%       7%
+             91 2nd Half - Al-Kholood Over/Under        6  -15.8%      0%       0%
+                     20 Burton Albion Over/Under        8  -15.9%      0%       0%
+       91 2nd Half - Maritimo Madeira Over/Under        6  -15.9%      0%       0%
+                      19 Stevenage FC Over/Under       10  -15.9%      0%       0%
+              92 2nd Half - Brentford Over/Under        6  -15.9%      0%       0%
+                    19 FC Obolon Kyiv Over/Under        6  -15.9%      0%       0%
+               20 1 FC Kaiserslautern Over/Under        8  -15.9%      0%       0%
+       69 1st half - Al Ahli Saudi FC Over/Under        6  -15.9%      0%       0%
+                           19 Man Utd Over/Under       10  -15.9%      0%       0%
+        69 1st half - Hapoel Haifa FC Over/Under        6  -15.9%      0%       0%
+     91 2nd Half - Milton Keynes Dons Over/Under        6  -15.9%      0%       0%
+               69 1st half - West Ham Over/Under        6  -16.0%      0%       0%
+            70 1st half - Bournemouth Over/Under        6  -16.0%      0%       0%
+                        20 Falkirk FC Over/Under        6  -16.0%      0%       0%
+             92 2nd Half - SCR Altach Over/Under        6  -16.0%      0%       0%
+92 2nd Half - DAC 1904 Dunajska Streda Over/Unde        6  -16.0%      0%       0%
+                       19 POT Iraklis Over/Under        8  -16.1%      0%       0%
+         69 1st half - FC Dynamo Kyiv Over/Under        6  -16.1%      0%       0%
+           69 1st half - Lincoln City Over/Under        4  -16.1%      0%       0%
+        69 1st half - RB Omiya Ardija Over/Under        6  -16.1%      0%       0%
+  91 2nd Half - Academico de Viseu FC Over/Under        6  -16.1%     17%       0%
+             69 1st half - Samsunspor Over/Under        6  -16.1%      0%       0%
+           91 2nd Half - St Mirren FC Over/Under        6  -16.1%      0%       0%
+          91 2nd Half - Cercle Brugge Over/Under        6  -16.1%      0%       0%
+       92 2nd Half - Clube do Remo PA Over/Under        4  -16.1%      0%       0%
+          92 2nd Half - Hellas Verona Over/Under        6  -16.2%      0%       0%
+    91 2nd Half - Sheffield Wednesday Over/Under        6  -16.2%      0%       0%
+           91 2nd Half - Gaziantep FK Over/Under        6  -16.2%      0%       0%
+              69 1st half - Malaga CF Over/Under        4  -16.2%      0%       0%
+                    19 Crystal Palace Over/Under       10  -16.3%      0%       0%
+             69 1st half - Nottingham Over/Under        6  -16.3%      0%       0%
+             92 2nd Half - Wiliete SC Over/Under        4  -16.3%      0%       0%
+             19 FC Universitatea Cluj Over/Under       10  -16.3%      0%       0%
+              92 2nd Half - Dundee FC Over/Under        6  -16.3%      0%       0%
+                  70 1st half - Basel Over/Under        6  -16.3%      0%       0%
+             69 1st half - Venezia FC Over/Under        4  -16.3%      0%       0%
+        69 1st half - Jong AZ Alkmaar Over/Under        6  -16.3%      0%       0%
+           91 2nd Half - Derby County Over/Under        6  -16.3%      0%       0%
+                      34 Away Team to Win to Nil      418  -16.3%      1%       0%
+    69 1st half - FK IMT Novi Beograd Over/Under        6  -16.3%      0%       0%
+        69 1st half - Shimizu S-Pulse Over/Under        4  -16.3%      0%       0%
+       92 2nd Half - Racing Santander Over/Under        6  -16.3%      0%       0%
+                           20 Neom SC Over/Under        8  -16.4%      0%       0%
+    69 1st half - Excelsior Rotterdam Over/Under        6  -16.4%      0%       0%
+            92 2nd Half - KV Kortrijk Over/Under        6  -16.4%      0%       0%
+          70 1st half - Gillingham FC Over/Under        4  -16.4%      0%       0%
+91 2nd Half - FC Corvinul Hunedoara 1921 Over/Un        6  -16.5%      0%       0%
+                  70 1st half - Lazio Over/Under        6  -16.5%      0%       0%
+          91 2nd Half - AE Kifisia FC Over/Under        6  -16.5%      0%       0%
+                                  35 1X2 & GG/NG     1254  -16.5%      4%       2%
+         91 2nd Half - Kashiwa Reysol Over/Under        6  -16.5%      0%       0%
+                69 1st half - Cologne Over/Under        6  -16.5%      0%       0%
+           69 1st half - Stevenage FC Over/Under        6  -16.5%      0%       0%
+  70 1st half - Hapoel Be`er Sheva FC Over/Under        4  -16.6%      0%       0%
+                92 2nd Half - Neom SC Over/Under        6  -16.6%      0%       0%
+  70 1st half - Churchill Brothers SC Over/Under        6  -16.6%     17%       0%
+     70 1st half - Urawa Red Diamonds Over/Under        6  -16.7%      0%       0%
+       91 2nd Half - Blackburn Rovers Over/Under        6  -16.7%      0%       0%
+ 69 1st half - Maccabi Petah Tikva FC Over/Under        4  -16.7%      0%       0%
+            91 2nd Half - Exeter City Over/Under        6  -16.7%      0%       0%
+            69 1st half - Millwall FC Over/Under        6  -16.7%      0%       0%
+                20 Kasimpasa Istanbul Over/Under        8  -16.7%      0%       0%
+           70 1st half - TS Galaxy FC Over/Under        4  -16.8%      0%       0%
+               69 1st half - FC Emmen Over/Under        6  -16.8%      0%       0%
+    69 1st half - Sheffield Wednesday Over/Under        6  -16.8%      0%       0%
+                        20 Reading FC Over/Under        8  -16.8%      0%       0%
+           92 2nd Half - Hibernian FC Over/Under        6  -16.8%      0%       0%
+            91 2nd Half - Millwall FC Over/Under        6  -16.8%      0%       0%
+                      19 KVC Westerlo Over/Under       10  -16.8%      0%       0%
+70 1st half - ACS Sepsi OSK Sfantu Gheorghe Over        4  -16.8%      0%       0%
+          69 1st half - Al-Ittifaq FC Over/Under        4  -16.9%      0%       0%
+           69 1st half - Coleraine FC Over/Under        6  -16.9%      0%       0%
+                  91 2nd Half - Eibar Over/Under        6  -16.9%      0%       0%
+           69 1st half - Leeds United Over/Under        6  -16.9%      0%       0%
+               92 2nd Half - Paris FC Over/Under        6  -17.0%      0%       0%
+            70 1st half - Al-Fayha FC Over/Under        4  -17.0%      0%       0%
+       70 1st half - JEF United Chiba Over/Under        4  -17.1%      0%       0%
+                          19 Aberdeen Over/Under       10  -17.1%      0%       0%
+92 2nd Half - FK Radnicki 1923 Kragujevac Over/U        6  -17.1%      0%       0%
+          69 1st half - Columbus Crew Over/Under        6  -17.1%      0%       0%
+          91 2nd Half - AFC Wimbledon Over/Under        6  -17.1%      0%       0%
+       92 2nd Half - FC Zorya Luhansk Over/Under        6  -17.1%      0%       0%
+                       20 KV Kortrijk Over/Under        8  -17.1%      0%       0%
+                      20 Notts County Over/Under        8  -17.2%      0%       0%
+               70 1st half - Paris FC Over/Under        6  -17.2%      0%       0%
+                      20 Chicago Fire Over/Under       10  -17.2%      0%       0%
+             70 1st half - Falkirk FC Over/Under        4  -17.2%      0%       0%
+                     81 1st Half - Correct Score     2070  -17.2%      9%       7%
+                  20 RAAL La Louviere Over/Under        8  -17.2%      0%       0%
+            70 1st half - Linfield FC Over/Under        6  -17.2%      0%       0%
+           69 1st half - Charlotte FC Over/Under        6  -17.2%      0%       0%
+        91 2nd Half - Carrick Rangers Over/Under        6  -17.2%      0%       0%
+             20 Hapoel Petah Tikva FC Over/Under        6  -17.2%      0%       0%
+                  20 St. Johnstone FC Over/Under        8  -17.3%      0%       0%
+       92 2nd Half - SV 07 Elversberg Over/Under        6  -17.3%      0%       0%
+                         19 Volos NPS Over/Under        8  -17.3%      0%       0%
+              91 2nd Half - Port Vale Over/Under        6  -17.3%      0%       0%
+            91 2nd Half - POT Iraklis Over/Under        6  -17.3%      0%       0%
+    20 AFK Csikszereda Miercurea Ciuc Over/Under        6  -17.3%      0%       0%
+                92 2nd Half - Watford Over/Under        6  -17.3%      0%       0%
+70 1st half - FK Zenit Saint Petersburg Over/Und        6  -17.3%      0%       0%
+           69 1st half - KVC Westerlo Over/Under        6  -17.3%      0%       0%
+                91 2nd Half - Leganes Over/Under        6  -17.3%      0%       0%
+                   20 Al-Khaleej Club Over/Under        8  -17.4%      0%       0%
+            91 2nd Half - CSKA Moscow Over/Under        6  -17.4%      0%       0%
+                         37 1X2 & Over/Under 4.5     1254  -17.4%      8%       6%
+          92 2nd Half - Real Sociedad Over/Under        6  -17.4%      0%       0%
+           69 1st half - Hamburger SV Over/Under        4  -17.5%      0%       0%
+                      19 St Mirren FC Over/Under       10  -17.5%      0%       0%
+                         37 1X2 & Over/Under 1.5     1254  -17.5%      5%       3%
+         69 1st half - MVV Maastricht Over/Under        6  -17.5%      0%       0%
+                         20 Darmstadt Over/Under        8  -17.5%      0%       0%
+           69 1st half - St Mirren FC Over/Under        6  -17.6%      0%       0%
+     91 2nd Half - Limavady United FC Over/Under        6  -17.6%      0%       0%
+          70 1st half - Hellas Verona Over/Under        6  -17.6%      0%       0%
+                    19 Shooting Stars Over/Under        8  -17.6%      0%       0%
+                    20 Inter Miami CF Over/Under       10  -17.7%      0%       0%
+         91 2nd Half - Grazer AK 1902 Over/Under        6  -17.7%      0%       0%
+          91 2nd Half - Holstein Kiel Over/Under        6  -17.7%      0%       0%
+                    20 Cruzeiro EC MG Over/Under        8  -17.7%      0%       0%
+         69 1st half - FC Obolon Kyiv Over/Under        4  -17.7%      0%       0%
+        91 2nd Half - Crewe Alexandra Over/Under        6  -17.7%      0%       0%
+ 70 1st half - Vancouver Whitecaps FC Over/Under        6  -17.8%      0%       0%
+               70 1st half - MC Alger Over/Under        4  -17.8%      0%       0%
+                       553 2nd Half - Multigoals     1045  -17.8%      0%       0%
+                19 Milton Keynes Dons Over/Under       10  -17.8%      0%       0%
+91 2nd Half - Grasshopper Club Zurich Over/Under        6  -17.8%      0%       0%
+             92 2nd Half - FC Andorra Over/Under        6  -17.8%      0%       0%
+               19 Oud-Heverlee Leuven Over/Under       10  -17.8%      0%       0%
+               69 1st half - Aberdeen Over/Under        6  -17.8%      0%       0%
+        69 1st half - Caykur Rizespor Over/Under        6  -17.9%      0%       0%
+     92 2nd Half - Kasimpasa Istanbul Over/Under        6  -17.9%      0%       0%
+               92 2nd Half - MC Alger Over/Under        4  -17.9%      0%       0%
+          92 2nd Half - Burton Albion Over/Under        6  -17.9%      0%       0%
+            91 2nd Half - Southampton Over/Under        6  -17.9%      0%       0%
+                         20 Dundee FC Over/Under        8  -17.9%      0%       0%
+            69 1st half - Exeter City Over/Under        6  -18.0%      0%       0%
+            92 2nd Half - Tenerife CD Over/Under        6  -18.0%      0%       0%
+          91 2nd Half - Chennaiyin FC Over/Under        6  -18.0%      0%       0%
+ 92 2nd Half - ACS Champions FC Arges Over/Under        6  -18.0%      0%       0%
+          92 2nd Half - Oxford United Over/Under        6  -18.0%      0%       0%
+      70 1st half - FK Mladost Lucani Over/Under        4  -18.0%      0%       0%
+   92 2nd Half - Panaitolikos Agrinio Over/Under        6  -18.1%      0%       0%
+        91 2nd Half - SC FC Voluntari Over/Under        6  -18.1%      0%       0%
+                       552 1st Half - Multigoals     1045  -18.1%      0%       0%
+              92 2nd Half - Cesena FC Over/Under        6  -18.1%      0%       0%
+                  19 Chippa United FC Over/Under        6  -18.1%      0%       0%
+     69 1st half - Milton Keynes Dons Over/Under        6  -18.1%      0%       0%
+          70 1st half - Burton Albion Over/Under        6  -18.1%      0%       0%
+          92 2nd Half - Karlsruher SC Over/Under        6  -18.2%      0%       0%
+         70 1st half - FK Macva Sabac Over/Under        4  -18.2%      0%       0%
+           70 1st half - Hibernian FC Over/Under        6  -18.2%      0%       0%
+       70 1st half - Clube do Remo PA Over/Under        4  -18.2%      0%       0%
+      92 2nd Half - Maghreb AS de Fes Over/Under        4  -18.2%      0%       0%
+92 2nd Half - AFK Csikszereda Miercurea Ciuc Ove        4  -18.2%      0%       0%
+                92 2nd Half - Schalke Over/Under        6  -18.2%      0%       0%
+        91 2nd Half - Jong FC Utrecht Over/Under        6  -18.2%      0%       0%
+                      19 Soenderjyske Over/Under        8  -18.3%      0%       0%
+             92 2nd Half - SC Telstar Over/Under        6  -18.3%      0%       0%
+        70 1st half - Go Ahead Eagles Over/Under        4  -18.3%      0%       0%
+91 2nd Half - Hapoel Ramat Gan Givatayim FC Over        6  -18.3%      0%       0%
+           69 1st half - Crusaders FC Over/Under        4  -18.3%      0%       0%
+       69 1st half - Fluminense FC RJ Over/Under        6  -18.3%      0%       0%
+      91 2nd Half - GNK Dinamo Zagreb Over/Under        6  -18.3%      0%       0%
+            20 Yellow-Red KV Mechelen Over/Under        8  -18.3%      0%       0%
+70 1st half - AFK Csikszereda Miercurea Ciuc Ove        4  -18.4%      0%       0%
+       91 2nd Half - Rotherham United Over/Under        6  -18.4%      0%       0%
+        70 1st half - Cliftonville FC Over/Under        6  -18.4%      0%       0%
+                 92 2nd Half - Girona Over/Under        6  -18.4%      0%       0%
+             69 1st half - Al-Kholood Over/Under        6  -18.4%      0%       0%
+               92 2nd Half - CFR Cluj Over/Under        6  -18.5%      0%       0%
+              92 2nd Half - Darmstadt Over/Under        6  -18.5%      0%       0%
+          69 1st half - Holstein Kiel Over/Under        6  -18.5%      0%       0%
+       92 2nd Half - Portimonense SAD Over/Under        6  -18.5%      0%       0%
+                     19 Cercle Brugge Over/Under       10  -18.5%      0%       0%
+             92 2nd Half - Reading FC Over/Under        6  -18.5%      0%       0%
+92 2nd Half - Hapoel Ironi Kiryat Shmona FC Over        6  -18.5%      0%       0%
+           91 2nd Half - L.R. Vicenza Over/Under        6  -18.5%      0%       0%
+             91 2nd Half - Las Palmas Over/Under        6  -18.5%      0%       0%
+           70 1st half - York City FC Over/Under        6  -18.6%      0%       0%
+          91 2nd Half - Sporting CP B Over/Under        6  -18.6%      0%       0%
+         91 2nd Half - Fleetwood Town Over/Under        6  -18.6%      0%       0%
+          92 2nd Half - Kaizer Chiefs Over/Under        6  -18.6%      0%       0%
+       91 2nd Half - Carrarese Calcio Over/Under        6  -18.6%      0%       0%
+               70 1st half - Larne FC Over/Under        6  -18.6%     17%       0%
+ 92 2nd Half - FC Chernomorets Odessa Over/Under        4  -18.6%      0%       0%
+          69 1st half - Cercle Brugge Over/Under        6  -18.7%      0%       0%
+                69 1st half - Al-Hazm Over/Under        4  -18.7%      0%       0%
+         69 1st half - Real Salt Lake Over/Under        6  -18.7%      0%       0%
+        69 1st half - FK Austria Wien Over/Under        6  -18.7%      0%       0%
+    92 2nd Half - 1 FC Kaiserslautern Over/Under        6  -18.7%      0%       0%
+                     20 Oxford United Over/Under        8  -18.7%      0%       0%
+               70 1st half - Africain Over/Under        4  -18.7%      0%       0%
+             91 2nd Half - SC Farense Over/Under        6  -18.7%      0%       0%
+                             549 Home Multigoals     1045  -18.8%      1%       0%
+           91 2nd Half - FC Dordrecht Over/Under        6  -18.8%      0%       0%
+            69 1st half - Pyramids FC Over/Under        6  -18.8%      0%       0%
+             91 2nd Half - Alanyaspor Over/Under        6  -18.8%      0%       0%
+             92 2nd Half - Leixoes SC Over/Under        6  -18.8%      0%       0%
+             70 1st half - Rio Ave FC Over/Under        4  -18.9%      0%       0%
+         92 2nd Half - Mansfield Town Over/Under        6  -18.9%      0%       0%
+91 2nd Half - MFk Dukla Banska Bystrica Over/Und        6  -19.0%      0%       0%
+           92 2nd Half - Cerezo Osaka Over/Under        6  -19.0%      0%       0%
+      92 2nd Half - FK Akron Tolyatti Over/Under        6  -19.0%      0%       0%
+                                  21 Exact Goals     1218  -19.0%      3%       1%
+        69 1st half - SC FC Voluntari Over/Under        6  -19.0%      0%       0%
+            92 2nd Half - Mumbai City Over/Under        6  -19.0%      0%       0%
+         92 2nd Half - Cruzeiro EC MG Over/Under        6  -19.0%      0%       0%
+            70 1st half - Barnsley FC Over/Under        6  -19.0%      0%       0%
+        70 1st half - Oldham Athletic Over/Under        6  -19.1%     17%       0%
+           92 2nd Half - FC Den Bosch Over/Under        6  -19.1%      0%       0%
+        69 1st half - Al-Ittihad Club Over/Under        6  -19.1%      0%       0%
+    69 1st half - Oud-Heverlee Leuven Over/Under        6  -19.1%      0%       0%
+  69 1st half - FC Universitatea Cluj Over/Under        6  -19.1%      0%       0%
+                   19 Al-Ittihad Club Over/Under       10  -19.1%      0%       0%
+             69 1st half - Bromley FC Over/Under        6  -19.2%      0%       0%
+             70 1st half - SCR Altach Over/Under        6  -19.2%      0%       0%
+           70 1st half - FC St. Pauli Over/Under        6  -19.2%      0%       0%
+                 48 Home Team to Win Both Halves      416  -19.2%      0%       0%
+   91 2nd Half - FC Petrolul Ploiesti Over/Under        6  -19.2%      0%       0%
+          92 2nd Half - Sheffield Utd Over/Under        6  -19.2%      0%       0%
+            69 1st half - Southampton Over/Under        6  -19.2%      0%       0%
+               92 2nd Half - Larne FC Over/Under        6  -19.2%      0%       0%
+        92 2nd Half - Al-Khaleej Club Over/Under        6  -19.3%      0%       0%
+       70 1st half - PFC Levski Sofia Over/Under        4  -19.3%      0%       0%
+        92 2nd Half - Kolos Kovalivka Over/Under        6  -19.3%      0%       0%
+              69 1st half - Cukaricki Over/Under        6  -19.3%      0%       0%
+           92 2nd Half - Notts County Over/Under        6  -19.3%      0%       0%
+           92 2nd Half - Portadown FC Over/Under        6  -19.4%      0%       0%
+          69 1st half - Kruger United Over/Under        4  -19.4%      0%       0%
+       92 2nd Half - RAAL La Louviere Over/Under        6  -19.4%      0%       0%
+            92 2nd Half - Juve Stabia Over/Under        6  -19.4%      0%       0%
+           70 1st half - Chicago Fire Over/Under        6  -19.4%      0%       0%
+   92 2nd Half - Leyton Orient London Over/Under        6  -19.4%      0%       0%
+              70 1st half - Cesena FC Over/Under        6  -19.4%      0%       0%
+        91 2nd Half - Stellenbosch FC Over/Under        6  -19.5%      0%       0%
+                             550 Away Multigoals     1045  -19.5%      1%       0%
+            91 2nd Half - Pyramids FC Over/Under        6  -19.5%      0%       0%
+         70 1st half - Inter Miami CF Over/Under        6  -19.6%      0%       0%
+              69 1st half - VVV Venlo Over/Under        6  -19.6%      0%       0%
+       70 1st half - Cambridge United Over/Under        6  -19.6%      0%       0%
+     92 2nd Half - Jong PSV Eindhoven Over/Under        6  -19.6%      0%       0%
+       91 2nd Half - Ballymena United Over/Under        6  -19.6%      0%       0%
+           69 1st half - Salford City Over/Under        6  -19.6%      0%       0%
+             70 1st half - MSK Zilina Over/Under        6  -19.6%      0%       0%
+      91 2nd Half - Albacete Balompie Over/Under        6  -19.6%      0%       0%
+70 1st half - Hapoel Ironi Kiryat Shmona FC Over        6  -19.7%     17%       0%
+             70 1st half - Milford FC Over/Under        4  -19.7%      0%       0%
+    92 2nd Half - Borussia M´gladbach Over/Under        6  -19.7%      0%       0%
+          92 2nd Half - Al-Taawoun FC Over/Under        6  -19.7%      0%       0%
+       69 1st half - Blackburn Rovers Over/Under        6  -19.7%      0%       0%
+69 1st half - Grasshopper Club Zurich Over/Under        6  -19.7%      0%       0%
+  70 1st half - Hapoel Petah Tikva FC Over/Under        4  -19.8%      0%       0%
+                92 2nd Half - Chelsea Over/Under        6  -19.8%      0%       0%
+       92 2nd Half - St. Johnstone FC Over/Under        6  -19.8%      0%       0%
+           92 2nd Half - Blackpool FC Over/Under        6  -19.9%      0%       0%
+900027 Both Teams to Score in Both Halves Yes/No      378  -19.9%      0%       0%
+       70 1st half - FC Zorya Luhansk Over/Under        6  -19.9%      0%       0%
+    69 1st half - Queens Park Rangers Over/Under        6  -19.9%      0%       0%
+        69 1st half - Crewe Alexandra Over/Under        6  -20.0%      0%       0%
+             92 2nd Half - CD Tondela Over/Under        6  -20.0%      0%       0%
+        69 1st half - Shrewsbury Town Over/Under        6  -20.0%      0%       0%
+                          47 Half Time/Full Time     2070  -20.0%      5%       4%
+           70 1st half - RKC Waalwijk Over/Under        6  -20.0%      0%       0%
+   91 2nd Half - Lusitania FC Lourosa Over/Under        6  -20.0%      0%       0%
+70 1st half - FK Radnicki 1923 Kragujevac Over/U        6  -20.2%      0%       0%
+ 92 2nd Half - Yellow-Red KV Mechelen Over/Under        6  -20.2%      0%       0%
+          69 1st half - AFC Wimbledon Over/Under        6  -20.2%      0%       0%
+                 70 1st half - Girona Over/Under        6  -20.2%      0%       0%
+              92 2nd Half - Bangor FC Over/Under        6  -20.2%      0%       0%
+    92 2nd Half - Eintracht Frankfurt Over/Under        6  -20.3%     33%       0%
+               70 1st half - CFR Cluj Over/Under        6  -20.3%      0%       0%
+         70 1st half - MFK Ruzomberok Over/Under        6  -20.3%      0%       0%
+             92 2nd Half - FC Imabari Over/Under        6  -20.3%      0%       0%
+             91 2nd Half - Zamalek SC Over/Under        6  -20.3%      0%       0%
+      91 2nd Half - Young Africans SC Over/Under        6  -20.4%      0%       0%
+        91 2nd Half - Vila Nova FC GO Over/Under        6  -20.5%      0%       0%
+            69 1st half - POT Iraklis Over/Under        6  -20.5%      0%       0%
+        92 2nd Half - Oldham Athletic Over/Under        6  -20.5%      0%       0%
+             69 1st half - Zamalek SC Over/Under        6  -20.5%      0%       0%
+         69 1st half - FK Rubin Kazan Over/Under        6  -20.6%      0%       0%
+              70 1st half - FC Zurich Over/Under        6  -20.6%      0%       0%
+              92 2nd Half - FC Vizela Over/Under        6  -20.6%      0%       0%
+          69 1st half - Chennaiyin FC Over/Under        6  -20.6%      0%       0%
+             70 1st half - FC Andorra Over/Under        6  -20.6%      0%       0%
+             70 1st half - Leixoes SC Over/Under        6  -20.6%      0%       0%
+    70 1st half - 1 FC Kaiserslautern Over/Under        6  -20.6%      0%       0%
+         70 1st half - Vitesse Arnhem Over/Under        6  -20.7%      0%       0%
+           91 2nd Half - Glentoran FC Over/Under        6  -20.7%      0%       0%
+        69 1st half - Carrick Rangers Over/Under        6  -20.7%      0%       0%
+         92 2nd Half - Ironi Tiberias Over/Under        6  -20.7%      0%       0%
+           69 1st half - FC Dordrecht Over/Under        6  -20.7%      0%       0%
+         92 2nd Half - Virtus Entella Over/Under        6  -20.7%      0%       0%
+       70 1st half - Asteras Tripolis Over/Under        6  -20.8%      0%       0%
+         92 2nd Half - Newport County Over/Under        6  -20.8%      0%       0%
+     69 1st half - Limavady United FC Over/Under        6  -20.8%      0%       0%
+            69 1st half - CSKA Moscow Over/Under        6  -20.8%      0%       0%
+       70 1st half - Racing Santander Over/Under        6  -20.9%      0%       0%
+       91 2nd Half - Doncaster Rovers Over/Under        6  -20.9%      0%       0%
+       92 2nd Half - AC Goianiense GO Over/Under        6  -21.0%      0%       0%
+              92 2nd Half - Burgos CF Over/Under        6  -21.1%      0%       0%
+             70 1st half - Reading FC Over/Under        6  -21.1%      0%       0%
+          70 1st half - Kaizer Chiefs Over/Under        6  -21.1%      0%       0%
+        69 1st half - Jong FC Utrecht Over/Under        6  -21.1%      0%       0%
+         69 1st half - Bristol Rovers Over/Under        6  -21.1%      0%       0%
+       92 2nd Half - Dungannon Swifts Over/Under        6  -21.2%      0%       0%
+      91 2nd Half - Colchester United Over/Under        6  -21.2%      0%       0%
+              70 1st half - UD Leiria Over/Under        6  -21.3%      0%       0%
+           70 1st half - Grimsby Town Over/Under        6  -21.3%      0%       0%
+        92 2nd Half - PAE PS Kalamata Over/Under        6  -21.3%      0%       0%
+             91 2nd Half - AmaZulu FC Over/Under        6  -21.3%      0%       0%
+           69 1st half - L.R. Vicenza Over/Under        6  -21.4%      0%       0%
+           70 1st half - Portadown FC Over/Under        6  -21.4%      0%       0%
+         70 1st half - 1 FC Nuremberg Over/Under        6  -21.5%      0%       0%
+     92 2nd Half - Accrington Stanley Over/Under        6  -21.5%      0%       0%
+        91 2nd Half - AVS Futebol SAD Over/Under        6  -21.6%      0%       0%
+           91 2nd Half - Soenderjyske Over/Under        6  -21.6%      0%       0%
+    91 2nd Half - FC Livyi Bereh Kyiv Over/Under        6  -21.6%      0%       0%
+      69 1st half - Colchester United Over/Under        6  -21.7%      0%       0%
+        70 1st half - PAE PS Kalamata Over/Under        5  -21.7%      0%       0%
+            92 2nd Half - Amarante FC Over/Under        6  -21.7%      0%       0%
+    70 1st half - Eintracht Frankfurt Over/Under        6  -21.8%      0%       0%
+                  69 1st half - Eibar Over/Under        6  -21.8%      0%       0%
+        92 2nd Half - Cheltenham Town Over/Under        6  -21.8%      0%       0%
+              91 2nd Half - Volos NPS Over/Under        6  -21.8%      0%       0%
+ 70 1st half - FC Chernomorets Odessa Over/Under        4  -21.9%      0%       0%
+             70 1st half - CD Tondela Over/Under        6  -21.9%      0%       0%
+            69 1st half - KFC Komarno Over/Under        6  -21.9%      0%       0%
+        92 2nd Half - FK Radnicki Nis Over/Under        6  -22.0%      0%       0%
+ 91 2nd Half - Club Deportivo Eldense Over/Under        6  -22.0%      0%       0%
+           69 1st half - Rochdale AFC Over/Under        6  -22.0%      0%       0%
+     70 1st half - FC Farul Constanta Over/Under        6  -22.1%      0%       0%
+       69 1st half - Carrarese Calcio Over/Under        6  -22.2%      0%       0%
+     92 2nd Half - Tranmere Rovers FC Over/Under        6  -22.2%      0%       0%
+          69 1st half - Motherwell FC Over/Under        6  -22.2%      0%       0%
+        69 1st half - Stellenbosch FC Over/Under        6  -22.2%      0%       0%
+            92 2nd Half - Al-Fayha FC Over/Under        6  -22.3%      0%       0%
+      69 1st half - Young Africans SC Over/Under        6  -22.3%      0%       0%
+             70 1st half - Wiliete SC Over/Under        4  -22.3%      0%       0%
+        69 1st half - Vila Nova FC GO Over/Under        6  -22.3%      0%       0%
+ 69 1st half - FC Baltika Kaliningrad Over/Under        6  -22.3%      0%       0%
+               91 2nd Half - FK Zemun Over/Under        6  -22.3%      0%       0%
+           91 2nd Half - Rochdale AFC Over/Under        6  -22.4%      0%       0%
+                 91 2nd Half - Empoli Over/Under        6  -22.4%      0%       0%
+        91 2nd Half - Bnei Sakhnin FC Over/Under        6  -22.4%      0%       0%
+                70 1st half - Neom SC Over/Under        6  -22.4%      0%       0%
+              91 2nd Half - GD Chaves Over/Under        6  -22.4%      0%       0%
+              92 2nd Half - UD Leiria Over/Under        6  -22.6%      0%       0%
+            70 1st half - KV Kortrijk Over/Under        6  -22.6%      0%       0%
+91 2nd Half - FK Zeleziarne Podbrezova Over/Unde        6  -22.7%      0%       0%
+       70 1st half - Portimonense SAD Over/Under        6  -22.7%      0%       0%
+          69 1st half - Al-Faisaly FC Over/Under        6  -22.7%      0%       0%
+    91 2nd Half - FK Radnik Surdulica Over/Under        6  -22.7%      0%       0%
+             69 1st half - AmaZulu FC Over/Under        6  -22.7%      0%       0%
+            91 2nd Half - KFC Komarno Over/Under        6  -22.8%      0%       0%
+       69 1st half - Ballymena United Over/Under        6  -22.8%      0%       0%
+             70 1st half - FC Imabari Over/Under        6  -22.8%      0%       0%
+          92 2nd Half - Helmond Sport Over/Under        6  -22.8%      0%       0%
+    91 2nd Half - Jong Ajax Amsterdam Over/Under        6  -22.8%      0%       0%
+              92 2nd Half - FK Kosice Over/Under        6  -22.9%      0%       0%
+       69 1st half - Chippa United FC Over/Under        4  -22.9%      0%       0%
+      92 2nd Half - RFK Akhmat Grozny Over/Under        6  -22.9%      0%       0%
+            70 1st half - Mumbai City Over/Under        6  -22.9%      0%       0%
+     70 1st half - Tranmere Rovers FC Over/Under        6  -23.0%      0%       0%
+ 70 1st half - Yellow-Red KV Mechelen Over/Under        6  -23.0%      0%       0%
+             92 2nd Half - Milford FC Over/Under        6  -23.1%      0%       0%
+             69 1st half - Las Palmas Over/Under        6  -23.1%      0%       0%
+           69 1st half - Derby County Over/Under        6  -23.1%      0%       0%
+           92 2nd Half - Crawley Town Over/Under        6  -23.2%      0%       0%
+     69 1st half - Ascoli Calcio 1898 Over/Under        6  -23.3%      0%       0%
+         92 2nd Half - CE Sabadell FC Over/Under        6  -23.5%      0%       0%
+             69 1st half - SC Farense Over/Under        6  -23.5%      0%       0%
+         91 2nd Half - Inter Kashi FC Over/Under        6  -23.5%      0%       0%
+     92 2nd Half - FC Farul Constanta Over/Under        6  -23.6%      0%       0%
+          70 1st half - Kilmarnock FC Over/Under        6  -23.7%      0%       0%
+92 2nd Half - ACS Sepsi OSK Sfantu Gheorghe Over        6  -23.7%      0%       0%
+                92 2nd Half - TOP Oss Over/Under        6  -23.7%      0%       0%
+       70 1st half - RAAL La Louviere Over/Under        6  -23.8%      0%       0%
+         70 1st half - Cruzeiro EC MG Over/Under        6  -23.8%      0%       0%
+ 70 1st half - ACS Champions FC Arges Over/Under        6  -23.8%      0%       0%
+        70 1st half - Al-Khaleej Club Over/Under        6  -23.8%      0%       0%
+            70 1st half - Tenerife CD Over/Under        6  -23.9%      0%       0%
+69 1st half - FC Corvinul Hunedoara 1921 Over/Un        6  -23.9%      0%       0%
+      69 1st half - Albacete Balompie Over/Under        6  -23.9%      0%       0%
+      92 2nd Half - FK Mladost Lucani Over/Under        6  -24.0%      0%       0%
+            91 2nd Half - CD Feirense Over/Under        6  -24.0%      0%       0%
+     70 1st half - Jong PSV Eindhoven Over/Under        6  -24.1%      0%       0%
+         70 1st half - Mansfield Town Over/Under        6  -24.1%      0%       0%
+                 49 Away Team to Win Both Halves      404  -24.1%      0%       0%
+          91 2nd Half - Al-Ittifaq FC Over/Under        6  -24.1%      0%       0%
+         69 1st half - Dynamo Dresden Over/Under        6  -24.2%      0%       0%
+69 1st half - Hapoel Ramat Gan Givatayim FC Over        6  -24.2%      0%       0%
+          69 1st half - Sporting CP B Over/Under        6  -24.2%      0%       0%
+              69 1st half - Port Vale Over/Under        6  -24.3%      0%       0%
+      70 1st half - FC Ararat-Armenia Over/Under        4  -24.3%      0%       0%
+   69 1st half - Lusitania FC Lourosa Over/Under        6  -24.4%      0%       0%
+   69 1st half - FC Petrolul Ploiesti Over/Under        6  -24.5%      0%       0%
+              70 1st half - Bangor FC Over/Under        6  -24.5%      0%       0%
+        70 1st half - Kolos Kovalivka Over/Under        6  -24.5%      0%       0%
+                69 1st half - Leganes Over/Under        6  -24.5%      0%       0%
+           70 1st half - Notts County Over/Under        6  -24.5%      0%       0%
+     70 1st half - Accrington Stanley Over/Under        6  -24.6%      0%       0%
+           70 1st half - Blackpool FC Over/Under        6  -24.6%      0%       0%
+69 1st half - FK Zeleziarne Podbrezova Over/Unde        6  -24.7%      0%       0%
+                91 2nd Half - Al-Hazm Over/Under        6  -24.8%      0%       0%
+ 91 2nd Half - Maccabi Petah Tikva FC Over/Under        6  -24.8%      0%       0%
+         70 1st half - Wolfsberger AC Over/Under        6  -24.9%      0%       0%
+       70 1st half - AC Goianiense GO Over/Under        6  -25.0%      0%       0%
+    69 1st half - FK Radnik Surdulica Over/Under        6  -25.0%      0%       0%
+         92 2nd Half - Wolfsberger AC Over/Under        6  -25.1%      0%       0%
+          70 1st half - Karlsruher SC Over/Under        6  -25.1%      0%       0%
+       69 1st half - Rotherham United Over/Under        6  -25.2%      0%       0%
+         69 1st half - Fleetwood Town Over/Under        6  -25.2%      0%       0%
+           69 1st half - Soenderjyske Over/Under        6  -25.2%      0%       0%
+      70 1st half - Maghreb AS de Fes Over/Under        4  -25.2%      0%       0%
+              70 1st half - FC Vizela Over/Under        6  -25.4%      0%       0%
+           92 2nd Half - TS Galaxy FC Over/Under        6  -25.5%      0%       0%
+             92 2nd Half - Falkirk FC Over/Under        6  -25.5%      0%       0%
+       70 1st half - St. Johnstone FC Over/Under        6  -25.7%      0%       0%
+            70 1st half - Juve Stabia Over/Under        6  -25.8%      0%       0%
+69 1st half - MFk Dukla Banska Bystrica Over/Und        6  -25.8%      0%       0%
+               92 2nd Half - Africain Over/Under        5  -25.9%     20%       0%
+         70 1st half - Ironi Tiberias Over/Under        6  -25.9%      0%       0%
+      70 1st half - FK Akron Tolyatti Over/Under        5  -25.9%      0%       0%
+           70 1st half - FC Den Bosch Over/Under        6  -26.0%      0%       0%
+          70 1st half - Helmond Sport Over/Under        6  -26.0%      0%       0%
+    69 1st half - FC Livyi Bereh Kyiv Over/Under        6  -26.2%      0%       0%
+              69 1st half - Volos NPS Over/Under        6  -26.3%      0%       0%
+                70 1st half - TOP Oss Over/Under        6  -26.3%      0%       0%
+              70 1st half - Dundee FC Over/Under        6  -26.4%     17%       0%
+         70 1st half - CE Sabadell FC Over/Under        6  -26.5%      0%       0%
+         69 1st half - Grazer AK 1902 Over/Under        6  -26.5%      0%       0%
+           70 1st half - Crawley Town Over/Under        5  -26.6%      0%       0%
+          92 2nd Half - Gillingham FC Over/Under        6  -26.7%      0%       0%
+    69 1st half - Jong Ajax Amsterdam Over/Under        6  -26.7%      0%       0%
+         91 2nd Half - FC Obolon Kyiv Over/Under        6  -26.8%      0%       0%
+                 69 1st half - Empoli Over/Under        6  -26.9%      0%       0%
+              70 1st half - FK Kosice Over/Under        6  -26.9%      0%       0%
+                                  548 Multigoals     3553  -26.9%      0%       0%
+              70 1st half - Darmstadt Over/Under        6  -26.9%      0%       0%
+          70 1st half - Oxford United Over/Under        6  -27.0%      0%       0%
+           69 1st half - Glentoran FC Over/Under        6  -27.3%      0%       0%
+         70 1st half - Virtus Entella Over/Under        5  -27.3%      0%       0%
+         69 1st half - Inter Kashi FC Over/Under        6  -27.3%      0%       0%
+                                45 Correct Score     6125  -27.5%     13%      10%
+               69 1st half - FK Zemun Over/Under        6  -28.0%      0%       0%
+          70 1st half - Al-Taawoun FC Over/Under        5  -28.1%      0%       0%
+ 69 1st half - Club Deportivo Eldense Over/Under        6  -28.1%      0%       0%
+        69 1st half - AVS Futebol SAD Over/Under        6  -29.3%      0%       0%
+           91 2nd Half - Crusaders FC Over/Under        5  -29.6%      0%       0%
+        70 1st half - Cheltenham Town Over/Under        5  -29.9%      0%       0%
+         70 1st half - Newport County Over/Under        5  -30.1%      0%       0%
+  92 2nd Half - Hapoel Petah Tikva FC Over/Under        5  -30.6%      0%       0%
+       70 1st half - Dungannon Swifts Over/Under        5  -30.7%      0%       0%
+              69 1st half - GD Chaves Over/Under        6  -30.7%      0%       0%
+            69 1st half - CD Feirense Over/Under        5  -31.3%      0%       0%
+       69 1st half - Doncaster Rovers Over/Under        5  -32.0%      0%       0%
+            70 1st half - Amarante FC Over/Under        5  -32.3%      0%       0%
+        69 1st half - Bnei Sakhnin FC Over/Under        5  -33.4%      0%       0%
+         92 2nd Half - FK Macva Sabac Over/Under        5  -34.7%      0%       0%

@@ -1,0 +1,66 @@
+{
+ "code": "QQ6T1G",
+ "odds": 19.899862499999998,
+ "legs": [
+  {
+   "ko": "2026-12-03 18:45",
+   "lg": "Netherlands - KNVB beker",
+   "game": "FC Emmen v FC Utrecht",
+   "price": 2.1,
+   "p": 0.49752988418406985,
+   "ev": 0.044812756786546615,
+   "pd": 0.21176734785537837,
+   "tr": 0.625,
+   "lr": 0.4833759590792839,
+   "eventId": "sr:match:76341590",
+   "outcomeId": "438",
+   "now": 2.1,
+   "vet": "OK KNVB Beker Emmen v Utrecht NS"
+  },
+  {
+   "ko": "2026-12-05 15:00",
+   "lg": "Wales - Cymru Championship, North",
+   "game": "Mold Alexandra FC v Ruthin Town",
+   "price": 2.05,
+   "p": 0.506304391825506,
+   "ev": 0.037924003242287174,
+   "pd": 0.18302870544453706,
+   "tr": 0.525,
+   "lr": 0.528,
+   "eventId": "sr:match:72546752",
+   "outcomeId": "438",
+   "now": 2.05,
+   "vet": "pending (outside free window)"
+  },
+  {
+   "ko": "2026-12-06 17:30",
+   "lg": "England - Premier League",
+   "game": "Tottenham v Arsenal",
+   "price": 2.15,
+   "p": 0.4825023213850547,
+   "ev": 0.037379990977867594,
+   "pd": 0.27319257837492006,
+   "tr": 0.575,
+   "lr": 0.5176056338028169,
+   "eventId": "sr:match:72221474",
+   "outcomeId": "438",
+   "now": 2.15,
+   "vet": "pending (outside free window)"
+  },
+  {
+   "ko": "2026-12-05 15:00",
+   "lg": "Italy - Serie A",
+   "game": "Monza v Como 1907",
+   "price": 2.15,
+   "p": 0.482154391825506,
+   "ev": 0.036631942424837804,
+   "pd": 0.1826829178169687,
+   "tr": 0.525,
+   "lr": 0.4475,
+   "eventId": "sr:match:71945460",
+   "outcomeId": "438",
+   "now": 2.15,
+   "vet": "pending (outside free window)"
+  }
+ ]
+}

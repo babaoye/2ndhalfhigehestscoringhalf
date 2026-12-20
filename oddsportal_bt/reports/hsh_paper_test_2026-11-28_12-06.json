@@ -1,0 +1,485 @@
+{
+  "note": "PAPER TEST ONLY (1u virtual flat stake per single = 25u total). Not logged in tracking/picks_log.csv.",
+  "created_lagos": "2026-11-28 16:47",
+  "ref_code": "UU95YN",
+  "shareURL": "http://www.sportybet.com/ng/?shareCode=UU95YN",
+  "count": 25,
+  "total_acca_odds": 100614984.11,
+  "legs": [
+    {
+      "id": 1,
+      "tier": "A_STRICT",
+      "ko": "2026-11-28 21:00",
+      "league": "Spain - LaLiga",
+      "game": "Real Madrid v Alaves",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.7261,
+      "fav_prob": 0.8382,
+      "draw_prob": 0.1041,
+      "sel": {
+        "eventId": "sr:match:72478740",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 2,
+      "tier": "A_STRICT",
+      "ko": "2026-11-29 18:00",
+      "league": "Italy - Serie A",
+      "game": "Roma v Monza",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.7261,
+      "fav_prob": 0.8088,
+      "draw_prob": 0.1186,
+      "sel": {
+        "eventId": "sr:match:71945436",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 3,
+      "tier": "B_FACUP",
+      "ko": "2026-12-04 20:30",
+      "league": "England - FA Cup",
+      "game": "Wimborne Town v Bradford City FC",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.6463,
+      "fav_prob": 0.7554,
+      "draw_prob": 0.1453,
+      "sel": {
+        "eventId": "sr:match:76511440",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 4,
+      "tier": "B_FACUP",
+      "ko": "2026-12-04 20:45",
+      "league": "England - FA Cup",
+      "game": "Wycombe Wanderers v Milton Keynes Dons",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5759,
+      "fav_prob": 0.4517,
+      "draw_prob": 0.2564,
+      "sel": {
+        "eventId": "sr:match:76511446",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 5,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Chesterfield FC v Cheltenham Town",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5928,
+      "fav_prob": 0.6169,
+      "draw_prob": 0.2145,
+      "sel": {
+        "eventId": "sr:match:76511408",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 6,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Colchester United v Mansfield Town",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5053,
+      "fav_prob": 0.4472,
+      "draw_prob": 0.2683,
+      "sel": {
+        "eventId": "sr:match:76511426",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 7,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Exeter City v Stevenage FC",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5,
+      "fav_prob": 0.4394,
+      "draw_prob": 0.2699,
+      "sel": {
+        "eventId": "sr:match:76511414",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 8,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Grimsby Town v Oldham Athletic",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5658,
+      "fav_prob": 0.5099,
+      "draw_prob": 0.2482,
+      "sel": {
+        "eventId": "sr:match:76511434",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 9,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Reading FC v Stockport County FC",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5438,
+      "fav_prob": 0.3909,
+      "draw_prob": 0.268,
+      "sel": {
+        "eventId": "sr:match:76511444",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 10,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Rochdale AFC v Newport County",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5452,
+      "fav_prob": 0.4006,
+      "draw_prob": 0.269,
+      "sel": {
+        "eventId": "sr:match:76511428",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 11,
+      "tier": "B_FACUP",
+      "ko": "2026-12-05 16:00",
+      "league": "England - FA Cup",
+      "game": "Shrewsbury Town v Burton Albion",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.5556,
+      "fav_prob": 0.4497,
+      "draw_prob": 0.2552,
+      "sel": {
+        "eventId": "sr:match:76511436",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 12,
+      "tier": "C_STRICT_205",
+      "ko": "2026-11-28 18:45",
+      "league": "Netherlands - Eredivisie",
+      "game": "PSV Eindhoven v Go Ahead Eagles",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7706,
+      "fav_prob": 0.7952,
+      "draw_prob": 0.1207,
+      "sel": {
+        "eventId": "sr:match:72041280",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 13,
+      "tier": "C_STRICT_205",
+      "ko": "2026-11-29 16:15",
+      "league": "Spain - LaLiga",
+      "game": "RC Deportivo de A Coruna v Barcelona",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7741,
+      "fav_prob": 0.7889,
+      "draw_prob": 0.122,
+      "sel": {
+        "eventId": "sr:match:72478730",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 14,
+      "tier": "C_STRICT_205",
+      "ko": "2026-12-02 20:45",
+      "league": "Scotland - Premiership",
+      "game": "Rangers v Dundee United",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7143,
+      "fav_prob": 0.7495,
+      "draw_prob": 0.1474,
+      "sel": {
+        "eventId": "sr:match:72201750",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 15,
+      "tier": "C_STRICT_205",
+      "ko": "2026-12-03 01:30",
+      "league": "Brazil - Brasileiro Serie A",
+      "game": "CR Flamengo RJ v Chapecoense SC",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7663,
+      "fav_prob": 0.843,
+      "draw_prob": 0.1085,
+      "sel": {
+        "eventId": "sr:match:66887218",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 16,
+      "tier": "C_STRICT_205",
+      "ko": "2026-12-04 18:00",
+      "league": "Turkiye - Super Lig",
+      "game": "Galatasaray Istanbul v Caykur Rizespor",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7048,
+      "fav_prob": 0.7589,
+      "draw_prob": 0.1466,
+      "sel": {
+        "eventId": "sr:match:72723370",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 17,
+      "tier": "C_STRICT_205",
+      "ko": "2026-12-05 15:30",
+      "league": "Germany - Bundesliga",
+      "game": "Bayer Leverkusen v Borussia M\u00b4gladbach",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7307,
+      "fav_prob": 0.7345,
+      "draw_prob": 0.1501,
+      "sel": {
+        "eventId": "sr:match:72513350",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 18,
+      "tier": "C_STRICT_205",
+      "ko": "2026-12-05 16:30",
+      "league": "Netherlands - Eredivisie",
+      "game": "Willem II Tilburg v Feyenoord",
+      "pick": "2nd half",
+      "odds": 2.05,
+      "o25_prob": 0.7377,
+      "fav_prob": 0.8039,
+      "draw_prob": 0.1207,
+      "sel": {
+        "eventId": "sr:match:72041300",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 19,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-11-28 20:45",
+      "league": "Italy - Serie A",
+      "game": "Inter v Genoa",
+      "pick": "2nd half",
+      "odds": 2.15,
+      "o25_prob": 0.6444,
+      "fav_prob": 0.7377,
+      "draw_prob": 0.1577,
+      "sel": {
+        "eventId": "sr:match:71945432",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 20,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-11-28 20:45",
+      "league": "France - Ligue 1",
+      "game": "PSG v Lorient",
+      "pick": "2nd half",
+      "odds": 2.15,
+      "o25_prob": 0.6429,
+      "fav_prob": 0.8012,
+      "draw_prob": 0.1307,
+      "sel": {
+        "eventId": "sr:match:72036324",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 21,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-11-30 21:15",
+      "league": "Portugal - Liga Portugal",
+      "game": "Benfica v FC Famalicao",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.6532,
+      "fav_prob": 0.8011,
+      "draw_prob": 0.1288,
+      "sel": {
+        "eventId": "sr:match:72531032",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 22,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-12-01 21:00",
+      "league": "Italy - Coppa Italia",
+      "game": "Inter v Genoa",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.6326,
+      "fav_prob": 0.7661,
+      "draw_prob": 0.1466,
+      "sel": {
+        "eventId": "sr:match:74748304",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 23,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-12-02 20:45",
+      "league": "Scotland - Premiership",
+      "game": "Dundee FC v Celtic",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.6619,
+      "fav_prob": 0.7151,
+      "draw_prob": 0.1666,
+      "sel": {
+        "eventId": "sr:match:72201742",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 24,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-12-02 21:00",
+      "league": "Italy - Coppa Italia",
+      "game": "Como 1907 v US Cremonese",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.6448,
+      "fav_prob": 0.7902,
+      "draw_prob": 0.1359,
+      "sel": {
+        "eventId": "sr:match:74317746",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    },
+    {
+      "id": 25,
+      "tier": "D_HIGH_PRICE",
+      "ko": "2026-12-05 13:30",
+      "league": "England - Championship",
+      "game": "Middlesbrough FC v Derby County",
+      "pick": "2nd half",
+      "odds": 2.1,
+      "o25_prob": 0.6744,
+      "fav_prob": 0.7682,
+      "draw_prob": 0.1436,
+      "sel": {
+        "eventId": "sr:match:72340114",
+        "marketId": "52",
+        "specifier": "",
+        "outcomeId": "438",
+        "sportId": "sr:sport:1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "ticket": "2026-11-13 Nations League",
+    "code": "GUJYTK",
+    "odds": 1.9,
+    "legs": [
+      {
+        "ko": "2026-11-13 20:45",
+        "comp": "Nations League",
+        "game": "Serbia v Germany",
+        "pick": "Germany",
+        "odds": 1.29,
+        "p": 0.76,
+        "sel": {
+          "eventId": "sr:match:68931586",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-13 20:45",
+        "comp": "Nations League",
+        "game": "Scotland v North Macedonia",
+        "pick": "Scotland",
+        "odds": 1.2,
+        "p": 0.8,
+        "sel": {
+          "eventId": "sr:match:68932796",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-13 20:45",
+        "comp": "Nations League",
+        "game": "Liechtenstein v Azerbaijan",
+        "pick": "Azerbaijan",
+        "odds": 1.23,
+        "p": 0.74,
+        "sel": {
+          "eventId": "sr:match:68932076",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      }
+    ]
+  }
+]

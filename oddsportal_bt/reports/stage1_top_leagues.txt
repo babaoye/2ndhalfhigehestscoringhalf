@@ -1,0 +1,716 @@
+### generated 2026-11-08 18:56
+matches by sport / league:
+  basketball /basketball/usa/ncaa/                                 291 games  2026-11-01 .. 2026-11-08  with odds: 291
+  basketball /basketball/usa/nba/                                  193 games  2026-10-04 .. 2026-11-08  with odds: 193
+  basketball /basketball/europe/euroleague/                         96 games  2026-09-24 .. 2026-11-06  with odds: 96
+  basketball /basketball/europe/eurocup/                            92 games  2026-09-29 .. 2026-11-05  with odds: 92
+  basketball /basketball/europe/champions-league/                   68 games  2026-09-14 .. 2026-11-04  with odds: 68
+  basketball /basketball/germany/bbl/                               61 games  2026-09-18 .. 2026-11-07  with odds: 61
+  basketball /basketball/australia/nbl/                             57 games  2026-09-19 .. 2026-11-08  with odds: 57
+  basketball /basketball/spain/acb/                                 54 games  2026-09-26 .. 2026-11-07  with odds: 54
+  basketball /basketball/europe/aba-league/                         54 games  2026-10-02 .. 2026-11-07  with odds: 54
+  basketball /basketball/turkey/super-lig/                          51 games  2026-09-25 .. 2026-11-07  with odds: 51
+  basketball /basketball/france/lnb/                                49 games  2026-09-25 .. 2026-11-07  with odds: 49
+  basketball /basketball/italy/lega-a/                              45 games  2026-09-26 .. 2026-11-07  with odds: 45
+  basketball /basketball/lithuania/lkl/                             40 games  2026-09-17 .. 2026-11-07  with odds: 40
+  basketball /basketball/greece/basket-league/                      38 games  2026-10-03 .. 2026-11-07  with odds: 38
+  basketball /basketball/israel/super-league/                       28 games  2026-10-10 .. 2026-11-07  with odds: 28
+  football   /football/spain/laliga/                               494 games  2025-08-15 .. 2026-11-07  with odds: 494
+  football   /football/italy/serie-a/                              485 games  2025-08-23 .. 2026-11-07  with odds: 485
+  football   /football/england/premier-league/                     475 games  2025-08-15 .. 2026-11-07  with odds: 475
+  football   /football/europe/champions-league/                    424 games  2025-07-08 .. 2026-11-04  with odds: 424
+  football   /football/netherlands/eredivisie/                     421 games  2025-08-08 .. 2026-11-07  with odds: 421
+  football   /football/belgium/jupiler-pro-league/                 414 games  2025-07-25 .. 2026-11-07  with odds: 414
+  football   /football/turkey/super-lig/                           402 games  2025-08-08 .. 2026-11-08  with odds: 402
+  football   /football/portugal/liga-portugal/                     401 games  2025-08-08 .. 2026-11-07  with odds: 401
+  football   /football/europe/europa-league/                       401 games  2025-07-10 .. 2026-11-05  with odds: 401
+  football   /football/france/ligue-1/                             392 games  2025-08-15 .. 2026-11-07  with odds: 392
+  football   /football/germany/bundesliga/                         385 games  2025-08-22 .. 2026-11-07  with odds: 385
+  football   /football/scotland/premiership/                       307 games  2025-08-02 .. 2026-11-07  with odds: 307
+odds rows by market:
+  bt=2 scope=3 football:OU_1H/basketball:OU_1H     6214 matches
+  bt=1 scope=2 football:1X2_FT                     4999 matches
+  bt=13 scope=2 football:BTTS_FT                    4999 matches
+  bt=2 scope=2 football:OU_FT                      4998 matches
+  bt=4 scope=2 football:DC_FT                      4998 matches
+  bt=5 scope=2 football:AH_FT                      4997 matches
+  bt=2 scope=4 football:OU_2H/basketball:OU_2H     4996 matches
+  bt=2 scope=1 basketball:OU_OT                    1217 matches
+  bt=5 scope=1 basketball:AH_OT                    1217 matches
+  bt=3 scope=1 basketball:ML_OT                    1216 matches
+  bt=5 scope=3 basketball:AH_1H                    1216 matches
+  bt=2 scope=8 basketball:OU_Q1                    926 matches
+
+SCAN football: 86 rule/band combinations with >= 80 bets, price=avg, timing=close, fair=sharp
+With 86 tests, |z| must exceed 3.25 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+OU_FT    under  4.5   0.80-0.90   2677   87.1   84.7  +3.44    -0.7   -3.4   88.4/ 84.9  85.8/ 84.5 YES *
+DC_FT    1X           0.90-1.00    353   96.3   92.7  +2.60    +0.7   -3.0   95.5/ 92.9  97.2/ 92.6 YES
+DC_FT    12           0.80-0.90    799   86.7   83.8  +2.28    -0.3   -3.7   87.7/ 83.7  85.8/ 83.8 YES
+OU_FT    under  3.5   0.55-0.70   2545   65.6   63.6  +2.11    -1.1   -4.0   66.8/ 63.9  64.3/ 63.3 YES
+1X2_FT   home         0.80-0.90    161   90.1   84.0  +2.09    +3.9   -3.2   90.0/ 84.0  90.1/ 84.0 YES
+OU_1H    under  2.5   0.80-0.90   3522   86.9   85.7  +2.01    -1.8   -3.1   86.9/ 85.9  86.9/ 85.5 YES
+1X2_FT   fav          0.55-0.70   1299   64.4   61.8  +1.91    +0.6   -3.4   66.9/ 61.7  61.8/ 61.9 
+1X2_FT   fav          0.80-0.90    187   88.8   83.9  +1.83    +2.6   -3.3   90.3/ 84.2  87.2/ 83.6 YES
+OU_FT    over   2.5   0.00-0.40    282   41.1   36.4  +1.67    +6.5   -5.4   46.8/ 36.1  35.5/ 36.6 
+OU_FT    under  4.5   0.70-0.80   1294   78.1   76.2  +1.64    -1.3   -3.8   79.4/ 76.4  76.8/ 76.0 YES
+DC_FT    X2           0.70-0.80    624   77.2   74.5  +1.56    -0.4   -4.0   78.2/ 74.6  76.3/ 74.5 YES
+1X2_FT   away         0.70-0.80    115   80.0   74.0  +1.48    +4.4   -3.5   80.7/ 74.1  79.3/ 73.8 YES
+1X2_FT   away         0.55-0.70    410   64.9   61.5  +1.42    +2.1   -3.4   68.3/ 61.4  61.5/ 61.6 
+1X2_FT   fav          0.70-0.80    468   77.4   74.5  +1.41    +0.5   -3.2   77.4/ 74.6  77.4/ 74.4 YES
+OU_1H    over   0.5   0.80-0.90    435   85.1   82.6  +1.37    +0.1   -2.8   85.3/ 82.4  84.9/ 82.7 YES
+1X2_FT   home         0.55-0.70    889   64.1   61.9  +1.35    -0.0   -3.4   66.2/ 61.9  62.0/ 62.0 YES
+DC_FT    12           0.55-0.70    454   71.4   68.6  +1.26    -0.8   -4.7   73.6/ 68.5  69.2/ 68.7 YES
+OU_FT    over   1.5   0.55-0.70    717   68.8   66.5  +1.26    -0.9   -4.1   67.6/ 66.4  69.9/ 66.7 YES
+OU_FT    over   2.5   0.55-0.70   2091   62.4   61.1  +1.24    -2.1   -4.1   61.4/ 60.8  63.4/ 61.4 YES
+BTTS_FT  no           0.40-0.55   3065   47.8   46.7  +1.21    -3.7   -5.7   47.3/ 46.9  48.3/ 46.5 YES
+DC_FT    X2           0.80-0.90    428   86.2   84.4  +1.04    -1.5   -3.5   86.9/ 84.5  85.5/ 84.4 YES
+OU_1H    over   1.5   0.40-0.55   1487   46.1   44.8  +1.02    -2.3   -4.9   46.0/ 44.5  46.1/ 45.0 YES
+OU_FT    over   0.5   0.80-0.90    473   89.4   88.0  +0.98    -1.5   -3.1   88.6/ 87.9  90.3/ 88.0 YES
+OU_FT    over   1.5   0.80-0.90   1659   84.5   83.7  +0.93    -2.4   -3.4   83.7/ 83.5  85.3/ 83.8 YES
+OU_1H    under  1.5   0.55-0.70   3525   63.9   63.2  +0.87    -2.9   -3.9   64.7/ 63.5  63.1/ 62.8 YES
+OU_1H    under  2.5   0.90-1.00    864   92.1   91.3  +0.82    -1.9   -2.7   91.4/ 91.3  92.8/ 91.4 YES
+1X2_FT   home         0.70-0.80    353   76.5   74.7  +0.77    -0.8   -3.1   75.6/ 74.7  77.4/ 74.7 YES
+OU_1H    under  0.5   0.40-0.55     80   46.2   42.1  +0.76    +4.7   -4.2   42.5/ 41.6  50.0/ 42.6 YES
+OU_FT    under  3.5   0.70-0.80   1599   75.0   74.2  +0.75    -3.0   -4.0   74.1/ 74.2  75.9/ 74.1 
+AH_FT    dog    main  0.40-0.55   4985   48.1   47.5  +0.74    -3.4   -4.6   47.8/ 47.7  48.4/ 47.4 YES
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+
+SCAN football: 97 rule/band combinations with >= 80 bets, price=avg, timing=close, fair=avg
+With 97 tests, |z| must exceed 3.28 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+OU_1H    under  2.5   0.80-0.90   3931   88.0   85.2  +4.89    -1.8   -4.9   88.4/ 85.5  87.5/ 84.9 YES *
+OU_FT    under  4.5   0.80-0.90   2841   87.8   84.9  +4.39    -1.2   -4.5   89.0/ 85.0  86.6/ 84.7 YES *
+OU_FT    over   0.5   0.90-1.00   3792   94.7   93.1  +3.88    -2.3   -3.9   94.8/ 93.1  94.6/ 93.1 YES *
+OU_2H    under  2.5   0.70-0.80   2908   78.5   75.5  +3.84    -3.1   -6.8   79.5/ 75.7  77.6/ 75.3 YES *
+OU_2H    over   0.5   0.70-0.80   3013   78.6   75.9  +3.50    -3.8   -7.1   77.1/ 75.7  80.1/ 76.0 YES *
+OU_2H    over   0.5   0.80-0.90   1707   85.6   82.8  +3.08    -2.9   -6.1   85.9/ 82.6  85.4/ 83.1 YES
+1X2_FT   fav          0.55-0.70   1328   65.1   61.6  +2.60    +1.2   -4.1   67.9/ 61.6  62.2/ 61.6 YES
+OU_1H    under  2.5   0.90-1.00    239   95.8   91.0  +2.60    +0.6   -4.4   93.3/ 91.1  98.3/ 90.9 YES
+DC_FT    1X           0.90-1.00    323   96.3   92.5  +2.58    +0.1   -3.8   94.4/ 92.5  98.1/ 92.5 YES
+OU_FT    over   1.5   0.80-0.90   1505   86.0   83.5  +2.56    -1.8   -4.6   86.4/ 83.4  85.5/ 83.7 YES
+OU_2H    under  2.5   0.80-0.90   1263   85.4   82.7  +2.49    -4.1   -7.1   86.1/ 82.8  84.7/ 82.6 YES
+OU_FT    under  4.5   0.70-0.80   1521   78.7   76.2  +2.28    -1.6   -4.7   80.5/ 76.4  76.9/ 76.0 YES
+OU_FT    under  3.5   0.55-0.70   2596   65.5   63.4  +2.19    -1.5   -4.5   66.9/ 63.8  64.1/ 63.1 YES
+1X2_FT   home         0.55-0.70    898   64.9   61.8  +1.92    +0.6   -4.2   67.7/ 61.9  62.1/ 61.8 YES
+OU_1H    under  1.5   0.55-0.70   3597   64.4   62.9  +1.82    -2.6   -4.8   65.3/ 63.3  63.5/ 62.6 YES
+1X2_FT   away         0.55-0.70    430   65.3   61.1  +1.80    +2.4   -4.1   67.4/ 60.8  63.3/ 61.4 YES
+OU_2H    under  2.5   0.55-0.70    744   69.1   66.0  +1.76    -1.5   -5.9   71.5/ 66.3  66.7/ 65.8 YES
+DC_FT    X2           0.80-0.90    458   87.1   84.2  +1.73    -1.0   -4.3   89.5/ 84.1  84.7/ 84.2 YES
+1X2_FT   home         0.80-0.90    147   89.1   83.9  +1.73    +1.8   -4.3   89.0/ 83.6  89.2/ 84.1 YES
+OU_FT    under  3.5   0.80-0.90    192   87.0   82.2  +1.73    +1.1   -4.5   86.5/ 82.2  87.5/ 82.2 YES
+OU_FT    over   0.5   0.80-0.90   1054   89.8   88.1  +1.66    -2.7   -4.5   88.4/ 88.1  91.1/ 88.1 YES
+OU_FT    over   2.5   0.00-0.40    277   41.2   36.6  +1.59    +7.2   -4.3   44.2/ 36.4  38.1/ 36.8 YES
+OU_FT    under  4.5   0.55-0.70    337   69.7   65.7  +1.56    +0.8   -4.6   72.0/ 65.8  67.5/ 65.6 YES
+1X2_FT   fav          0.80-0.90    168   88.1   83.8  +1.53    +0.8   -4.3   89.3/ 83.7  86.9/ 83.8 YES
+OU_1H    over   0.5   0.70-0.80   2746   75.3   74.0  +1.52    -3.3   -4.9   75.2/ 73.8  75.5/ 74.3 YES
+OU_FT    under  4.5   0.90-1.00    267   94.0   91.4  +1.51    -1.1   -3.8   92.5/ 91.5  95.5/ 91.3 YES
+DC_FT    12           0.80-0.90    835   85.5   83.7  +1.44    -2.0   -4.1   85.6/ 83.7  85.4/ 83.7 YES
+OU_1H    over   1.5   0.40-0.55   1563   46.5   44.8  +1.38    -1.0   -4.6   46.2/ 44.5  46.8/ 45.0 YES
+1X2_FT   fav          0.70-0.80    453   77.3   74.5  +1.33    -1.0   -4.2   75.7/ 74.5  78.9/ 74.6 YES
+AH_FT    dog    main  0.40-0.55   4996   48.7   47.8  +1.30    -2.0   -3.9   48.5/ 48.0  49.0/ 47.6 YES
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+
+SCAN football: 84 rule/band combinations with >= 60 bets, price=avg, timing=close, fair=sharp
+With 84 tests, |z| must exceed 3.24 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+OU_FT    under  4.5   0.80-0.90   2132   87.9   84.9  +3.85    +0.1   -3.3   88.9/ 84.9  86.8/ 84.9 YES *
+OU_FT    under  3.5   0.55-0.70   1892   67.0   63.8  +2.92    +0.9   -4.0   68.2/ 63.9  65.9/ 63.8 YES
+DC_FT    1X           0.90-1.00    245   96.3   92.7  +2.21    +1.1   -2.8   95.1/ 93.0  97.6/ 92.3 YES
+1X2_FT   fav          0.55-0.70    989   64.9   61.7  +2.08    +1.7   -3.3   68.2/ 61.8  61.6/ 61.6 
+OU_FT    under  4.5   0.70-0.80    895   79.2   76.3  +2.05    -0.1   -3.8   79.6/ 76.4  78.8/ 76.2 YES
+OU_1H    under  2.5   0.80-0.90   2702   87.2   85.9  +2.00    -1.5   -3.0   87.6/ 85.9  86.9/ 85.9 YES
+OU_FT    over   2.5   0.00-0.40    243   42.4   36.2  +2.00    +9.9   -5.4   45.5/ 36.2  39.3/ 36.3 YES
+1X2_FT   home         0.80-0.90    108   90.7   84.0  +1.92    +5.1   -3.0   90.7/ 84.0  90.7/ 84.0 YES
+1X2_FT   fav          0.80-0.90    119   89.9   84.0  +1.77    +4.0   -3.1   89.8/ 83.9  90.0/ 84.0 YES
+OU_FT    over   1.5   0.55-0.70    594   69.5   66.4  +1.61    +0.4   -4.1   66.7/ 66.5  72.4/ 66.4 YES
+1X2_FT   away         0.55-0.70    303   65.7   61.3  +1.58    +4.0   -3.4   69.5/ 61.5  61.8/ 61.0 YES
+DC_FT    X2           0.70-0.80    475   77.7   74.6  +1.57    +0.3   -3.8   78.1/ 74.5  77.3/ 74.6 YES
+1X2_FT   home         0.55-0.70    686   64.6   61.9  +1.45    +0.7   -3.3   67.6/ 61.9  61.5/ 61.9 
+DC_FT    12           0.80-0.90    551   85.8   83.6  +1.40    -0.9   -3.5   86.5/ 83.7  85.1/ 83.5 YES
+DC_FT    12           0.55-0.70    362   71.5   68.6  +1.23    -0.3   -4.5   74.0/ 68.6  69.1/ 68.5 YES
+DC_FT    X2           0.80-0.90    303   86.8   84.3  +1.19    -0.5   -3.3   87.4/ 84.3  86.2/ 84.3 YES
+OU_FT    under  2.5   0.40-0.55   2135   48.7   47.4  +1.15    -1.6   -4.1   48.5/ 47.4  48.9/ 47.4 YES
+OU_1H    under  2.5   0.90-1.00    722   92.5   91.4  +1.11    -1.4   -2.6   91.7/ 91.3  93.4/ 91.4 YES
+OU_1H    under  1.5   0.55-0.70   2716   64.4   63.5  +1.04    -2.4   -3.8   64.9/ 63.5  64.0/ 63.4 YES
+DC_FT    1X           0.70-0.80    882   76.6   75.1  +1.04    -1.6   -3.6   77.6/ 75.1  75.7/ 75.2 YES
+OU_FT    over   1.5   0.80-0.90   1143   84.7   83.6  +1.03    -2.1   -3.3   82.7/ 83.5  86.7/ 83.7 
+OU_1H    under  0.5   0.40-0.55     73   47.9   42.0  +1.03    +8.8   -4.2   41.7/ 41.7  54.1/ 42.4 YES
+AH_FT    dog    main  0.40-0.55   3785   48.4   47.6  +1.02    -2.8   -4.6   48.0/ 47.8  48.9/ 47.3 YES
+OU_FT    under  4.5   0.55-0.70    197   69.0   66.0  +0.89    +0.0   -4.0   66.3/ 65.8  71.7/ 66.3 YES
+OU_1H    over   1.5   0.40-0.55    997   45.9   44.6  +0.88    -2.1   -4.8   44.8/ 44.3  47.1/ 44.8 YES
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+
+SCAN football: 77 rule/band combinations with >= 60 bets, price=avg, timing=close, fair=sharp
+With 77 tests, |z| must exceed 3.22 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+DC_FT    12           0.80-0.90    248   88.7   84.1  +2.01    +1.2   -4.2   89.5/ 84.1  87.9/ 84.0 YES
+1X2_FT   fav          0.70-0.80    120   81.7   74.6  +1.79    +6.7   -2.7   85.0/ 74.8  78.3/ 74.3 YES
+OU_FT    over   2.5   0.55-0.70    610   65.1   61.6  +1.76    +1.2   -4.3   65.9/ 61.2  64.3/ 62.1 YES
+OU_FT    under  4.5   0.90-1.00    118   95.8   91.4  +1.70    +1.9   -2.8   94.9/ 91.6  96.6/ 91.2 YES
+BTTS_FT  no           0.40-0.55    735   49.0   46.2  +1.50    +0.2   -5.4   49.6/ 46.7  48.4/ 45.7 YES
+DC_FT    12           0.70-0.80    833   76.7   74.5  +1.46    -2.1   -5.0   75.2/ 74.3  78.2/ 74.7 YES
+DC_FT    1X           0.90-1.00    108   96.3   92.9  +1.38    +0.0   -3.5   96.3/ 92.9  96.3/ 93.0 YES
+BTTS_FT  no           0.55-0.70     73   65.8   58.3  +1.30    +8.4   -4.2   75.0/ 58.7  56.8/ 57.9 
+OU_1H    over   0.5   0.80-0.90    169   86.4   82.9  +1.20    +1.0   -3.0   90.5/ 82.9  82.4/ 83.0 
+1X2_FT   home         0.70-0.80     87   80.5   74.9  +1.19    +5.0   -2.3   88.4/ 75.2  72.7/ 74.7 
+1X2_FT   away         0.40-0.55    189   50.3   46.4  +1.08    +3.1   -4.7   52.1/ 46.8  48.4/ 45.9 YES
+1X2_FT   fav          0.40-0.55    506   49.0   47.0  +0.89    -0.5   -4.5   47.4/ 47.1  50.6/ 47.0 YES
+OU_FT    over   0.5   0.80-0.90     70   91.4   88.1  +0.86    +0.2   -3.5   91.4/ 87.6  91.4/ 88.5 YES
+OU_FT    over   0.5   0.90-1.00   1053   95.1   94.6  +0.71    -1.9   -2.4   94.9/ 94.4  95.3/ 94.7 YES
+OU_FT    over   2.5   0.40-0.55    427   50.4   48.7  +0.70    -0.7   -4.1   52.1/ 48.3  48.6/ 49.0 
+1X2_FT   fav          0.80-0.90     68   86.8   83.6  +0.70    +0.0   -3.6   85.3/ 83.7  88.2/ 83.6 YES
+OU_1H    under  0.5   0.00-0.40   1194   27.1   26.2  +0.66    -7.4   -9.4   27.1/ 27.1  27.0/ 25.4 YES
+OU_1H    under  2.5   0.80-0.90    823   85.9   85.2  +0.59    -2.7   -3.5   85.9/ 85.4  85.9/ 85.0 YES
+OU_1H    over   1.5   0.40-0.55    492   46.3   45.1  +0.53    -2.5   -5.2   47.2/ 45.1  45.5/ 45.2 YES
+OU_FT    over   1.5   0.70-0.80    484   76.9   75.9  +0.48    -3.3   -4.4   77.7/ 75.8  76.0/ 76.0 YES
+DC_FT    X2           0.70-0.80    150   76.0   74.4  +0.45    -2.5   -4.6   81.3/ 74.7  70.7/ 74.1 
+1X2_FT   home         0.00-0.40    536   27.2   26.4  +0.44    -4.5   -5.2   24.3/ 26.3  30.2/ 26.5 
+1X2_FT   away         0.00-0.40    860   23.1   22.6  +0.40    -8.7   -6.2   24.0/ 22.1  22.3/ 23.1 
+OU_FT    over   3.5   0.40-0.55    343   46.6   45.6  +0.38    -1.7   -4.5   51.5/ 45.8  41.9/ 45.5 
+DC_FT    12           0.55-0.70     92   70.7   68.9  +0.37    -3.0   -5.5   63.0/ 68.8  78.3/ 68.9 
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+
+SCAN basketball: 20 rule/band combinations with >= 80 bets, price=avg, timing=close, fair=sharp
+With 20 tests, |z| must exceed 2.81 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+OU_1H    under  main  0.40-0.55    998   52.9   49.9  +1.89    -1.0   -6.6   53.9/ 49.9  52.0/ 50.0 YES
+ML_OT    fav          0.80-0.90    174   87.9   84.7  +1.20    -1.4   -5.2   86.2/ 84.8  89.7/ 84.5 YES
+ML_OT    home         0.80-0.90    152   88.2   84.8  +1.17    -1.2   -5.1   86.8/ 84.8  89.5/ 84.7 YES
+ML_OT    dog          0.40-0.55    306   47.7   45.0  +0.95    +0.1  +10.6   47.7/ 45.0  47.7/ 45.0 YES
+AH_1H    away   main  0.40-0.55   1033   51.4   50.0  +0.93    -3.7   -6.4   48.6/ 50.0  54.3/ 50.0 
+ML_OT    away         0.40-0.55    243   49.8   47.0  +0.86    +0.9  +17.3   51.2/ 47.2  48.4/ 46.9 YES
+ML_OT    home         0.00-0.40    209   30.6   28.6  +0.64    -6.5   -7.1   34.6/ 27.8  26.7/ 29.5 
+ML_OT    dog          0.00-0.40    794   25.8   25.2  +0.43   -12.7   -6.1   28.0/ 26.3  23.7/ 24.1 
+AH_1H    fav    main  0.40-0.55   1027   51.2   51.0  +0.17    -5.0   -5.5   51.7/ 51.1  50.8/ 50.9 
+AH_1H    dog    main  0.40-0.55   1038   49.2   49.0  +0.16    -6.8   -7.2   48.1/ 48.9  50.3/ 49.0 
+ML_OT    away         0.00-0.40    585   24.1   23.9  +0.10   -15.0   -5.7   25.7/ 25.7  22.5/ 22.1 
+ML_OT    home         0.40-0.55    219   47.9   48.1  -0.03    -8.7   -7.0   45.0/ 47.9  50.9/ 48.2 
+ML_OT    fav          0.70-0.80    261   73.9   74.6  -0.25    -6.0   -5.0   71.5/ 74.5  76.3/ 74.7 
+ML_OT    fav          0.40-0.55    156   51.3   52.4  -0.29   -11.2   -3.7   51.3/ 52.6  51.3/ 52.3 
+ML_OT    home         0.70-0.80    185   73.5   74.6  -0.33    -6.7   -5.1   73.9/ 74.4  73.1/ 74.8 
+AH_1H    home   main  0.40-0.55   1032   48.2   50.0  -1.10    -9.5   -6.3   50.8/ 50.0  45.6/ 50.0 
+ML_OT    away         0.55-0.70    166   57.2   61.9  -1.26   -12.2   -4.6   53.0/ 61.6  61.4/ 62.3 
+ML_OT    home         0.55-0.70    276   59.1   62.8  -1.30   -10.6   -4.9   63.8/ 63.2  54.3/ 62.5 
+ML_OT    fav          0.55-0.70    442   58.4   62.5  -1.80   -11.2   -4.8   59.3/ 62.6  57.5/ 62.4 
+OU_1H    over   main  0.40-0.55    994   47.1   50.0  -1.81   -11.9   -6.6   46.1/ 50.1  48.2/ 50.0 
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+
+SCAN basketball: 30 rule/band combinations with >= 80 bets, price=avg, timing=close, fair=avg
+With 30 tests, |z| must exceed 2.94 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+ML_OT    fav          0.90-1.00    127   99.2   93.0  +2.75    +1.1   -5.2   98.4/ 92.8 100.0/ 93.2 YES
+ML_OT    home         0.90-1.00    119   99.2   93.1  +2.62    +1.0   -5.2   98.3/ 93.0 100.0/ 93.2 YES
+OU_1H    under  main  0.40-0.55   1202   52.9   50.0  +2.02    -1.2   -6.8   53.2/ 49.9  52.6/ 50.0 YES
+OU_OT    under  main  0.40-0.55   1212   52.6   50.0  +1.87    -1.4   -6.4   51.3/ 50.0  54.0/ 49.9 YES
+ML_OT    dog          0.40-0.55    308   50.0   44.9  +1.82    +5.2   -5.2   47.4/ 44.9  52.6/ 44.8 YES
+AH_1H    fav    main  0.40-0.55   1180   53.0   50.7  +1.56    -2.2   -6.5   52.4/ 50.7  53.6/ 50.7 YES
+ML_OT    away         0.40-0.55    241   49.8   46.8  +0.93    +1.1   -5.2   50.0/ 47.0  49.6/ 46.6 YES
+ML_OT    home         0.80-0.90    152   87.5   84.9  +0.89    -2.7   -5.6   86.8/ 84.8  88.2/ 85.1 YES
+OU_Q1    under  main  0.40-0.55    920   51.4   50.0  +0.85    -4.9   -7.5   51.7/ 50.0  51.1/ 50.1 YES
+ML_OT    fav          0.80-0.90    170   87.1   84.9  +0.80    -3.2   -5.7   85.9/ 84.8  88.2/ 84.9 YES
+AH_OT    fav    main  0.40-0.55   1208   51.5   50.6  +0.63    -4.4   -6.1   49.8/ 50.5  53.2/ 50.8 
+AH_1H    away   main  0.40-0.55   1185   50.9   50.0  +0.57    -4.9   -6.5   49.1/ 50.1  52.6/ 50.0 
+ML_OT    fav          0.70-0.80    255   75.7   74.7  +0.35    -4.3   -5.4   74.0/ 74.6  77.3/ 74.8 
+ML_OT    home         0.70-0.80    183   75.4   74.6  +0.24    -4.6   -5.4   76.9/ 74.5  73.9/ 74.8 
+ML_OT    home         0.00-0.40    208   29.8   29.1  +0.24    -7.4   -5.5   34.6/ 28.1  25.0/ 30.0 
+AH_OT    away   main  0.40-0.55   1210   50.0   49.9  +0.09    -5.8   -6.1   48.4/ 50.0  51.7/ 49.8 
+AH_OT    home   main  0.40-0.55   1208   50.0   50.1  -0.08    -6.3   -6.1   51.5/ 50.0  48.4/ 50.2 
+ML_OT    dog          0.00-0.40    856   23.8   24.0  -0.14   -19.0   -5.4   27.1/ 26.7  20.6/ 21.4 
+ML_OT    away         0.00-0.40    648   21.9   22.4  -0.32   -22.8   -5.4   24.7/ 26.0  19.1/ 18.8 
+AH_OT    dog    main  0.40-0.55   1210   48.5   49.4  -0.56    -7.6   -6.1   49.9/ 49.5  47.2/ 49.2 
+ML_OT    home         0.40-0.55    212   45.8   47.8  -0.61    -8.4   -5.2   46.2/ 47.8  45.3/ 47.9 
+AH_1H    home   main  0.40-0.55   1183   48.9   49.9  -0.73    -8.4   -6.5   50.6/ 49.9  47.2/ 50.0 
+ML_OT    away         0.55-0.70    177   58.8   61.8  -0.84   -10.2   -5.4   54.5/ 61.6  62.9/ 62.0 
+OU_Q1    over   main  0.40-0.55    920   48.6   50.0  -0.85   -10.1   -7.5   48.3/ 50.0  48.9/ 49.9 
+ML_OT    home         0.55-0.70    290   59.3   62.6  -1.18   -10.2   -5.3   63.4/ 63.1  55.2/ 62.2 
+ML_OT    fav          0.55-0.70    467   59.1   62.3  -1.45   -10.2   -5.4   60.1/ 62.6  58.1/ 62.1 
+AH_1H    dog    main  0.40-0.55   1188   46.8   49.3  -1.71   -11.1   -6.5   47.6/ 49.3  46.0/ 49.3 
+OU_OT    over   main  0.40-0.55   1212   47.4   50.0  -1.87   -11.4   -6.4   48.7/ 50.0  46.0/ 50.1 
+OU_1H    over   main  0.40-0.55   1202   47.1   50.0  -2.02   -12.1   -6.8   46.8/ 50.1  47.4/ 50.0 
+ML_OT    fav          0.40-0.55    145   43.4   52.5  -2.18   -21.5   -5.2   48.6/ 52.6  38.4/ 52.4 
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+nothing to scan - collect odds first (collect.py odds ...)
+
+SCAN basketball: 22 rule/band combinations with >= 60 bets, price=avg, timing=close, fair=sharp
+With 22 tests, |z| must exceed 2.84 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+OU_1H    under  main  0.40-0.55    998   52.9   49.9  +1.89    -1.0   -6.6   53.9/ 49.9  52.0/ 50.0 YES
+ML_OT    fav          0.90-1.00     67   97.0   93.0  +1.30    -0.2   -4.3   97.0/ 91.7  97.1/ 94.2 YES
+ML_OT    fav          0.80-0.90    174   87.9   84.7  +1.20    -1.4   -5.2   86.2/ 84.8  89.7/ 84.5 YES
+ML_OT    home         0.80-0.90    152   88.2   84.8  +1.17    -1.2   -5.1   86.8/ 84.8  89.5/ 84.7 YES
+ML_OT    dog          0.40-0.55    306   47.7   45.0  +0.95    +0.1  +10.6   47.7/ 45.0  47.7/ 45.0 YES
+AH_1H    away   main  0.40-0.55   1033   51.4   50.0  +0.93    -3.7   -6.4   48.6/ 50.0  54.3/ 50.0 
+ML_OT    away         0.40-0.55    243   49.8   47.0  +0.86    +0.9  +17.3   51.2/ 47.2  48.4/ 46.9 YES
+ML_OT    home         0.00-0.40    209   30.6   28.6  +0.64    -6.5   -7.1   34.6/ 27.8  26.7/ 29.5 
+ML_OT    dog          0.00-0.40    794   25.8   25.2  +0.43   -12.7   -6.1   28.0/ 26.3  23.7/ 24.1 
+AH_1H    fav    main  0.40-0.55   1027   51.2   51.0  +0.17    -5.0   -5.5   51.7/ 51.1  50.8/ 50.9 
+AH_1H    dog    main  0.40-0.55   1038   49.2   49.0  +0.16    -6.8   -7.2   48.1/ 48.9  50.3/ 49.0 
+ML_OT    away         0.00-0.40    585   24.1   23.9  +0.10   -15.0   -5.7   25.7/ 25.7  22.5/ 22.1 
+ML_OT    away         0.70-0.80     76   75.0   74.7  +0.06    -4.1   -4.7   68.4/ 75.0  81.6/ 74.4 
+ML_OT    home         0.40-0.55    219   47.9   48.1  -0.03    -8.7   -7.0   45.0/ 47.9  50.9/ 48.2 
+ML_OT    fav          0.70-0.80    261   73.9   74.6  -0.25    -6.0   -5.0   71.5/ 74.5  76.3/ 74.7 
+ML_OT    fav          0.40-0.55    156   51.3   52.4  -0.29   -11.2   -3.7   51.3/ 52.6  51.3/ 52.3 
+ML_OT    home         0.70-0.80    185   73.5   74.6  -0.33    -6.7   -5.1   73.9/ 74.4  73.1/ 74.8 
+AH_1H    home   main  0.40-0.55   1032   48.2   50.0  -1.10    -9.5   -6.3   50.8/ 50.0  45.6/ 50.0 
+ML_OT    away         0.55-0.70    166   57.2   61.9  -1.26   -12.2   -4.6   53.0/ 61.6  61.4/ 62.3 
+ML_OT    home         0.55-0.70    276   59.1   62.8  -1.30   -10.6   -4.9   63.8/ 63.2  54.3/ 62.5 
+ML_OT    fav          0.55-0.70    442   58.4   62.5  -1.80   -11.2   -4.8   59.3/ 62.6  57.5/ 62.4 
+OU_1H    over   main  0.40-0.55    994   47.1   50.0  -1.81   -11.9   -6.6   46.1/ 50.1  48.2/ 50.0 
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.
+
+=== 1H Over 0.5, bookies >= 70%  [football, price=avg, timing=close, fair=avg, prob 0.70-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-07
+  ALL      n=2973  won  76.1% vs exp  74.7% (z +1.72)  avg odds 1.28  profit -96.5u  ROI -3.2% (t -3.24)  CLV -4.9%
+  1st half n=1486  won  75.9% vs exp  74.4% (z +1.37)  avg odds 1.29  profit -39.7u  ROI -2.7% (t -1.87)  CLV -4.6%
+  2nd half n=1487  won  76.2% vs exp  75.0% (z +1.07)  avg odds 1.27  profit -56.7u  ROI -3.8% (t -2.72)  CLV -5.3%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 867  won 385 (44.4% vs exp 41.5%)  avg ticket odds 2.08  profit -66.9u  ROI -7.7%
+  by league (min 40 bets), best vs expectation first:
+    Scotland: Premiership                         n=180   won  81.1% vs exp  73.6% (z +2.28)  avg odds 1.29  profit +7.7u  ROI +4.3% (t +1.13)  CLV -5.4%
+    Netherlands: Eredivisie                       n=392   won  81.4% vs exp  75.9% (z +2.56)  avg odds 1.26  profit +7.7u  ROI +2.0% (t +0.79)  CLV -4.9%
+    Spain: LaLiga                                 n=184   won  79.9% vs exp  75.7% (z +1.33)  avg odds 1.26  profit +1.4u  ROI +0.7% (t +0.20)  CLV -4.8%
+    Europe: Europa League                         n=253   won  76.3% vs exp  74.2% (z +0.78)  avg odds 1.28  profit -6.3u  ROI -2.5% (t -0.73)  CLV -5.1%
+    Turkey: Super Lig                             n=202   won  75.7% vs exp  73.8% (z +0.62)  avg odds 1.29  profit -5.5u  ROI -2.7% (t -0.71)  CLV -5.0%
+    Germany: Bundesliga                           n=337   won  77.7% vs exp  76.0% (z +0.75)  avg odds 1.26  profit -8.7u  ROI -2.6% (t -0.91)  CLV -4.8%
+    Belgium: Jupiler Pro League                   n=266   won  74.4% vs exp  73.3% (z +0.42)  avg odds 1.30  profit -10.3u  ROI -3.9% (t -1.11)  CLV -5.1%
+    France: Ligue 1                               n=256   won  73.8% vs exp  74.0% (z -0.07)  avg odds 1.29  profit -12.7u  ROI -5.0% (t -1.40)  CLV -4.8%
+    Italy: Serie A                                n=133   won  72.9% vs exp  73.3% (z -0.09)  avg odds 1.30  profit -7.2u  ROI -5.4% (t -1.07)  CLV -5.0%
+    Europe: Champions League                      n=324   won  73.8% vs exp  76.1% (z -0.99)  avg odds 1.25  profit -26.0u  ROI -8.0% (t -2.62)  CLV -5.0%
+    England: Premier League                       n=314   won  71.0% vs exp  73.5% (z -1.01)  avg odds 1.30  profit -25.2u  ROI -8.0% (t -2.41)  CLV -4.7%
+    Portugal: Liga Portugal                       n=132   won  72.0% vs exp  74.7% (z -0.74)  avg odds 1.28  profit -11.1u  ROI -8.4% (t -1.69)  CLV -4.8%
+  skipped: too few books 3
+
+=== 2H Over 0.5, bookies >= 75%  [football, price=avg, timing=close, fair=avg, prob 0.75-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-08
+  ALL      n=3641  won  82.5% vs exp  80.0% (z +3.77)  avg odds 1.17  profit -135.8u  ROI -3.7% (t -5.06)  CLV -6.6%
+  1st half n=1820  won  81.7% vs exp  79.6% (z +2.20)  avg odds 1.18  profit -71.4u  ROI -3.9% (t -3.67)  CLV -6.3%
+  2nd half n=1821  won  83.4% vs exp  80.5% (z +3.13)  avg odds 1.16  profit -64.4u  ROI -3.5% (t -3.48)  CLV -6.9%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 1098  won 616 (56.1% vs exp 51.3%)  avg ticket odds 1.60  profit -120.4u  ROI -11.0%
+  by league (min 40 bets), best vs expectation first:
+    Turkey: Super Lig                             n=271   won  85.2% vs exp  79.2% (z +2.44)  avg odds 1.18  profit +0.7u  ROI +0.2% (t +0.10)  CLV -6.8%
+    Germany: Bundesliga                           n=358   won  86.3% vs exp  81.8% (z +2.21)  avg odds 1.15  profit -4.4u  ROI -1.2% (t -0.59)  CLV -6.4%
+    Spain: LaLiga                                 n=260   won  83.8% vs exp  80.1% (z +1.52)  avg odds 1.17  profit -5.6u  ROI -2.1% (t -0.80)  CLV -6.5%
+    Europe: Champions League                      n=358   won  84.9% vs exp  81.5% (z +1.66)  avg odds 1.15  profit -9.3u  ROI -2.6% (t -1.20)  CLV -6.5%
+    Netherlands: Eredivisie                       n=414   won  85.0% vs exp  81.8% (z +1.69)  avg odds 1.14  profit -11.6u  ROI -2.8% (t -1.39)  CLV -6.4%
+    France: Ligue 1                               n=303   won  82.5% vs exp  79.7% (z +1.21)  avg odds 1.17  profit -10.3u  ROI -3.4% (t -1.33)  CLV -6.6%
+    Portugal: Liga Portugal                       n=199   won  81.4% vs exp  79.4% (z +0.70)  avg odds 1.18  profit -7.8u  ROI -3.9% (t -1.19)  CLV -6.2%
+    Italy: Serie A                                n=214   won  80.4% vs exp  78.4% (z +0.71)  avg odds 1.19  profit -8.9u  ROI -4.2% (t -1.28)  CLV -6.6%
+    Belgium: Jupiler Pro League                   n=321   won  80.4% vs exp  78.9% (z +0.63)  avg odds 1.18  profit -16.9u  ROI -5.3% (t -2.01)  CLV -7.1%
+    Europe: Europa League                         n=295   won  80.7% vs exp  79.7% (z +0.40)  avg odds 1.17  profit -16.4u  ROI -5.6% (t -2.06)  CLV -6.6%
+    Scotland: Premiership                         n=245   won  79.2% vs exp  78.7% (z +0.20)  avg odds 1.18  profit -15.5u  ROI -6.3% (t -2.06)  CLV -7.1%
+    England: Premier League                       n=402   won  78.9% vs exp  79.2% (z -0.20)  avg odds 1.18  profit -28.6u  ROI -7.1% (t -2.95)  CLV -6.6%
+  skipped: too few books 57
+
+=== FT Over 1.5, bookies >= 70%  [football, price=avg, timing=close, fair=avg, prob 0.70-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-08
+  ALL      n=4245  won  79.5% vs exp  78.6% (z +1.48)  avg odds 1.22  profit -152.3u  ROI -3.6% (t -4.74)  CLV -4.6%
+  1st half n=2122  won  79.0% vs exp  78.0% (z +1.12)  avg odds 1.23  profit -69.6u  ROI -3.3% (t -3.00)  CLV -4.4%
+  2nd half n=2123  won  80.1% vs exp  79.2% (z +0.98)  avg odds 1.21  profit -82.8u  ROI -3.9% (t -3.71)  CLV -4.8%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 1297  won 649 (50.0% vs exp 48.5%)  avg ticket odds 1.81  profit -138.3u  ROI -10.7%
+  by league (min 40 bets), best vs expectation first:
+    Netherlands: Eredivisie                       n=418   won  86.8% vs exp  82.1% (z +2.54)  avg odds 1.16  profit +3.4u  ROI +0.8% (t +0.42)  CLV -4.6%
+    Spain: LaLiga                                 n=321   won  81.9% vs exp  78.2% (z +1.65)  avg odds 1.23  profit +0.4u  ROI +0.1% (t +0.04)  CLV -4.4%
+    Turkey: Super Lig                             n=349   won  79.1% vs exp  77.1% (z +0.90)  avg odds 1.24  profit -9.2u  ROI -2.6% (t -0.98)  CLV -4.8%
+    Italy: Serie A                                n=296   won  77.4% vs exp  75.5% (z +0.74)  avg odds 1.27  profit -7.0u  ROI -2.4% (t -0.76)  CLV -4.5%
+    Germany: Bundesliga                           n=370   won  83.2% vs exp  81.8% (z +0.73)  avg odds 1.17  profit -9.8u  ROI -2.7% (t -1.15)  CLV -4.4%
+    Europe: Champions League                      n=388   won  82.5% vs exp  81.0% (z +0.74)  avg odds 1.18  profit -11.0u  ROI -2.8% (t -1.23)  CLV -4.6%
+    Belgium: Jupiler Pro League                   n=386   won  78.5% vs exp  77.4% (z +0.51)  avg odds 1.23  profit -13.1u  ROI -3.4% (t -1.31)  CLV -4.8%
+    Portugal: Liga Portugal                       n=259   won  77.6% vs exp  76.6% (z +0.39)  avg odds 1.25  profit -8.8u  ROI -3.4% (t -1.04)  CLV -4.7%
+    Scotland: Premiership                         n=294   won  78.2% vs exp  77.3% (z +0.36)  avg odds 1.23  profit -11.3u  ROI -3.9% (t -1.30)  CLV -5.1%
+    England: Premier League                       n=450   won  77.6% vs exp  77.8% (z -0.14)  avg odds 1.23  profit -21.4u  ROI -4.8% (t -1.96)  CLV -4.3%
+    Europe: Europa League                         n=358   won  75.7% vs exp  78.2% (z -1.17)  avg odds 1.22  profit -28.9u  ROI -8.1% (t -2.91)  CLV -4.8%
+    France: Ligue 1                               n=355   won  74.1% vs exp  78.1% (z -1.85)  avg odds 1.23  profit -34.6u  ROI -9.7% (t -3.41)  CLV -4.5%
+  skipped: too few books 2
+
+=== FT Under 3.5, bookies >= 70%  [football, price=avg, timing=close, fair=avg, prob 0.70-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-07
+  ALL      n=1803  won  76.3% vs exp  75.0% (z +1.30)  avg odds 1.28  profit -52.6u  ROI -2.9% (t -2.28)  CLV -4.6%
+  1st half n=901   won  75.6% vs exp  75.2% (z +0.27)  avg odds 1.27  profit -35.5u  ROI -3.9% (t -2.15)  CLV -4.4%
+  2nd half n=902   won  77.1% vs exp  74.8% (z +1.57)  avg odds 1.28  profit -17.2u  ROI -1.9% (t -1.06)  CLV -4.7%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 490  won 214 (43.7% vs exp 42.2%)  avg ticket odds 2.07  profit -46.0u  ROI -9.4%
+  by league (min 40 bets), best vs expectation first:
+    Turkey: Super Lig                             n=172   won  82.0% vs exp  74.0% (z +2.38)  avg odds 1.29  profit +9.5u  ROI +5.5% (t +1.46)  CLV -4.8%
+    Spain: LaLiga                                 n=291   won  81.1% vs exp  76.7% (z +1.79)  avg odds 1.25  profit +3.5u  ROI +1.2% (t +0.41)  CLV -4.5%
+    Italy: Serie A                                n=335   won  79.1% vs exp  76.3% (z +1.23)  avg odds 1.26  profit -2.7u  ROI -0.8% (t -0.29)  CLV -4.4%
+    Germany: Bundesliga                           n=41    won  75.6% vs exp  74.1% (z +0.22)  avg odds 1.29  profit -1.2u  ROI -2.9% (t -0.33)  CLV -4.4%
+    Belgium: Jupiler Pro League                   n=134   won  74.6% vs exp  73.2% (z +0.38)  avg odds 1.30  profit -3.8u  ROI -2.9% (t -0.58)  CLV -4.7%
+    England: Premier League                       n=127   won  74.0% vs exp  73.4% (z +0.16)  avg odds 1.31  profit -4.2u  ROI -3.3% (t -0.64)  CLV -4.3%
+    France: Ligue 1                               n=126   won  74.6% vs exp  74.0% (z +0.15)  avg odds 1.29  profit -4.8u  ROI -3.8% (t -0.76)  CLV -4.4%
+    Europe: Europa League                         n=127   won  73.2% vs exp  74.0% (z -0.20)  avg odds 1.29  profit -7.8u  ROI -6.1% (t -1.21)  CLV -4.8%
+    Portugal: Liga Portugal                       n=257   won  72.8% vs exp  76.1% (z -1.28)  avg odds 1.26  profit -22.7u  ROI -8.8% (t -2.52)  CLV -4.6%
+    Scotland: Premiership                         n=90    won  66.7% vs exp  72.1% (z -1.15)  avg odds 1.32  profit -11.0u  ROI -12.2% (t -1.85)  CLV -5.0%
+    Europe: Champions League                      n=84    won  67.9% vs exp  74.9% (z -1.49)  avg odds 1.27  profit -11.9u  ROI -14.2% (t -2.18)  CLV -4.9%
+  skipped: too few books 2
+
+=== FT Under 4.5, bookies >= 70%  [football, price=avg, timing=close, fair=avg, prob 0.70-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-08
+  ALL      n=4628  won  85.2% vs exp  82.4% (z +5.03)  avg odds 1.16  profit -60.8u  ROI -1.3% (t -2.14)  CLV -4.6%
+  1st half n=2314  won  86.7% vs exp  83.0% (z +4.77)  avg odds 1.16  profit -0.7u  ROI -0.0% (t -0.04)  CLV -4.3%
+  2nd half n=2314  won  83.7% vs exp  81.8% (z +2.38)  avg odds 1.17  profit -60.1u  ROI -2.6% (t -2.87)  CLV -4.8%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 1419  won 884 (62.3% vs exp 56.1%)  avg ticket odds 1.57  profit -49.2u  ROI -3.5%
+  by league (min 40 bets), best vs expectation first:
+    Scotland: Premiership                         n=293   won  87.4% vs exp  81.7% (z +2.52)  avg odds 1.17  profit +5.1u  ROI +1.7% (t +0.76)  CLV -5.0%
+    England: Premier League                       n=468   won  86.8% vs exp  81.7% (z +2.85)  avg odds 1.17  profit +8.0u  ROI +1.7% (t +0.91)  CLV -4.3%
+    Europe: Europa League                         n=379   won  86.8% vs exp  81.9% (z +2.52)  avg odds 1.17  profit +4.1u  ROI +1.1% (t +0.52)  CLV -4.8%
+    Portugal: Liga Portugal                       n=391   won  90.0% vs exp  85.2% (z +2.73)  avg odds 1.13  profit +4.5u  ROI +1.1% (t +0.66)  CLV -4.5%
+    Turkey: Super Lig                             n=391   won  87.0% vs exp  83.0% (z +2.10)  avg odds 1.15  profit -0.6u  ROI -0.1% (t -0.07)  CLV -4.7%
+    Belgium: Jupiler Pro League                   n=404   won  85.6% vs exp  82.2% (z +1.81)  avg odds 1.16  profit -3.0u  ROI -0.7% (t -0.36)  CLV -4.7%
+    Italy: Serie A                                n=481   won  88.1% vs exp  86.0% (z +1.37)  avg odds 1.12  profit -9.4u  ROI -1.9% (t -1.17)  CLV -4.3%
+    Spain: LaLiga                                 n=453   won  87.2% vs exp  85.1% (z +1.24)  avg odds 1.13  profit -9.0u  ROI -2.0% (t -1.11)  CLV -4.3%
+    Netherlands: Eredivisie                       n=338   won  79.9% vs exp  77.9% (z +0.90)  avg odds 1.23  profit -7.3u  ROI -2.2% (t -0.80)  CLV -4.6%
+    Germany: Bundesliga                           n=306   won  80.4% vs exp  79.0% (z +0.61)  avg odds 1.21  profit -8.7u  ROI -2.9% (t -1.03)  CLV -4.5%
+    France: Ligue 1                               n=368   won  82.9% vs exp  82.1% (z +0.40)  avg odds 1.17  profit -13.0u  ROI -3.5% (t -1.53)  CLV -4.5%
+    Europe: Champions League                      n=350   won  76.6% vs exp  80.2% (z -1.72)  avg odds 1.19  profit -31.8u  ROI -9.1% (t -3.34)  CLV -4.7%
+  skipped: too few books 4
+
+=== Double chance most likely option (1X, 12 or X2) >= 75%  [football, price=avg, timing=close, fair=avg, prob 0.75-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-08
+  ALL      n=3009  won  84.2% vs exp  82.8% (z +2.09)  avg odds 1.16  profit -81.0u  ROI -2.7% (t -3.46)  CLV -4.3%
+  1st half n=1504  won  85.5% vs exp  82.9% (z +2.69)  avg odds 1.16  profit -14.2u  ROI -0.9% (t -0.88)  CLV -3.9%
+  2nd half n=1505  won  82.9% vs exp  82.6% (z +0.27)  avg odds 1.16  profit -66.8u  ROI -4.4% (t -3.92)  CLV -4.6%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 887  won 521 (58.7% vs exp 56.3%)  avg ticket odds 1.58  profit -74.9u  ROI -8.4%
+  by league (min 40 bets), best vs expectation first:
+    Turkey: Super Lig                             n=228   won  88.6% vs exp  82.3% (z +2.51)  avg odds 1.16  profit +5.6u  ROI +2.5% (t +0.99)  CLV -4.8%
+    Germany: Bundesliga                           n=231   won  85.7% vs exp  81.3% (z +1.73)  avg odds 1.18  profit +2.4u  ROI +1.0% (t +0.37)  CLV -4.1%
+    Belgium: Jupiler Pro League                   n=198   won  84.3% vs exp  81.4% (z +1.07)  avg odds 1.18  profit -2.5u  ROI -1.3% (t -0.41)  CLV -4.5%
+    Europe: Champions League                      n=295   won  86.8% vs exp  83.8% (z +1.39)  avg odds 1.15  profit -1.7u  ROI -0.6% (t -0.25)  CLV -4.3%
+    Portugal: Liga Portugal                       n=254   won  87.8% vs exp  85.3% (z +1.16)  avg odds 1.13  profit -3.6u  ROI -1.4% (t -0.60)  CLV -4.1%
+    France: Ligue 1                               n=228   won  83.8% vs exp  82.2% (z +0.63)  avg odds 1.17  profit -5.3u  ROI -2.3% (t -0.81)  CLV -4.0%
+    Spain: LaLiga                                 n=271   won  83.8% vs exp  82.6% (z +0.50)  avg odds 1.17  profit -7.3u  ROI -2.7% (t -1.02)  CLV -4.0%
+    Italy: Serie A                                n=309   won  83.8% vs exp  83.1% (z +0.35)  avg odds 1.16  profit -9.8u  ROI -3.2% (t -1.30)  CLV -4.1%
+    Scotland: Premiership                         n=182   won  83.0% vs exp  82.5% (z +0.17)  avg odds 1.16  profit -8.3u  ROI -4.5% (t -1.40)  CLV -4.9%
+    England: Premier League                       n=264   won  81.8% vs exp  82.0% (z -0.08)  avg odds 1.17  profit -11.9u  ROI -4.5% (t -1.61)  CLV -4.1%
+    Europe: Europa League                         n=269   won  81.4% vs exp  83.3% (z -0.84)  avg odds 1.15  profit -17.7u  ROI -6.6% (t -2.38)  CLV -4.4%
+    Netherlands: Eredivisie                       n=278   won  79.9% vs exp  82.5% (z -1.16)  avg odds 1.17  profit -21.4u  ROI -7.7% (t -2.73)  CLV -4.3%
+  skipped: too few books 10
+
+=== Home win, bookies 55-75%  [football, price=avg, timing=close, fair=avg, prob 0.55-0.75, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-07
+  ALL      n=1088  won  66.1% vs exp  63.7% (z +1.68)  avg odds 1.52  profit -5.0u  ROI -0.5% (t -0.21)  CLV -4.2%
+  1st half n=544   won  68.0% vs exp  63.7% (z +2.12)  avg odds 1.52  profit +13.1u  ROI +2.4% (t +0.79)  CLV -4.1%
+  2nd half n=544   won  64.2% vs exp  63.6% (z +0.25)  avg odds 1.52  profit -18.1u  ROI -3.3% (t -1.06)  CLV -4.2%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 263  won 70 (26.6% vs exp 25.7%)  avg ticket odds 3.52  profit -20.6u  ROI -7.8%
+  by league (min 40 bets), best vs expectation first:
+    Spain: LaLiga                                 n=79    won  73.4% vs exp  63.2% (z +1.90)  avg odds 1.53  profit +9.3u  ROI +11.8% (t +1.52)  CLV -3.9%
+    Europe: Champions League                      n=111   won  72.1% vs exp  63.7% (z +1.84)  avg odds 1.52  profit +10.2u  ROI +9.2% (t +1.40)  CLV -3.9%
+    Belgium: Jupiler Pro League                   n=82    won  69.5% vs exp  63.5% (z +1.14)  avg odds 1.51  profit +3.7u  ROI +4.5% (t +0.58)  CLV -4.8%
+    Germany: Bundesliga                           n=87    won  67.8% vs exp  62.7% (z +0.99)  avg odds 1.54  profit +3.1u  ROI +3.6% (t +0.46)  CLV -4.0%
+    Turkey: Super Lig                             n=74    won  67.6% vs exp  63.5% (z +0.74)  avg odds 1.51  profit +1.0u  ROI +1.3% (t +0.16)  CLV -4.7%
+    Europe: Europa League                         n=130   won  66.2% vs exp  63.3% (z +0.68)  avg odds 1.52  profit +0.7u  ROI +0.5% (t +0.08)  CLV -4.4%
+    Italy: Serie A                                n=109   won  66.1% vs exp  64.5% (z +0.34)  avg odds 1.50  profit -1.0u  ROI -1.0% (t -0.14)  CLV -3.9%
+    England: Premier League                       n=108   won  63.0% vs exp  63.4% (z -0.10)  avg odds 1.53  profit -5.3u  ROI -4.9% (t -0.68)  CLV -3.7%
+    Scotland: Premiership                         n=58    won  62.1% vs exp  63.7% (z -0.26)  avg odds 1.51  profit -4.2u  ROI -7.2% (t -0.75)  CLV -4.6%
+    France: Ligue 1                               n=80    won  62.5% vs exp  64.4% (z -0.35)  avg odds 1.50  profit -6.2u  ROI -7.8% (t -0.96)  CLV -4.0%
+    Netherlands: Eredivisie                       n=112   won  61.6% vs exp  64.1% (z -0.56)  avg odds 1.50  profit -9.7u  ROI -8.6% (t -1.25)  CLV -4.5%
+    Portugal: Liga Portugal                       n=58    won  58.6% vs exp  63.5% (z -0.78)  avg odds 1.53  profit -6.6u  ROI -11.3% (t -1.13)  CLV -3.6%
+  skipped: too few books 1
+
+=== BTTS Yes, bookies >= 60%  [football, price=avg, timing=close, fair=avg, prob 0.60-1.00, odds 1.01-1000.0]
+  2025-07-23 .. 2026-11-07
+  ALL      n=964   won  63.4% vs exp  63.4% (z -0.01)  avg odds 1.50  profit -48.7u  ROI -5.0% (t -2.16)  CLV -5.0%
+  1st half n=482   won  61.2% vs exp  62.9% (z -0.76)  avg odds 1.51  profit -37.0u  ROI -7.7% (t -2.29)  CLV -5.1%
+  2nd half n=482   won  65.6% vs exp  63.9% (z +0.74)  avg odds 1.49  profit -11.7u  ROI -2.4% (t -0.75)  CLV -5.0%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 232  won 69 (29.7% vs exp 25.6%)  avg ticket odds 3.37  profit +0.8u  ROI +0.3%
+  by league (min 40 bets), best vs expectation first:
+    Spain: LaLiga                                 n=43    won  79.1% vs exp  64.2% (z +2.04)  avg odds 1.49  profit +7.5u  ROI +17.4% (t +1.85)  CLV -4.8%
+    Europe: Champions League                      n=135   won  69.6% vs exp  64.2% (z +1.31)  avg odds 1.49  profit +4.9u  ROI +3.7% (t +0.62)  CLV -4.8%
+    Netherlands: Eredivisie                       n=205   won  65.9% vs exp  63.7% (z +0.64)  avg odds 1.49  profit -4.3u  ROI -2.1% (t -0.43)  CLV -5.2%
+    Germany: Bundesliga                           n=211   won  63.5% vs exp  64.1% (z -0.19)  avg odds 1.48  profit -12.2u  ROI -5.8% (t -1.17)  CLV -5.0%
+    England: Premier League                       n=93    won  61.3% vs exp  62.5% (z -0.25)  avg odds 1.52  profit -6.0u  ROI -6.5% (t -0.83)  CLV -4.8%
+    France: Ligue 1                               n=70    won  58.6% vs exp  62.3% (z -0.64)  avg odds 1.53  profit -7.5u  ROI -10.7% (t -1.18)  CLV -4.9%
+    Belgium: Jupiler Pro League                   n=70    won  54.3% vs exp  62.2% (z -1.37)  avg odds 1.52  profit -12.2u  ROI -17.5% (t -1.91)  CLV -5.5%
+    Europe: Europa League                         n=57    won  49.1% vs exp  62.2% (z -2.04)  avg odds 1.53  profit -14.4u  ROI -25.2% (t -2.48)  CLV -5.2%
+  skipped: too few books 3
+
+=== Steam: Over 2.5 shortened >= 4 pts open->close  [football, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-07
+  ALL      n=854   won  66.2% vs exp  63.6% (z +1.55)  avg odds 1.53  profit -9.3u  ROI -1.1% (t -0.44)  CLV -4.4%
+  1st half n=427   won  63.9% vs exp  63.2% (z +0.30)  avg odds 1.54  profit -17.3u  ROI -4.1% (t -1.14)  CLV -4.2%
+  2nd half n=427   won  68.4% vs exp  64.0% (z +1.90)  avg odds 1.51  profit +8.0u  ROI +1.9% (t +0.54)  CLV -4.7%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 185  won 61 (33.0% vs exp 26.0%)  avg ticket odds 3.55  profit +17.4u  ROI +9.4%
+  by league (min 40 bets), best vs expectation first:
+    Turkey: Super Lig                             n=44    won  79.5% vs exp  62.3% (z +2.38)  avg odds 1.54  profit +9.6u  ROI +21.9% (t +2.28)  CLV -4.7%
+    Netherlands: Eredivisie                       n=62    won  82.3% vs exp  67.6% (z +2.48)  avg odds 1.42  profit +10.1u  ROI +16.3% (t +2.31)  CLV -4.6%
+    France: Ligue 1                               n=67    won  70.1% vs exp  62.0% (z +1.38)  avg odds 1.56  profit +5.9u  ROI +8.8% (t +0.98)  CLV -4.3%
+    Spain: LaLiga                                 n=91    won  65.9% vs exp  62.1% (z +0.78)  avg odds 1.59  profit -0.1u  ROI -0.1% (t -0.02)  CLV -4.2%
+    Europe: Champions League                      n=151   won  68.9% vs exp  67.4% (z +0.40)  avg odds 1.44  profit -3.4u  ROI -2.2% (t -0.41)  CLV -4.5%
+    Germany: Bundesliga                           n=79    won  70.9% vs exp  69.6% (z +0.24)  avg odds 1.39  profit -2.8u  ROI -3.5% (t -0.49)  CLV -4.4%
+    Belgium: Jupiler Pro League                   n=40    won  62.5% vs exp  61.6% (z +0.12)  avg odds 1.56  profit -1.6u  ROI -3.9% (t -0.33)  CLV -4.7%
+    Italy: Serie A                                n=69    won  58.0% vs exp  57.8% (z +0.03)  avg odds 1.68  profit -2.5u  ROI -3.6% (t -0.36)  CLV -4.1%
+    England: Premier League                       n=64    won  59.4% vs exp  61.4% (z -0.33)  avg odds 1.58  profit -4.7u  ROI -7.4% (t -0.76)  CLV -4.0%
+    Europe: Europa League                         n=126   won  56.3% vs exp  61.8% (z -1.27)  avg odds 1.56  profit -17.2u  ROI -13.6% (t -1.98)  CLV -4.6%
+  skipped: too few books 1
+
+=== 1xBet value vs consensus (edge >= 3%)  [football, price=bk:417, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2025-07-08 .. 2026-11-07
+  ALL      n=473   won  14.0% vs exp  17.0% (z -1.82)  avg odds 8.15  profit -94.0u  ROI -19.9% (t -1.92)  CLV +6.1%
+  1st half n=236   won  14.8% vs exp  18.3% (z -1.42)  avg odds 7.44  profit -52.9u  ROI -22.4% (t -1.62)  CLV +5.8%
+  2nd half n=237   won  13.1% vs exp  15.7% (z -1.14)  avg odds 8.87  profit -41.1u  ROI -17.4% (t -1.13)  CLV +6.4%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 77  won 0 (0.0% vs exp 0.5%)  avg ticket odds 600.49  profit -77.0u  ROI -100.0%
+  by league (min 40 bets), best vs expectation first:
+    England: Premier League                       n=47    won  31.9% vs exp  20.4% (z +1.99)  avg odds 5.92  profit +30.9u  ROI +65.8% (t +1.68)  CLV +4.5%
+    Portugal: Liga Portugal                       n=40    won  10.0% vs exp  11.5% (z -0.31)  avg odds 12.04  profit +0.2u  ROI +0.4% (t +0.01)  CLV +10.5%
+    Netherlands: Eredivisie                       n=45    won  13.3% vs exp  17.8% (z -0.81)  avg odds 8.26  profit -18.7u  ROI -41.6% (t -1.82)  CLV +6.4%
+    Turkey: Super Lig                             n=50    won  10.0% vs exp  17.6% (z -1.45)  avg odds 8.20  profit -22.0u  ROI -43.9% (t -1.39)  CLV +6.1%
+    Spain: LaLiga                                 n=51    won   5.9% vs exp  15.6% (z -1.95)  avg odds 8.47  profit -30.9u  ROI -60.6% (t -2.53)  CLV +5.3%
+    Europe: Europa League                         n=40    won   7.5% vs exp  17.3% (z -1.67)  avg odds 7.55  profit -24.5u  ROI -61.3% (t -2.58)  CLV +6.8%
+    Europe: Champions League                      n=51    won   2.0% vs exp  15.2% (z -2.69)  avg odds 9.48  profit -46.3u  ROI -90.9% (t -9.94)  CLV +6.5%
+  skipped: bookie has no price 27, too few books 1
+
+=== 1H Over main line  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=1202  won  47.1% vs exp  50.0% (z -2.02)  avg odds 1.86  profit -145.4u  ROI -12.1% (t -4.54)  CLV -6.8%
+  1st half n=601   won  46.8% vs exp  50.1% (z -1.57)  avg odds 1.86  profit -76.3u  ROI -12.7% (t -3.38)  CLV -6.9%
+  2nd half n=601   won  47.4% vs exp  50.0% (z -1.29)  avg odds 1.87  profit -69.1u  ROI -11.5% (t -3.03)  CLV -6.7%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 381  won 40 (10.5% vs exp 12.5%)  avg ticket odds 6.47  profit -127.3u  ROI -33.4%
+  by league (min 40 bets), best vs expectation first:
+    Spain: ACB                                    n=54    won  52.8% vs exp  50.1% (z +0.39)  avg odds 1.89  profit -0.4u  ROI -0.7% (t -0.05)  CLV -5.5%
+    Italy: Lega A                                 n=45    won  52.4% vs exp  50.0% (z +0.31)  avg odds 1.84  profit -1.6u  ROI -3.6% (t -0.27)  CLV -7.9%
+    Australia: NBL                                n=57    won  51.8% vs exp  50.0% (z +0.27)  avg odds 1.88  profit -1.5u  ROI -2.6% (t -0.21)  CLV -6.0%
+    France: LNB                                   n=49    won  50.0% vs exp  50.0% (z +0.00)  avg odds 1.88  profit -2.9u  ROI -5.9% (t -0.44)  CLV -6.0%
+    USA: NBA                                      n=164   won  50.0% vs exp  50.0% (z +0.00)  avg odds 1.89  profit -9.7u  ROI -5.9% (t -0.80)  CLV -5.8%
+    Europe: AdmiralBet ABA League                 n=52    won  49.5% vs exp  50.1% (z -0.08)  avg odds 1.82  profit -5.0u  ROI -9.7% (t -0.77)  CLV -8.7%
+    Europe: Eurocup                               n=92    won  47.8% vs exp  50.1% (z -0.44)  avg odds 1.84  profit -10.8u  ROI -11.8% (t -1.24)  CLV -7.9%
+    Lithuania: LKL                                n=40    won  47.5% vs exp  50.1% (z -0.33)  avg odds 1.83  profit -5.2u  ROI -13.0% (t -0.88)  CLV -8.5%
+    Turkey: Super Lig                             n=51    won  47.1% vs exp  50.1% (z -0.43)  avg odds 1.82  profit -7.6u  ROI -14.8% (t -1.16)  CLV -9.1%
+    Europe: Euroleague                            n=96    won  44.8% vs exp  50.0% (z -1.03)  avg odds 1.89  profit -14.7u  ROI -15.4% (t -1.59)  CLV -5.4%
+    USA: NCAA                                     n=288   won  44.7% vs exp  50.1% (z -1.83)  avg odds 1.86  profit -48.1u  ROI -16.7% (t -3.08)  CLV -7.0%
+    Germany: BBL                                  n=61    won  44.3% vs exp  50.0% (z -0.90)  avg odds 1.89  profit -9.9u  ROI -16.3% (t -1.34)  CLV -5.6%
+    Europe: Champions League                      n=68    won  42.4% vs exp  50.0% (z -1.23)  avg odds 1.86  profit -13.8u  ROI -20.4% (t -1.84)  CLV -6.8%
+  skipped: line not offered 6, too few books 8
+
+=== 1H Under main line  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=1202  won  52.9% vs exp  50.0% (z +2.02)  avg odds 1.87  profit -14.9u  ROI -1.2% (t -0.46)  CLV -6.8%
+  1st half n=601   won  53.2% vs exp  49.9% (z +1.57)  avg odds 1.87  profit -4.4u  ROI -0.7% (t -0.19)  CLV -6.9%
+  2nd half n=601   won  52.6% vs exp  50.0% (z +1.29)  avg odds 1.87  profit -10.5u  ROI -1.7% (t -0.46)  CLV -6.7%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 381  won 58 (15.2% vs exp 12.5%)  avg ticket odds 6.50  profit -20.0u  ROI -5.2%
+  by league (min 40 bets), best vs expectation first:
+    Europe: Champions League                      n=68    won  57.6% vs exp  50.0% (z +1.23)  avg odds 1.86  profit +4.8u  ROI +7.1% (t +0.64)  CLV -6.8%
+    Germany: BBL                                  n=61    won  55.7% vs exp  50.0% (z +0.90)  avg odds 1.89  profit +3.2u  ROI +5.3% (t +0.44)  CLV -5.6%
+    USA: NCAA                                     n=288   won  55.3% vs exp  49.9% (z +1.83)  avg odds 1.87  profit +9.1u  ROI +3.2% (t +0.58)  CLV -7.0%
+    Europe: Euroleague                            n=96    won  55.2% vs exp  50.0% (z +1.03)  avg odds 1.89  profit +4.4u  ROI +4.6% (t +0.47)  CLV -5.4%
+    Turkey: Super Lig                             n=51    won  52.9% vs exp  49.9% (z +0.43)  avg odds 1.82  profit -1.7u  ROI -3.4% (t -0.26)  CLV -9.1%
+    Lithuania: LKL                                n=40    won  52.5% vs exp  49.9% (z +0.33)  avg odds 1.83  profit -1.4u  ROI -3.6% (t -0.24)  CLV -8.5%
+    Europe: Eurocup                               n=92    won  52.2% vs exp  49.9% (z +0.44)  avg odds 1.85  profit -3.2u  ROI -3.4% (t -0.36)  CLV -7.9%
+    Europe: AdmiralBet ABA League                 n=52    won  50.5% vs exp  49.9% (z +0.08)  avg odds 1.83  profit -3.8u  ROI -7.2% (t -0.57)  CLV -8.7%
+    USA: NBA                                      n=164   won  50.0% vs exp  50.0% (z -0.00)  avg odds 1.88  profit -9.6u  ROI -5.8% (t -0.79)  CLV -5.8%
+    France: LNB                                   n=49    won  50.0% vs exp  50.0% (z -0.00)  avg odds 1.88  profit -2.9u  ROI -6.0% (t -0.45)  CLV -6.0%
+    Australia: NBL                                n=57    won  48.2% vs exp  50.0% (z -0.27)  avg odds 1.88  profit -5.4u  ROI -9.4% (t -0.76)  CLV -6.0%
+    Italy: Lega A                                 n=45    won  47.6% vs exp  50.0% (z -0.31)  avg odds 1.84  profit -5.1u  ROI -11.4% (t -0.85)  CLV -7.9%
+    Spain: ACB                                    n=54    won  47.2% vs exp  49.9% (z -0.39)  avg odds 1.90  profit -5.8u  ROI -10.7% (t -0.83)  CLV -5.5%
+  skipped: line not offered 6, too few books 8
+
+=== Q1 Under main line  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=920   won  51.4% vs exp  50.0% (z +0.85)  avg odds 1.85  profit -44.9u  ROI -4.9% (t -1.60)  CLV -7.5%
+  1st half n=460   won  51.7% vs exp  50.0% (z +0.74)  avg odds 1.85  profit -20.6u  ROI -4.5% (t -1.04)  CLV -7.7%
+  2nd half n=460   won  51.1% vs exp  50.1% (z +0.46)  avg odds 1.85  profit -24.3u  ROI -5.3% (t -1.22)  CLV -7.4%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 290  won 41 (14.1% vs exp 12.5%)  avg ticket odds 6.31  profit -34.7u  ROI -12.0%
+  by league (min 40 bets), best vs expectation first:
+    France: LNB                                   n=49    won  57.1% vs exp  50.2% (z +0.97)  avg odds 1.86  profit +2.9u  ROI +6.0% (t +0.45)  CLV -6.9%
+    Europe: Eurocup                               n=92    won  55.4% vs exp  50.2% (z +1.01)  avg odds 1.82  profit +0.7u  ROI +0.8% (t +0.09)  CLV -8.7%
+    Germany: BBL                                  n=61    won  55.0% vs exp  49.8% (z +0.81)  avg odds 1.88  profit +2.0u  ROI +3.3% (t +0.27)  CLV -6.6%
+    Turkey: Super Lig                             n=51    won  54.9% vs exp  49.9% (z +0.71)  avg odds 1.83  profit +0.2u  ROI +0.4% (t +0.03)  CLV -8.7%
+    Europe: Champions League                      n=68    won  52.9% vs exp  50.0% (z +0.49)  avg odds 1.85  profit -1.7u  ROI -2.5% (t -0.22)  CLV -7.7%
+    USA: NBA                                      n=171   won  51.8% vs exp  50.0% (z +0.48)  avg odds 1.87  profit -5.5u  ROI -3.2% (t -0.45)  CLV -6.8%
+    Lithuania: LKL                                n=40    won  51.2% vs exp  49.9% (z +0.17)  avg odds 1.82  profit -2.5u  ROI -6.4% (t -0.45)  CLV -9.2%
+    Europe: AdmiralBet ABA League                 n=52    won  49.5% vs exp  50.1% (z -0.09)  avg odds 1.82  profit -5.3u  ROI -10.3% (t -0.82)  CLV -8.9%
+    Australia: NBL                                n=57    won  49.1% vs exp  50.0% (z -0.13)  avg odds 1.86  profit -4.8u  ROI -8.4% (t -0.67)  CLV -7.0%
+    Spain: ACB                                    n=53    won  47.2% vs exp  50.3% (z -0.45)  avg odds 1.86  profit -6.5u  ROI -12.3% (t -0.96)  CLV -6.7%
+    Europe: Euroleague                            n=96    won  46.9% vs exp  50.0% (z -0.61)  avg odds 1.86  profit -12.1u  ROI -12.6% (t -1.32)  CLV -6.9%
+    Italy: Lega A                                 n=45    won  42.2% vs exp  50.1% (z -1.06)  avg odds 1.83  profit -10.0u  ROI -22.3% (t -1.62)  CLV -8.1%
+  skipped: line not offered 3, too few books 3
+
+=== Full-game Over main line  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=1212  won  47.4% vs exp  50.0% (z -1.87)  avg odds 1.87  profit -137.8u  ROI -11.4% (t -4.23)  CLV -6.4%
+  1st half n=606   won  48.7% vs exp  50.0% (z -0.66)  avg odds 1.88  profit -52.8u  ROI -8.7% (t -2.28)  CLV -6.2%
+  2nd half n=606   won  46.0% vs exp  50.1% (z -1.98)  avg odds 1.87  profit -85.1u  ROI -14.0% (t -3.71)  CLV -6.5%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 385  won 46 (11.9% vs exp 12.5%)  avg ticket odds 6.56  profit -83.8u  ROI -21.8%
+  by league (min 40 bets), best vs expectation first:
+    Spain: ACB                                    n=54    won  59.3% vs exp  50.0% (z +1.37)  avg odds 1.89  profit +6.6u  ROI +12.2% (t +0.96)  CLV -5.4%
+    Italy: Lega A                                 n=45    won  57.8% vs exp  50.0% (z +1.04)  avg odds 1.85  profit +3.3u  ROI +7.4% (t +0.53)  CLV -7.3%
+    Australia: NBL                                n=57    won  52.6% vs exp  49.9% (z +0.41)  avg odds 1.89  profit -0.2u  ROI -0.4% (t -0.03)  CLV -5.5%
+    Europe: AdmiralBet ABA League                 n=52    won  51.9% vs exp  50.1% (z +0.27)  avg odds 1.88  profit -1.2u  ROI -2.4% (t -0.18)  CLV -6.0%
+    Turkey: Super Lig                             n=51    won  51.0% vs exp  50.0% (z +0.14)  avg odds 1.83  profit -3.6u  ROI -7.0% (t -0.54)  CLV -8.8%
+    Germany: BBL                                  n=61    won  50.8% vs exp  50.0% (z +0.12)  avg odds 1.89  profit -2.4u  ROI -3.9% (t -0.32)  CLV -5.3%
+    Europe: Champions League                      n=68    won  50.0% vs exp  50.0% (z +0.00)  avg odds 1.88  profit -4.4u  ROI -6.4% (t -0.56)  CLV -6.2%
+    Europe: Euroleague                            n=96    won  47.9% vs exp  49.9% (z -0.40)  avg odds 1.91  profit -8.1u  ROI -8.5% (t -0.86)  CLV -4.6%
+    USA: NBA                                      n=171   won  46.2% vs exp  50.0% (z -1.00)  avg odds 1.90  profit -20.9u  ROI -12.2% (t -1.68)  CLV -4.9%
+    USA: NCAA                                     n=291   won  46.0% vs exp  50.1% (z -1.39)  avg odds 1.85  profit -43.0u  ROI -14.8% (t -2.73)  CLV -7.2%
+    Europe: Eurocup                               n=92    won  40.2% vs exp  50.1% (z -1.89)  avg odds 1.83  profit -24.2u  ROI -26.3% (t -2.79)  CLV -8.2%
+    Lithuania: LKL                                n=40    won  40.0% vs exp  50.0% (z -1.26)  avg odds 1.83  profit -10.9u  ROI -27.3% (t -1.91)  CLV -8.7%
+    France: LNB                                   n=49    won  38.8% vs exp  50.1% (z -1.58)  avg odds 1.89  profit -13.2u  ROI -26.9% (t -2.02)  CLV -5.6%
+  skipped: too few books 2, line not offered 3
+
+=== Handicap favourite (main line)  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=1210  won  51.5% vs exp  50.6% (z +0.62)  avg odds 1.85  profit -53.4u  ROI -4.4% (t -1.66)  CLV -6.1%
+  1st half n=605   won  49.9% vs exp  50.5% (z -0.28)  avg odds 1.86  profit -42.0u  ROI -6.9% (t -1.84)  CLV -6.0%
+  2nd half n=605   won  53.2% vs exp  50.8% (z +1.16)  avg odds 1.85  profit -11.4u  ROI -1.9% (t -0.50)  CLV -6.3%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 385  won 51 (13.2% vs exp 13.0%)  avg ticket odds 6.38  profit -78.3u  ROI -20.3%
+  by league (min 40 bets), best vs expectation first:
+    France: LNB                                   n=49    won  57.1% vs exp  50.4% (z +0.95)  avg odds 1.88  profit +3.5u  ROI +7.2% (t +0.54)  CLV -5.5%
+    Lithuania: LKL                                n=40    won  56.4% vs exp  50.3% (z +0.76)  avg odds 1.82  profit +0.9u  ROI +2.2% (t +0.16)  CLV -8.6%
+    USA: NBA                                      n=171   won  56.2% vs exp  50.5% (z +1.48)  avg odds 1.88  profit +9.8u  ROI +5.7% (t +0.81)  CLV -4.9%
+    Australia: NBL                                n=57    won  55.4% vs exp  50.4% (z +0.74)  avg odds 1.87  profit +2.1u  ROI +3.7% (t +0.30)  CLV -5.6%
+    Germany: BBL                                  n=60    won  55.0% vs exp  50.5% (z +0.70)  avg odds 1.88  profit +1.9u  ROI +3.2% (t +0.26)  CLV -5.2%
+    USA: NCAA                                     n=290   won  54.0% vs exp  51.1% (z +0.99)  avg odds 1.82  profit -4.6u  ROI -1.6% (t -0.30)  CLV -6.9%
+    Italy: Lega A                                 n=45    won  51.1% vs exp  50.9% (z +0.03)  avg odds 1.85  profit -2.4u  ROI -5.3% (t -0.38)  CLV -6.0%
+    Europe: AdmiralBet ABA League                 n=52    won  50.0% vs exp  50.5% (z -0.07)  avg odds 1.88  profit -3.4u  ROI -6.5% (t -0.49)  CLV -5.3%
+    Turkey: Super Lig                             n=51    won  50.0% vs exp  50.5% (z -0.07)  avg odds 1.82  profit -4.5u  ROI -8.8% (t -0.69)  CLV -7.9%
+    Europe: Champions League                      n=68    won  47.1% vs exp  50.5% (z -0.57)  avg odds 1.85  profit -8.7u  ROI -12.8% (t -1.13)  CLV -6.4%
+    Europe: Eurocup                               n=92    won  46.2% vs exp  50.5% (z -0.83)  avg odds 1.83  profit -14.2u  ROI -15.4% (t -1.62)  CLV -7.8%
+    Europe: Euroleague                            n=96    won  44.7% vs exp  50.4% (z -1.12)  avg odds 1.89  profit -14.7u  ROI -15.3% (t -1.61)  CLV -4.7%
+    Spain: ACB                                    n=54    won  39.6% vs exp  50.5% (z -1.59)  avg odds 1.87  profit -13.5u  ROI -25.1% (t -2.00)  CLV -5.3%
+  skipped: line not offered 4, too few books 3
+
+=== Handicap home side (main line)  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=1210  won  50.0% vs exp  50.1% (z -0.09)  avg odds 1.88  profit -76.9u  ROI -6.4% (t -2.37)  CLV -6.1%
+  1st half n=605   won  51.6% vs exp  50.0% (z +0.79)  avg odds 1.88  profit -17.7u  ROI -2.9% (t -0.77)  CLV -6.0%
+  2nd half n=605   won  48.3% vs exp  50.2% (z -0.91)  avg odds 1.87  profit -59.2u  ROI -9.8% (t -2.58)  CLV -6.3%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 385  won 48 (12.5% vs exp 12.6%)  avg ticket odds 6.60  profit -71.8u  ROI -18.7%
+  by league (min 40 bets), best vs expectation first:
+    Lithuania: LKL                                n=40    won  66.7% vs exp  50.0% (z +2.08)  avg odds 1.83  profit +8.6u  ROI +21.4% (t +1.57)  CLV -8.6%
+    Germany: BBL                                  n=60    won  58.3% vs exp  50.2% (z +1.26)  avg odds 1.89  profit +6.0u  ROI +10.1% (t +0.83)  CLV -5.2%
+    Europe: Eurocup                               n=92    won  57.1% vs exp  50.0% (z +1.37)  avg odds 1.85  profit +5.2u  ROI +5.7% (t +0.59)  CLV -7.8%
+    France: LNB                                   n=49    won  55.1% vs exp  50.0% (z +0.71)  avg odds 1.89  profit +2.0u  ROI +4.1% (t +0.30)  CLV -5.5%
+    Australia: NBL                                n=57    won  53.6% vs exp  50.0% (z +0.54)  avg odds 1.89  profit +0.7u  ROI +1.2% (t +0.10)  CLV -5.6%
+    Spain: ACB                                    n=54    won  52.8% vs exp  50.0% (z +0.41)  avg odds 1.89  profit +0.2u  ROI +0.4% (t +0.03)  CLV -5.3%
+    USA: NCAA                                     n=290   won  50.5% vs exp  50.3% (z +0.06)  avg odds 1.85  profit -19.4u  ROI -6.7% (t -1.23)  CLV -6.9%
+    Europe: AdmiralBet ABA League                 n=52    won  50.0% vs exp  49.8% (z +0.02)  avg odds 1.90  profit -2.8u  ROI -5.3% (t -0.40)  CLV -5.3%
+    Europe: Euroleague                            n=96    won  45.7% vs exp  50.1% (z -0.85)  avg odds 1.90  profit -12.2u  ROI -12.7% (t -1.32)  CLV -4.7%
+    USA: NBA                                      n=171   won  44.4% vs exp  50.0% (z -1.45)  avg odds 1.90  profit -26.5u  ROI -15.5% (t -2.15)  CLV -4.9%
+    Italy: Lega A                                 n=45    won  44.4% vs exp  50.3% (z -0.78)  avg odds 1.87  profit -7.5u  ROI -16.8% (t -1.19)  CLV -6.0%
+    Turkey: Super Lig                             n=51    won  44.0% vs exp  50.1% (z -0.87)  avg odds 1.84  profit -9.7u  ROI -19.0% (t -1.49)  CLV -7.9%
+    Europe: Champions League                      n=68    won  42.6% vs exp  49.9% (z -1.20)  avg odds 1.87  profit -13.5u  ROI -19.9% (t -1.75)  CLV -6.4%
+  skipped: line not offered 4, too few books 3
+
+=== Moneyline favourite 60-80%  [basketball, price=avg, timing=close, fair=avg, prob 0.60-0.80, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=559   won  67.6% vs exp  69.4% (z -0.91)  avg odds 1.37  profit -45.7u  ROI -8.2% (t -3.01)  CLV -5.4%
+  1st half n=279   won  67.0% vs exp  68.9% (z -0.67)  avg odds 1.38  profit -23.0u  ROI -8.3% (t -2.12)  CLV -5.5%
+  2nd half n=280   won  68.2% vs exp  69.9% (z -0.63)  avg odds 1.36  profit -22.7u  ROI -8.1% (t -2.13)  CLV -5.3%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 168  won 59 (35.1% vs exp 33.6%)  avg ticket odds 2.58  profit -23.2u  ROI -13.8%
+  by league (min 40 bets), best vs expectation first:
+    USA: NBA                                      n=86    won  69.8% vs exp  68.3% (z +0.30)  avg odds 1.41  profit -2.5u  ROI -2.9% (t -0.42)  CLV -4.4%
+    Europe: Eurocup                               n=56    won  71.4% vs exp  70.0% (z +0.24)  avg odds 1.35  profit -2.5u  ROI -4.4% (t -0.53)  CLV -6.1%
+    USA: NCAA                                     n=57    won  68.4% vs exp  71.4% (z -0.51)  avg odds 1.33  profit -5.5u  ROI -9.7% (t -1.17)  CLV -6.0%
+    Europe: Euroleague                            n=54    won  61.1% vs exp  69.1% (z -1.27)  avg odds 1.39  profit -8.5u  ROI -15.7% (t -1.68)  CLV -4.4%
+  skipped: too few books 52
+
+=== Moneyline home underdog 30-45%  [basketball, price=avg, timing=close, fair=avg, prob 0.30-0.45, odds 1.01-1000.0]
+  2026-09-17 .. 2026-11-08
+  ALL      n=177   won  41.2% vs exp  38.2% (z +0.84)  avg odds 2.51  profit +2.9u  ROI +1.6% (t +0.18)  CLV -5.4%
+  1st half n=88    won  45.5% vs exp  38.4% (z +1.37)  avg odds 2.49  profit +10.0u  ROI +11.3% (t +0.86)  CLV -5.6%
+  2nd half n=89    won  37.1% vs exp  38.0% (z -0.18)  avg odds 2.53  profit -7.1u  ROI -8.0% (t -0.62)  CLV -5.2%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 39  won 2 (5.1% vs exp 5.5%)  avg ticket odds 16.06  profit -5.2u  ROI -13.3%
+  by league (min 40 bets), best vs expectation first:
+  skipped: too few books 52
+
+=== Steam: 1H Over moved >= 3 pts toward Over  [basketball, price=avg, timing=close, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-18 .. 2026-11-08
+  ALL      n=112   won  50.5% vs exp  50.5% (z -0.01)  avg odds 1.86  profit -6.8u  ROI -6.1% (t -0.69)  CLV -6.2%
+  1st half n=56    won  41.8% vs exp  50.5% (z -1.28)  avg odds 1.86  profit -12.3u  ROI -22.0% (t -1.79)  CLV -6.3%
+  2nd half n=56    won  58.9% vs exp  50.5% (z +1.26)  avg odds 1.86  profit +5.5u  ROI +9.8% (t +0.79)  CLV -6.1%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 23  won 1 (4.3% vs exp 12.8%)  avg ticket odds 6.48  profit -16.5u  ROI -71.7%
+  by league (min 40 bets), best vs expectation first:
+  skipped: line not offered 6, too few books 8
+
+=== 1H Over at the OPENING price  [basketball, price=avg, timing=open, fair=avg, prob 0.00-1.00, odds 1.01-1000.0]
+  2026-09-14 .. 2026-11-08
+  ALL      n=1201  won  47.5% vs exp  50.0% (z -1.70)  avg odds 1.86  profit -137.2u  ROI -11.4% (t -4.29)  CLV -6.5%
+  1st half n=600   won  47.6% vs exp  49.9% (z -1.12)  avg odds 1.86  profit -67.2u  ROI -11.2% (t -2.98)  CLV -6.3%
+  2nd half n=601   won  47.4% vs exp  50.0% (z -1.29)  avg odds 1.86  profit -69.9u  ROI -11.6% (t -3.08)  CLV -6.7%
+  verdict: does NOT beat the price in both halves 
+   3-leg tickets: 380  won 43 (11.3% vs exp 12.5%)  avg ticket odds 6.45  profit -113.8u  ROI -29.9%
+  by league (min 40 bets), best vs expectation first:
+    Italy: Lega A                                 n=45    won  57.5% vs exp  49.9% (z +0.97)  avg odds 1.85  profit +2.5u  ROI +5.7% (t +0.43)  CLV -7.2%
+    Spain: ACB                                    n=54    won  56.9% vs exp  49.7% (z +1.02)  avg odds 1.89  profit +3.9u  ROI +7.2% (t +0.57)  CLV -4.2%
+    Australia: NBL                                n=57    won  53.6% vs exp  49.4% (z +0.63)  avg odds 1.89  profit +1.2u  ROI +2.1% (t +0.17)  CLV -3.4%
+    Europe: AdmiralBet ABA League                 n=53    won  51.9% vs exp  50.1% (z +0.27)  avg odds 1.82  profit -2.7u  ROI -5.1% (t -0.41)  CLV -7.8%
+    Turkey: Super Lig                             n=51    won  50.5% vs exp  50.1% (z +0.06)  avg odds 1.80  profit -4.4u  ROI -8.6% (t -0.69)  CLV -8.6%
+    France: LNB                                   n=49    won  50.0% vs exp  50.1% (z -0.01)  avg odds 1.87  profit -3.1u  ROI -6.3% (t -0.47)  CLV -6.8%
+    USA: NBA                                      n=163   won  48.5% vs exp  50.1% (z -0.43)  avg odds 1.87  profit -15.2u  ROI -9.3% (t -1.27)  CLV -6.8%
+    Europe: Eurocup                               n=92    won  47.3% vs exp  49.7% (z -0.47)  avg odds 1.85  profit -11.1u  ROI -12.1% (t -1.25)  CLV -6.5%
+    Europe: Champions League                      n=68    won  44.6% vs exp  49.9% (z -0.85)  avg odds 1.86  profit -11.1u  ROI -16.3% (t -1.48)  CLV -6.7%
+    Europe: Euroleague                            n=96    won  44.2% vs exp  49.6% (z -1.06)  avg odds 1.90  profit -15.6u  ROI -16.3% (t -1.70)  CLV -3.7%
+    USA: NCAA                                     n=288   won  44.3% vs exp  50.0% (z -1.96)  avg odds 1.86  profit -51.2u  ROI -17.8% (t -3.27)  CLV -6.9%
+    Germany: BBL                                  n=61    won  44.3% vs exp  50.1% (z -0.91)  avg odds 1.88  profit -10.3u  ROI -16.8% (t -1.39)  CLV -5.7%
+  skipped: too few books 9, line not offered 6
+
+=== O2.5 55-70% LAST season  [football, price=avg, timing=close, fair=sharp, prob 0.55-0.70, odds 1.01-1000]
+  2025-07-08 .. 2026-07-15
+  ALL      n=1484  won  61.3% vs exp  60.9% (z +0.31)  avg odds 1.59  profit -53.2u  ROI -3.6% (t -1.79)  CLV -3.9%
+  1st half n=742   won  61.1% vs exp  60.8% (z +0.14)  avg odds 1.59  profit -27.2u  ROI -3.7% (t -1.29)  CLV -4.0%
+  2nd half n=742   won  61.5% vs exp  60.9% (z +0.29)  avg odds 1.58  profit -26.0u  ROI -3.5% (t -1.24)  CLV -3.9%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 412  won 84 (20.4% vs exp 22.5%)  avg ticket odds 4.00  profit -78.7u  ROI -19.1%
+  by league (min 40 bets), best vs expectation first:
+    Turkey: Super Lig                             n=100   won  69.0% vs exp  60.6% (z +1.72)  avg odds 1.59  profit +8.8u  ROI +8.8% (t +1.20)  CLV -3.8%
+    France: Ligue 1                               n=129   won  65.9% vs exp  60.2% (z +1.33)  avg odds 1.60  profit +6.8u  ROI +5.3% (t +0.79)  CLV -3.9%
+    England: Premier League                       n=175   won  63.4% vs exp  59.9% (z +0.94)  avg odds 1.61  profit +3.8u  ROI +2.2% (t +0.37)  CLV -3.9%
+    Germany: Bundesliga                           n=183   won  63.9% vs exp  61.9% (z +0.56)  avg odds 1.56  profit -1.7u  ROI -0.9% (t -0.16)  CLV -3.9%
+    Spain: LaLiga                                 n=78    won  64.1% vs exp  62.3% (z +0.33)  avg odds 1.55  profit -1.5u  ROI -2.0% (t -0.23)  CLV -4.1%
+    Europe: Champions League                      n=167   won  62.9% vs exp  61.7% (z +0.30)  avg odds 1.55  profit -5.0u  ROI -3.0% (t -0.52)  CLV -4.7%
+    Portugal: Liga Portugal                       n=64    won  62.5% vs exp  62.0% (z +0.09)  avg odds 1.57  profit -1.7u  ROI -2.7% (t -0.28)  CLV -3.5%
+    Netherlands: Eredivisie                       n=226   won  60.6% vs exp  61.5% (z -0.27)  avg odds 1.57  profit -12.7u  ROI -5.6% (t -1.10)  CLV -3.7%
+    Europe: Europa League                         n=114   won  57.9% vs exp  59.8% (z -0.41)  avg odds 1.61  profit -8.0u  ROI -7.0% (t -0.94)  CLV -3.9%
+    Scotland: Premiership                         n=81    won  56.8% vs exp  60.0% (z -0.59)  avg odds 1.60  profit -8.6u  ROI -10.6% (t -1.21)  CLV -4.4%
+    Belgium: Jupiler Pro League                   n=125   won  50.4% vs exp  59.9% (z -2.18)  avg odds 1.61  profit -24.2u  ROI -19.3% (t -2.68)  CLV -3.7%
+    Italy: Serie A                                n=42    won  47.6% vs exp  58.9% (z -1.49)  avg odds 1.64  profit -9.4u  ROI -22.3% (t -1.75)  CLV -3.7%
+  skipped: too few books 1
+
+=== O2.5 55-70% THIS season  [football, price=avg, timing=close, fair=sharp, prob 0.55-0.70, odds 1.01-1000]
+  2026-07-15 .. 2026-11-07
+  ALL      n=610   won  65.1% vs exp  61.6% (z +1.76)  avg odds 1.56  profit +7.3u  ROI +1.2% (t +0.39)  CLV -4.3%
+  1st half n=305   won  65.9% vs exp  61.2% (z +1.69)  avg odds 1.57  profit +9.8u  ROI +3.2% (t +0.75)  CLV -4.2%
+  2nd half n=305   won  64.3% vs exp  62.1% (z +0.79)  avg odds 1.55  profit -2.5u  ROI -0.8% (t -0.19)  CLV -4.5%
+  verdict: beats the bookies' price in BOTH halves 
+   3-leg tickets: 174  won 46 (26.4% vs exp 23.3%)  avg ticket odds 3.81  profit -0.3u  ROI -0.1%
+  by league (min 40 bets), best vs expectation first:
+    Turkey: Super Lig                             n=41    won  75.6% vs exp  61.5% (z +1.86)  avg odds 1.56  profit +7.2u  ROI +17.5% (t +1.64)  CLV -4.4%
+    Italy: Serie A                                n=40    won  72.5% vs exp  61.6% (z +1.42)  avg odds 1.56  profit +5.2u  ROI +13.0% (t +1.16)  CLV -4.2%
+    France: Ligue 1                               n=49    won  69.4% vs exp  60.0% (z +1.35)  avg odds 1.60  profit +4.6u  ROI +9.3% (t +0.88)  CLV -4.4%
+    Netherlands: Eredivisie                       n=69    won  71.0% vs exp  64.0% (z +1.21)  avg odds 1.50  profit +4.9u  ROI +7.1% (t +0.84)  CLV -4.0%
+    Belgium: Jupiler Pro League                   n=53    won  66.0% vs exp  60.6% (z +0.81)  avg odds 1.59  profit +2.7u  ROI +5.1% (t +0.48)  CLV -3.9%
+    Europe: Europa League                         n=76    won  64.5% vs exp  61.2% (z +0.58)  avg odds 1.57  profit +0.3u  ROI +0.4% (t +0.05)  CLV -4.4%
+    Scotland: Premiership                         n=48    won  60.4% vs exp  60.3% (z +0.01)  avg odds 1.59  profit -1.7u  ROI -3.4% (t -0.30)  CLV -4.5%
+    Europe: Champions League                      n=71    won  59.2% vs exp  61.8% (z -0.46)  avg odds 1.55  profit -6.3u  ROI -8.8% (t -0.97)  CLV -4.5%
+    Germany: Bundesliga                           n=54    won  61.1% vs exp  63.8% (z -0.41)  avg odds 1.50  profit -4.6u  ROI -8.5% (t -0.85)  CLV -4.8%
+    England: Premier League                       n=56    won  50.0% vs exp  60.2% (z -1.56)  avg odds 1.59  profit -11.6u  ROI -20.7% (t -1.93)  CLV -4.3%

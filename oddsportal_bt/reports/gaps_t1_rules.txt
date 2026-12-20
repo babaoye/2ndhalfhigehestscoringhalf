@@ -1,0 +1,214 @@
+market | Tier 1 from model chance | real win rate all / TEST | n
+cricket | 1st inns any 50 No (T20)                   | FAIL
+cricket | 1st inns any 50 Yes (ODI)                  | 0.80 + | 85.3% / 85.0% | 2147
+cricket | 1st inns any 50 Yes (T20)                  | FAIL
+cricket | 1st inns over 1 no dismissal (ODI)         | 0.80 + | 87.2% / 89.6% | 2959
+cricket | 1st inns over 1 no dismissal (T20)         | FAIL
+cricket | 1st inns over 10 no dismissal (ODI)        | 0.80 + | 87.7% / 88.1% | 2959
+cricket | 1st inns over 10 no dismissal (T20)        | FAIL
+cricket | 1st inns over 2 no dismissal (ODI)         | 0.80 + | 87.8% / 85.3% | 2959
+cricket | 1st inns over 2 no dismissal (T20)         | FAIL
+cricket | 1st inns over 3 no dismissal (ODI)         | 0.80 + | 88.0% / 90.9% | 2959
+cricket | 1st inns over 3 no dismissal (T20)         | FAIL
+cricket | 1st inns over 4 no dismissal (ODI)         | 0.80 + | 86.4% / 90.4% | 2959
+cricket | 1st inns over 4 no dismissal (T20)         | FAIL
+cricket | 1st inns over 5 no dismissal (ODI)         | 0.80 + | 87.3% / 87.8% | 2959
+cricket | 1st inns over 5 no dismissal (T20)         | FAIL
+cricket | 1st inns over 6 no dismissal (ODI)         | 0.80 + | 87.2% / 87.1% | 2874
+cricket | 1st inns over 6 no dismissal (T20)         | FAIL
+cricket | 1st inns over 7 no dismissal (ODI)         | 0.80 + | 87.3% / 84.5% | 2959
+cricket | 1st inns over 7 no dismissal (T20)         | FAIL
+cricket | 1st inns over 8 no dismissal (ODI)         | 0.80 + | 87.4% / 90.1% | 2959
+cricket | 1st inns over 8 no dismissal (T20)         | FAIL
+cricket | 1st inns over 9 no dismissal (ODI)         | 0.80 + | 87.3% / 84.3% | 2959
+cricket | 1st inns over 9 no dismissal (T20)         | FAIL
+cricket | 1st inns overs 1-6 any: no dismissal in a given over (ODI) | 0.80 + | 87.3% / 88.5% | 17669
+cricket | 1st inns overs 1-6 any: no dismissal in a given over (T20) | FAIL
+cricket | both teams to score X Yes (ODI)            | FAIL
+cricket | both teams to score X Yes (T20)            | 0.80 + | 89.7% / 91.2% | 8382
+football[fd] | 2H away Over 0.5                      | FAIL
+football[fd] | 2H away Under 0.5                     | FAIL
+football[fd] | 2H away Under 1.5                     | 0.80 + | 87.9% / 87.6% | 43926
+football[fd] | 2H away Under 2.5                     | 0.80 + | 96.8% / 97.0% | 53126
+football[fd] | 2H home Over 0.5                      | FAIL
+football[fd] | 2H home Under 0.5                     | FAIL
+football[fd] | 2H home Under 1.5                     | 0.80 + | 85.4% / 84.9% | 31567
+football[fd] | 2H home Under 2.5                     | 0.80 + | 95.1% / 95.2% | 52550
+football[fd] | 2H match Over 0.5                     | 0.80 + | 84.1% / 84.5% | 12249
+football[fd] | 2H match Over 1.5                     | FAIL
+football[fd] | 2H match Under 1.5                    | FAIL
+football[fd] | 2H match Under 2.5                    | 0.80 + | 84.8% / 84.0% | 33306
+football[fd] | AH away +1.5                          | 0.80 + | 88.2% / 88.3% | 25909
+football[fd] | AH home +1.5                          | 0.80 + | 90.4% / 89.9% | 42646
+football[fd] | DC 12                                 | 0.80 + | 84.4% / 84.5% | 5989
+football[fd] | DC 1X                                 | 0.80 + | 88.0% / 89.0% | 9536
+football[fd] | DC X2                                 | 0.80 + | 88.3% / 88.6% | 2858
+football[fd] | GG                                    | FAIL
+football[fd] | NG                                    | FAIL
+football[fd] | away score both halves No             | 0.80 + | 85.6% / 85.2% | 29938
+football[fd] | away win either half                  | FAIL
+football[fd] | away win to nil No                    | 0.80 + | 88.4% / 88.7% | 36336
+football[fd] | both halves Over 0.5                  | FAIL
+football[fd] | home score both halves No             | 0.80 + | 84.5% / 83.0% | 12645
+football[fd] | home win either half                  | 0.80 + | 89.1% / 90.2% | 2417
+football[fd] | home win to nil No                    | 0.80 + | 86.9% / 88.5% | 17153
+football[fd] | multigoals 0-3                        | 0.80 + | 83.2% / 83.5% | 5249
+football[fd] | multigoals 0-4                        | 0.80 + | 88.0% / 88.1% | 46806
+football[fd] | multigoals 1-3                        | FAIL
+football[fd] | multigoals 1-4                        | FAIL
+football[fd] | multigoals 1-5                        | 0.80 + | 87.2% / 88.0% | 52798
+football[fd] | multigoals 1-6                        | 0.85 + | 90.7% / 91.3% | 53156
+football[fd] | multigoals 2-5                        | FAIL
+football[fd] | multigoals 2-6                        | FAIL
+football[fs-stats] | bookpts match Over              | 0.85 + | 86.3% / 86.7% | 8972
+football[fs-stats] | bookpts match Under             | 0.80 + | 88.8% / 88.9% | 47482
+football[fs-stats] | bookpts team Over               | 0.80 + | 89.4% / 89.4% | 51563
+football[fs-stats] | bookpts team Under              | 0.80 + | 90.6% / 90.5% | 84495
+football[fs-stats] | cards2H match Over              | 0.85 + | 91.3% / 91.2% | 31651
+football[fs-stats] | cards2H match Under             | 0.85 + | 88.5% / 88.0% | 12628
+football[fs-stats] | cards2H team Over               | 0.85 + | 83.3% / 82.2% | 4404
+football[fs-stats] | cards2H team Under              | 0.80 + | 90.9% / 90.7% | 98373
+football[fs-stats] | most corners 1X2 away           | FAIL
+football[fs-stats] | most corners 1X2 home           | 0.85 + | 90.4% / 88.4% | 565
+football[fs-stats] | most corners away or draw       | 0.80 + | 86.3% / 84.6% | 402
+football[fs-stats] | most corners home or draw       | 0.85 + | 87.6% / 86.7% | 1792
+football[fs-stats] | most fouls 1X2 away             | FAIL
+football[fs-stats] | most fouls 1X2 home             | FAIL
+football[fs-stats] | most fouls away or draw         | 0.80 + | 83.1% / 85.7% | 261
+football[fs-stats] | most fouls home or draw         | FAIL
+football[fs-stats] | most shots 1X2 away             | FAIL
+football[fs-stats] | most shots 1X2 home             | 0.85 + | 89.1% / 87.4% | 2604
+football[fs-stats] | most shots away or draw         | 0.80 + | 86.3% / 83.4% | 737
+football[fs-stats] | most shots home or draw         | 0.85 + | 88.9% / 87.8% | 4103
+football[fs-stats] | most sot 1X2 away               | FAIL
+football[fs-stats] | most sot 1X2 home               | 0.80 + | 86.2% / 85.1% | 1734
+football[fs-stats] | most sot away or draw           | 0.80 + | 87.5% / 87.6% | 616
+football[fs-stats] | most sot home or draw           | 0.85 + | 88.9% / 88.0% | 2669
+football[fs-stats] | shots match Over                | 0.80 + | 88.8% / 90.6% | 21680
+football[fs-stats] | shots match Under               | 0.80 + | 90.0% / 82.9% | 57728
+football[fs-stats] | shots team Over                 | 0.85 + | 90.1% / 90.9% | 59651
+football[fs-stats] | shots team Under                | 0.80 + | 90.5% / 86.1% | 194912
+football[fs] | 2H away Over 0.5                      | FAIL
+football[fs] | 2H away Under 0.5                     | FAIL
+football[fs] | 2H away Under 1.5                     | 0.80 + | 87.6% / 87.2% | 25149
+football[fs] | 2H away Under 2.5                     | 0.80 + | 96.6% / 96.5% | 31738
+football[fs] | 2H home Over 0.5                      | FAIL
+football[fs] | 2H home Under 0.5                     | FAIL
+football[fs] | 2H home Under 1.5                     | 0.80 + | 85.1% / 84.8% | 17485
+football[fs] | 2H home Under 2.5                     | 0.80 + | 94.7% / 94.5% | 31301
+football[fs] | 2H match Over 0.5                     | 0.80 + | 83.7% / 84.1% | 10485
+football[fs] | 2H match Over 1.5                     | FAIL
+football[fs] | 2H match Under 1.5                    | FAIL
+football[fs] | 2H match Under 2.5                    | 0.80 + | 84.3% / 84.2% | 17171
+football[fs] | AH away +1.5                          | 0.80 + | 88.2% / 87.6% | 14802
+football[fs] | AH home +1.5                          | 0.80 + | 90.8% / 90.8% | 25132
+football[fs] | DC 12                                 | 0.80 + | 84.3% / 83.3% | 4247
+football[fs] | DC 1X                                 | 0.80 + | 88.3% / 88.6% | 5997
+football[fs] | DC X2                                 | 0.80 + | 88.3% / 90.1% | 1805
+football[fs] | GG                                    | FAIL
+football[fs] | NG                                    | FAIL
+football[fs] | away no goal in first 10 min          | 0.80 + | 90.3% / 90.2% | 31686
+football[fs] | away no goal in first 15 min          | 0.80 + | 86.3% / 86.2% | 28494
+football[fs] | away no goal in first 20 min          | 0.80 + | 84.1% / 84.1% | 19376
+football[fs] | away no goal in first 30 min          | 0.80 + | 83.0% / 82.8% | 2713
+football[fs] | away score both halves No             | 0.80 + | 85.9% / 85.6% | 16679
+football[fs] | away win either half                  | 0.80 + | 88.1% / 90.3% | 370
+football[fs] | away win to nil No                    | 0.80 + | 89.0% / 89.4% | 22396
+football[fs] | both halves Over 0.5                  | FAIL
+football[fs] | home no goal in first 10 min          | 0.85 + | 88.9% / 88.5% | 27051
+football[fs] | home no goal in first 15 min          | 0.80 + | 84.3% / 84.1% | 23336
+football[fs] | home no goal in first 20 min          | 0.80 + | 82.9% / 82.7% | 8936
+football[fs] | home no goal in first 30 min          | 0.80 + | 85.0% / 85.9% | 618
+football[fs] | home score both halves No             | 0.80 + | 84.5% / 83.8% | 6537
+football[fs] | home win either half                  | 0.80 + | 89.1% / 89.4% | 1705
+football[fs] | home win to nil No                    | 0.80 + | 87.2% / 87.4% | 10840
+football[fs] | multigoals 0-3                        | FAIL
+football[fs] | multigoals 0-4                        | 0.80 + | 87.7% / 87.5% | 25845
+football[fs] | multigoals 1-3                        | FAIL
+football[fs] | multigoals 1-4                        | FAIL
+football[fs] | multigoals 1-5                        | 0.80 + | 87.0% / 87.1% | 31308
+football[fs] | multigoals 1-6                        | 0.80 + | 90.7% / 91.0% | 31801
+football[fs] | multigoals 2-5                        | FAIL
+football[fs] | multigoals 2-6                        | FAIL
+football[fs] | no goal in first 10 min               | FAIL
+football[fs] | no goal in first 15 min               | FAIL
+football[fs] | no goal in first 20 min               | FAIL
+handball | 1H total Over                             | 0.80 + | 88.1% / 88.5% | 6001
+handball | 1H total Under                            | 0.85 + | 91.2% / 91.1% | 3393
+handball | DC draw or away (odds)                    | 0.80 + | 91.1% / 92.8% | 271
+handball | DC home or draw (odds)                    | 0.80 + | 92.4% / 92.3% | 635
+handball | away win (form)                           | 0.80 + | 90.3% / 91.7% | 289
+handball | favourite wins (odds)                     | 0.80 + | 92.1% / 92.1% | 432
+handball | handicap away +1.5                        | 0.85 + | 94.1% / 94.9% | 422
+handball | handicap away +2.5                        | 0.85 + | 92.8% / 93.3% | 598
+handball | handicap away +3.5                        | 0.85 + | 91.0% / 91.6% | 820
+handball | handicap away +4.5                        | 0.80 + | 89.7% / 90.5% | 1445
+handball | handicap away +5.5                        | 0.80 + | 90.8% / 91.3% | 1791
+handball | handicap away +6.5                        | 0.80 + | 93.0% / 93.6% | 2154
+handball | handicap away +7.5                        | 0.80 + | 93.8% / 94.0% | 2460
+handball | handicap home +1.5                        | 0.80 + | 90.9% / 90.8% | 1148
+handball | handicap home +2.5                        | 0.80 + | 91.7% / 92.0% | 1498
+handball | handicap home +3.5                        | 0.80 + | 91.6% / 91.9% | 1856
+handball | handicap home +4.5                        | 0.85 + | 94.0% / 94.1% | 1874
+handball | handicap home +5.5                        | 0.80 + | 93.4% / 93.0% | 2510
+handball | handicap home +6.5                        | 0.85 + | 95.4% / 95.2% | 2524
+handball | handicap home +7.5                        | 0.80 + | 95.7% / 95.5% | 2938
+handball | home win (form)                           | 0.90++ | 97.5% / 97.6% | 325
+handball | match total Over                          | 0.80 + | 89.0% / 89.3% | 10098
+handball | match total Under                         | 0.85 + | 90.3% / 90.1% | 6786
+handball | team total Over                           | 0.80 + | 89.0% / 89.0% | 20701
+handball | team total Under                          | 0.80 + | 87.9% / 88.0% | 20694
+hockey | AH away +1.5 (reg)                          | 0.90++ | 83.9% / 83.1% | 797
+hockey | AH home +1.5 (reg)                          | 0.85 + | 85.0% / 84.5% | 7080
+hockey | DC 1X (reg, odds)                           | 0.80 + | 85.8% / 86.4% | 1718
+hockey | DC X2 (reg, odds)                           | FAIL
+hockey | GG                                          | 0.80 + | 85.8% / 85.7% | 27639
+hockey | period 1 Over 0.5                           | 0.85 + | 88.1% / 88.4% | 699
+hockey | period 1 Under 2.5                          | 0.85 + | 85.0% / 87.4% | 514
+hockey | period 2 Over 0.5                           | 0.80 + | 85.5% / 85.5% | 28425
+hockey | period 2 Over 1.5                           | FAIL
+hockey | period 2 Under 2.5                          | FAIL
+hockey | period 3 Over 0.5                           | 0.80 + | 86.7% / 86.9% | 28776
+hockey | period 3 Over 1.5                           | FAIL
+hockey | period 3 Under 2.5                          | FAIL
+rugby-union | 1H total Over                          | 0.85 + | 89.5% / 89.0% | 803
+rugby-union | 1H total Under                         | 0.85 + | 89.3% / 88.0% | 803
+rugby-union | DC draw or away (odds)                 | FAIL
+rugby-union | DC home or draw (odds)                 | 0.80 + | 87.6% / 87.7% | 201
+rugby-union | away win (form)                        | FAIL
+rugby-union | favourite wins (odds)                  | FAIL
+rugby-union | handicap away +12.5                    | FAIL
+rugby-union | handicap away +15.5                    | FAIL
+rugby-union | handicap away +20.5                    | FAIL
+rugby-union | handicap away +3.5                     | FAIL
+rugby-union | handicap away +6.5                     | FAIL
+rugby-union | handicap away +9.5                     | FAIL
+rugby-union | handicap home +12.5                    | 0.80 + | 92.7% / 92.8% | 654
+rugby-union | handicap home +15.5                    | 0.80 + | 94.0% / 94.4% | 702
+rugby-union | handicap home +20.5                    | 0.80 + | 95.5% / 95.5% | 762
+rugby-union | handicap home +3.5                     | 0.80 + | 89.7% / 89.6% | 341
+rugby-union | handicap home +6.5                     | 0.80 + | 91.5% / 91.9% | 470
+rugby-union | handicap home +9.5                     | 0.80 + | 92.0% / 92.2% | 572
+rugby-union | home win (form)                        | FAIL
+rugby-union | match total Over                       | 0.80 + | 88.9% / 89.7% | 1606
+rugby-union | match total Under                      | 0.85 + | 84.7% / 82.6% | 1078
+rugby-union | team total Over                        | 0.80 + | 88.9% / 89.4% | 4044
+rugby-union | team total Under                       | 0.85 + | 86.6% / 85.2% | 2454
+tennis | 1st set games Over 7.5                      | 0.80 + | 87.7% / 87.8% | 48351
+tennis | 1st set games Over 8.5                      | FAIL
+tennis | 1st set games Under 10.5                    | 0.85 + | 86.9% / 87.3% | 845
+tennis | 1st set games Under 12.5                    | 0.80 + | 84.1% / 83.8% | 51279
+tennis | 1st set games Under 9.5                     | FAIL
+tennis | dog to win a set (Bo3)                      | FAIL
+tennis | dog to win a set (Bo5)                      | FAIL
+tennis | fav to win a set (Bo3)                      | 0.85 + | 88.8% / 89.1% | 21447
+tennis | fav to win a set (Bo5)                      | 0.80 + | 93.2% / 92.9% | 5231
+tennis | fav wins 1st set                            | 0.80 + | 89.6% / 89.5% | 1859
+tennis | total sets Under 2.5                        | FAIL
+volleyball | 4+ sets (Over 3.5 sets)                 | FAIL
+volleyball | dog to win a set                        | 0.85 + | 85.8% / 85.0% | 409
+volleyball | fav -1.5 sets                           | FAIL
+volleyball | fav to win a set                        | 0.90++ | 94.4% / 94.4% | 2603
+volleyball | fav wins 1st set                        | FAIL
+volleyball | fav wins match (odds)                   | 0.80 + | 90.0% / 89.5% | 946
+volleyball | no 5th set (Under 4.5 sets)             | FAIL

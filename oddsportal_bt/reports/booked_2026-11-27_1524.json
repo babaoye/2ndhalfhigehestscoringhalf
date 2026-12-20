@@ -1,0 +1,268 @@
+[
+  {
+    "ticket": "2026-11-27 Eredivisie",
+    "code": "ZHSJ92",
+    "odds": 1.28,
+    "legs": [
+      {
+        "ko": "2026-11-27 20:00",
+        "comp": "Eredivisie",
+        "game": "FC Groningen v Willem II Tilburg",
+        "pick": "FC Groningen",
+        "odds": 1.28,
+        "p": 0.77,
+        "sel": {
+          "eventId": "sr:match:72041270",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-28 Austrian Bundesliga",
+    "code": "K5NKKC",
+    "odds": 2.18,
+    "legs": [
+      {
+        "ko": "2026-11-28 19:30",
+        "comp": "Austrian Bundesliga",
+        "game": "Austria Lustenau v SK Rapid",
+        "pick": "SK Rapid",
+        "odds": 1.34,
+        "p": 0.72,
+        "sel": {
+          "eventId": "sr:match:72345602",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-28 15:30",
+        "comp": "Bundesliga",
+        "game": "Hamburger SV v Bayern Munich",
+        "pick": "Bayern Munich",
+        "odds": 1.3,
+        "p": 0.79,
+        "sel": {
+          "eventId": "sr:match:72513338",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-28 18:45",
+        "comp": "Eredivisie",
+        "game": "PSV Eindhoven v Go Ahead Eagles",
+        "pick": "PSV Eindhoven",
+        "odds": 1.25,
+        "p": 0.78,
+        "sel": {
+          "eventId": "sr:match:72041280",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-28 Ligue 1",
+    "code": "ZZSYEM",
+    "odds": 1.62,
+    "legs": [
+      {
+        "ko": "2026-11-28 20:45",
+        "comp": "Ligue 1",
+        "game": "PSG v Lorient",
+        "pick": "PSG",
+        "odds": 1.23,
+        "p": 0.8,
+        "sel": {
+          "eventId": "sr:match:72036324",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-28 20:45",
+        "comp": "Serie A",
+        "game": "Inter v Genoa",
+        "pick": "Inter",
+        "odds": 1.32,
+        "p": 0.74,
+        "sel": {
+          "eventId": "sr:match:71945432",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-29 Super Lig",
+    "code": "R6LDHM",
+    "odds": 1.26,
+    "legs": [
+      {
+        "ko": "2026-11-29 17:00",
+        "comp": "Super Lig",
+        "game": "Fenerbahce Istanbul v Erzurumspor FK",
+        "pick": "Fenerbahce Istanbul",
+        "odds": 1.26,
+        "p": 0.76,
+        "sel": {
+          "eventId": "sr:match:72723352",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-30 Liga Portugal",
+    "code": "R1KCHL",
+    "odds": 1.19,
+    "legs": [
+      {
+        "ko": "2026-11-30 21:15",
+        "comp": "Liga Portugal",
+        "game": "Benfica v FC Famalicao",
+        "pick": "Benfica",
+        "odds": 1.19,
+        "p": 0.82,
+        "sel": {
+          "eventId": "sr:match:72531032",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "ALL legs (play as singles)",
+    "code": "KBSLR1",
+    "odds": 6.79,
+    "legs": [
+      {
+        "ko": "2026-11-28 15:30",
+        "comp": "Bundesliga",
+        "game": "Hamburger SV v Bayern Munich",
+        "pick": "Bayern Munich",
+        "odds": 1.3,
+        "p": 0.79,
+        "sel": {
+          "eventId": "sr:match:72513338",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-28 20:45",
+        "comp": "Serie A",
+        "game": "Inter v Genoa",
+        "pick": "Inter",
+        "odds": 1.32,
+        "p": 0.74,
+        "sel": {
+          "eventId": "sr:match:71945432",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-28 20:45",
+        "comp": "Ligue 1",
+        "game": "PSG v Lorient",
+        "pick": "PSG",
+        "odds": 1.23,
+        "p": 0.8,
+        "sel": {
+          "eventId": "sr:match:72036324",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-29 17:00",
+        "comp": "Super Lig",
+        "game": "Fenerbahce Istanbul v Erzurumspor FK",
+        "pick": "Fenerbahce Istanbul",
+        "odds": 1.26,
+        "p": 0.76,
+        "sel": {
+          "eventId": "sr:match:72723352",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-27 20:00",
+        "comp": "Eredivisie",
+        "game": "FC Groningen v Willem II Tilburg",
+        "pick": "FC Groningen",
+        "odds": 1.28,
+        "p": 0.77,
+        "sel": {
+          "eventId": "sr:match:72041270",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-28 18:45",
+        "comp": "Eredivisie",
+        "game": "PSV Eindhoven v Go Ahead Eagles",
+        "pick": "PSV Eindhoven",
+        "odds": 1.25,
+        "p": 0.78,
+        "sel": {
+          "eventId": "sr:match:72041280",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-28 19:30",
+        "comp": "Austrian Bundesliga",
+        "game": "Austria Lustenau v SK Rapid",
+        "pick": "SK Rapid",
+        "odds": 1.34,
+        "p": 0.72,
+        "sel": {
+          "eventId": "sr:match:72345602",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-30 21:15",
+        "comp": "Liga Portugal",
+        "game": "Benfica v FC Famalicao",
+        "pick": "Benfica",
+        "odds": 1.19,
+        "p": 0.82,
+        "sel": {
+          "eventId": "sr:match:72531032",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,171 @@
+{
+ "codes": [
+  "LZ3QR8",
+  "TR68TK",
+  "MG89LA",
+  "V64MXD",
+  "M8GP8S"
+ ],
+ "legs": [
+  {
+   "eventId": "sr:match:72909976",
+   "game": "Toronto Maple Leafs v Tampa Bay Lightning"
+  },
+  {
+   "eventId": "sr:match:72897470",
+   "game": "Adelaide United FC v Newcastle United Jets"
+  },
+  {
+   "eventId": "sr:match:72477692",
+   "game": "Albacete Balompie v Mallorca"
+  },
+  {
+   "eventId": "sr:match:74379898",
+   "game": "FC Vaduz v Lugano"
+  },
+  {
+   "eventId": "sr:match:72723410",
+   "game": "Samsunspor v Gaziantep FK"
+  },
+  {
+   "eventId": "sr:match:72041324",
+   "game": "Feyenoord v FC Twente Enschede"
+  },
+  {
+   "eventId": "sr:match:76735590",
+   "game": "Paris FC v Sochaux-Montbeliard"
+  },
+  {
+   "eventId": "sr:match:72936200",
+   "game": "Olympiacos v Panaitolikos Agrinio"
+  },
+  {
+   "eventId": "sr:match:74379900",
+   "game": "Servette Geneva v Young Boys Bern"
+  },
+  {
+   "eventId": "sr:match:72513396",
+   "game": "Schalke v Borussia M\u00b4gladbach"
+  },
+  {
+   "eventId": "sr:match:72041332",
+   "game": "PSV Eindhoven v PEC Zwolle"
+  },
+  {
+   "eventId": "sr:match:71945488",
+   "game": "Atalanta v Napoli"
+  },
+  {
+   "eventId": "sr:match:72478792",
+   "game": "RC Deportivo de A Coruna v Real Madrid"
+  },
+  {
+   "eventId": "sr:match:72166854",
+   "game": "Spartak Moscow v HC Dynamo Moscow"
+  },
+  {
+   "eventId": "sr:match:72723402",
+   "game": "Genclerbirligi SK v Corum FK"
+  },
+  {
+   "eventId": "sr:match:72201778",
+   "game": "Aberdeen v Celtic"
+  },
+  {
+   "eventId": "sr:match:72366508",
+   "game": "St. Truidense VV v KV Kortrijk"
+  },
+  {
+   "eventId": "sr:match:72041334",
+   "game": "SC Cambuur v FC Groningen"
+  },
+  {
+   "eventId": "sr:match:72201786",
+   "game": "Rangers v Heart of Midlothian FC"
+  },
+  {
+   "eventId": "sr:match:72041328",
+   "game": "Go Ahead Eagles v Ajax"
+  },
+  {
+   "eventId": "sr:match:72723408",
+   "game": "Besiktas Istanbul v Caykur Rizespor"
+  },
+  {
+   "eventId": "sr:match:72513394",
+   "game": "Union Berlin v Hoffenheim"
+  },
+  {
+   "eventId": "sr:match:72478786",
+   "game": "Alaves v Elche CF"
+  },
+  {
+   "eventId": "sr:match:72531084",
+   "game": "Rio Ave FC v Benfica"
+  },
+  {
+   "eventId": "sr:match:72221504",
+   "game": "Chelsea v Aston Villa"
+  },
+  {
+   "eventId": "sr:match:72531080",
+   "game": "FC Famalicao v Porto"
+  },
+  {
+   "eventId": "sr:match:72531088",
+   "game": "Sporting v Estoril Praia"
+  },
+  {
+   "eventId": "sr:match:71945490",
+   "game": "Fiorentina v Bologna"
+  },
+  {
+   "eventId": "sr:match:72478800",
+   "game": "Rayo Vallecano v Malaga CF"
+  },
+  {
+   "eventId": "sr:match:72221514",
+   "game": "Sunderland AFC v Crystal Palace"
+  },
+  {
+   "eventId": "sr:match:71945506",
+   "game": "Venezia FC v Monza"
+  },
+  {
+   "eventId": "sr:match:71945504",
+   "game": "Torino v Cagliari"
+  },
+  {
+   "eventId": "sr:match:72531082",
+   "game": "Nacional da Madeira v Moreirense FC"
+  },
+  {
+   "eventId": "sr:match:72936198",
+   "game": "OFI Crete v PAE PS Kalamata"
+  },
+  {
+   "eventId": "sr:match:71945494",
+   "game": "Genoa v Udinese"
+  },
+  {
+   "eventId": "sr:match:72366512",
+   "game": "Union Gilloise v Club Brugge"
+  },
+  {
+   "eventId": "sr:match:72477696",
+   "game": "FC Andorra v Cadiz"
+  },
+  {
+   "eventId": "sr:match:72477700",
+   "game": "CD Castellon v Granada"
+  },
+  {
+   "eventId": "sr:match:72723394",
+   "game": "Trabzonspor v Kocaelispor"
+  },
+  {
+   "eventId": "sr:match:72478788",
+   "game": "Athletic Bilbao v Betis"
+  }
+ ]
+}

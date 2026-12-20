@@ -1,0 +1,373 @@
+[
+ {
+  "ticket": "ALL 8",
+  "code": "WNR803",
+  "odds": 5.15,
+  "legs": [
+   {
+    "ko": "2026-12-03 18:30",
+    "lg": "soccer_saudi_arabia_pro_league",
+    "home": "Al-Hilal",
+    "away": "Diriyah Club",
+    "side": "home",
+    "p": 0.8042464169650854,
+    "src": "Pinnacle",
+    "avg": 1.1692592592592592,
+    "nb": 27,
+    "game": "Al Hilal SFC v Diriyah Club",
+    "pick": "Al Hilal SFC",
+    "odds": 1.22,
+    "vet": "OK Pro League",
+    "sel": {
+     "eventId": "sr:match:76638878",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-04 16:15",
+    "lg": "soccer_saudi_arabia_pro_league",
+    "home": "Al-Ahli",
+    "away": "Al-Faisaly KSA FC",
+    "side": "home",
+    "p": 0.7674048006374291,
+    "src": "Pinnacle",
+    "avg": 1.222962962962963,
+    "nb": 27,
+    "game": "Al Ahli Saudi FC v Al-Faisaly FC",
+    "pick": "Al Ahli Saudi FC",
+    "odds": 1.25,
+    "vet": "OK Pro League",
+    "sel": {
+     "eventId": "sr:match:76638872",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-04 21:15",
+    "lg": "soccer_portugal_primeira_liga",
+    "home": "Sporting Lisbon",
+    "away": "CS Maritimo",
+    "side": "home",
+    "p": 0.8371684857671385,
+    "src": "Pinnacle",
+    "avg": 1.1309090909090909,
+    "nb": 33,
+    "game": "Sporting v Maritimo Madeira",
+    "pick": "Sporting",
+    "odds": 1.17,
+    "vet": "OK Primeira Liga",
+    "sel": {
+     "eventId": "sr:match:72531052",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-05 16:00",
+    "lg": "soccer_norway_eliteserien",
+    "home": "Aalesund",
+    "away": "Bod\u00f8/Glimt",
+    "side": "away",
+    "p": 0.7656059017402055,
+    "src": "Pinnacle",
+    "avg": 1.211578947368421,
+    "nb": 38,
+    "game": "Aalesunds FK v Bodoe/Glimt",
+    "pick": "Bodoe/Glimt",
+    "odds": 1.27,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:67015512",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "3"
+    }
+   },
+   {
+    "ko": "2026-12-05 16:30",
+    "lg": "soccer_portugal_primeira_liga",
+    "home": "Nacional",
+    "away": "Benfica",
+    "side": "away",
+    "p": 0.8225099013456254,
+    "src": "Pinnacle",
+    "avg": 1.1454285714285715,
+    "nb": 35,
+    "game": "Nacional da Madeira v Benfica",
+    "pick": "Benfica",
+    "odds": 1.18,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:72531046",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "3"
+    }
+   },
+   {
+    "ko": "2026-12-05 21:00",
+    "lg": "soccer_spain_la_liga",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "side": "home",
+    "p": 0.8258716253161769,
+    "src": "Pinnacle",
+    "avg": 1.148157894736842,
+    "nb": 38,
+    "game": "Barcelona v Celta",
+    "pick": "Barcelona",
+    "odds": 1.18,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:72478752",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-06 18:30",
+    "lg": "soccer_greece_super_league",
+    "home": "PAOK Thessaloniki",
+    "away": "Volos FC",
+    "side": "home",
+    "p": 0.8027908926172015,
+    "src": "Pinnacle",
+    "avg": 1.162,
+    "nb": 30,
+    "game": "PAOK v Volos NPS",
+    "pick": "PAOK",
+    "odds": 1.2,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:72936170",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-06 19:30",
+    "lg": "soccer_germany_liga3",
+    "home": "Alemannia Aachen",
+    "away": "TSV Havelse",
+    "side": "home",
+    "p": 0.7008968682243946,
+    "src": "Pinnacle",
+    "avg": 1.3080769230769231,
+    "nb": 26,
+    "game": "Alemannia Aachen v TSV Havelse",
+    "pick": "Alemannia Aachen",
+    "odds": 1.36,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:76776308",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   }
+  ]
+ },
+ {
+  "ticket": "T1",
+  "code": "XY4KDV",
+  "odds": 1.52,
+  "legs": [
+   {
+    "ko": "2026-12-03 18:30",
+    "lg": "soccer_saudi_arabia_pro_league",
+    "home": "Al-Hilal",
+    "away": "Diriyah Club",
+    "side": "home",
+    "p": 0.8042464169650854,
+    "src": "Pinnacle",
+    "avg": 1.1692592592592592,
+    "nb": 27,
+    "game": "Al Hilal SFC v Diriyah Club",
+    "pick": "Al Hilal SFC",
+    "odds": 1.22,
+    "vet": "OK Pro League",
+    "sel": {
+     "eventId": "sr:match:76638878",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-04 16:15",
+    "lg": "soccer_saudi_arabia_pro_league",
+    "home": "Al-Ahli",
+    "away": "Al-Faisaly KSA FC",
+    "side": "home",
+    "p": 0.7674048006374291,
+    "src": "Pinnacle",
+    "avg": 1.222962962962963,
+    "nb": 27,
+    "game": "Al Ahli Saudi FC v Al-Faisaly FC",
+    "pick": "Al Ahli Saudi FC",
+    "odds": 1.25,
+    "vet": "OK Pro League",
+    "sel": {
+     "eventId": "sr:match:76638872",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   }
+  ]
+ },
+ {
+  "ticket": "T2",
+  "code": "Z0WPVS",
+  "odds": 1.49,
+  "legs": [
+   {
+    "ko": "2026-12-04 21:15",
+    "lg": "soccer_portugal_primeira_liga",
+    "home": "Sporting Lisbon",
+    "away": "CS Maritimo",
+    "side": "home",
+    "p": 0.8371684857671385,
+    "src": "Pinnacle",
+    "avg": 1.1309090909090909,
+    "nb": 33,
+    "game": "Sporting v Maritimo Madeira",
+    "pick": "Sporting",
+    "odds": 1.17,
+    "vet": "OK Primeira Liga",
+    "sel": {
+     "eventId": "sr:match:72531052",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-05 16:00",
+    "lg": "soccer_norway_eliteserien",
+    "home": "Aalesund",
+    "away": "Bod\u00f8/Glimt",
+    "side": "away",
+    "p": 0.7656059017402055,
+    "src": "Pinnacle",
+    "avg": 1.211578947368421,
+    "nb": 38,
+    "game": "Aalesunds FK v Bodoe/Glimt",
+    "pick": "Bodoe/Glimt",
+    "odds": 1.27,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:67015512",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "3"
+    }
+   }
+  ]
+ },
+ {
+  "ticket": "T3",
+  "code": "P4Y9EJ",
+  "odds": 1.39,
+  "legs": [
+   {
+    "ko": "2026-12-05 16:30",
+    "lg": "soccer_portugal_primeira_liga",
+    "home": "Nacional",
+    "away": "Benfica",
+    "side": "away",
+    "p": 0.8225099013456254,
+    "src": "Pinnacle",
+    "avg": 1.1454285714285715,
+    "nb": 35,
+    "game": "Nacional da Madeira v Benfica",
+    "pick": "Benfica",
+    "odds": 1.18,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:72531046",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "3"
+    }
+   },
+   {
+    "ko": "2026-12-05 21:00",
+    "lg": "soccer_spain_la_liga",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "side": "home",
+    "p": 0.8258716253161769,
+    "src": "Pinnacle",
+    "avg": 1.148157894736842,
+    "nb": 38,
+    "game": "Barcelona v Celta",
+    "pick": "Barcelona",
+    "odds": 1.18,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:72478752",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   }
+  ]
+ },
+ {
+  "ticket": "T4",
+  "code": "WH7ZNP",
+  "odds": 1.63,
+  "legs": [
+   {
+    "ko": "2026-12-06 18:30",
+    "lg": "soccer_greece_super_league",
+    "home": "PAOK Thessaloniki",
+    "away": "Volos FC",
+    "side": "home",
+    "p": 0.8027908926172015,
+    "src": "Pinnacle",
+    "avg": 1.162,
+    "nb": 30,
+    "game": "PAOK v Volos NPS",
+    "pick": "PAOK",
+    "odds": 1.2,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:72936170",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   },
+   {
+    "ko": "2026-12-06 19:30",
+    "lg": "soccer_germany_liga3",
+    "home": "Alemannia Aachen",
+    "away": "TSV Havelse",
+    "side": "home",
+    "p": 0.7008968682243946,
+    "src": "Pinnacle",
+    "avg": 1.3080769230769231,
+    "nb": 26,
+    "game": "Alemannia Aachen v TSV Havelse",
+    "pick": "Alemannia Aachen",
+    "odds": 1.36,
+    "vet": "pending (outside free window)",
+    "sel": {
+     "eventId": "sr:match:76776308",
+     "marketId": "1",
+     "specifier": "",
+     "outcomeId": "1"
+    }
+   }
+  ]
+ }
+]

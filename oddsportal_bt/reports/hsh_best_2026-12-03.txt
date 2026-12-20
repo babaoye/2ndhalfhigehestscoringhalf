@@ -1,0 +1,27 @@
+978 SportyBet games scanned, 428 with history for both teams
+
+ # kick-off     game                                           league                             price chance     EV | draw% team2H league2H
+ 1 Sat 05 05:00 JEF United Chiba v Kashima Antlers             Japan - J1 League                   2.20  49.1%  +8.1% | 24% 55% 52%
+ 2 Sat 05 19:00 Santa Clara Azores v Porto                     Portugal - Liga Portugal            2.20  49.1%  +8.0% | 21% 57% 48%
+ 3 Sun 06 08:00 Kashiwa Reysol v Avispa Fukuoka                Japan - J1 League                   2.20  48.8%  +7.4% | 22% 52% 52%
+ 4 Sat 05 07:00 V-Varen Nagasaki v Shimizu S-Pulse             Japan - J1 League                   2.20  47.6%  +4.7% | 29% 62% 52%
+ 5 Sat 05 06:00 Ventforet Kofu v Sagan Tosu                    Japan - J2 League                   2.10  49.8%  +4.6% | 22% 57% 51%
+ 6 Sun 06 16:30 Panathinaikos v Aris Thessaloniki              Greece - Super League               2.15  48.4%  +4.1% | 19% 52% 45%
+ 7 Fri 04 10:30 FC Tokyo v Kawasaki Frontale                   Japan - J1 League                   2.10  49.5%  +3.9% | 23% 57% 52%
+ 8 Thu 03 20:00 Roda JC Kerkrade v Rkav Volendam               Netherlands - KNVB beker            2.10  49.3%  +3.5% | 19% 52% 48%
+ 9 Fri 04 09:30 Bali United FC v PSM Makassar                  Indonesia - Super League            2.05  50.5%  +3.5% | 19% 57% 50%
+10 Thu 03 16:00 MKE Ankaragucu v Genclerbirligi SK             Turkiye - Turkiye Kupasi            2.15  48.1%  +3.3% | 16% 48% 48%
+11 Thu 03 21:00 Tottenham v Fulham                             England - Premier League            2.20  46.9%  +3.3% | 26% 48% 52%
+12 Sat 05 06:00 Tokyo Verdy v Kyoto Sanga FC                   Japan - J1 League                   2.20  46.9%  +3.3% | 29% 57% 52%
+13 Sat 05 16:30 Willem II Tilburg v Feyenoord                  Netherlands - Eredivisie            2.05  50.3%  +3.1% | 13% 60% 48%
+14 Sun 06 14:00 APS Zakynthos v Olympiacos Piraeus B           Greece - Super League 2             2.05  50.3%  +3.0% | 22% 76% 44%
+15 Fri 04 21:00 Alaves v Espanyol                              Spain - LaLiga                      2.20  46.8%  +3.0% | 28% 52% 49%
+16 Sat 05 21:30 Braga v FC Arouca                              Portugal - Liga Portugal            2.20  46.7%  +2.7% | 23% 52% 45%
+17 Fri 04 18:00 Galatasaray Istanbul v Caykur Rizespor         Turkiye - Super Lig                 2.05  50.1%  +2.7% | 17% 55% 52%
+18 Sun 06 20:45 AC Milan v Parma Calcio                        Italy - Serie A                     2.15  47.8%  +2.7% | 14% 55% 42%
+
+all 18 together: odds 892,011 | estimated chance all win 0.000233% (1 in 429,288)
+top 2: odds 4.8 | chance 24.1%
+top 3: odds 10.6 | chance 11.8%
+top 4: odds 23.4 | chance 5.6%
+top 5: odds 49.2 | chance 2.8%

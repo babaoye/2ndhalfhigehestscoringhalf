@@ -1,0 +1,9 @@
+106 SportyBet singles tennis games now..2026-12-20
+6 games with a qualifying leg
+
+ 1 12-19 17:00 Alves, Mateus v Hernandez, Alex          ATP Challenger La Paz 2, B | Total games 25.5             Under 25.5  @1.50 | book 62% model 75% (exp 21.9)
+ 2 12-19 13:20 Travaglia, Stefano v Gulin, Svyatoslav   ATP Challenger Guanzate, I | Total games 25.5             Under 25.5  @1.51 | book 61% model 75% (exp 21.9)
+ 3 12-19 12:10 Tabacco, Giorgio v Debru, Gabriel        ATP Challenger Guanzate, I | Total games 25.5             Under 25.5  @1.47 | book 63% model 75% (exp 21.8)
+ 4 12-19 16:10 Roca Batalla, Oriol v Guillen Meza, Alva ATP Challenger Blumenau, B | Total games 23.5             Under 23.5  @1.55 | book 60% model 72% (exp 20.4)
+ 5 12-19 18:30 Garland, Joanna v Minnen, Greet          WTA 125K Limoges, France W | Total games 24.5             Under 24.5  @1.48 | book 62% model 71% (exp 21.6)
+ 6 12-19 15:00 Kicker, Nicolas v De la Fuente, Santiago ATP Challenger Blumenau, B | Total games 17.5             Over 17.5   @1.26 | book 73% model 79% (exp 22.2)

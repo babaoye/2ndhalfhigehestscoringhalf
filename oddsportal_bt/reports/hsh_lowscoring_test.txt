@@ -1,0 +1,23 @@
+23375 games with Over 2.5 odds
+
+== by chance of Over 2.5 (low = an 'Under 2.5' game)
+O2.5 chance     games 2H highest   Equal     1H |   0-0 exactly 1 goal  1 goal came 2H
+0%-35%           950      42.5%   31.7%  25.8% | 14.5%          25.7%           60.2%
+35%-42%          2984      43.5%   27.7%  28.9% |  9.9%          24.0%           57.0%
+42%-48%          4702      43.2%   27.6%  29.2% |  8.4%          21.6%           58.1%
+48%-55%          5890      44.4%   26.4%  29.2% |  6.7%          16.4%           58.6%
+55%-62%          4933      46.3%   23.4%  30.2% |  4.5%          14.1%           54.4%
+62%-70%          2828      45.2%   23.4%  31.4% |  3.4%          10.7%           55.4%
+70%-100%          1088      48.0%   20.8%  31.2% |  0.6%           9.0%           57.1%
+
+== the idea: LOW goal game but NOT a 0-0 type (low draw chance = one team clearly better)
+  O2.5 0%-45% draw 22%-27% train n=   392 2H highest 38.0%  0-0 7.9%
+  O2.5 0%-45% draw 22%-27% TEST  n=   259 2H highest 42.1%  0-0 7.3%
+  O2.5 0%-45% draw 27%-100% train n=  3114 2H highest 43.8%  0-0 10.4%
+  O2.5 0%-45% draw 27%-100% TEST  n=  2437 2H highest 43.7%  0-0 9.6%
+  O2.5 45%-55% draw 0%-22% train n=   371 2H highest 44.2%  0-0 5.1%
+  O2.5 45%-55% draw 0%-22% TEST  n=   217 2H highest 53.5%  0-0 8.3%
+  O2.5 45%-55% draw 22%-27% train n=  1563 2H highest 44.6%  0-0 6.5%
+  O2.5 45%-55% draw 22%-27% TEST  n=  1868 2H highest 42.3%  0-0 6.5%
+  O2.5 45%-55% draw 27%-100% train n=  1778 2H highest 42.8%  0-0 7.9%
+  O2.5 45%-55% draw 27%-100% TEST  n=  2478 2H highest 45.0%  0-0 8.4%

@@ -1,0 +1,69 @@
+118893 games with 10+ past games for both teams
+
+== 2H highest vs both teams' last-20 2H rate (train = before Jul 2025, TEST = after)
+  team rate 0%-35% train n=  6319 actual 43.5%
+  team rate 0%-35% TEST  n=  8062 actual 43.1%
+  team rate 35%-45% train n= 20238 actual 43.6%
+  team rate 35%-45% TEST  n= 25903 actual 43.8%
+  team rate 45%-50% train n= 11084 actual 44.1%
+  team rate 45%-50% TEST  n= 14730 actual 44.1%
+  team rate 50%-55% train n=  8074 actual 44.0%
+  team rate 50%-55% TEST  n= 10938 actual 44.7%
+  team rate 55%-60% train n=  3778 actual 43.9%
+  team rate 55%-60% TEST  n=  5357 actual 45.3%
+  team rate 60%-100% train n=  1828 actual 44.3%
+  team rate 60%-100% TEST  n=  2582 actual 46.4%
+== 1H highest vs both teams' last-20 1H rate (train = before Jul 2025, TEST = after)
+  team rate 0%-35% train n= 37513 actual 29.3%
+  team rate 0%-35% TEST  n= 48432 actual 29.3%
+  team rate 35%-45% train n= 12052 actual 29.4%
+  team rate 35%-45% TEST  n= 16776 actual 30.4%
+  team rate 45%-50% train n=  1330 actual 31.5%
+  team rate 45%-50% TEST  n=  1796 actual 30.4%
+  team rate 50%-55% train n=   352 actual 35.2%
+  team rate 50%-55% TEST  n=   471 actual 34.0%
+== EQ highest vs both teams' last-20 EQ rate (train = before Jul 2025, TEST = after)
+  team rate 0%-35% train n= 41873 actual 26.4%
+  team rate 0%-35% TEST  n= 56038 actual 25.8%
+  team rate 35%-45% train n=  8534 actual 28.4%
+  team rate 35%-45% TEST  n= 10219 actual 28.0%
+  team rate 45%-50% train n=   700 actual 30.6%
+  team rate 45%-50% TEST  n=  1012 actual 30.8%
+  team rate 50%-55% train n=   188 actual 29.3%
+  team rate 50%-55% TEST  n=   247 actual 27.5%
+
+== best combo for 2H: team rate>=55% AND low draw chance (<22%) AND league 2H rate>=46%
+  train n=756 2H highest 46.6% (SportyBet ~2.05-2.15 needs 47-49%)
+  TEST  n=1063 2H highest 48.7% (SportyBet ~2.05-2.15 needs 47-49%)
+<class 'list'> 1001
+{'id': 'sr:match:72221428', 'ts': 1795809600000, 'tour': 'England - Premier League', 'home': 'Nottingham Forest', 'away': 'Chelsea', 'm': 'dict'}
+{"1": {"Home": 2.55, "Draw": 3.52, "Away": 2.91}, "52": {"1st half": 3.2, "2nd half": 2.15, "Equal": 3.6}, "53": {"1st half": 3.5, "2nd half": 2.6, "Equal": 2.6}, "54": {"1st half": 3.6, "2nd half": 2.7, "Equal": 2.5}}
+
+== SportyBet match HSH price vs real rate (history, by SportyBet's own draw chance band) - EV per bet
+  1st half  draw 14-16%  games   28  avg EV -9.2%
+  1st half  draw 16-18%  games   32  avg EV -9.5%
+  1st half  draw 18-20%  games   41  avg EV -11.4%
+  1st half  draw 20-22%  games   89  avg EV -9.9%
+  1st half  draw 22-24%  games  128  avg EV -9.1%
+  1st half  draw 24-26%  games  231  avg EV -7.4%
+  1st half  draw 26-28%  games  269  avg EV -10.9%
+  1st half  draw 28-30%  games  129  avg EV -9.9%
+  1st half  draw 30-32%  games   21  avg EV -11.2%
+  2nd half  draw 14-16%  games   28  avg EV -3.5%
+  2nd half  draw 16-18%  games   32  avg EV -5.2%
+  2nd half  draw 18-20%  games   41  avg EV -2.8%
+  2nd half  draw 20-22%  games   89  avg EV -5.0%
+  2nd half  draw 22-24%  games  128  avg EV -7.6%
+  2nd half  draw 24-26%  games  231  avg EV -9.3%
+  2nd half  draw 26-28%  games  269  avg EV -7.9%
+  2nd half  draw 28-30%  games  129  avg EV -9.6%
+  2nd half  draw 30-32%  games   21  avg EV -8.8%
+  Equal     draw 14-16%  games   28  avg EV -16.9%
+  Equal     draw 16-18%  games   32  avg EV -14.1%
+  Equal     draw 18-20%  games   41  avg EV -14.8%
+  Equal     draw 20-22%  games   89  avg EV -11.5%
+  Equal     draw 22-24%  games  128  avg EV -9.6%
+  Equal     draw 24-26%  games  231  avg EV -7.4%
+  Equal     draw 26-28%  games  269  avg EV -7.6%
+  Equal     draw 28-30%  games  129  avg EV -6.9%
+  Equal     draw 30-32%  games   21  avg EV -8.3%

@@ -1,0 +1,193 @@
+{
+ "code": "LZ3QR8",
+ "odds": 61.43,
+ "legs": [
+  {
+   "eventId": "sr:match:72909976",
+   "marketId": "20",
+   "specifier": "total=4.5",
+   "outcomeId": "13",
+   "game": "Toronto Maple Leafs v Tampa Bay Lightning",
+   "pick": "Tampa Bay Lightning Over/Under Under 4.5",
+   "src": "new",
+   "type": "hockey team Under",
+   "now": 1.25
+  },
+  {
+   "eventId": "sr:match:72897470",
+   "marketId": "20",
+   "specifier": "total=2.5",
+   "outcomeId": "13",
+   "game": "Adelaide United FC v Newcastle United Jets",
+   "pick": "Newcastle United Jets Over/Under Under 2.5",
+   "src": "new",
+   "type": "football team goals Under",
+   "now": 1.28
+  },
+  {
+   "eventId": "sr:match:72477692",
+   "marketId": "19",
+   "specifier": "total=0.5",
+   "outcomeId": "12",
+   "game": "Albacete Balompie v Mallorca",
+   "pick": "Albacete Balompie Over/Under Over 0.5",
+   "src": "new",
+   "type": "football team goals Over",
+   "now": 1.31
+  },
+  {
+   "eventId": "sr:match:74379898",
+   "marketId": "70",
+   "specifier": "total=1.5",
+   "outcomeId": "13",
+   "game": "FC Vaduz v Lugano",
+   "pick": "1st half - Lugano Over/Under Under 1.5",
+   "src": "new",
+   "type": "football 1H team goals Under",
+   "now": 1.24
+  },
+  {
+   "eventId": "sr:match:72723410",
+   "marketId": "900301",
+   "specifier": "total=2.5",
+   "outcomeId": "30",
+   "game": "Samsunspor v Gaziantep FK",
+   "pick": "Away Team Total Corners Over 2.5",
+   "src": "new",
+   "type": "football corner Over",
+   "now": 1.25
+  },
+  {
+   "eventId": "sr:match:72041324",
+   "marketId": "69",
+   "specifier": "total=1.5",
+   "outcomeId": "13",
+   "game": "Feyenoord v FC Twente Enschede",
+   "pick": "1st half - Feyenoord Rotterdam Over/Under Under 1.5",
+   "src": "new",
+   "type": "football 1H team goals Under",
+   "now": 1.22
+  },
+  {
+   "eventId": "sr:match:76735590",
+   "marketId": "1",
+   "specifier": "",
+   "outcomeId": "1",
+   "game": "Paris FC v Sochaux-Montbeliard",
+   "pick": "Home win Home win",
+   "src": "new",
+   "type": "football favourite (OddsPortal 86%/394)",
+   "now": 1.22
+  },
+  {
+   "eventId": "sr:match:72936200",
+   "marketId": "900300",
+   "specifier": "total=9.5",
+   "outcomeId": "31",
+   "game": "Olympiacos v Panaitolikos Agrinio",
+   "pick": "Home Team Total Corners Under 9.5",
+   "src": "new",
+   "type": "football corner Under",
+   "now": 1.38
+  },
+  {
+   "eventId": "sr:match:74379900",
+   "marketId": "70",
+   "specifier": "total=1.5",
+   "outcomeId": "13",
+   "game": "Servette Geneva v Young Boys Bern",
+   "pick": "1st half - Young Boys Bern Over/Under Under 1.5",
+   "src": "new",
+   "type": "football 1H team goals Under",
+   "now": 1.21
+  },
+  {
+   "eventId": "sr:match:72513396",
+   "marketId": "19",
+   "specifier": "total=2.5",
+   "outcomeId": "13",
+   "game": "Schalke v Borussia M\u00b4gladbach",
+   "pick": "Schalke Over/Under Under 2.5",
+   "src": "new",
+   "type": "football team goals Under",
+   "now": 1.28
+  },
+  {
+   "eventId": "sr:match:72041332",
+   "marketId": "69",
+   "specifier": "total=2.5",
+   "outcomeId": "13",
+   "game": "PSV Eindhoven v PEC Zwolle",
+   "pick": "1st half - PSV Eindhoven Over/Under Under 2.5",
+   "src": "new",
+   "type": "football 1H team goals Under",
+   "now": 1.23
+  },
+  {
+   "eventId": "sr:match:71945488",
+   "marketId": "900300",
+   "specifier": "total=3.5",
+   "outcomeId": "30",
+   "game": "Atalanta v Napoli",
+   "pick": "Home Team Total Corners Over 3.5",
+   "src": "new",
+   "type": "football corner Over",
+   "now": 1.32
+  },
+  {
+   "eventId": "sr:match:72478792",
+   "marketId": "1",
+   "specifier": "",
+   "outcomeId": "3",
+   "game": "RC Deportivo de A Coruna v Real Madrid",
+   "pick": "Away win Away win",
+   "src": "new",
+   "type": "football favourite (OddsPortal 86%/394)",
+   "now": 1.24
+  },
+  {
+   "eventId": "sr:match:72166854",
+   "marketId": "19",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "game": "Spartak Moscow v HC Dynamo Moscow",
+   "pick": "Spartak Moscow Over/Under Under 3.5",
+   "src": "new",
+   "type": "hockey team Under",
+   "now": 1.28
+  },
+  {
+   "eventId": "sr:match:72723402",
+   "marketId": "19",
+   "specifier": "total=0.5",
+   "outcomeId": "12",
+   "game": "Genclerbirligi SK v Corum FK",
+   "pick": "Genclerbirligi SK Over/Under total=0.5 Over 0.5",
+   "src": "WP490U",
+   "type": "",
+   "now": 1.31
+  },
+  {
+   "eventId": "sr:match:72201778",
+   "marketId": "900301",
+   "specifier": "total=8.5",
+   "outcomeId": "31",
+   "game": "Aberdeen v Celtic",
+   "pick": "Away Team Total Corners total=8.5 Under 8.5",
+   "src": "WP490U",
+   "type": "",
+   "now": 1.42
+  },
+  {
+   "eventId": "sr:match:72366508",
+   "marketId": "19",
+   "specifier": "total=3.5",
+   "outcomeId": "13",
+   "game": "St. Truidense VV v KV Kortrijk",
+   "pick": "St. Truidense VV Over/Under total=3.5 Under 3.5",
+   "src": "WP490U",
+   "type": "",
+   "now": 1.24
+  }
+ ]
+}

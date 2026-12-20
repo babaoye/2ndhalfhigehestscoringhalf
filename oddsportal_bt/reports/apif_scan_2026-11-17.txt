@@ -1,0 +1,8 @@
+2026-11-17: 202 fixtures, 8 with odds in backtested competitions
+  odds failed for fixture 1644353: https://v3.football.api-sports.io/odds?fixture=1644353: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-18: 179 fixtures, 6 with odds in backtested competitions
+
+0 favourites at 70-90% (sharp) in backtested competitions
+
+
+0 new legs pass

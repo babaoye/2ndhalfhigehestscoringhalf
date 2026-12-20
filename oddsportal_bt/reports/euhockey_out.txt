@@ -1,0 +1,72 @@
+30415 games, 16 leagues; TEST = games after 2025-07-01
+
+=== A) MODEL CALIBRATION (regular time)
+  hockey match Over              0.70: 69.7% (n=3926)  0.75: 73.3% (n=1155)  0.80: 77.1% (n=144)
+  hockey match Over TEST         0.70: 70.6% (n=1520)  0.75: 76.1% (n=506)  0.80: 78.6% (n=70)
+  hockey match Over train        0.70: 69.1% (n=2406)  0.75: 71.2% (n=649)  0.80: 75.7% (n=74)
+  hockey match Under             0.70: 73.4% (n=11212)  0.75: 78.7% (n=11870)  0.80: 82.4% (n=11654)  0.85: 85.9% (n=6557)  0.90+: 89.2% (n=1136)
+  hockey match Under TEST        0.70: 72.7% (n=4024)  0.75: 79.3% (n=4394)  0.80: 82.1% (n=3960)  0.85: 86.3% (n=2419)  0.90+: 90.5% (n=451)
+  hockey match Under train       0.70: 73.7% (n=7188)  0.75: 78.4% (n=7476)  0.80: 82.5% (n=7694)  0.85: 85.6% (n=4138)  0.90+: 88.3% (n=685)
+  hockey team Over               0.70: 71.3% (n=13764)  0.75: 74.7% (n=13878)  0.80: 79.4% (n=10555)  0.85: 84.0% (n=5156)  0.90+: 87.9% (n=1243)
+  hockey team Over TEST          0.70: 71.4% (n=4913)  0.75: 73.9% (n=5028)  0.80: 78.9% (n=3896)  0.85: 84.8% (n=1956)  0.90+: 89.2% (n=511)
+  hockey team Over train         0.70: 71.3% (n=8851)  0.75: 75.2% (n=8850)  0.80: 79.7% (n=6659)  0.85: 83.5% (n=3200)  0.90+: 86.9% (n=732)
+  hockey team Under              0.70: 72.4% (n=15901)  0.75: 77.1% (n=17384)  0.80: 81.5% (n=19537)  0.85: 86.3% (n=19835)  0.90+: 90.9% (n=17937)
+  hockey team Under TEST         0.70: 72.4% (n=5755)  0.75: 76.7% (n=6265)  0.80: 81.0% (n=7078)  0.85: 86.0% (n=7086)  0.90+: 90.8% (n=6526)
+  hockey team Under train        0.70: 72.4% (n=10146)  0.75: 77.3% (n=11119)  0.80: 81.9% (n=12459)  0.85: 86.5% (n=12749)  0.90+: 90.9% (n=11411)
+
+=== by league (model said 80%+)
+  austria/ice-hockey-league | match Under                      n=  649 won 81.4%
+  austria/ice-hockey-league | team Over                        n= 1204 won 83.2%
+  austria/ice-hockey-league | team Under                       n= 2712 won 85.8%
+  czech-republic/extraliga | match Under                       n= 1666 won 84.5%
+  czech-republic/extraliga | team Over                         n=  709 won 79.0%  <- below 80%
+  czech-republic/extraliga | team Under                        n= 4037 won 86.5%
+  denmark/metal-ligaen | match Under                           n=  222 won 73.0%  <- below 80%
+  denmark/metal-ligaen | team Over                             n= 1087 won 84.6%
+  denmark/metal-ligaen | team Under                            n= 1705 won 84.7%
+  finland/liiga | match Under                                  n= 1869 won 83.4%
+  finland/liiga | team Over                                    n= 1033 won 77.1%  <- below 80%
+  finland/liiga | team Under                                   n= 4828 won 86.3%
+  finland/mestis | match Under                                 n=  434 won 82.9%
+  finland/mestis | team Over                                   n= 1262 won 83.6%
+  finland/mestis | team Under                                  n= 2209 won 84.1%
+  germany/del | match Under                                    n=  739 won 78.6%  <- below 80%
+  germany/del | team Over                                      n= 1290 won 83.1%
+  germany/del | team Under                                     n= 3075 won 83.5%
+  germany/del2 | match Under                                   n=  686 won 79.3%  <- below 80%
+  germany/del2 | team Over                                     n= 1304 won 82.5%
+  germany/del2 | team Under                                    n= 2949 won 83.8%
+  norway/eliteserien | team Over                               n=   67 won 80.6%
+  norway/eliteserien | team Under                              n=  132 won 90.9%
+  russia/khl | match Under                                     n= 3369 won 86.2%
+  russia/khl | team Over                                       n= 1503 won 79.8%  <- below 80%
+  russia/khl | team Under                                      n= 8157 won 87.6%
+  russia/vhl | match Under                                     n= 4175 won 87.3%
+  russia/vhl | team Over                                       n= 1515 won 78.9%  <- below 80%
+  russia/vhl | team Under                                      n= 9736 won 88.4%
+  slovakia/extraliga | match Under                             n=  670 won 79.4%  <- below 80%
+  slovakia/extraliga | team Over                               n= 1093 won 82.7%
+  slovakia/extraliga | team Under                              n= 2635 won 84.7%
+  sweden/hockeyallsvenskan | match Under                       n= 1173 won 81.1%
+  sweden/hockeyallsvenskan | team Over                         n=  997 won 80.1%
+  sweden/hockeyallsvenskan | team Under                        n= 3438 won 86.4%
+  sweden/shl | match Under                                     n= 1522 won 85.9%
+  sweden/shl | team Over                                       n=  743 won 78.1%  <- below 80%
+  sweden/shl | team Under                                      n= 3764 won 86.3%
+  switzerland/national-league | match Under                    n= 1220 won 83.2%
+  switzerland/national-league | team Over                      n=  946 won 80.3%
+  switzerland/national-league | team Under                     n= 3567 won 85.6%
+  switzerland/swiss-league | match Under                       n=  440 won 83.0%
+  switzerland/swiss-league | team Over                         n= 1011 won 86.3%
+  switzerland/swiss-league | team Under                        n= 2031 won 86.5%
+  usa/ahl | match Under                                        n=  488 won 74.6%  <- below 80%
+  usa/ahl | team Over                                          n= 1190 won 80.8%
+  usa/ahl | team Under                                         n= 2334 won 81.0%
+
+=== B) FAVOURITE TO WIN IN REGULAR TIME vs fair price (paid at average price)
+  fair >= 55%  TEST  n= 1472 won 60.3% vs fair 58.2%  ROI -4.5%
+  fair >= 55%  train n=  654 won 57.6% vs fair 58.1%  ROI -8.2%
+  fair >= 62%  TEST  n=  858 won 65.9% vs fair 65.3%  ROI -7.4%
+  fair >= 62%  train n=  372 won 64.2% vs fair 65.4%  ROI -9.5%
+  fair >= 70%  TEST  n=  345 won 79.7% vs fair 75.4%  ROI -3.5%
+  fair >= 70%  train n=  122 won 84.4% vs fair 76.6%  ROI +0.5%

@@ -1,0 +1,30 @@
+308 SportyBet basketball games now..2026-12-06; 1721 teams with this-season history
+26 games with a qualifying leg; showing 25
+
+ 1 Thu 03 18:30 Anadolu Efes SK v Valencia Basket            International - Euroleague   | 1st half - Anadolu Efes SK Over/Under    Under 46.5   @1.55 | book 60% model 75% (avg 42)
+ 2 Thu 03 18:30 Skyliners Frankfurt v Wurzburg Baskets       Germany - BBL                | Over/Under (incl. overtime) 159.5        Over 159.5   @1.46 | book 66% model 70% (avg 169)
+ 3 Thu 03 19:45 Hapoel Tel-Aviv v Olimpia Milano             International - Euroleague   | 1st half - Olimpia Milano Over/Under     Over 39.5    @1.51 | book 63% model 74% (avg 44)
+ 4 Thu 03 20:00 Bayern Munich v Paris Basketball             International - Euroleague   | Over/Under (incl. overtime) 192.5        Under 192.5  @1.50 | book 64% model 78% (avg 181)
+ 5 Thu 03 20:45 Real Madrid v FC Barcelona                   International - Euroleague   | Over/Under (incl. overtime) 174.5        Over 174.5   @1.43 | book 65% model 77% (avg 185)
+ 6 Thu 03 20:45 Bristol Flyers v Kapfenberg Bulls            International - European Nor | Over/Under (incl. overtime) 173.5        Under 173.5  @1.45 | book 64% model 71% (avg 163)
+ 7 Thu 03 23:30 Minas Tenis Clube MG v Cruzeiro Basquete     Brazil - NBB                 | 1st Half - Over/Under                    Under 84.5   @1.43 | book 65% model 80% (avg 77)
+ 8 Fri 04 01:30 Club Union Atletica v Defensor Sporting      Uruguay - LUB                | Over/Under (incl. overtime) 169.5        Under 169.5  @1.52 | book 61% model 75% (avg 159)
+ 9 Fri 04 01:30 Miami Heat v Washington Wizards              USA - NBA                    | 1st half - Miami Heat Over/Under         Under 64.5   @1.57 | book 60% model 70% (avg 61)
+10 Fri 04 02:00 Chicago Bulls v Cleveland Cavaliers          USA - NBA                    | 1st Half - Over/Under                    Over 111.5   @1.52 | book 63% model 75% (avg 118)
+11 Fri 04 04:00 Portland Trail Blazers v Utah Jazz           USA - NBA                    | Over/Under (incl. overtime) 219.5        Over 219.5   @1.55 | book 61% model 72% (avg 229)
+12 Fri 04 11:05 San-En Neophoenix v Levanga Hokkaido         Japan - B League Premier     | Over/Under (incl. overtime) 191.5        Under 191.5  @1.44 | book 65% model 70% (avg 180)
+13 Fri 04 18:30 Igokea Aleksandrovac v KK Cibona             International - Liga ABA     | 1st half - Igokea Aleksandrovac Over/Und Under 45.5   @1.58 | book 59% model 72% (avg 42)
+14 Fri 04 20:00 BK Pardubice II v BK Napos Vysoka Nad Labem  Czechia - 1. Liga            | 1st Half - Over/Under                    Over 73.5    @1.58 | book 58% model 73% (avg 80)
+15 Sat 05 03:30 Dallas Mavericks v San Antonio Spurs         USA - NBA                    | Over/Under (incl. overtime) 217.5        Over 217.5   @1.57 | book 60% model 74% (avg 226)
+16 Sat 05 07:05 Fukui Blowwinds v Yokohama Excellence        Japan - B League One         | Fukui Blowwinds Over/Under (incl. overti Under 82.5   @1.59 | book 56% model 70% (avg 78)
+17 Sat 05 15:00 PAOK BC v Promitheas Patras BC               Greece - Basketball League   | 1st half - Promitheas Patras BC Over/Und Over 33.5    @1.56 | book 59% model 70% (avg 39)
+18 Sat 05 16:00 Peristeri Athens v AS Karditsas              Greece - Basketball League   | 1st half - Peristeri Athens Over/Under   Under 42.5   @1.54 | book 60% model 73% (avg 37)
+19 Sat 05 18:30 Riesen Ludwigsburg v Wurzburg Baskets        Germany - BBL                | 1st half - Riesen Ludwigsburg Over/Under Under 44.5   @1.58 | book 60% model 73% (avg 39)
+20 Sat 05 20:00 Rasta Vechta v Hamburg Towers                Germany - BBL                | Rasta Vechta Over/Under (incl. overtime) Under 93.5   @1.62 | book 58% model 70% (avg 87)
+21 Sun 06 12:00 Basquet Girona v FC Barcelona                Spain - Liga ACB             | 1st half - FC Barcelona Over/Under       Under 48.5   @1.62 | book 59% model 73% (avg 45)
+22 Sun 06 16:00 Pallacanestro Cantu v Pallacanestro Varese   Italy - Serie A              | 1st half - Pallacanestro Cantu Over/Unde Under 44.5   @1.53 | book 62% model 75% (avg 41)
+23 Sun 06 17:00 CB San Pablo Burgos v Club Joventut Badalona Spain - Liga ACB             | 1st half - Club Joventut Badalona Over/U Under 46.5   @1.55 | book 61% model 74% (avg 43)
+24 Sun 06 19:00 APU Udine v Pallacanestro Trieste 2004       Italy - Serie A              | APU Udine Over/Under (incl. overtime) 89 Under 89.5   @1.61 | book 59% model 73% (avg 85)
+25 Sun 06 19:00 Spartak Subotica v Dubai Basketball          International - Liga ABA     | 1st half - Spartak Subotica Over/Under   Over 37.5    @1.49 | book 62% model 70% (avg 41)
+
+all 25: odds 43,456.3 | chance all win: bookies 0.0%, my averages 0.0%

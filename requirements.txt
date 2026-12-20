@@ -1,0 +1,6 @@
+requests
+certifi
+pycryptodome
+numpy
+openpyxl
+scikit-learn

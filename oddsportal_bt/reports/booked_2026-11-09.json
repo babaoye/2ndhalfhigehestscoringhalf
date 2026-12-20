@@ -1,0 +1,37 @@
+[
+  {
+    "ticket": "2026-11-10 Copa del Rey",
+    "code": "HER5JX",
+    "odds": 1.32,
+    "legs": [
+      {
+        "ko": "2026-11-10 19:00",
+        "comp": "Copa del Rey",
+        "game": "CD Pamplona v Eibar",
+        "pick": "Eibar",
+        "odds": 1.18,
+        "p": 0.8,
+        "sel": {
+          "eventId": "sr:match:76481722",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-10 20:00",
+        "comp": "Copa del Rey",
+        "game": "CF Trival Valderas Alcoron v Leganes",
+        "pick": "Leganes",
+        "odds": 1.12,
+        "p": 0.85,
+        "sel": {
+          "eventId": "sr:match:76162990",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      }
+    ]
+  }
+]

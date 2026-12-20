@@ -1,0 +1,24 @@
+[
+  {
+    "ticket": "API-Football favourites",
+    "code": "G0C3HZ",
+    "odds": 1.39,
+    "legs": [
+      {
+        "ko": "2026-11-13 20:45",
+        "comp": "Nations League",
+        "game": "Slovakia v Faroe Islands",
+        "pick": "Slovakia",
+        "odds": 1.39,
+        "p": 0.7042448825006262,
+        "apif_fixture": 1528967,
+        "sel": {
+          "eventId": "sr:match:68932374",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  }
+]

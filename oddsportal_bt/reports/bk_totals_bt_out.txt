@@ -1,0 +1,123 @@
+=== A) OFF-MARKET PRICES (book beats consensus fair chance), paid at that book
+
+-- full game
+  edge 3%-0.06 train                           n=  2472 won  47.9% exp  51.5% ROI  -3.6%
+  edge 3%-0.06 TEST                            n=  2553 won  46.3% exp  48.4% ROI  -0.9%
+  edge 6%-0.1 train                            n=   737 won  53.5% exp  53.9% ROI  +6.4%
+  edge 6%-0.1 TEST                             n=   797 won  43.5% exp  48.4% ROI  -5.0%
+  edge 10%-0.2 train                           n=   274 won  59.5% exp  55.0% ROI +22.6%
+  edge 10%-0.2 TEST                            n=   252 won  40.9% exp  47.7% ROI  -2.0%
+  edge 20%-up train                            n=    13 won  38.5% exp  56.5% ROI -15.3%
+  edge 20%-up TEST                             n=    58 won  25.9% exp  29.9% ROI +29.2%
+  Over edge 5-20% train                        n=   677 won  51.7% exp  54.2% ROI  +2.2%
+  Over edge 5-20% TEST                         n=   665 won  45.4% exp  48.1% ROI  +0.6%
+  Under edge 5-20% train                       n=   816 won  56.1% exp  53.2% ROI +14.2%
+  Under edge 5-20% TEST                        n=   895 won  41.2% exp  48.6% ROI  -9.3%
+  book BetInAsia edge 5-20% (all seasons)      n=  1176 won  55.7% exp  55.7% ROI  +7.8%
+  book 899 edge 5-20% (all seasons)            n=   596 won  43.1% exp  50.2% ROI  -7.7%
+  book GGBET edge 5-20% (all seasons)          n=   544 won  41.7% exp  46.1% ROI  -4.3%
+  book 1xBet edge 5-20% (all seasons)          n=   260 won  52.3% exp  50.0% ROI +13.4%
+  book Stake edge 5-20% (all seasons)          n=   159 won  40.9% exp  45.0% ROI  -2.5%
+  book 22Bet edge 5-20% (all seasons)          n=   128 won  48.4% exp  48.8% ROI  +9.0%
+  book Rainbet edge 5-20% (all seasons)        n=   127 won  30.7% exp  43.1% ROI -25.0%
+  book 909 edge 5-20% (all seasons)            n=    37 won  54.1% exp  53.2% ROI  +9.1%
+
+-- 1st half
+  edge 3%-0.06 train                           n=   872 won  46.9% exp  50.1% ROI  -2.6%
+  edge 3%-0.06 TEST                            n=   859 won  48.4% exp  50.6% ROI  -0.5%
+  edge 6%-0.1 train                            n=   214 won  44.9% exp  50.1% ROI  -4.4%
+  edge 6%-0.1 TEST                             n=   249 won  45.0% exp  51.6% ROI  -7.8%
+  edge 10%-0.2 train                           n=    75 won  50.7% exp  50.0% ROI +12.2%
+  edge 10%-0.2 TEST                            n=    90 won  41.1% exp  52.0% ROI -19.1%
+  edge 20%-up train                            n=     6 won  83.3% exp  50.8% ROI +128.5%
+  edge 20%-up TEST                             n=    30 won  13.3% exp  47.1% ROI -67.5%
+  Over edge 5-20% train                        n=   202 won  43.1% exp  49.6% ROI  -7.6%
+  Over edge 5-20% TEST                         n=   235 won  36.6% exp  50.5% ROI -24.2%
+  Under edge 5-20% train                       n=   276 won  53.3% exp  50.8% ROI +12.5%
+  Under edge 5-20% TEST                        n=   275 won  49.5% exp  51.9% ROI  +0.8%
+  book BetInAsia edge 5-20% (all seasons)      n=   455 won  48.8% exp  51.0% ROI  +2.2%
+  book 899 edge 5-20% (all seasons)            n=   251 won  42.2% exp  51.0% ROI -11.9%
+  book GGBET edge 5-20% (all seasons)          n=    78 won  52.6% exp  53.8% ROI  +4.9%
+  book 1xBet edge 5-20% (all seasons)          n=    60 won  33.3% exp  45.8% ROI -23.0%
+  book 22Bet edge 5-20% (all seasons)          n=    56 won  25.0% exp  45.3% ROI -39.8%
+  book 909 edge 5-20% (all seasons)            n=    45 won  73.3% exp  53.7% ROI +46.7%
+  book Rainbet edge 5-20% (all seasons)        n=    17 won  70.6% exp  59.2% ROI +28.2%
+  book 573 edge 5-20% (all seasons)            n=    15 won  26.7% exp  47.5% ROI -44.7%
+
+-- 1st quarter
+  edge 3%-0.06 train                           n=    20 won  45.0% exp  51.2% ROI  -8.7%
+  edge 3%-0.06 TEST                            n=   168 won  53.0% exp  51.3% ROI  +8.9%
+  edge 6%-0.1 train                            n=     5 won  80.0% exp  51.0% ROI +65.8%
+  edge 6%-0.1 TEST                             n=    73 won  49.3% exp  49.4% ROI  +9.2%
+  edge 10%-0.2 train                           n=     1 won 100.0% exp  48.9% ROI +125.0%
+  edge 10%-0.2 TEST                            n=    25 won  48.0% exp  51.4% ROI  -1.6%
+  edge 20%-up TEST                             n=     4 won   0.0% exp  42.5% ROI -100.0%
+  Over edge 5-20% train                        n=     4 won  75.0% exp  50.8% ROI +57.7%
+  Over edge 5-20% TEST                         n=    47 won  36.2% exp  48.7% ROI -20.2%
+  Under edge 5-20% train                       n=     5 won  60.0% exp  49.0% ROI +29.6%
+  Under edge 5-20% TEST                        n=    92 won  59.8% exp  51.3% ROI +26.4%
+  book 899 edge 5-20% (all seasons)            n=    75 won  60.0% exp  49.1% ROI +30.8%
+  book Rainbet edge 5-20% (all seasons)        n=    23 won  56.5% exp  51.1% ROI +21.3%
+  book 909 edge 5-20% (all seasons)            n=    21 won  23.8% exp  51.1% ROI -49.6%
+  book GGBET edge 5-20% (all seasons)          n=    14 won  64.3% exp  55.3% ROI +25.2%
+  book 1xBet edge 5-20% (all seasons)          n=     5 won  40.0% exp  50.4% ROI -17.0%
+  book 22Bet edge 5-20% (all seasons)          n=     5 won  40.0% exp  50.4% ROI -17.2%
+  book 573 edge 5-20% (all seasons)            n=     5 won  40.0% exp  50.4% ROI -17.2%
+
+=== B) PLAIN MAIN LINE (line nearest 50/50), paid at AVERAGE price
+
+-- full game
+  Over  train n=  7178 won  50.0% ROI  -5.2%
+  Over  TEST n=  5415 won  48.6% ROI  -8.4%
+  Under train n=  7178 won  50.0% ROI  -5.0%
+  Under TEST n=  5415 won  51.4% ROI  -2.8%
+  moved toward Over  bet Over  train n= 1804 won  49.8% ROI  -5.6%
+  moved toward Over  bet Over  TEST n= 1065 won  50.1% ROI  -5.3%
+  moved toward Over  bet Under train n= 1804 won  50.2% ROI  -4.4%
+  moved toward Over  bet Under TEST n= 1065 won  49.9% ROI  -5.7%
+  moved toward Under bet Over  train n= 1328 won  48.3% ROI  -8.2%
+  moved toward Under bet Over  TEST n=  662 won  45.9% ROI -13.1%
+  moved toward Under bet Under train n= 1328 won  51.7% ROI  -1.6%
+  moved toward Under bet Under TEST n=  662 won  54.1% ROI  +2.8%
+  best league Over  train  +2.2% (n=326) | TEST -14.7% (n=189) | /basketball/lithuania/lkl/
+  best league Under train  +2.1% (n=303) | TEST  +2.1% (n=259) | /basketball/europe/champions-league/
+  best league Over  train  +1.5% (n=416) | TEST  -8.7% (n=295) | /basketball/italy/lega-a/
+  best league Under train  -1.3% (n=240) | TEST  -7.5% (n=231) | /basketball/australia/nbl/
+  best league Under train  -1.7% (n=539) | TEST  -0.9% (n=487) | /basketball/europe/euroleague/
+  best league Under train  -1.8% (n=505) | TEST  -8.6% (n=383) | /basketball/germany/bbl/
+
+-- 1st half
+  Over  train n=  6426 won  50.9% ROI  -4.4%
+  Over  TEST n=  4914 won  50.2% ROI  -6.0%
+  Under train n=  6426 won  49.1% ROI  -7.6%
+  Under TEST n=  4914 won  49.8% ROI  -6.9%
+  moved toward Over  bet Over  train n=  365 won  51.2% ROI  -4.2%
+  moved toward Over  bet Over  TEST n=  313 won  50.2% ROI  -6.3%
+  moved toward Over  bet Under train n=  365 won  48.8% ROI  -7.2%
+  moved toward Over  bet Under TEST n=  313 won  49.8% ROI  -5.7%
+  moved toward Under bet Over  train n=  330 won  40.9% ROI -21.2%
+  moved toward Under bet Over  TEST n=  226 won  47.8% ROI -10.0%
+  moved toward Under bet Under train n=  330 won  59.1% ROI  +9.6%
+  moved toward Under bet Under TEST n=  226 won  52.2% ROI  -1.9%
+  best league Over  train  +7.5% (n=250) | TEST  -6.2% (n=273) | /basketball/europe/eurocup/
+  best league Over  train  +2.8% (n=262) | TEST -11.3% (n=154) | /basketball/lithuania/lkl/
+  best league Over  train  +2.4% (n=379) | TEST  -9.3% (n=272) | /basketball/italy/lega-a/
+  best league Under train  -0.5% (n=452) | TEST  -7.2% (n=341) | /basketball/spain/acb/
+  best league Under train  -0.7% (n=497) | TEST  -7.4% (n=455) | /basketball/europe/euroleague/
+  best league Over  train  -1.3% (n=266) | TEST  -3.0% (n=183) | /basketball/greece/basket-league/
+
+-- 1st quarter
+  Over  train n=   748 won  51.1% ROI  -5.9%
+  Over  TEST n=  3577 won  49.8% ROI  -7.7%
+  Under train n=   748 won  48.9% ROI  -9.0%
+  Under TEST n=  3577 won  50.2% ROI  -7.3%
+  moved toward Over  bet Over  TEST n=  419 won  49.9% ROI  -7.1%
+  moved toward Over  bet Under TEST n=  419 won  50.1% ROI  -7.4%
+  moved toward Under bet Over  TEST n=  214 won  42.1% ROI -22.0%
+  moved toward Under bet Under TEST n=  214 won  57.9% ROI  +6.9%
+  best league Under train  +3.8% (n=65) | TEST -12.4% (n=360) | /basketball/europe/euroleague/
+  best league Under train  +0.4% (n=171) | TEST  -7.2% (n=928) | /basketball/usa/nba/
+  best league Over  train  -6.9% (n=69) | TEST  -7.6% (n=299) | /basketball/germany/bbl/
+  best league Over  train  -7.5% (n=76) | TEST  -6.4% (n=286) | /basketball/spain/acb/
+  best league Under train  -8.1% (n=76) | TEST  -7.3% (n=286) | /basketball/spain/acb/
+  best league Under train  -9.4% (n=69) | TEST  -6.1% (n=299) | /basketball/germany/bbl/

@@ -1,0 +1,10 @@
+ft/home: n=1064 for +0.71 opp-against +0.28 strength +0.08 sd 4.28
+ft/away: n=1064 for +0.66 opp-against +0.25 strength +0.16 sd 4.33
+h1/home: n=1064 for +0.47 opp-against +0.40 strength +0.07 sd 2.78
+h1/away: n=1064 for +0.59 opp-against +0.24 strength +0.09 sd 2.70
+
+TEST calibration (later 40% of each season, unseen when fitting):
+ft/away    said 60%-70%: 65% happened (n=591, avg said 65%) | said 70%-80%: 76% happened (n=680, avg said 75%) | said 80%-90%: 84% happened (n=736, avg said 85%) | said 90%-100%: 96% happened (n=723, avg said 95%)
+ft/home    said 60%-70%: 64% happened (n=595, avg said 65%) | said 70%-80%: 75% happened (n=675, avg said 75%) | said 80%-90%: 84% happened (n=734, avg said 85%) | said 90%-100%: 96% happened (n=745, avg said 95%)
+ft/tot     said 60%-70%: 62% happened (n=678, avg said 65%) | said 70%-80%: 73% happened (n=746, avg said 75%) | said 80%-90%: 81% happened (n=883, avg said 85%) | said 90%-100%: 94% happened (n=1229, avg said 95%)
+h1/tot     said 60%-70%: 62% happened (n=595, avg said 65%) | said 70%-80%: 71% happened (n=493, avg said 75%) | said 80%-90%: 78% happened (n=508, avg said 85%) | said 90%-100%: 89% happened (n=406, avg said 94%)

@@ -1,0 +1,113 @@
+---
+name: fd-calibration
+description: "Football-data.co.uk backtest (53k matches, 2026-12-19) that now sets the tier of football stat legs, and what it showed"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 822fa1be-f9d5-4c0d-b21a-ba14c44b487a
+  modified: 2026-12-20T02:04:11.830Z
+---
+
+Added on 2026-12-19 at the user's request ("use free resources to validate"):
+- tracking/fdata/ holds the football-data.co.uk CSVs: 22 leagues, seasons 2019/20-2025/26, about 53k matches. The download needs `curl -L` because www redirects to the bare domain.
+- oddsportal_bt/fd_backtest.py writes reports/fd_calib.json: the real win rate by leg type and model-chance band.
+- longshot.py tier_of() uses fd_calib when a band has 200 or more games. The small tracker can only veto a type it shows losing.
+
+Findings:
+- Our football model is well calibrated for team-goal unders, corner overs and unders, full-time bookings and first-half team-goal unders. A model chance of 80%+ really wins 82-85%, and 85%+ wins about 87-88%.
+- First-half match goals Over 0.5 is overconfident: a model chance of 80-85% wins only about 75%. Our tracker's 13/14 on it was luck.
+
+Hockey (oddsportal_bt/nhl_backtest.py, free NHL API, 6,560 games, regular time; writes reports/nhl_calib.json): the hockey model is slightly overconfident. A team Under at model 80-85% really wins about 79%, at 85%+ about 82.7%, at 90%+ about 85.6%. Match Unders never reach 82%. So hockey is Tier 1 only for a team Under with a model chance of 85%+. That fits the tracker's 47/60 (78%).
+
+Basketball (checked 2026-12-19 at the user's request, with oddsportal_bt/bk_totals_bt.py and bk_model_bt.py on about 14k OddsPortal games, judged on old seasons and tested on the newest):
+- Totals rules that profit on old seasons fail on new ones: for example, Unders at a 5-20% edge went +14% then −9%. Only 1 of 32 model rules held in both periods, and that one was small.
+- Strong favourites (fair chance 78-86%) win about 85% against 81% fair, but the price is too short (about 1.15) and they still lose about 2%.
+- On the tracker, our basketball legs won 68.2% against 67.9% implied, so no edge. Live basketball went 3/7.
+- So basketball legs are never Tier 1 on our own model. A heavy moneyline favourite is acceptable only as a short-priced leg.
+
+European hockey (2026-12-19, oddsportal_bt/eu_hockey_backtest.py; writes reports/euhockey_calib.json):
+- Data: OddsPortal, 30,410 games across 16 leagues, settled on regular time. The check passes: 21.4% of games are level after 60 minutes.
+- collect.py needed hockey-only fixes to keep overtime games (stage 10, text "OT") and shootout games (stage 11, text "pen.").
+- The model is well calibrated, and train matches TEST:
+  - Team Under: 80% → 81.5%, 85% → 86.3%, 90%+ → 90.9%.
+  - Match Under: 80% → 82.4%, 85% → 85.9%.
+  - Team Over: 85% → 84%.
+- Weak cells: match Under in DEL, DEL2, Denmark, Slovakia and AHL (73-79%); team Over in Liiga, SHL, KHL, VHL and the Czech league (77-80%).
+- Regular-time favourites: no edge.
+- longshot.py hk_tier() rules:
+  - NHL legs use nhl_calib.
+  - Backtested leagues use the pooled band rate, capped by the league's own 80%+ row.
+  - Leagues never backtested (ECHL, France, Poland, Erste, Alps, UK) are capped at Tier 2.
+
+Tennis (2026-12-19, oddsportal_bt/tennis_backtest.py; writes reports/tennis_calib.json):
+- Data: tennis-data.co.uk ATP and WTA files with closing prices for 2016-2026. The file links now sit under /hrjk-85HytOjkhth76j_ygh4jf7/{year}/{year}.xlsx. Challenger results for 2018-2026 come from stats.tennismylife.org/data/{y}_challenger.csv, which the user found. All files are in tracking/tdata.
+- JeffSackmann's tennis_atp and tennis_wta repos have been removed from GitHub. tennisdata.app returns 403.
+- The model was fitted on 2016-22 and tested on 2023-26.
+- Player-games Over is under-confident, which is good: a model chance of about 82% really wins 87-88%, on the tour and in Challengers alike. That makes it Tier 1 material.
+- Match-games Over is about calibrated: 82% → 80%.
+- Player-games Under is over-confident: 82% → 78%.
+- Favourites beat their fair chance by 1-3 points but still lose 1-4% at average prices.
+
+Rule added 2026-12-19, after the Osasuna leg (first-half home bookings Under 1.5) sank QUNJGR, J5819S, X6NMC1 and MM4K5F:
+- A leg type is Tier 1 only if a large backtest covers it (fd/nhl/euhockey calib, tennis_calib, the OddsPortal favourites check).
+- Types backed only by the tracker are capped at Tier 2. First-half bookings are one: football-data has no half-time cards.
+- This is enforced in tiers.py (the BIG set) and in longshot.py tier_of().
+- Update 2026-12-20: the FootyStats test (below) now validates 1H team bookings in 22 leagues, so they can be Tier 1 there.
+
+FootyStats (2026-12-19, oddsportal_bt/fs_1h_cards_test.py; writes reports/fs_1h_cards_calib.json; data in tracking/footystats):
+- Its API has first-half cards and corners, goal kicks, throw-ins, offsides, fouls, xG and prices for many markets.
+- The free key "example" (api.football-data-api.com) serves only the EPL, seasons 2007/08-2025/26. Other leagues and the current season need a paid plan; the user would need to check the price.
+- EPL first-half TEAM bookings Under (mostly the 1.5 line) is well calibrated: model 80% → 85%, 85% → 89% (2,660 matches).
+- First-half MATCH bookings Under 1.5 is over-confident: 80% → 69%.
+- EPL only, so first-half bookings stay capped at Tier 2 elsewhere (Osasuna was La Liga).
+
+FootyStats Premium (the user subscribed on 2026-12-20; 110 Match CSVs, 22 leagues × 5 seasons, in tracking/footystats/csv; DOWNLOAD_LIST.md lists them):
+- oddsportal_bt/fs_backtest.py replays the LIVE model2 (fb_model2.json) on 31,862 matches and writes reports/fs_calib.json. TEST is from 2025-07 and matches train everywhere.
+- 1H TEAM bookings Under: 80% → 85.8%, so it is Tier 1 again. The Osasuna loss was variance.
+- 1H MATCH bookings Over is weak (66-79% by league).
+- Shots on target: team Under 80% → 86.5%; match Under 80% → 87.8%; Overs about 81-82% at 80%.
+- Weak cells by league: match fouls Under and match goals Over in many leagues; match cards Under in Portugal, Segunda and Greece.
+- longshot.py fs_tier() maps marketId to stat/period/who (MKS) and SportyBet league to its FootyStats slug (FS_LG). It uses the pooled band rate, capped by the league's 80%+ row. This overrides fd_calib and the tracker for those 22 leagues.
+- Effect: the Tier 1 pool for 20 Dec went from 14 to 23 legs, 9 of them SoT Unders.
+- longshot.py also accepts LS_DATE=YYYY-MM-DD to read another day's scan files.
+
+Untested-market sweep (2026-12-20, oddsportal_bt/gaps_backtest.py; writes reports/gaps_calib.json and gaps_t1_rules.json; the summary is in tracking/TESTED_MARKETS.md):
+- Pass, football: AH +1.5, Double Chance, win to nil No, team score both halves No, 2H team Under 1.5, 2H match Over 0.5 and Under 2.5, multigoals 0-4/1-5/1-6, team no goal in the first 10-30 min.
+- Pass, football stats (form model): total shots, 2H bookings, booking points, "most SOT/shots/corners" with the draw included.
+- Pass, hockey: GG, period 2/3 Over 0.5, AH home +1.5 at 85%+, DC 1X.
+- Pass, tennis: 1st set Over 7.5 and Under 12.5, favourite wins the 1st set, favourite to win a set.
+- Fail: GG/NG in football, match early-goal windows, underdog to win a set, hockey DC X2 and period Unders.
+- The goal markets were priced from bookmaker odds, so they prove the win rate but not an edge, and they are often under the 1.20 floor.
+- Football passes went live on 2026-12-20 in oddsportal_bt/gap_picks.py, which writes reports/gap_picks_{date}.json for longshot.py:
+  - Run gap_picks.py before longshot.py.
+  - Leg rules: price 1.20 or more, our chance 0-15 points above SportyBet's own, and leagues outside the 22 backtested ones capped at Tier 2.
+  - Total shots stay unwired: SportyBet counts blocked shots, and our data did not.
+  - Hockey and tennis passes are not wired yet.
+- First run: 18 Tier 1 legs, almost all priced at about 1.20, where our chance is close to SportyBet's own and the backtest band really wins 83-84%.
+
+Volleyball, handball and rugby (2026-12-20, oddsportal_bt/others_backtest.py; OddsPortal 2024/25-2026/27; results in gaps_calib.json; summary in tracking/TESTED_MARKETS.md):
+- Handball: team, match and 1H totals plus handicaps all pass at 80-85%+ (88-95% real), as do Double Chance and favourites from odds.
+- Rugby: team and match total Over, 1H totals and home handicaps pass. Away handicaps and favourites fail. The sample is only 803 matches.
+- Volleyball: favourite to win a set (90%+ → 94%), favourite wins and underdog to win a set (85%+) pass. Set-count markets fail.
+- We have no historical totals or handicap prices for these sports, so the test only shows the model is honest across all games, not on the games we would pick.
+- Later the same day, they were not wired into live picking:
+  - SportyBet prices only one near-50/50 line per handball market, so no 80%+ leg appears at 1.20+.
+  - OddsPortal closing prices for these sports look partly in-play: favourites beat "fair" by 5-7 points, against 1-3 for clean tennis prices. So every odds-based result there (DC, favourites, volleyball sets) is untrusted.
+  - An odds-free form check put handball favourites at 80-90% → about 80% real (Tier 2).
+  - Lesson: check SportyBet's offered lines and prices BEFORE modelling a new sport.
+
+Cricket (2026-12-20, cricket_backtest.py and cricket_picks.py; Cricsheet, 12.5k matches):
+- T20 per-over "no dismissal" fails (75-81%, about the price).
+- T20 "both teams to score X" passes on the model (80%+ → 89.7%).
+- Live, the BBL shows no edge: both teams reach 140 in about 70% of games, so SportyBet's 1.30 is fair.
+- The IPL is where it works (86-90% of games reach 140), so expect legs from March to May.
+- Wired into longshot.py, but found 0 legs on 20 Dec.
+- To do before the IPL: a separate run spread for each competition (the pooled ±42 is too wide).
+
+Rule added 2026-12-20, prompted by the Adelaide (A-League) leg on V64MXD:
+- A football leg in a league outside our backtest data (the 22 FS_LG leagues) is capped at Tier 2, on every path.
+- longshot.py tier_of() now enforces this. It previously checked the leg type only.
+- Older picks must be rechecked against the current rules before they are merged into a new ticket.
+- V64MXD was rebooked without the Adelaide leg as M8GP8S: 37 legs, odds 5,609.
+
+Caveat: these rates cover all games. The legs we pick are the ones where SportyBet's price disagrees with the model, so their true rate may be a little lower. Related: [[betting-tracker-scorecard]], [[calculated-risk-plan]].

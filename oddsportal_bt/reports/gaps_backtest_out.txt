@@ -1,0 +1,395 @@
+=== POOLED: model 80%+ -> really won   (PASS = 82%+ overall AND in TEST, n>=200)
+PASS cricket | 1st inns any 50 Yes (ODI)                     80%+: 85.3% n=  2147  TEST 85.0% n=  253   [0.70:75%/370 0.75:82%/394 0.80:83%/981 0.85:87%/969 0.90+:89%/197]
+PASS cricket | 1st inns over 1 no dismissal (ODI)            80%+: 87.2% n=  2959  TEST 89.6% n=  394   [0.80:86%/620 0.85:87%/1880 0.90+:89%/459]
+     cricket | 1st inns over 1 no dismissal (T20)            80%+: 81.4% n=  3985  TEST 81.4% n=  365   [0.70:77%/511 0.75:78%/4287 0.80:81%/3654 0.85:82%/331]
+PASS cricket | 1st inns over 10 no dismissal (ODI)           80%+: 87.7% n=  2959  TEST 88.1% n=  394   [0.80:86%/550 0.85:88%/1858 0.90+:88%/551]
+     cricket | 1st inns over 10 no dismissal (T20)           80%+: 79.5% n=  1164  TEST  0.0% n=    0   [0.70:75%/3334 0.75:75%/4175 0.80:80%/1138]
+PASS cricket | 1st inns over 2 no dismissal (ODI)            80%+: 87.8% n=  2959  TEST 85.3% n=  394   [0.85:88%/2347 0.90+:88%/612]
+     cricket | 1st inns over 2 no dismissal (T20)            80%+: 77.8% n=  1981  TEST 74.3% n=  214   [0.70:74%/1863 0.75:78%/4939 0.80:78%/1981]
+PASS cricket | 1st inns over 3 no dismissal (ODI)            80%+: 88.0% n=  2959  TEST 90.9% n=  394   [0.80:89%/131 0.85:88%/2333 0.90+:89%/495]
+     cricket | 1st inns over 3 no dismissal (T20)            80%+: 74.6% n=   272  TEST  0.0% n=    0   [0.70:73%/3729 0.75:76%/4022 0.80:75%/272]
+PASS cricket | 1st inns over 4 no dismissal (ODI)            80%+: 86.4% n=  2959  TEST 90.4% n=  394   [0.80:86%/538 0.85:87%/2414]
+     cricket | 1st inns over 4 no dismissal (T20)            80%+: 73.0% n=   111  TEST 74.1% n=   58   [0.70:74%/4735 0.75:75%/3932 0.80:73%/111]
+PASS cricket | 1st inns over 5 no dismissal (ODI)            80%+: 87.3% n=  2959  TEST 87.8% n=  394   [0.80:87%/286 0.85:87%/2424 0.90+:88%/249]
+     cricket | 1st inns over 5 no dismissal (T20)            80%+: 77.5% n=   209  TEST  0.0% n=    0   [0.70:74%/5038 0.75:75%/3377 0.80:78%/209]
+PASS cricket | 1st inns over 6 no dismissal (ODI)            80%+: 87.2% n=  2874  TEST 87.1% n=  394   [0.80:92%/166 0.85:87%/2607 0.90+:85%/101]
+     cricket | 1st inns over 6 no dismissal (T20)            80%+: 69.8% n=    43  TEST 60.0% n=    5   [0.70:75%/3986 0.75:75%/4162]
+PASS cricket | 1st inns over 7 no dismissal (ODI)            80%+: 87.3% n=  2959  TEST 84.5% n=  394   [0.80:83%/510 0.85:88%/2041 0.90+:88%/408]
+     cricket | 1st inns over 7 no dismissal (T20)            80%+: 79.2% n=  2058  TEST 72.3% n=  346   [0.70:77%/610 0.75:78%/6099 0.80:79%/2048]
+PASS cricket | 1st inns over 8 no dismissal (ODI)            80%+: 87.4% n=  2959  TEST 90.1% n=  394   [0.80:91%/184 0.85:87%/2739]
+     cricket | 1st inns over 8 no dismissal (T20)            80%+: 80.2% n=  1863  TEST 76.9% n=  108   [0.70:74%/2658 0.75:77%/4233 0.80:80%/1863]
+PASS cricket | 1st inns over 9 no dismissal (ODI)            80%+: 87.3% n=  2959  TEST 84.3% n=  394   [0.80:84%/514 0.85:88%/1755 0.90+:89%/690]
+     cricket | 1st inns over 9 no dismissal (T20)            80%+: 68.3% n=   139  TEST 66.7% n=   57   [0.70:75%/2889 0.75:75%/5615 0.80:68%/139]
+PASS cricket | 1st inns overs 1-6 any: no dismissal in a given over (ODI) 80%+: 87.3% n= 17669  TEST 88.5% n= 2364   [0.80:87%/1741 0.85:87%/14005 0.90+:88%/1923]
+     cricket | 1st inns overs 1-6 any: no dismissal in a given over (T20) 80%+: 79.7% n=  6601  TEST 78.2% n=  642   [0.70:74%/19862 0.75:76%/24719 0.80:80%/6270 0.85:82%/331]
+     cricket | both teams to score X Yes (ODI)               80%+: 81.9% n=   265  TEST 74.3% n=   35   [0.70:74%/381 0.75:76%/283 0.80:80%/185]
+PASS cricket | both teams to score X Yes (T20)               80%+: 89.7% n=  8382  TEST 91.2% n= 1577   [0.70:80%/2187 0.75:84%/2216 0.80:86%/2353 0.85:89%/2475 0.90+:92%/3554]
+     football[fd] | 2H away Over 0.5                         80%+: 82.8% n=    64  TEST 80.0% n=    5   [0.70:73%/801 0.75:78%/308]
+     football[fd] | 2H away Under 0.5                        80%+: 66.7% n=     3  TEST  0.0% n=    0   [0.70:74%/822 0.75:75%/103]
+PASS football[fd] | 2H away Under 1.5                        80%+: 87.9% n= 43926  TEST 87.6% n= 6244   [0.70:74%/2224 0.75:77%/4978 0.80:83%/11678 0.85:88%/19965 0.90+:92%/12283]
+PASS football[fd] | 2H away Under 2.5                        80%+: 96.8% n= 53126  TEST 97.0% n= 7627   [0.75:74%/106 0.80:85%/400 0.85:88%/1536 0.90+:97%/51190]
+     football[fd] | 2H home Over 0.5                         80%+: 83.4% n=   452  TEST 83.0% n=   47   [0.70:75%/2056 0.75:79%/1126 0.80:83%/388]
+     football[fd] | 2H home Under 0.5                        80%+: 100.0% n=     2  TEST  0.0% n=    0   [0.70:81%/116]
+PASS football[fd] | 2H home Under 1.5                        80%+: 85.4% n= 31567  TEST 84.9% n= 4221   [0.70:72%/5180 0.75:78%/10748 0.80:83%/16389 0.85:87%/12017 0.90+:93%/3161]
+PASS football[fd] | 2H home Under 2.5                        80%+: 95.1% n= 52550  TEST 95.2% n= 7541   [0.70:75%/153 0.75:80%/497 0.80:85%/1343 0.85:88%/3632 0.90+:96%/47575]
+PASS football[fd] | 2H match Over 0.5                        80%+: 84.1% n= 12249  TEST 84.5% n= 1919   [0.70:74%/15469 0.75:79%/23654 0.80:83%/10572 0.85:88%/1609]
+PASS football[fd] | 2H match Under 2.5                       80%+: 84.8% n= 33306  TEST 84.0% n= 4518   [0.70:74%/4335 0.75:78%/14135 0.80:83%/22200 0.85:87%/10902 0.90+:92%/204]
+PASS football[fd] | AH away +1.5                             80%+: 88.2% n= 25909  TEST 88.3% n= 3561   [0.70:74%/6293 0.75:79%/9790 0.80:84%/11180 0.85:89%/8733 0.90+:95%/5996]
+PASS football[fd] | AH home +1.5                             80%+: 90.4% n= 42646  TEST 89.9% n= 6084   [0.70:73%/2326 0.75:78%/4467 0.80:83%/8594 0.85:89%/14686 0.90+:95%/19366]
+PASS football[fd] | DC 12                                    80%+: 84.4% n=  5989  TEST 84.5% n=  817   [0.70:70%/27447 0.75:75%/19275 0.80:83%/4296 0.85:88%/1474 0.90+:94%/219]
+PASS football[fd] | DC 1X                                    80%+: 88.0% n=  9536  TEST 89.0% n= 1322   [0.70:74%/8828 0.75:80%/7055 0.80:83%/4733 0.85:91%/2816 0.90+:95%/1987]
+PASS football[fd] | DC X2                                    80%+: 88.3% n=  2858  TEST 88.6% n=  377   [0.70:75%/3690 0.75:79%/2365 0.80:86%/1469 0.85:90%/980 0.90+:93%/409]
+PASS football[fd] | away score both halves No                80%+: 85.6% n= 29938  TEST 85.2% n= 4059   [0.70:72%/5857 0.75:78%/10976 0.80:83%/15626 0.85:87%/11173 0.90+:92%/3139]
+PASS football[fd] | away win either half                     80%+: 86.0% n=   578  TEST 85.2% n=   61   [0.70:77%/1134 0.75:80%/815 0.80:88%/424 0.85:80%/143]
+PASS football[fd] | away win to nil No                       80%+: 88.4% n= 36336  TEST 88.7% n= 5303   [0.70:72%/4194 0.75:78%/9163 0.80:84%/14770 0.85:89%/12810 0.90+:95%/8756]
+     football[fd] | both halves Over 0.5                     80%+: 80.0% n=     5  TEST 100.0% n=    1   [0.70:75%/554 0.75:85%/106]
+PASS football[fd] | home score both halves No                80%+: 84.5% n= 12645  TEST 83.0% n= 1634   [0.70:73%/11389 0.75:78%/13083 0.80:83%/8915 0.85:87%/3074 0.90+:92%/656]
+PASS football[fd] | home win either half                     80%+: 89.1% n=  2417  TEST 90.2% n=  295   [0.70:75%/3139 0.75:80%/2102 0.80:87%/1356 0.85:91%/843 0.90+:95%/218]
+PASS football[fd] | home win to nil No                       80%+: 86.9% n= 17153  TEST 88.5% n= 2542   [0.70:73%/10602 0.75:78%/12433 0.80:84%/9199 0.85:88%/5008 0.90+:95%/2946]
+PASS football[fd] | multigoals 0-3                           80%+: 83.2% n=  5249  TEST 83.5% n=  443   [0.70:73%/14222 0.75:78%/13835 0.80:83%/4835 0.85:88%/413]
+PASS football[fd] | multigoals 0-4                           80%+: 88.0% n= 46806  TEST 88.1% n= 6651   [0.70:73%/1414 0.75:79%/4299 0.80:83%/12080 0.85:88%/22120 0.90+:93%/12606]
+     football[fd] | multigoals 1-4                           80%+: 81.1% n= 25658  TEST 81.5% n= 3258   [0.70:74%/4344 0.75:79%/21783 0.80:81%/25658]
+PASS football[fd] | multigoals 1-5                           80%+: 87.2% n= 52798  TEST 88.0% n= 7574   [0.75:77%/375 0.80:85%/2954 0.85:87%/49844]
+PASS football[fd] | multigoals 1-6                           80%+: 90.6% n= 53256  TEST 91.3% n= 7634   [0.80:80%/100 0.85:88%/13409 0.90+:91%/39747]
+     football[fd] | multigoals 2-6                           80%+: 81.7% n=   871  TEST 80.9% n=  141   [0.70:73%/20045 0.75:79%/14961 0.80:82%/871]
+PASS football[fs-stats] | bookpts match Over                 80%+: 83.5% n= 18045  TEST 82.8% n= 4981   [0.70:70%/9951 0.75:75%/10398 0.80:81%/9073 0.85:85%/6393 0.90+:89%/2579]
+PASS football[fs-stats] | bookpts match Under                80%+: 88.8% n= 47482  TEST 88.9% n=16350   [0.70:75%/10616 0.75:79%/11227 0.80:84%/13307 0.85:88%/15066 0.90+:94%/19109]
+PASS football[fs-stats] | bookpts team Over                  80%+: 89.4% n= 51563  TEST 89.4% n=16312   [0.70:72%/14333 0.75:78%/15179 0.80:86%/19480 0.85:90%/20538 0.90+:94%/11545]
+PASS football[fs-stats] | bookpts team Under                 80%+: 90.6% n= 84495  TEST 90.5% n=28508   [0.70:77%/14337 0.75:81%/16997 0.80:85%/18832 0.85:89%/23068 0.90+:94%/42595]
+PASS football[fs-stats] | cards2H match Over                 80%+: 88.6% n= 41338  TEST 88.8% n=12968   [0.70:70%/6962 0.75:75%/10163 0.80:80%/9687 0.85:88%/10942 0.90+:93%/20709]
+PASS football[fs-stats] | cards2H match Under                80%+: 85.4% n= 23736  TEST 85.4% n= 8202   [0.70:75%/6754 0.75:78%/7184 0.80:82%/11108 0.85:87%/10282 0.90+:95%/2346]
+     football[fs-stats] | cards2H team Over                  80%+: 80.6% n= 20023  TEST 79.9% n= 5784   [0.70:70%/12890 0.75:76%/20886 0.80:80%/15619 0.85:83%/4199 0.90+:83%/205]
+PASS football[fs-stats] | cards2H team Under                 80%+: 90.9% n= 98373  TEST 90.7% n=32968   [0.70:76%/5960 0.75:78%/14675 0.80:83%/22173 0.85:88%/14755 0.90+:94%/61445]
+     football[fs-stats] | most corners 1X2 away              80%+: 87.9% n=    99  TEST 87.0% n=   23   [0.70:76%/273 0.75:79%/133]
+     football[fs-stats] | most corners 1X2 home              80%+: 84.5% n=  1318  TEST 81.7% n=  426   [0.70:70%/2044 0.75:73%/1327 0.80:80%/753 0.85:89%/407 0.90+:94%/158]
+PASS football[fs-stats] | most corners away or draw          80%+: 86.3% n=   402  TEST 84.6% n=  117   [0.70:68%/799 0.75:79%/483 0.80:85%/265 0.85:87%/112]
+     football[fs-stats] | most corners home or draw          80%+: 83.5% n=  3864  TEST 81.8% n= 1288   [0.70:70%/3875 0.75:74%/3124 0.80:80%/2072 0.85:85%/1175 0.90+:93%/617]
+     football[fs-stats] | most fouls 1X2 away                80%+: 86.0% n=    57  TEST 88.5% n=   26   [0.70:76%/516 0.75:80%/165]
+     football[fs-stats] | most fouls 1X2 home                80%+: 92.3% n=    13  TEST 100.0% n=    7   [0.70:78%/245]
+PASS football[fs-stats] | most fouls away or draw            80%+: 83.1% n=   261  TEST 85.7% n=   98   [0.70:75%/1836 0.75:81%/718 0.80:83%/207]
+     football[fs-stats] | most fouls home or draw            80%+: 89.4% n=   123  TEST 92.0% n=   50   [0.70:73%/993 0.75:83%/360 0.80:88%/111]
+     football[fs-stats] | most shots 1X2 away                80%+: 84.6% n=   390  TEST 81.2% n=  138   [0.70:74%/493 0.75:80%/345 0.80:83%/216 0.85:85%/110]
+PASS football[fs-stats] | most shots 1X2 home                80%+: 85.5% n=  4422  TEST 84.3% n= 1801   [0.70:69%/2682 0.75:76%/2315 0.80:80%/1818 0.85:86%/1322 0.90+:92%/1282]
+PASS football[fs-stats] | most shots away or draw            80%+: 86.3% n=   737  TEST 83.4% n=  271   [0.70:74%/841 0.75:78%/569 0.80:84%/376 0.85:87%/238 0.90+:93%/123]
+PASS football[fs-stats] | most shots home or draw            80%+: 85.9% n=  6762  TEST 84.6% n= 2632   [0.70:72%/3235 0.75:74%/3049 0.80:81%/2659 0.85:85%/1988 0.90+:92%/2115]
+     football[fs-stats] | most sot 1X2 away                  80%+: 88.5% n=   130  TEST 77.8% n=   36   [0.70:77%/338 0.75:80%/157]
+PASS football[fs-stats] | most sot 1X2 home                  80%+: 86.2% n=  1734  TEST 85.1% n=  569   [0.70:71%/2019 0.75:75%/1437 0.80:83%/886 0.85:89%/570 0.90+:92%/278]
+PASS football[fs-stats] | most sot away or draw              80%+: 87.5% n=   616  TEST 87.6% n=  194   [0.70:74%/1060 0.75:76%/645 0.80:85%/388 0.85:93%/161]
+PASS football[fs-stats] | most sot home or draw              80%+: 85.6% n=  5120  TEST 84.3% n= 1736   [0.70:72%/3822 0.75:77%/3297 0.80:82%/2451 0.85:86%/1572 0.90+:93%/1097]
+PASS football[fs-stats] | shots match Over                   80%+: 88.8% n= 21680  TEST 90.6% n=15425   [0.70:74%/8887 0.75:79%/8395 0.80:84%/8071 0.85:89%/7235 0.90+:94%/6374]
+PASS football[fs-stats] | shots match Under                  80%+: 90.0% n= 57728  TEST 82.9% n= 6556   [0.70:73%/12790 0.75:78%/13490 0.80:83%/14299 0.85:88%/15171 0.90+:95%/28258]
+PASS football[fs-stats] | shots team Over                    80%+: 87.2% n= 86656  TEST 88.4% n=47730   [0.70:71%/29248 0.75:76%/28211 0.80:81%/27005 0.85:86%/25040 0.90+:93%/34611]
+PASS football[fs-stats] | shots team Under                   80%+: 90.5% n=194912  TEST 86.1% n=40638   [0.70:74%/34914 0.75:79%/37510 0.80:83%/40916 0.85:87%/45913 0.90+:95%/108083]
+     football[fs] | 2H away Over 0.5                         80%+: 85.0% n=    40  TEST 75.0% n=   16   [0.70:75%/585 0.75:78%/239]
+     football[fs] | 2H away Under 0.5                        80%+: 66.7% n=     6  TEST  0.0% n=    0   [0.70:74%/405]
+PASS football[fs] | 2H away Under 1.5                        80%+: 87.6% n= 25149  TEST 87.2% n= 7827   [0.70:74%/1692 0.75:78%/3396 0.80:84%/7434 0.85:88%/11376 0.90+:93%/6339]
+PASS football[fs] | 2H away Under 2.5                        80%+: 96.6% n= 31738  TEST 96.5% n=10126   [0.80:84%/315 0.85:89%/1131 0.90+:97%/30292]
+     football[fs] | 2H home Over 0.5                         80%+: 81.1% n=   318  TEST 79.6% n=  113   [0.70:75%/1532 0.75:80%/843 0.80:81%/274]
+PASS football[fs] | 2H home Under 1.5                        80%+: 85.1% n= 17485  TEST 84.8% n= 5292   [0.70:72%/3640 0.75:78%/6483 0.80:82%/9377 0.85:87%/6374 0.90+:93%/1734]
+PASS football[fs] | 2H home Under 2.5                        80%+: 94.7% n= 31301  TEST 94.5% n= 9976   [0.70:78%/118 0.75:83%/363 0.80:83%/1012 0.85:88%/2584 0.90+:96%/27705]
+PASS football[fs] | 2H match Over 0.5                        80%+: 83.7% n= 10485  TEST 84.1% n= 3700   [0.70:74%/7433 0.75:79%/13110 0.80:83%/8638 0.85:88%/1763]
+PASS football[fs] | 2H match Under 2.5                       80%+: 84.3% n= 17171  TEST 84.2% n= 5051   [0.70:73%/3376 0.75:78%/9576 0.80:83%/12094 0.85:87%/4992]
+PASS football[fs] | AH away +1.5                             80%+: 88.2% n= 14802  TEST 87.6% n= 4657   [0.70:74%/3905 0.75:80%/5668 0.80:84%/6450 0.85:89%/4781 0.90+:94%/3571]
+PASS football[fs] | AH home +1.5                             80%+: 90.8% n= 25132  TEST 90.8% n= 7883   [0.70:72%/1468 0.75:79%/2702 0.80:84%/5071 0.85:89%/8604 0.90+:95%/11457]
+PASS football[fs] | DC 12                                    80%+: 84.3% n=  4247  TEST 83.3% n= 1456   [0.70:70%/13966 0.75:75%/13391 0.80:83%/3138 0.85:89%/977 0.90+:92%/132]
+PASS football[fs] | DC 1X                                    80%+: 88.3% n=  5997  TEST 88.6% n= 1914   [0.70:76%/5036 0.75:82%/4247 0.80:83%/2890 0.85:91%/1812 0.90+:95%/1295]
+PASS football[fs] | DC X2                                    80%+: 88.3% n=  1805  TEST 90.1% n=  617   [0.70:75%/2126 0.75:78%/1399 0.80:87%/962 0.85:88%/611 0.90+:94%/232]
+     football[fs] | GG                                       80%+: 100.0% n=     2  TEST 100.0% n=    1   []
+PASS football[fs] | away no goal in first 10 min             80%+: 90.3% n= 31686  TEST 90.2% n=10113   [0.75:76%/120 0.80:83%/1550 0.85:88%/10858 0.90+:92%/19278]
+PASS football[fs] | away no goal in first 15 min             80%+: 86.3% n= 28494  TEST 86.2% n= 8978   [0.70:71%/645 0.75:77%/2591 0.80:83%/9724 0.85:88%/16344 0.90+:90%/2426]
+PASS football[fs] | away no goal in first 20 min             80%+: 84.1% n= 19376  TEST 84.1% n= 5816   [0.70:73%/2921 0.75:78%/8188 0.80:83%/14121 0.85:88%/5005 0.90+:88%/250]
+PASS football[fs] | away no goal in first 30 min             80%+: 83.0% n=  2713  TEST 82.8% n=  728   [0.70:73%/10270 0.75:78%/8163 0.80:83%/2447 0.85:84%/261]
+PASS football[fs] | away score both halves No                80%+: 85.9% n= 16679  TEST 85.6% n= 4967   [0.70:73%/3881 0.75:77%/6702 0.80:83%/8913 0.85:88%/6077 0.90+:92%/1689]
+PASS football[fs] | away win either half                     80%+: 88.1% n=   370  TEST 90.3% n=  113   [0.70:76%/786 0.75:78%/507 0.80:89%/305]
+PASS football[fs] | away win to nil No                       80%+: 89.0% n= 22396  TEST 89.4% n= 7170   [0.70:73%/2367 0.75:78%/5019 0.80:84%/8541 0.85:90%/7857 0.90+:95%/5998]
+     football[fs] | both halves Over 0.5                     80%+: 81.2% n=    16  TEST 92.3% n=   13   [0.70:75%/584 0.75:78%/111]
+PASS football[fs] | home no goal in first 10 min             80%+: 87.9% n= 31041  TEST 87.5% n= 9888   [0.75:80%/722 0.80:81%/3990 0.85:88%/18212 0.90+:91%/8839]
+PASS football[fs] | home no goal in first 15 min             80%+: 84.3% n= 23336  TEST 84.1% n= 7224   [0.70:71%/1957 0.75:76%/5912 0.80:83%/14974 0.85:87%/7806 0.90+:92%/556]
+PASS football[fs] | home no goal in first 20 min             80%+: 82.9% n=  8936  TEST 82.7% n= 2749   [0.70:71%/6564 0.75:78%/12356 0.80:82%/7660 0.85:87%/1248]
+PASS football[fs] | home no goal in first 30 min             80%+: 85.0% n=   618  TEST 85.9% n=  227   [0.70:72%/7620 0.75:77%/2672 0.80:85%/589]
+PASS football[fs] | home score both halves No                80%+: 84.5% n=  6537  TEST 83.8% n= 2029   [0.70:73%/6651 0.75:78%/7312 0.80:83%/4574 0.85:86%/1603 0.90+:91%/360]
+PASS football[fs] | home win either half                     80%+: 89.1% n=  1705  TEST 89.4% n=  545   [0.70:75%/2054 0.75:82%/1408 0.80:87%/1004 0.85:92%/561 0.90+:95%/140]
+PASS football[fs] | home win to nil No                       80%+: 87.2% n= 10840  TEST 87.4% n= 3694   [0.70:73%/6049 0.75:78%/7366 0.80:84%/5597 0.85:88%/3209 0.90+:94%/2034]
+     football[fs] | multigoals 0-3                           80%+: 81.6% n=  2429  TEST 79.9% n=  623   [0.70:73%/7900 0.75:78%/6611 0.80:81%/2268 0.85:88%/160]
+PASS football[fs] | multigoals 0-4                           80%+: 87.7% n= 25845  TEST 87.5% n= 7816   [0.70:73%/1544 0.75:78%/3641 0.80:84%/8002 0.85:88%/11873 0.90+:92%/5970]
+     football[fs] | multigoals 1-4                           80%+: 81.3% n= 12712  TEST 81.3% n= 3641   [0.70:73%/3478 0.75:78%/13975 0.80:81%/12712]
+PASS football[fs] | multigoals 1-5                           80%+: 87.0% n= 31308  TEST 87.1% n= 9902   [0.75:81%/409 0.80:83%/2743 0.85:87%/28565]
+PASS football[fs] | multigoals 1-6                           80%+: 90.7% n= 31801  TEST 91.0% n=10146   [0.85:89%/6780 0.90+:91%/24934]
+     football[fs] | multigoals 2-6                           80%+: 81.3% n=   964  TEST 82.6% n=  431   [0.70:73%/10895 0.75:79%/11550 0.80:81%/964]
+     football[fs] | no goal in first 10 min                  80%+: 81.8% n= 13701  TEST 81.4% n= 3999   [0.70:73%/1754 0.75:77%/16291 0.80:82%/13656]
+PASS handball | 1H total Over                                80%+: 88.1% n=  6001  TEST 88.5% n= 3802   [0.70:74%/589 0.75:81%/785 0.80:83%/2608 0.85:92%/602 0.90+:92%/2791]
+PASS handball | 1H total Under                               80%+: 87.0% n=  6040  TEST 86.9% n= 3836   [0.70:70%/603 0.75:79%/746 0.80:82%/2647 0.85:88%/589 0.90+:92%/2804]
+PASS handball | DC draw or away (odds)                       80%+: 91.1% n=   271  TEST 92.8% n=  195   [0.70:72%/177 0.75:81%/162 0.80:88%/134]
+PASS handball | DC home or draw (odds)                       80%+: 92.4% n=   635  TEST 92.3% n=  443   [0.70:75%/265 0.75:83%/269 0.80:89%/250 0.85:93%/193 0.90+:96%/192]
+PASS handball | away win (form)                              80%+: 90.3% n=   289  TEST 91.7% n=  180   [0.70:66%/116 0.90+:97%/157]
+PASS handball | favourite wins (odds)                        80%+: 92.1% n=   432  TEST 92.1% n=  317   [0.70:80%/346 0.75:82%/246 0.80:91%/222 0.85:93%/196]
+PASS handball | handicap away +1.5                           80%+: 90.3% n=   589  TEST 91.3% n=  381   [0.70:74%/200 0.75:75%/179 0.80:81%/167 0.85:91%/151 0.90+:96%/271]
+PASS handball | handicap away +2.5                           80%+: 89.3% n=   805  TEST 89.9% n=  514   [0.70:74%/243 0.75:77%/245 0.80:79%/207 0.85:86%/212 0.90+:97%/386]
+PASS handball | handicap away +3.5                           80%+: 88.5% n=  1109  TEST 88.6% n=  709   [0.70:72%/265 0.75:79%/267 0.80:81%/289 0.85:82%/261 0.90+:95%/559]
+PASS handball | handicap away +4.5                           80%+: 89.7% n=  1445  TEST 90.5% n=  916   [0.70:77%/273 0.75:80%/289 0.80:82%/324 0.85:87%/349 0.90+:94%/772]
+PASS handball | handicap away +5.5                           80%+: 90.8% n=  1791  TEST 91.3% n= 1132   [0.70:75%/234 0.75:81%/312 0.80:84%/333 0.85:88%/406 0.90+:94%/1052]
+PASS handball | handicap away +6.5                           80%+: 93.0% n=  2154  TEST 93.6% n= 1353   [0.70:75%/190 0.75:81%/253 0.80:87%/342 0.85:89%/429 0.90+:96%/1383]
+PASS handball | handicap away +7.5                           80%+: 93.8% n=  2460  TEST 94.0% n= 1556   [0.70:78%/147 0.75:83%/206 0.80:85%/291 0.85:90%/431 0.90+:96%/1738]
+PASS handball | handicap home +1.5                           80%+: 90.9% n=  1148  TEST 90.8% n=  738   [0.70:78%/259 0.75:80%/283 0.80:84%/271 0.85:89%/270 0.90+:95%/607]
+PASS handball | handicap home +2.5                           80%+: 91.7% n=  1498  TEST 92.0% n=  951   [0.70:71%/264 0.75:80%/289 0.80:86%/339 0.85:89%/329 0.90+:95%/830]
+PASS handball | handicap home +3.5                           80%+: 91.6% n=  1856  TEST 91.9% n= 1179   [0.70:72%/250 0.75:77%/277 0.80:82%/348 0.85:90%/405 0.90+:95%/1103]
+PASS handball | handicap home +4.5                           80%+: 92.2% n=  2189  TEST 92.2% n= 1376   [0.70:74%/188 0.75:79%/277 0.80:82%/315 0.85:88%/434 0.90+:96%/1440]
+PASS handball | handicap home +5.5                           80%+: 93.4% n=  2510  TEST 93.0% n= 1582   [0.70:81%/162 0.75:77%/194 0.80:84%/309 0.85:89%/404 0.90+:96%/1797]
+PASS handball | handicap home +6.5                           80%+: 94.3% n=  2742  TEST 94.0% n= 1730   [0.70:74%/118 0.75:89%/168 0.80:81%/218 0.85:90%/385 0.90+:96%/2139]
+PASS handball | handicap home +7.5                           80%+: 95.7% n=  2938  TEST 95.5% n= 1851   [0.75:80%/120 0.80:89%/183 0.85:87%/278 0.90+:97%/2477]
+PASS handball | home win (form)                              80%+: 89.1% n=   633  TEST 89.1% n=  405   [0.70:73%/196 0.75:77%/193 0.80:80%/164 0.85:81%/144 0.90+:98%/325]
+PASS handball | match total Over                             80%+: 89.0% n= 10098  TEST 89.3% n= 6392   [0.70:73%/3142 0.75:76%/332 0.80:83%/3312 0.85:90%/3072 0.90+:94%/3714]
+PASS handball | match total Under                            80%+: 87.3% n= 10093  TEST 87.1% n= 6403   [0.70:73%/3142 0.75:73%/337 0.80:81%/3307 0.85:87%/3078 0.90+:93%/3708]
+PASS handball | team total Over                              80%+: 89.0% n= 20701  TEST 89.0% n=13124   [0.70:73%/4132 0.75:78%/4619 0.80:84%/5472 0.85:88%/6817 0.90+:93%/8412]
+PASS handball | team total Under                             80%+: 87.9% n= 20694  TEST 88.0% n=13098   [0.70:73%/4143 0.75:77%/4712 0.80:83%/5390 0.85:87%/6803 0.90+:92%/8501]
+     hockey | AH away +1.5 (reg)                             80%+: 78.0% n=  6329  TEST 78.2% n= 2351   [0.70:69%/4669 0.75:72%/4529 0.80:76%/3530 0.85:79%/2002 0.90+:84%/797]
+PASS hockey | AH home +1.5 (reg)                             80%+: 82.6% n= 12679  TEST 82.0% n= 4616   [0.70:74%/4255 0.75:77%/5294 0.80:79%/5599 0.85:83%/4437 0.90+:88%/2643]
+PASS hockey | DC 1X (reg, odds)                              80%+: 85.8% n=  1718  TEST 86.4% n= 1214   [0.70:71%/2419 0.75:79%/1825 0.80:83%/1152 0.85:89%/443 0.90+:96%/123]
+PASS hockey | DC X2 (reg, odds)                              80%+: 83.5% n=   436  TEST 82.7% n=  313   [0.70:73%/1121 0.75:76%/608 0.80:82%/309]
+PASS hockey | GG                                             80%+: 85.8% n= 27639  TEST 85.7% n=10007   [0.70:79%/180 0.75:80%/1495 0.80:84%/9138 0.85:87%/16177 0.90+:88%/2324]
+PASS hockey | period 1 Over 0.5                              80%+: 82.0% n= 14844  TEST 82.1% n= 5551   [0.70:75%/1292 0.75:79%/13193 0.80:82%/14145 0.85:88%/699]
+     hockey | period 1 Under 2.5                             80%+: 81.9% n=  8347  TEST 82.6% n= 3068   [0.70:75%/5465 0.75:79%/15008 0.80:82%/7833 0.85:85%/514]
+PASS hockey | period 2 Over 0.5                              80%+: 85.5% n= 28425  TEST 85.5% n=10305   [0.75:81%/919 0.80:85%/13466 0.85:86%/14673 0.90+:89%/286]
+     hockey | period 2 Under 2.5                             80%+: 79.2% n=   288  TEST 77.6% n=  116   [0.70:72%/11708 0.75:75%/3614 0.80:79%/288]
+PASS hockey | period 3 Over 0.5                              80%+: 86.7% n= 28776  TEST 86.9% n=10446   [0.75:82%/573 0.80:85%/11023 0.85:88%/17218 0.90+:90%/535]
+     hockey | period 3 Under 2.5                             80%+: 77.0% n=   161  TEST 81.0% n=   63   [0.70:72%/10086 0.75:75%/2547 0.80:77%/161]
+PASS rugby-union | 1H total Over                             80%+: 86.8% n=  1240  TEST 86.8% n=  806   [0.75:80%/366 0.80:82%/437 0.85:89%/495 0.90+:91%/308]
+PASS rugby-union | 1H total Under                            80%+: 86.3% n=  1249  TEST 85.6% n=  829   [0.75:78%/357 0.80:81%/446 0.85:89%/489 0.90+:90%/314]
+     rugby-union | DC draw or away (odds)                    80%+: 85.7% n=    28  TEST 90.0% n=   20   []
+PASS rugby-union | DC home or draw (odds)                    80%+: 87.6% n=   201  TEST 87.7% n=  146   [0.75:83%/113]
+     rugby-union | away win (form)                           80%+: 85.7% n=     7  TEST 83.3% n=    6   []
+     rugby-union | favourite wins (odds)                     80%+: 89.2% n=   166  TEST 90.4% n=  125   [0.70:81%/118 0.75:79%/107]
+     rugby-union | handicap away +12.5                       80%+: 89.1% n=   101  TEST 88.6% n=   79   []
+     rugby-union | handicap away +15.5                       80%+: 87.2% n=   149  TEST 86.9% n=  107   []
+PASS rugby-union | handicap away +20.5                       80%+: 86.3% n=   299  TEST 85.0% n=  207   [0.75:78%/117 0.80:81%/109 0.90+:95%/113]
+     rugby-union | handicap away +3.5                        80%+: 88.2% n=    17  TEST 93.3% n=   15   []
+     rugby-union | handicap away +6.5                        80%+: 90.0% n=    30  TEST 92.3% n=   26   []
+     rugby-union | handicap away +9.5                        80%+: 91.1% n=    56  TEST 91.3% n=   46   []
+PASS rugby-union | handicap home +12.5                       80%+: 92.7% n=   654  TEST 92.8% n=  418   [0.85:90%/151 0.90+:95%/413]
+PASS rugby-union | handicap home +15.5                       80%+: 94.0% n=   702  TEST 94.4% n=  446   [0.85:88%/122 0.90+:97%/528]
+PASS rugby-union | handicap home +20.5                       80%+: 95.5% n=   762  TEST 95.5% n=  491   [0.90+:97%/671]
+PASS rugby-union | handicap home +3.5                        80%+: 89.7% n=   341  TEST 89.6% n=  211   [0.75:87%/122 0.80:86%/138 0.90+:94%/108]
+PASS rugby-union | handicap home +6.5                        80%+: 91.5% n=   470  TEST 91.9% n=  296   [0.80:88%/143 0.85:94%/159 0.90+:92%/168]
+PASS rugby-union | handicap home +9.5                        80%+: 92.0% n=   572  TEST 92.2% n=  361   [0.80:84%/110 0.85:92%/169 0.90+:95%/293]
+     rugby-union | home win (form)                           80%+: 84.7% n=   176  TEST 84.7% n=  118   [0.75:83%/117]
+PASS rugby-union | match total Over                          80%+: 88.9% n=  1606  TEST 89.7% n= 1050   [0.70:77%/247 0.75:79%/803 0.80:85%/544 0.85:90%/661 0.90+:93%/401]
+PASS rugby-union | match total Under                         80%+: 83.5% n=  1606  TEST 82.0% n= 1050   [0.70:68%/260 0.75:74%/803 0.80:81%/528 0.85:84%/652 0.90+:86%/426]
+PASS rugby-union | team total Over                           80%+: 88.9% n=  4044  TEST 89.4% n= 2645   [0.70:74%/1606 0.75:79%/1577 0.80:85%/1569 0.85:90%/1672 0.90+:93%/803]
+PASS rugby-union | team total Under                          80%+: 84.3% n=  4043  TEST 82.8% n= 2640   [0.70:72%/1606 0.75:77%/1578 0.80:81%/1589 0.85:85%/1651 0.90+:89%/803]
+PASS tennis | 1st set games Over 7.5                         80%+: 87.7% n= 48351  TEST 87.8% n=18628   [0.70:71%/845 0.75:80%/2083 0.80:84%/3859 0.85:88%/44492]
+PASS tennis | 1st set games Under 10.5                       80%+: 82.8% n=  2928  TEST 83.4% n= 1172   [0.70:73%/38272 0.75:77%/10079 0.80:81%/2083 0.85:87%/845]
+PASS tennis | 1st set games Under 12.5                       80%+: 84.1% n= 51279  TEST 83.8% n=19800   [0.80:83%/38272 0.85:87%/12162 0.90+:92%/845]
+     tennis | dog to win a set (Bo5)                         80%+: 75.2% n=  1652  TEST 76.4% n=  666   [0.70:62%/712 0.75:68%/887 0.80:73%/1113 0.85:81%/539]
+PASS tennis | fav to win a set (Bo3)                         80%+: 84.8% n= 34821  TEST 85.0% n=13449   [0.70:100%/190 0.75:72%/11157 0.80:78%/13374 0.85:85%/11291 0.90+:93%/10156]
+PASS tennis | fav to win a set (Bo5)                         80%+: 93.2% n=  5231  TEST 92.9% n= 1945   [0.85:84%/636 0.90+:94%/4595]
+PASS tennis | fav wins 1st set                               80%+: 89.6% n=  1859  TEST 89.5% n=  791   [0.70:77%/4964 0.75:82%/2818 0.80:88%/1452 0.85:93%/397]
+     tennis | total sets Under 2.5                           80%+: 91.3% n=    46  TEST 97.0% n=   33   [0.70:85%/675 0.75:86%/279]
+     volleyball | dog to win a set                           80%+: 80.2% n=  1023  TEST 79.7% n=  728   [0.70:60%/446 0.75:71%/614 0.80:76%/614 0.85:86%/409]
+PASS volleyball | fav to win a set                           80%+: 92.4% n=  3072  TEST 92.0% n= 2218   [0.85:81%/469 0.90+:94%/2603]
+PASS volleyball | fav wins match (odds)                      80%+: 90.0% n=   946  TEST 89.5% n=  678   [0.70:78%/376 0.75:81%/378 0.80:83%/431 0.85:95%/442]
+     volleyball | no 5th set (Under 4.5 sets)                80%+: 90.7% n=    43  TEST 90.9% n=   33   [0.70:80%/612 0.75:91%/426]
+
+=== BY LEAGUE (model 80%+, n>=150): cells BELOW 82% (cap these at Tier 2)
+  cricket @ bbl-T20-male | 1st inns over 1 no dismissal (T20)            n=  656 81.9%
+  cricket @ bbl-T20-male | 1st inns over 7 no dismissal (T20)            n=  495 78.8%
+  cricket @ bbl-T20-male | 1st inns over 8 no dismissal (T20)            n=  232 79.3%
+  cricket @ bbl-T20-male | 1st inns overs 1-6 any: no dismissal in a given over (T20) n=  812 80.5%
+  cricket @ bpl-T20-male | 1st inns over 1 no dismissal (T20)            n=  267 79.4%
+  cricket @ bpl-T20-male | 1st inns overs 1-6 any: no dismissal in a given over (T20) n=  281 78.3%
+  cricket @ cpl-T20-male | 1st inns over 1 no dismissal (T20)            n=  431 81.2%
+  cricket @ cpl-T20-male | 1st inns over 7 no dismissal (T20)            n=  436 81.2%
+  cricket @ cpl-T20-male | 1st inns overs 1-6 any: no dismissal in a given over (T20) n=  448 80.8%
+  cricket @ ipl-T20-male | 1st inns over 10 no dismissal (T20)           n=  963 80.5%
+  cricket @ ipl-T20-male | 1st inns over 2 no dismissal (T20)            n=  899 79.5%
+  cricket @ ipl-T20-male | 1st inns over 7 no dismissal (T20)            n=  762 80.4%
+  cricket @ ipl-T20-male | 1st inns over 8 no dismissal (T20)            n= 1088 81.6%
+  cricket @ ipl-T20-male | 1st inns overs 1-6 any: no dismissal in a given over (T20) n= 2086 81.7%
+  cricket @ odi-ODI-male | both teams to score X Yes (ODI)               n=  259 81.5%
+  cricket @ psl-T20-male | 1st inns over 7 no dismissal (T20)            n=  191 75.4%
+  cricket @ psl-T20-male | 1st inns overs 1-6 any: no dismissal in a given over (T20) n=  228 74.1%
+  cricket @ t20i-T20-female | 1st inns over 1 no dismissal (T20)         n=  817 79.6%
+  cricket @ t20i-T20-female | 1st inns over 2 no dismissal (T20)         n=  647 76.8%
+  cricket @ t20i-T20-female | 1st inns overs 1-6 any: no dismissal in a given over (T20) n= 1686 77.9%
+  cricket @ t20i-T20-male | 1st inns over 1 no dismissal (T20)           n=  655 80.2%
+  cricket @ t20i-T20-male | 1st inns over 2 no dismissal (T20)           n=  298 77.2%
+  cricket @ t20i-T20-male | 1st inns over 8 no dismissal (T20)           n=  270 79.6%
+  cricket @ t20i-T20-male | 1st inns overs 1-6 any: no dismissal in a given over (T20) n= 1060 79.1%
+  football[fd] @ D1 | multigoals 1-4                                     n=  211 77.7%
+  football[fd] @ D2 | 2H home Under 1.5                                  n=  827 81.4%
+  football[fd] @ D2 | 2H match Under 2.5                                 n=  463 79.5%
+  football[fd] @ D2 | multigoals 1-4                                     n=  172 78.5%
+  football[fd] @ E0 | multigoals 1-4                                     n=  668 81.4%
+  football[fd] @ E1 | 2H match Over 0.5                                  n=  317 79.5%
+  football[fd] @ E1 | DC 12                                              n=  165 81.2%
+  football[fd] @ E2 | 2H match Over 0.5                                  n=  254 81.5%
+  football[fd] @ E2 | multigoals 1-4                                     n= 2051 80.9%
+  football[fd] @ E3 | 2H match Over 0.5                                  n=  218 79.8%
+  football[fd] @ E3 | multigoals 1-4                                     n= 2550 81.5%
+  football[fd] @ EC | multigoals 1-4                                     n= 1124 81.7%
+  football[fd] @ F1 | multigoals 1-4                                     n=  956 80.5%
+  football[fd] @ F2 | multigoals 0-3                                     n=  737 81.5%
+  football[fd] @ F2 | multigoals 1-4                                     n= 2068 80.5%
+  football[fd] @ G1 | multigoals 0-3                                     n=  398 81.9%
+  football[fd] @ G1 | multigoals 1-4                                     n= 1246 78.7%
+  football[fd] @ I1 | multigoals 1-4                                     n= 1074 81.8%
+  football[fd] @ I2 | multigoals 0-3                                     n=  346 80.9%
+  football[fd] @ I2 | multigoals 1-4                                     n= 2277 81.5%
+  football[fd] @ N1 | multigoals 2-6                                     n=  172 80.8%
+  football[fd] @ SC0 | multigoals 1-4                                    n=  772 81.2%
+  football[fd] @ SC1 | DC 1X                                             n=  170 81.8%
+  football[fd] @ SC1 | multigoals 1-4                                    n=  630 77.0%
+  football[fd] @ SC2 | multigoals 1-4                                    n=  154 79.9%
+  football[fd] @ SC3 | 2H match Over 0.5                                 n=  251 80.5%
+  football[fd] @ SC3 | multigoals 1-4                                    n=  245 80.0%
+  football[fd] @ SP2 | home win to nil No                                n=  426 81.2%
+  football[fd] @ SP2 | multigoals 1-4                                    n= 2917 81.1%
+  football[fd] @ T1 | multigoals 1-4                                     n=  616 78.6%
+  football[fs-stats] @ belgium-pro-league | bookpts match Over           n=  558 77.4%
+  football[fs-stats] @ belgium-pro-league | cards2H team Over            n=  698 78.5%
+  football[fs-stats] @ czech-republic-first-league | bookpts match Over  n=  663 76.6%
+  football[fs-stats] @ czech-republic-first-league | cards2H team Over   n=  748 79.8%
+  football[fs-stats] @ denmark-superliga | cards2H team Over             n=  257 76.3%
+  football[fs-stats] @ england-championship | bookpts match Over         n=  591 78.5%
+  football[fs-stats] @ england-championship | cards2H team Over          n=  958 76.4%
+  football[fs-stats] @ england-championship | most corners home or draw  n=  244 80.3%
+  football[fs-stats] @ england-premier-league | cards2H team Over        n=  857 77.6%
+  football[fs-stats] @ france-ligue-1 | bookpts match Over               n=  425 79.1%
+  football[fs-stats] @ france-ligue-1 | cards2H team Over                n=  351 76.4%
+  football[fs-stats] @ france-ligue-1 | most corners home or draw        n=  182 80.8%
+  football[fs-stats] @ germany-2-bundesliga | cards2H team Over          n= 1055 80.8%
+  football[fs-stats] @ germany-2-bundesliga | most shots home or draw    n=  247 77.7%
+  football[fs-stats] @ germany-2-bundesliga | most sot home or draw      n=  171 77.2%
+  football[fs-stats] @ germany-bundesliga | bookpts match Over           n=  488 80.1%
+  football[fs-stats] @ germany-bundesliga | cards2H team Over            n=  651 78.3%
+  football[fs-stats] @ greece-super-league | bookpts match Under         n=  830 78.9%
+  football[fs-stats] @ greece-super-league | cards2H match Under         n=  414 73.9%
+  football[fs-stats] @ italy-serie-a | cards2H team Over                 n=  926 82.0%
+  football[fs-stats] @ italy-serie-b | cards2H match Under               n=  974 80.3%
+  football[fs-stats] @ italy-serie-b | most shots 1X2 home               n=  153 79.1%
+  football[fs-stats] @ italy-serie-b | most shots home or draw           n=  272 80.9%
+  football[fs-stats] @ italy-serie-b | most sot home or draw             n=  173 80.9%
+  football[fs-stats] @ japan-j1-league | bookpts team Over               n=  617 81.8%
+  football[fs-stats] @ japan-j1-league | cards2H match Over              n= 1394 80.9%
+  football[fs-stats] @ japan-j1-league | most shots home or draw         n=  258 80.2%
+  football[fs-stats] @ norway-eliteserien | cards2H team Over            n=  163 74.2%
+  football[fs-stats] @ poland-ekstraklasa | bookpts match Over           n=  694 80.1%
+  football[fs-stats] @ poland-ekstraklasa | cards2H team Over            n=  841 77.1%
+  football[fs-stats] @ poland-ekstraklasa | most shots home or draw      n=  264 81.8%
+  football[fs-stats] @ poland-ekstraklasa | most sot home or draw        n=  175 76.6%
+  football[fs-stats] @ portugal-liga-nos | bookpts match Under           n= 1065 79.3%
+  football[fs-stats] @ portugal-liga-nos | cards2H match Under           n=  436 75.5%
+  football[fs-stats] @ romania-liga-i | bookpts match Over               n=  917 80.5%
+  football[fs-stats] @ romania-liga-i | cards2H match Under              n=  953 81.2%
+  football[fs-stats] @ romania-liga-i | cards2H team Over                n= 1100 77.5%
+  football[fs-stats] @ scotland-premiership | cards2H team Over          n=  568 78.2%
+  football[fs-stats] @ spain-la-liga | bookpts match Under               n= 1742 81.7%
+  football[fs-stats] @ spain-la-liga | cards2H match Under               n=  819 75.6%
+  football[fs-stats] @ spain-la-liga | cards2H team Over                 n= 1738 81.5%
+  football[fs-stats] @ spain-segunda-division | bookpts match Under      n= 1766 80.3%
+  football[fs-stats] @ spain-segunda-division | cards2H match Under      n=  856 74.3%
+  football[fs-stats] @ switzerland-super-league | cards2H match Under    n=  645 80.2%
+  football[fs-stats] @ switzerland-super-league | cards2H team Over      n=  834 81.1%
+  football[fs-stats] @ switzerland-super-league | most shots home or draw n=  214 78.0%
+  football[fs-stats] @ switzerland-super-league | most sot home or draw  n=  164 80.5%
+  football[fs-stats] @ turkey-super-lig | bookpts match Under            n= 1750 81.9%
+  football[fs-stats] @ turkey-super-lig | cards2H match Under            n=  935 79.1%
+  football[fs-stats] @ turkey-super-lig | cards2H team Over              n= 1243 79.8%
+  football[fs] @ belgium-pro-league | 2H match Over 0.5                  n=  665 81.1%
+  football[fs] @ belgium-pro-league | multigoals 1-4                     n=  154 80.5%
+  football[fs] @ belgium-pro-league | no goal in first 10 min            n=  197 78.7%
+  football[fs] @ czech-republic-first-league | 2H match Over 0.5         n=  425 80.7%
+  football[fs] @ czech-republic-first-league | no goal in first 10 min   n=  342 80.1%
+  football[fs] @ denmark-superliga | 2H match Over 0.5                   n=  434 81.8%
+  football[fs] @ denmark-superliga | 2H match Under 2.5                  n=  220 80.5%
+  football[fs] @ denmark-superliga | away no goal in first 20 min        n=  393 81.7%
+  football[fs] @ denmark-superliga | away score both halves No           n=  319 81.2%
+  football[fs] @ denmark-superliga | home no goal in first 15 min        n=  580 80.2%
+  football[fs] @ england-championship | 2H match Over 0.5                n=  277 78.3%
+  football[fs] @ england-championship | home no goal in first 20 min     n=  709 78.4%
+  football[fs] @ england-championship | no goal in first 10 min          n= 1550 79.6%
+  football[fs] @ england-premier-league | DC 12                          n=  369 80.2%
+  football[fs] @ england-premier-league | home score both halves No      n=  342 81.3%
+  football[fs] @ england-premier-league | multigoals 1-4                 n=  303 81.5%
+  football[fs] @ france-ligue-1 | multigoals 1-4                         n=  390 80.8%
+  football[fs] @ france-ligue-1 | no goal in first 10 min                n=  440 80.9%
+  football[fs] @ germany-2-bundesliga | 2H home Under 1.5                n=  416 81.0%
+  football[fs] @ germany-2-bundesliga | 2H match Under 2.5               n=  167 80.2%
+  football[fs] @ germany-2-bundesliga | home no goal in first 15 min     n=  846 81.9%
+  football[fs] @ germany-bundesliga | multigoals 2-6                     n=  153 81.7%
+  football[fs] @ greece-super-league | multigoals 1-4                    n=  660 79.2%
+  football[fs] @ italy-serie-a | away no goal in first 30 min            n=  271 81.5%
+  football[fs] @ italy-serie-b | home score both halves No               n=  377 80.4%
+  football[fs] @ italy-serie-b | multigoals 0-3                          n=  213 79.3%
+  football[fs] @ italy-serie-b | multigoals 1-4                          n= 1413 81.3%
+  football[fs] @ italy-serie-b | no goal in first 10 min                 n= 1461 81.7%
+  football[fs] @ japan-j1-league | home no goal in first 20 min          n=  612 81.9%
+  football[fs] @ japan-j1-league | multigoals 1-4                        n=  932 81.0%
+  football[fs] @ japan-j1-league | no goal in first 10 min               n=  997 81.4%
+  football[fs] @ netherlands-eredivisie | 2H match Under 2.5             n=  203 80.3%
+  football[fs] @ netherlands-eredivisie | DC 12                          n=  440 80.0%
+  football[fs] @ netherlands-eredivisie | home no goal in first 20 min   n=  281 81.9%
+  football[fs] @ netherlands-eredivisie | home score both halves No      n=  227 81.9%
+  football[fs] @ norway-eliteserien | 2H match Under 2.5                 n=  208 79.8%
+  football[fs] @ norway-eliteserien | away no goal in first 20 min       n=  570 80.4%
+  football[fs] @ poland-ekstraklasa | 2H match Over 0.5                  n=  285 81.4%
+  football[fs] @ poland-ekstraklasa | home score both halves No          n=  191 79.6%
+  football[fs] @ poland-ekstraklasa | multigoals 1-4                     n=  540 80.2%
+  football[fs] @ poland-ekstraklasa | no goal in first 10 min            n=  609 81.8%
+  football[fs] @ romania-liga-i | away no goal in first 30 min           n=  167 80.8%
+  football[fs] @ romania-liga-i | multigoals 0-3                         n=  343 81.0%
+  football[fs] @ romania-liga-i | multigoals 1-4                         n= 1146 80.8%
+  football[fs] @ romania-liga-i | no goal in first 10 min                n= 1188 81.7%
+  football[fs] @ scotland-premiership | home no goal in first 20 min     n=  321 81.3%
+  football[fs] @ scotland-premiership | multigoals 1-4                   n=  363 81.5%
+  football[fs] @ scotland-premiership | no goal in first 10 min          n=  409 81.9%
+  football[fs] @ spain-la-liga | home no goal in first 20 min            n=  626 81.9%
+  football[fs] @ spain-la-liga | no goal in first 10 min                 n= 1043 81.6%
+  football[fs] @ spain-segunda-division | multigoals 1-4                 n= 1690 79.2%
+  football[fs] @ switzerland-super-league | away no goal in first 15 min n=  829 81.5%
+  football[fs] @ switzerland-super-league | away no goal in first 20 min n=  308 81.8%
+  football[fs] @ switzerland-super-league | home no goal in first 15 min n=  530 81.7%
+  football[fs] @ turkey-super-lig | 2H match Under 2.5                   n=  593 81.5%
+  football[fs] @ turkey-super-lig | multigoals 1-4                       n=  310 78.1%
+  football[fs] @ turkey-super-lig | no goal in first 10 min              n=  377 82.0%
+  handball @ denmark/herre-handbold-ligaen | handicap away +3.5          n=  157 79.0%
+  hockey @ austria/ice-hockey-league | AH away +1.5 (reg)                n=  372 80.9%
+  hockey @ czech-republic/extraliga | AH away +1.5 (reg)                 n=  388 75.0%
+  hockey @ czech-republic/extraliga | period 1 Over 0.5                  n=  521 78.1%
+  hockey @ czech-republic/extraliga | period 1 Under 2.5                 n=  813 81.4%
+  hockey @ denmark/metal-ligaen | AH away +1.5 (reg)                     n=  278 78.1%
+  hockey @ finland/liiga | AH away +1.5 (reg)                            n=  507 76.7%
+  hockey @ finland/liiga | AH home +1.5 (reg)                            n=  963 81.9%
+  hockey @ finland/liiga | period 1 Over 0.5                             n=  872 79.2%
+  hockey @ finland/liiga | period 1 Under 2.5                            n=  841 81.2%
+  hockey @ finland/mestis | AH away +1.5 (reg)                           n=  319 75.5%
+  hockey @ germany/del | AH away +1.5 (reg)                              n=  326 78.5%
+  hockey @ germany/del | AH home +1.5 (reg)                              n=  787 80.4%
+  hockey @ germany/del | period 1 Under 2.5                              n=  195 73.3%
+  hockey @ germany/del2 | AH away +1.5 (reg)                             n=  299 78.6%
+  hockey @ germany/del2 | period 1 Under 2.5                             n=  166 78.3%
+  hockey @ russia/khl | AH away +1.5 (reg)                               n=  820 79.9%
+  hockey @ russia/khl | period 1 Over 0.5                                n= 1083 81.0%
+  hockey @ russia/vhl | period 1 Over 0.5                                n=  990 80.2%
+  hockey @ slovakia/extraliga | AH away +1.5 (reg)                       n=  279 73.8%
+  hockey @ slovakia/extraliga | AH home +1.5 (reg)                       n=  664 81.5%
+  hockey @ slovakia/extraliga | period 1 Under 2.5                       n=  174 81.0%
+  hockey @ sweden/hockeyallsvenskan | AH away +1.5 (reg)                 n=  422 76.8%
+  hockey @ sweden/hockeyallsvenskan | period 1 Over 0.5                  n=  885 79.5%
+  hockey @ sweden/hockeyallsvenskan | period 1 Under 2.5                 n=  426 80.8%
+  hockey @ sweden/shl | AH away +1.5 (reg)                               n=  376 72.9%
+  hockey @ sweden/shl | AH home +1.5 (reg)                               n=  746 80.4%
+  hockey @ sweden/shl | period 1 Over 0.5                                n=  598 77.8%
+  hockey @ sweden/shl | period 1 Under 2.5                               n=  649 81.7%
+  hockey @ switzerland/national-league | AH away +1.5 (reg)              n=  372 73.1%
+  hockey @ switzerland/national-league | period 1 Over 0.5               n=  886 78.7%
+  hockey @ switzerland/national-league | period 1 Under 2.5              n=  467 80.9%
+  hockey @ usa/ahl | AH away +1.5 (reg)                                  n=  253 76.3%
+  hockey @ usa/ahl | AH home +1.5 (reg)                                  n=  634 74.8%
+  rugby-union @ england/premiership-rugby | match total Under            n=  390 81.3%
+  rugby-union @ england/premiership-rugby | team total Under             n=  981 80.3%
+  rugby-union @ europe/european-rugby-champions-cup | team total Under   n=  297 78.5%
+  tennis @ ATP | 1st set games Under 10.5                                n= 1536 80.1%
+  tennis @ ATP | 1st set games Under 12.5                                n=26506 79.8%
+  tennis @ ATP | dog to win a set (Bo5)                                  n= 1652 75.2%
+  volleyball @ france/ligue-a | dog to win a set                         n=  197 79.2%
+  volleyball @ poland/plusliga | dog to win a set                        n=  176 79.0%

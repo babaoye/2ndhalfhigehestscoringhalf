@@ -1,0 +1,37 @@
+[
+  {
+    "ticket": "Sat Galatasaray+Wolves",
+    "code": "NHZEMR",
+    "odds": 1.62,
+    "legs": [
+      {
+        "ko": "2026-11-21",
+        "comp": "England - Championship",
+        "game": "Wolves v Charlton Athletic",
+        "pick": "Wolves",
+        "odds": 1.33,
+        "p": 0.71,
+        "sel": {
+          "eventId": "sr:match:72340054",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-21",
+        "comp": "Turkiye - Super Lig",
+        "game": "Galatasaray Istanbul v Samsunspor",
+        "pick": "Galatasaray Istanbul",
+        "odds": 1.22,
+        "p": 0.77,
+        "sel": {
+          "eventId": "sr:match:72723334",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  }
+]

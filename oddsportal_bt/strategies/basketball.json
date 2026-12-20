@@ -1,0 +1,12 @@
+[
+  {"name": "1H Over main line", "sport": "basketball", "market": "OU_1H", "sel": "over", "line": "main"},
+  {"name": "1H Under main line", "sport": "basketball", "market": "OU_1H", "sel": "under", "line": "main"},
+  {"name": "Q1 Under main line", "sport": "basketball", "market": "OU_Q1", "sel": "under", "line": "main"},
+  {"name": "Full-game Over main line", "sport": "basketball", "market": "OU_OT", "sel": "over", "line": "main"},
+  {"name": "Handicap favourite (main line)", "sport": "basketball", "market": "AH_OT", "sel": "fav", "line": "main"},
+  {"name": "Handicap home side (main line)", "sport": "basketball", "market": "AH_OT", "sel": "home", "line": "main"},
+  {"name": "Moneyline favourite 60-80%", "sport": "basketball", "market": "ML_OT", "sel": "fav", "min_prob": 0.60, "max_prob": 0.80},
+  {"name": "Moneyline home underdog 30-45%", "sport": "basketball", "market": "ML_OT", "sel": "home", "min_prob": 0.30, "max_prob": 0.45},
+  {"name": "Steam: 1H Over moved >= 3 pts toward Over", "sport": "basketball", "market": "OU_1H", "sel": "over", "line": "main", "move_min": 0.03},
+  {"name": "1H Over at the OPENING price", "sport": "basketball", "market": "OU_1H", "sel": "over", "line": "main", "timing": "open"}
+]

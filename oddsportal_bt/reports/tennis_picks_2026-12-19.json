@@ -1,0 +1,19 @@
+[
+ {
+  "ko": "2026-12-20 11:00",
+  "lg": "ATP Challenger Guanzate, Italy Men Singles",
+  "game": "Gulin, Svyatoslav v Tabacco, Giorgio",
+  "market": "Total games 25.5",
+  "stat": "tot",
+  "pick": "Under 25.5",
+  "price": 1.48,
+  "book": 0.6281407035175879,
+  "model": 0.737747656338841,
+  "raw": 0.7315318476925776,
+  "mu": 22.09349115992629,
+  "eventId": "sr:match:77651784",
+  "marketId": "189",
+  "specifier": "total=25.5",
+  "outcomeId": "13"
+ }
+]

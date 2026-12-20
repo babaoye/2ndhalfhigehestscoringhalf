@@ -1,0 +1,31 @@
+393 SportyBet basketball games now..2026-12-20; 1797 teams with this-season history
+26 games with a qualifying leg; showing 26
+
+ 1 Sat 19 11:00 Korfez Basket v Bursaspor                    Turkiye - Super Lig          | Korfez Basket Over/Under (incl. overtime Under 88.5   @1.62 | book 59% model 72% (avg 84)
+ 2 Sat 19 12:30 Arka Gdynia v Wilki Morskie Szczecin         Poland - PLK                 | Arka Gdynia Over/Under (incl. overtime)  Under 87.5   @1.63 | book 57% model 71% (avg 82)
+ 3 Sat 19 13:00 TED Ankara Kolejliler v Gaziantep Basketbol  Turkiye - TBL                | TED Ankara Kolejliler Over/Under (incl.  Over 68.5    @1.50 | book 59% model 73% (avg 75)
+ 4 Sat 19 13:30 Petkim Spor Aliaga v Karsiyaka Basket        Turkiye - Super Lig          | Petkim Spor Aliaga Over/Under (incl. ove Under 88.5   @1.63 | book 59% model 71% (avg 84)
+ 5 Sat 19 15:00 Legia Warszawa v Twarde Pierniki Torun       Poland - PLK                 | Legia Warszawa Over/Under (incl. overtim Under 88.5   @1.65 | book 56% model 71% (avg 83)
+ 6 Sat 19 16:00 Pyrinto Tampere v Kataja Basket Joensuu      Finland - Korisliiga         | Kataja Basket Joensuu Over/Under (incl.  Over 79.5    @1.58 | book 58% model 70% (avg 86)
+ 7 Sat 19 17:00 Budapesti Honved SE v SZTE-Szedeak           Hungary - NB I. A            | SZTE-Szedeak Over/Under (incl. overtime) Over 78.5    @1.53 | book 60% model 71% (avg 85)
+ 8 Sat 19 17:00 Keila KK v Vef Riga                          International - Estonian-Lat | Keila KK Over/Under (incl. overtime) 71. Over 71.5    @1.53 | book 60% model 70% (avg 76)
+ 9 Sat 19 18:00 BK Decin v BK Hradec Kralove                 Czechia - NBL                | BK Decin Over/Under (incl. overtime) 93. Under 93.5   @1.58 | book 59% model 73% (avg 88)
+10 Sat 19 19:00 Club Ourense Baloncesto Sad v Albacete Baske Spain - Primera FEB          | Albacete Basket Over/Under (incl. overti Over 72.5    @1.58 | book 59% model 73% (avg 81)
+11 Sat 19 19:00 BC Prievidza v BK Iskra Svit                 Slovakia - Extraliga         | BK Iskra Svit Over/Under (incl. overtime Over 72.5    @1.51 | book 59% model 71% (avg 77)
+12 Sat 19 20:30 Leuven Bears v Cb Liege                      International - BNXT League  | Leuven Bears Over/Under (incl. overtime) Under 84.5   @1.58 | book 56% model 71% (avg 80)
+13 Sat 19 20:30 Kangoeroes Basket Mechelen v Spirou Charlero International - BNXT League  | Spirou Charleroi Over/Under (incl. overt Over 80.5    @1.51 | book 59% model 72% (avg 87)
+14 Sat 19 20:30 Basket Mestre 1958 v AS Pistoia Basket 2000  Italy - Serie A2             | Basket Mestre 1958 Over/Under (incl. ove Under 78.5   @1.51 | book 59% model 71% (avg 72)
+15 Sat 19 20:30 Pallacanestro Cantu v Aquila Basket Trento   Italy - Serie A              | Aquila Basket Trento Over/Under (incl. o Over 82.5    @1.60 | book 59% model 70% (avg 87)
+16 Sat 19 21:00 Caxias Do Sul v Sao Jose dos Campos          Brazil - NBB                 | Sao Jose dos Campos Over/Under (incl. ov Over 72.5    @1.56 | book 59% model 73% (avg 80)
+17 Sun 20 12:30 Granada v Menorca Basquet                    Spain - Primera FEB          | Granada Over/Under (incl. overtime) 81.5 Under 81.5   @1.62 | book 57% model 71% (avg 76)
+18 Sun 20 15:00 Sesi/Franca BC SP v Fortaleza Basquete Ceare Brazil - NBB                 | Sesi/Franca BC SP Over/Under (incl. over Under 91.5   @1.58 | book 59% model 73% (avg 82)
+19 Sun 20 15:00 Kortrijk Spurs  v Okapi Aalst                International - BNXT League  | Okapi Aalst Over/Under (incl. overtime)  Under 91.5   @1.53 | book 58% model 73% (avg 84)
+20 Sun 20 15:00 Baskets Bonn v Skyliners Frankfurt           Germany - BBL                | Skyliners Frankfurt Over/Under (incl. ov Over 78.5    @1.61 | book 59% model 71% (avg 84)
+21 Sun 20 16:30 ASVEL Lyon-Villeurbanne v Nanterre 92        France - LNB Elite           | Nanterre 92 Over/Under (incl. overtime)  Over 85.5    @1.63 | book 59% model 70% (avg 91)
+22 Sun 20 17:00 Bilbao Basket v FC Barcelona                 Spain - Liga ACB             | FC Barcelona Over/Under (incl. overtime) Under 93.5   @1.67 | book 57% model 70% (avg 89)
+23 Sun 20 17:30 USK Prague B v Slavoj BK Litomerice          Czechia - 1. Liga            | USK Prague B Over/Under (incl. overtime) Under 84.5   @1.55 | book 58% model 71% (avg 80)
+24 Sun 20 18:00 San Sebastian Gipuzkoa BC v CB Zamora        Spain - Primera FEB          | San Sebastian Gipuzkoa BC Over/Under (in Under 84.5   @1.57 | book 59% model 74% (avg 79)
+25 Sun 20 18:00 New Basket Brindisi v Juvecaserta 2021       Italy - Serie A2             | Juvecaserta 2021 Over/Under (incl. overt Over 71.5    @1.51 | book 59% model 71% (avg 76)
+26 Sun 20 19:30 Pallacanestro Reggiana v Virtus Bologna      Italy - Serie A              | Virtus Bologna Over/Under (incl. overtim Under 92.5   @1.65 | book 58% model 72% (avg 86)
+
+all 26: odds 138,975.4 | chance all win: bookies 0.0%, my averages 0.0%

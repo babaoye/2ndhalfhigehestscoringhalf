@@ -1,0 +1,18 @@
+[
+ {
+  "ko": "2026-12-05 19:00",
+  "lg": "Germany - Bundesliga",
+  "game": "HC Erlangen v Fuchse Berlin",
+  "market": "Fuchse Berlin Over/Under",
+  "stat": "ft/away",
+  "pick": "Under 35.5",
+  "price": 1.49,
+  "book": 0.6169665809768637,
+  "model": 0.7057776594872884,
+  "mu": 33.219014906202744,
+  "eventId": "sr:match:72473320",
+  "marketId": "20",
+  "specifier": "total=35.5",
+  "outcomeId": "13"
+ }
+]

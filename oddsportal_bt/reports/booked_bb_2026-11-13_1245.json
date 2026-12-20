@@ -1,0 +1,24 @@
+[
+  {
+    "ticket": "basketball away favs",
+    "code": "NW5S6X",
+    "odds": 1.19,
+    "legs": [
+      {
+        "ko": "2026-11-14 04:00",
+        "comp": "NBA",
+        "game": "Sacramento Kings v Portland Trail Blazers",
+        "pick": "Portland Trail Blazers",
+        "odds": 1.19,
+        "p": 0.8032786885245903,
+        "apib_game": 519714,
+        "sel": {
+          "eventId": "sr:match:73696998",
+          "marketId": "219",
+          "specifier": "",
+          "outcomeId": "5"
+        }
+      }
+    ]
+  }
+]

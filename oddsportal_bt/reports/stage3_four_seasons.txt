@@ -1,0 +1,100 @@
+### generated 2026-11-13 12:17
+matches by sport / league:
+  basketball /basketball/usa/nba/                                 4171 games  2023-10-05 .. 2026-11-13  with odds: 4170
+  basketball /basketball/europe/euroleague/                       1118 games  2023-10-05 .. 2026-11-12  with odds: 1118
+  basketball /basketball/spain/acb/                                995 games  2023-09-23 .. 2026-11-08  with odds: 995
+  basketball /basketball/germany/bbl/                              988 games  2023-09-27 .. 2026-11-09  with odds: 988
+  basketball /basketball/france/lnb/                               876 games  2023-09-16 .. 2026-11-08  with odds: 876
+  basketball /basketball/italy/lega-a/                             806 games  2023-09-30 .. 2026-11-09  with odds: 806
+  basketball /basketball/turkey/super-lig/                         797 games  2023-09-29 .. 2026-11-09  with odds: 797
+  basketball /basketball/europe/aba-league/                        692 games  2022-09-30 .. 2026-11-09  with odds: 692
+  basketball /basketball/europe/eurocup/                           657 games  2023-10-03 .. 2026-11-12  with odds: 657
+  basketball /basketball/israel/super-league/                      643 games  2023-10-06 .. 2026-11-09  with odds: 643
+  basketball /basketball/europe/champions-league/                  637 games  2023-09-24 .. 2026-11-11  with odds: 637
+  basketball /basketball/lithuania/lkl/                            600 games  2023-09-16 .. 2026-11-08  with odds: 600
+  basketball /basketball/greece/basket-league/                     541 games  2023-10-07 .. 2026-11-08  with odds: 541
+  basketball /basketball/australia/nbl/                            533 games  2023-09-28 .. 2026-11-13  with odds: 533
+  basketball /basketball/usa/ncaa/                                 291 games  2026-11-01 .. 2026-11-08  with odds: 291
+  football   /football/spain/laliga/                              1259 games  2023-08-11 .. 2026-11-08  with odds: 1245
+  football   /football/italy/serie-a/                             1250 games  2023-08-19 .. 2026-11-08  with odds: 1237
+  football   /football/england/premier-league/                    1240 games  2023-08-11 .. 2026-11-08  with odds: 1229
+  football   /football/turkey/super-lig/                          1125 games  2023-08-11 .. 2026-11-08  with odds: 1111
+  football   /football/netherlands/eredivisie/                    1063 games  2023-08-11 .. 2026-11-08  with odds: 1051
+  football   /football/belgium/jupiler-pro-league/                1057 games  2023-07-28 .. 2026-11-08  with odds: 1047
+  football   /football/usa/mls/                                   1045 games  2025-02-22 .. 2026-11-08  with odds: 1045
+  football   /football/portugal/liga-portugal/                    1022 games  2023-08-11 .. 2026-11-08  with odds: 1015
+  football   /football/france/ligue-1/                            1014 games  2023-08-11 .. 2026-11-08  with odds: 1002
+  football   /football/germany/bundesliga/                        1002 games  2023-08-18 .. 2026-11-08  with odds: 997
+  football   /football/europe/champions-league/                    895 games  2023-06-27 .. 2026-11-04  with odds: 864
+  football   /football/argentina/liga-profesional/                 867 games  2023-01-27 .. 2026-11-08  with odds: 867
+  football   /football/europe/europa-league/                       828 games  2023-08-08 .. 2026-11-05  with odds: 796
+  football   /football/scotland/premiership/                       776 games  2023-08-05 .. 2026-11-08  with odds: 765
+  football   /football/england/championship/                       736 games  2025-08-08 .. 2026-11-07  with odds: 736
+  football   /football/england/league-two/                         720 games  2025-08-02 .. 2026-11-03  with odds: 720
+  football   /football/brazil/serie-a-betano/                      719 games  2025-03-29 .. 2026-11-07  with odds: 719
+  football   /football/england/league-one/                         715 games  2025-08-01 .. 2026-11-04  with odds: 715
+  football   /football/africa/africa-cup-of-nations/               625 games  2019-10-09 .. 2026-10-06  with odds: 625
+  football   /football/europe/uefa-nations-league/                 613 games  2020-09-03 .. 2026-10-06  with odds: 613
+  football   /football/spain/laliga2/                              605 games  2025-08-15 .. 2026-11-08  with odds: 605
+  football   /football/japan/j2-league/                            543 games  2025-02-15 .. 2026-11-08  with odds: 543
+  football   /football/netherlands/eerste-divisie/                 519 games  2025-08-08 .. 2026-11-08  with odds: 519
+  football   /football/italy/serie-b/                              499 games  2025-08-22 .. 2026-11-08  with odds: 499
+  football   /football/france/ligue-2/                             415 games  2025-08-09 .. 2026-11-07  with odds: 415
+  football   /football/germany/2-bundesliga/                       407 games  2025-08-01 .. 2026-11-08  with odds: 407
+  football   /football/portugal/liga-portugal-2/                   396 games  2025-08-09 .. 2026-11-08  with odds: 396
+  football   /football/nigeria/npfl/                               323 games  2025-08-22 .. 2026-11-08  with odds: 323
+  football   /football/spain/copa-del-rey/                         321 games  2023-10-11 .. 2026-10-29  with odds: 321
+  football   /football/switzerland/super-league/                   307 games  2025-07-25 .. 2026-11-08  with odds: 307
+  football   /football/japan/j1-league/                            288 games  2026-02-06 .. 2026-11-08  with odds: 288
+  football   /football/denmark/superliga/                          275 games  2025-07-18 .. 2026-11-08  with odds: 275
+  football   /football/austria/bundesliga/                         267 games  2025-08-01 .. 2026-11-08  with odds: 267
+odds rows by market:
+  bt=2 scope=3 football:OU_1H/basketball:OU_1H     37836 matches
+  bt=1 scope=2 football:1X2_FT                     23774 matches
+  bt=2 scope=2 football:OU_FT                      23524 matches
+  bt=5 scope=2 football:AH_FT                      23520 matches
+  bt=13 scope=2 football:BTTS_FT                    23512 matches
+  bt=4 scope=2 football:DC_FT                      23477 matches
+  bt=2 scope=4 football:OU_2H/basketball:OU_2H     23452 matches
+  bt=2 scope=1 basketball:OU_OT                    14339 matches
+  bt=5 scope=1 basketball:AH_OT                    14339 matches
+  bt=3 scope=1 basketball:ML_OT                    14338 matches
+  bt=5 scope=3 basketball:AH_1H                    14334 matches
+  bt=2 scope=8 basketball:OU_Q1                    14033 matches
+
+SCAN football: 92 rule/band combinations with >= 150 bets, price=avg, timing=close, fair=sharp
+With 92 tests, |z| must exceed 3.27 before a result is unlikely to be luck. 'both' = beat price in both halves.
+
+market   sel    line  prob band      n   won%   exp%      z    ROI%   CLV%    H1 won/exp   H2 won/exp both
+OU_FT    over   0.5   0.80-0.90   3767   89.6   87.1  +4.60    -1.2   -3.9   88.8/ 87.1  90.4/ 87.1 YES *
+OU_FT    under  4.5   0.80-0.90  11911   86.2   85.0  +3.86    -2.4   -3.8   85.8/ 85.0  86.7/ 85.0 YES *
+1X2_FT   fav          0.55-0.70   5384   63.8   61.4  +3.68    +0.2   -3.6   63.6/ 61.5  64.0/ 61.3 YES *
+1X2_FT   away         0.40-0.55   3613   48.7   46.0  +3.23    +1.3   -4.4   49.6/ 46.2  47.8/ 45.9 YES
+DC_FT    1X           0.90-1.00   1201   95.2   92.8  +3.23    -0.4   -2.9   95.2/ 92.9  95.2/ 92.6 YES
+1X2_FT   away         0.55-0.70   1406   65.4   61.3  +3.22    +2.9   -3.6   66.0/ 61.4  64.9/ 61.1 YES
+1X2_FT   fav          0.70-0.80   1605   77.8   74.4  +3.14    +1.1   -3.3   78.1/ 74.5  77.6/ 74.3 YES
+1X2_FT   fav          0.80-0.90    691   88.1   83.9  +3.06    +1.5   -3.4   88.7/ 83.8  87.6/ 83.9 YES
+1X2_FT   fav          0.40-0.55  11180   48.1   46.7  +3.03    -1.4   -4.3   48.2/ 46.7  48.1/ 46.7 YES
+OU_FT    over   1.5   0.80-0.90   6163   85.0   83.6  +2.98    -2.0   -3.6   85.0/ 83.6  84.9/ 83.5 YES
+OU_FT    over   0.5   0.90-1.00  18072   94.3   93.8  +2.86    -2.0   -2.5   94.5/ 93.9  94.1/ 93.7 YES
+OU_FT    under  4.5   0.70-0.80   5035   77.8   76.2  +2.73    -2.1   -4.2   77.2/ 76.1  78.4/ 76.2 YES
+OU_FT    over   2.5   0.55-0.70   8002   62.4   60.9  +2.60    -1.7   -3.8   62.4/ 60.9  62.3/ 61.0 YES
+OU_1H    over   0.5   0.55-0.70  11165   66.6   65.5  +2.51    -2.6   -4.2   66.3/ 65.3  67.0/ 65.7 YES
+DC_FT    X2           0.80-0.90   1510   86.7   84.4  +2.50    -0.8   -3.5   86.8/ 84.6  86.6/ 84.1 YES
+1X2_FT   home         0.70-0.80   1227   77.5   74.5  +2.41    +0.6   -3.2   78.8/ 74.7  76.2/ 74.3 YES
+1X2_FT   home         0.55-0.70   3978   63.2   61.4  +2.36    -0.8   -3.6   62.4/ 61.5  64.1/ 61.3 YES
+1X2_FT   home         0.80-0.90    557   87.6   84.0  +2.35    +1.0   -3.2   87.1/ 83.9  88.2/ 84.0 YES
+AH_FT    away   main  0.40-0.55  21701   50.4   49.6  +2.29    -2.0   -3.9   51.2/ 49.6  49.7/ 49.6 YES
+OU_1H    over   0.5   0.80-0.90   1384   84.5   82.3  +2.20    +0.0   -2.6   83.4/ 82.3  85.7/ 82.3 YES
+OU_FT    over   2.5   0.40-0.55  11371   48.9   47.9  +2.17    -1.6   -3.6   48.2/ 47.9  49.5/ 47.8 YES
+1X2_FT   away         0.70-0.80    378   78.8   74.1  +2.12    +2.6   -3.4   76.7/ 74.0  81.0/ 74.1 YES
+OU_FT    over   1.5   0.55-0.70   5300   66.9   65.5  +2.08    -2.3   -4.3   65.5/ 65.4  68.3/ 65.7 YES
+OU_1H    under  2.5   0.90-1.00   5945   92.4   91.6  +2.05    -1.9   -2.7   92.4/ 91.7  92.3/ 91.6 YES
+DC_FT    12           0.80-0.90   2758   85.0   83.6  +2.03    -1.8   -3.4   85.1/ 83.9  84.9/ 83.3 YES
+OU_FT    under  3.5   0.55-0.70   9969   64.7   63.8  +2.03    -2.7   -4.1   64.0/ 63.8  65.5/ 63.8 YES
+DC_FT    X2           0.70-0.80   2896   75.9   74.4  +1.89    -2.1   -4.0   76.5/ 74.5  75.3/ 74.3 YES
+1X2_FT   fav          0.00-0.40   4445   38.9   37.6  +1.74    -1.4   -4.4   39.2/ 37.6  38.5/ 37.6 YES
+OU_1H    over   0.5   0.70-0.80  10339   74.9   74.1  +1.74    -2.6   -3.6   75.8/ 74.0  74.0/ 74.3 
+DC_FT    1X           0.70-0.80   6213   75.9   75.0  +1.69    -2.7   -3.9   76.3/ 74.9  75.5/ 75.0 YES
+
+* = passes the multiple-testing threshold. Re-test anything interesting on a later date range (--from) before trusting it.

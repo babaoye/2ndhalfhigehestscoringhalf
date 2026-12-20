@@ -1,0 +1,233 @@
+[
+  {
+    "ticket": "2026-11-12 Copa del Rey",
+    "code": "NA3KNW",
+    "odds": 1.2,
+    "legs": [
+      {
+        "ko": "2026-11-12 19:00",
+        "comp": "Copa del Rey",
+        "game": "CDA Navalcarnero v Betis",
+        "pick": "Betis",
+        "odds": 1.09,
+        "p": 0.85,
+        "sel": {
+          "eventId": "sr:match:76162994",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-12 19:00",
+        "comp": "Copa del Rey",
+        "game": "CD Tarancon v Levante",
+        "pick": "Levante",
+        "odds": 1.1,
+        "p": 0.83,
+        "sel": {
+          "eventId": "sr:match:76489490",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-12 Nations League",
+    "code": "QB2K7N",
+    "odds": 1.87,
+    "legs": [
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "England v Croatia",
+        "pick": "England",
+        "odds": 1.31,
+        "p": 0.75,
+        "sel": {
+          "eventId": "sr:match:68931756",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "Czechia v Spain",
+        "pick": "Spain",
+        "odds": 1.24,
+        "p": 0.79,
+        "sel": {
+          "eventId": "sr:match:68931754",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "San Marino v Belarus",
+        "pick": "Belarus",
+        "odds": 1.15,
+        "p": 0.86,
+        "sel": {
+          "eventId": "sr:match:68932520",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-12 Nations League",
+    "code": "V40MNM",
+    "odds": 1.29,
+    "legs": [
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "Montenegro v Latvia",
+        "pick": "Montenegro",
+        "odds": 1.29,
+        "p": 0.75,
+        "sel": {
+          "eventId": "sr:match:68932424",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-11-13 Copa del Rey",
+    "code": "MX1BP9",
+    "odds": 1.34,
+    "legs": [
+      {
+        "ko": "2026-11-13 21:00",
+        "comp": "Copa del Rey",
+        "game": "Salamanca CF UDS v Celta",
+        "pick": "Celta",
+        "odds": 1.34,
+        "p": 0.7,
+        "sel": {
+          "eventId": "sr:match:76162996",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "ALL legs (play as singles)",
+    "code": "WFSJMM",
+    "odds": 3.87,
+    "legs": [
+      {
+        "ko": "2026-11-12 19:00",
+        "comp": "Copa del Rey",
+        "game": "CDA Navalcarnero v Betis",
+        "pick": "Betis",
+        "odds": 1.09,
+        "p": 0.85,
+        "sel": {
+          "eventId": "sr:match:76162994",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-12 19:00",
+        "comp": "Copa del Rey",
+        "game": "CD Tarancon v Levante",
+        "pick": "Levante",
+        "odds": 1.1,
+        "p": 0.83,
+        "sel": {
+          "eventId": "sr:match:76489490",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "England v Croatia",
+        "pick": "England",
+        "odds": 1.31,
+        "p": 0.75,
+        "sel": {
+          "eventId": "sr:match:68931756",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "Czechia v Spain",
+        "pick": "Spain",
+        "odds": 1.24,
+        "p": 0.79,
+        "sel": {
+          "eventId": "sr:match:68931754",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "San Marino v Belarus",
+        "pick": "Belarus",
+        "odds": 1.15,
+        "p": 0.86,
+        "sel": {
+          "eventId": "sr:match:68932520",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      },
+      {
+        "ko": "2026-11-12 20:45",
+        "comp": "Nations League",
+        "game": "Montenegro v Latvia",
+        "pick": "Montenegro",
+        "odds": 1.29,
+        "p": 0.75,
+        "sel": {
+          "eventId": "sr:match:68932424",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-11-13 21:00",
+        "comp": "Copa del Rey",
+        "game": "Salamanca CF UDS v Celta",
+        "pick": "Celta",
+        "odds": 1.34,
+        "p": 0.7,
+        "sel": {
+          "eventId": "sr:match:76162996",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "3"
+        }
+      }
+    ]
+  }
+]

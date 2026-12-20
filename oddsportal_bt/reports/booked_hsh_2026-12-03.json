@@ -1,0 +1,261 @@
+[
+ {
+  "ticket": "HSH 2nd half best 18",
+  "code": "YE38BN",
+  "odds": 892010.89,
+  "legs": [
+   {
+    "ko": "2026-12-05 05:00",
+    "game": "JEF United Chiba v Kashima Antlers",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4914247988332327,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72149938",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-05 19:00",
+    "game": "Santa Clara Azores v Porto",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4909401733833616,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72531050",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-06 08:00",
+    "game": "Kashiwa Reysol v Avispa Fukuoka",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4881747988332327,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72149940",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-05 07:00",
+    "game": "V-Varen Nagasaki v Shimizu S-Pulse",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.47587354847071023,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72149952",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-05 06:00",
+    "game": "Ventforet Kofu v Sagan Tosu",
+    "pick": "2nd half",
+    "odds": 2.1,
+    "p": 0.4982338452287576,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72151436",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-06 16:30",
+    "game": "Panathinaikos v Aris Thessaloniki",
+    "pick": "2nd half",
+    "odds": 2.15,
+    "p": 0.48399461738941574,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72936172",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-04 10:30",
+    "game": "FC Tokyo v Kawasaki Frontale",
+    "pick": "2nd half",
+    "odds": 2.1,
+    "p": 0.49467479883323273,
+    "vet": "OK J1 League | FC Tokyo v Kawasaki Frontale | 10:30 | NS",
+    "sel": {
+     "eventId": "sr:match:72149934",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-03 20:00",
+    "game": "Roda JC Kerkrade v Rkav Volendam",
+    "pick": "2nd half",
+    "odds": 2.1,
+    "p": 0.49291717954929115,
+    "vet": "OK KNVB Beker | Roda v RKAV Volendam | 20:00 | NS",
+    "sel": {
+     "eventId": "sr:match:76341576",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-04 09:30",
+    "game": "Bali United FC v PSM Makassar",
+    "pick": "2nd half",
+    "odds": 2.05,
+    "p": 0.5048961951041945,
+    "vet": "OK Liga 1 | Bali United v PSM Makassar | 09:30 | NS",
+    "sel": {
+     "eventId": "sr:match:73576760",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-03 16:00",
+    "game": "MKE Ankaragucu v Genclerbirligi SK",
+    "pick": "2nd half",
+    "odds": 2.15,
+    "p": 0.48057059482979014,
+    "vet": "OK T\u00fcrkiye Kupas\u0131 | Ankarag\u00fcc\u00fc v Gen\u00e7lerbirli\u011fi S.K. | 16:00 | NS",
+    "sel": {
+     "eventId": "sr:match:76446696",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-03 21:00",
+    "game": "Tottenham v Fulham",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4694216330218341,
+    "vet": "OK Premier League | Tottenham v Fulham | 21:00 | NS",
+    "sel": {
+     "eventId": "sr:match:72221454",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-05 06:00",
+    "game": "Tokyo Verdy v Kyoto Sanga FC",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4693735484707102,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72149942",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-05 16:30",
+    "game": "Willem II Tilburg v Feyenoord",
+    "pick": "2nd half",
+    "odds": 2.05,
+    "p": 0.5029285224442013,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72041300",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-06 14:00",
+    "game": "APS Zakynthos v Olympiacos Piraeus B",
+    "pick": "2nd half",
+    "odds": 2.05,
+    "p": 0.502678861166167,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:74172594",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-04 21:00",
+    "game": "Alaves v Espanyol",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4680890522968412,
+    "vet": "OK La Liga | Alaves v Espanyol | 21:00 | NS",
+    "sel": {
+     "eventId": "sr:match:72478746",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-05 21:30",
+    "game": "Braga v FC Arouca",
+    "pick": "2nd half",
+    "odds": 2.2,
+    "p": 0.4669733577304758,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:72531040",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-04 18:00",
+    "game": "Galatasaray Istanbul v Caykur Rizespor",
+    "pick": "2nd half",
+    "odds": 2.05,
+    "p": 0.5010678720151696,
+    "vet": "OK S\u00fcper Lig | Galatasaray v Rizespor | 18:00 | NS",
+    "sel": {
+     "eventId": "sr:match:72723370",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   },
+   {
+    "ko": "2026-12-06 20:45",
+    "game": "AC Milan v Parma Calcio",
+    "pick": "2nd half",
+    "odds": 2.15,
+    "p": 0.4775026912421552,
+    "vet": "pending (outside free API window)",
+    "sel": {
+     "eventId": "sr:match:71945458",
+     "marketId": "52",
+     "specifier": "",
+     "outcomeId": "438"
+    }
+   }
+  ]
+ }
+]

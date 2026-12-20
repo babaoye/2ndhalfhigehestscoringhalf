@@ -1,0 +1,72 @@
+# SportyBet calculated-risk project
+
+Goal: grow a ₦500 stake toward ₦200M with SportyBet accumulators built **only from legs that passed large
+free-data backtests**. The goal is about real win rates, not hope. Read `docs/memory/` before doing anything; it has the history, the
+rules the user agreed and every backtest result. Keep those notes up to date when something new is learned.
+
+## The user's standing rules (never break)
+1. **Tiers come from quality thresholds only.** A leg is never pushed up to fill a ticket. Tier 1 = real win rate
+   ≥ 82% in a large backtest (≥ 200 games per band, TEST period also ≥ 82%). Tier 2 = ≥ 78%.
+2. **Tiers are never mixed.** One Tier 1 ticket, one Tier 2 ticket, no game on two tickets.
+   (The one exception the user chose: all validated Tier 1 legs, old and new, can go on one combined Tier 1 ticket.)
+3. **A leg type or league that no backtest covers is capped at Tier 2.** For football, that means outside the 22 FootyStats leagues (`FS_LG` in longshot.py).
+4. Live legs: our chance must be 0–15 points above SportyBet's own, and the price must be ≥ 1.20. Every price is rechecked just before booking.
+5. **Free data sources only. Validate everything.** Check SportyBet's real lines and prices *before* modelling a new market.
+6. Booking only creates a share code. No money is ever placed by code. Log every booked code with `track.py add`.
+7. Say plainly when a day has too few Tier 1 legs. Never lower the bar.
+
+## Privacy and safety
+- API keys live only in `.env` (`API_KEYS` = API-Football, `ODDS_API_KEY`). Never print them and never write them into code.
+  Scripts read `.env` (see `apif_keys()` in book_favs.py and `_apif_key()` in tracking/archive.py).
+- Never ask for or accept the user's FootyStats (or any) login or password. No scripted logged-in downloads.
+- Do not touch the user's personal files outside this folder (bank statements, business PDFs and so on in Downloads).
+- Leave anything related to saferstake.com alone.
+- Ask before deleting or moving anything. Old material goes to `_old/`, never straight to deletion.
+
+## Layout
+```
+CLAUDE.md          this file
+docs/memory/       project knowledge: scorecard, tier plan, every backtest result, data sources
+oddsportal_bt/     all code (models, backtests, scanners, booking) + reports/ (daily JSON, *_calib.json)
+                   cache*/ op_backtest.db flashscore.db = downloaded data (NOT in git)
+tracking/          track.py + picks_log.csv (every booked leg and its result), archivers, docs:
+                   TESTED_MARKETS.md  which markets passed or failed and why
+                   DATA_GAPS.md       markets not tested yet + where each dataset is stored
+                   SPORTYBET_MARKETS.md  A–Z census of every SportyBet market (sporty_census.py)
+                   ARCHIVE_PLAN.md    what to save daily so every market can be backtested later
+                   fdata/ footystats/ tdata/ cricket/ nhl/ nfl/ archive/ sportybet_archive/ = data (NOT in git)
+_old/              retired October–November material (not in git)
+```
+Run scripts from inside their own folder (`cd oddsportal_bt`); they use relative `reports/` paths.
+Note: `import longshot` runs it. Don't import it; run it as a script.
+
+## Daily routine (Lagos time)
+```
+cd tracking && python track.py settle && python track.py report        # settle yesterday first
+cd ../oddsportal_bt
+python jackpot.py            # football scan -> reports/booked_jackpot_{date}.json (feeds tiers.py)
+python tiers.py              # fixed-threshold tiers -> reports/booked_tiers_{date}.json
+python fav_t1.py             # Tier 1 favourites
+python fb_stats_picks.py     # football stat legs -> fb_stats_all_{date}.json
+python sports_model.py       # hockey (and other sports) -> {sport}_picks_{date}.json
+python tennis_model.py       # tennis_picks_{date}.json
+python gap_picks.py          # backtest-passed extra football markets
+python cricket_picks.py      # T20 legs (IPL season mainly)
+python longshot.py 1e12 --tier=1 --book     # Tier 1 ticket
+python longshot.py 1e12 --tier=2 --book     # Tier 2 ticket (skips games already on Tier 1)
+cd ../tracking && python track.py add <CODE> mixed                    # log each code
+python ../oddsportal_bt/tier_status.py      # check live progress of the day's tickets
+```
+`LS_DATE=YYYY-MM-DD` makes longshot.py read another day's files. Check each script's docstring for options.
+
+## Archiving (see tracking/ARCHIVE_PLAN.md)
+- `oddsportal_bt/sporty_archive.py` saves every SportyBet market and price (planned for 09:00 and 17:00 daily) to tracking/sportybet_archive/.
+- To build: `sr_results.py` saves Sportradar results and timelines daily. Sportradar keeps only about 12 months, so days not saved are lost.
+- `tracking/archive.py` saves API-Football odds weekly (that API keeps them about 7 days).
+
+## New computer setup
+1. `git clone https://github.com/babaoye/2ndhalfhigehestscoringhalf.git`
+2. Install Python 3.10+ and run `pip install -r requirements.txt`.
+3. Create `.env` in the project root with `API_KEYS=...` and `ODDS_API_KEY=...` (the user has the keys).
+4. Restore the data folders from the user's backup (oddsportal_bt/cache*, *.db, tracking data folders), or re-download
+   them with the collect_* / *_backtest scripts. The SportyBet price archive cannot be re-downloaded, so back it up.

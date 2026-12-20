@@ -1,0 +1,163 @@
+[
+  {
+    "ticket": "2026-12-05 Championship",
+    "code": "T6MRVA",
+    "odds": 1.5,
+    "legs": [
+      {
+        "ko": "2026-12-05 13:30",
+        "comp": "Championship",
+        "game": "Middlesbrough FC v Derby County",
+        "pick": "Middlesbrough FC",
+        "odds": 1.25,
+        "p": 0.78,
+        "sel": {
+          "eventId": "sr:match:72340114",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-05 16:00",
+        "comp": "Scottish Premiership",
+        "game": "Celtic v St. Johnstone FC",
+        "pick": "Celtic",
+        "odds": 1.2,
+        "p": 0.8,
+        "sel": {
+          "eventId": "sr:match:72201756",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "2026-12-06 Super Lig",
+    "code": "S9EQ48",
+    "odds": 2.26,
+    "legs": [
+      {
+        "ko": "2026-12-06 14:00",
+        "comp": "Super Lig",
+        "game": "Besiktas Istanbul v Samsunspor",
+        "pick": "Besiktas Istanbul",
+        "odds": 1.25,
+        "p": 0.77,
+        "sel": {
+          "eventId": "sr:match:72723372",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-06 14:00",
+        "comp": "Superliga",
+        "game": "FC Midtjylland v Silkeborg IF",
+        "pick": "FC Midtjylland",
+        "odds": 1.34,
+        "p": 0.72,
+        "sel": {
+          "eventId": "sr:match:71925124",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-06 16:30",
+        "comp": "Swiss Super League",
+        "game": "FC St. Gallen 1879 v Grasshopper Club Zurich",
+        "pick": "FC St. Gallen 1879",
+        "odds": 1.35,
+        "p": 0.71,
+        "sel": {
+          "eventId": "sr:match:74379794",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  },
+  {
+    "ticket": "ALL legs (play as singles)",
+    "code": "SW82K7",
+    "odds": 3.39,
+    "legs": [
+      {
+        "ko": "2026-12-05 13:30",
+        "comp": "Championship",
+        "game": "Middlesbrough FC v Derby County",
+        "pick": "Middlesbrough FC",
+        "odds": 1.25,
+        "p": 0.78,
+        "sel": {
+          "eventId": "sr:match:72340114",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-05 16:00",
+        "comp": "Scottish Premiership",
+        "game": "Celtic v St. Johnstone FC",
+        "pick": "Celtic",
+        "odds": 1.2,
+        "p": 0.8,
+        "sel": {
+          "eventId": "sr:match:72201756",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-06 14:00",
+        "comp": "Super Lig",
+        "game": "Besiktas Istanbul v Samsunspor",
+        "pick": "Besiktas Istanbul",
+        "odds": 1.25,
+        "p": 0.77,
+        "sel": {
+          "eventId": "sr:match:72723372",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-06 14:00",
+        "comp": "Superliga",
+        "game": "FC Midtjylland v Silkeborg IF",
+        "pick": "FC Midtjylland",
+        "odds": 1.34,
+        "p": 0.72,
+        "sel": {
+          "eventId": "sr:match:71925124",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      },
+      {
+        "ko": "2026-12-06 16:30",
+        "comp": "Swiss Super League",
+        "game": "FC St. Gallen 1879 v Grasshopper Club Zurich",
+        "pick": "FC St. Gallen 1879",
+        "odds": 1.35,
+        "p": 0.71,
+        "sel": {
+          "eventId": "sr:match:74379794",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  }
+]

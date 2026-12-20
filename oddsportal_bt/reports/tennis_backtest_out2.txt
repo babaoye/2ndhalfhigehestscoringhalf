@@ -1,0 +1,30 @@
+99250 matches 2016-01-03 .. 2026-12-13
+
+=== A) FAVOURITES vs closing price (fair = de-vigged Pinnacle), paid at AVERAGE price
+
+
+
+=== B) OUR TOTAL-GAMES MODEL: fit 2016-2022, judged on 2023-2026  [all tours]
+
+  76039 matches with both players' history (38190 train / 37849 test)
+
+  match games  over  said 72% -> 72.0% (n=17202) | said 77% -> 76.1% (n=8932) | said 82% -> 80.2% (n=2144) | said 87% -> 84.2% (n=146)
+  match games  under said 71% -> 73.2% (n=400)
+  player games over  said 72% -> 73.5% (n=40699) | said 77% -> 80.4% (n=24012) | said 82% -> 87.1% (n=5727) | said 86% -> 92.8% (n=390)
+  player games under said 72% -> 70.5% (n=13575) | said 77% -> 74.8% (n=8653) | said 82% -> 77.9% (n=3202) | said 87% -> 84.1% (n=542)
+=== B) OUR TOTAL-GAMES MODEL: fit 2016-2022, judged on 2023-2026  [('ATP', 'WTA')]
+
+  39981 matches with both players' history (23789 train / 16192 test)
+
+  match games  over  said 72% -> 71.2% (n=6388) | said 77% -> 77.4% (n=3678) | said 82% -> 80.9% (n=1366) | said 87% -> 84.9% (n=225)
+  match games  under said 71% -> 72.5% (n=477)
+  player games over  said 72% -> 74.0% (n=16470) | said 77% -> 80.9% (n=9442) | said 82% -> 87.7% (n=2813) | said 86% -> 92.6% (n=258)
+  player games under said 72% -> 71.5% (n=5884) | said 77% -> 74.2% (n=3846) | said 82% -> 79.3% (n=1706) | said 87% -> 85.1% (n=417) | said 92% -> 87.7% (n=57)
+=== B) OUR TOTAL-GAMES MODEL: fit 2016-2022, judged on 2023-2026  [('CH',)]
+
+  36058 matches with both players' history (14401 train / 21657 test)
+
+  match games  over  said 73% -> 72.9% (n=13031) | said 77% -> 75.7% (n=5135) | said 81% -> 78.2% (n=211)
+  match games  under 
+  player games over  said 73% -> 73.0% (n=24835) | said 77% -> 79.6% (n=15289) | said 81% -> 88.2% (n=2386)
+  player games under said 72% -> 71.0% (n=7813) | said 77% -> 75.3% (n=4756) | said 82% -> 78.2% (n=868) | said 86% -> 83.9% (n=87)

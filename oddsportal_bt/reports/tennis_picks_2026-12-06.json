@@ -1,0 +1,34 @@
+[
+ {
+  "ko": "2026-12-06 17:00",
+  "lg": "WTA 125k Quito, Ecuador Women Singles",
+  "game": "Oz, Ipek v Semenistaja, Darja",
+  "market": "Semenistaja, Darja total games",
+  "stat": "away",
+  "pick": "Under 12.5",
+  "price": 1.51,
+  "book": 0.6138107416879796,
+  "model": 0.7287869140985868,
+  "mu": 10.241685032902412,
+  "eventId": "sr:match:77165236",
+  "marketId": "191",
+  "specifier": "total=12.5",
+  "outcomeId": "13"
+ },
+ {
+  "ko": "2026-12-06 15:00",
+  "lg": "WTA 125K Angers, France Women Singles",
+  "game": "Burel, Clara v Falei, Aliona",
+  "market": "Total games 24.5",
+  "stat": "tot",
+  "pick": "Under 24.5",
+  "price": 1.44,
+  "book": 0.6435643564356436,
+  "model": 0.7087118512142608,
+  "mu": 21.60526684821283,
+  "eventId": "sr:match:77155372",
+  "marketId": "189",
+  "specifier": "total=24.5",
+  "outcomeId": "13"
+ }
+]

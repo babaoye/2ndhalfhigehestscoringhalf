@@ -1,0 +1,37 @@
+# Secrets: never commit
+.env
+*.env
+
+# Retired material (kept locally only)
+_old/
+
+# Python
+__pycache__/
+*.pyc
+
+# Downloaded / generated data: too big for GitHub, back it up separately (see CLAUDE.md)
+*.db
+*.db-journal
+*.pkl
+*.gz
+oddsportal_bt/cache/
+oddsportal_bt/cache_fs/
+oddsportal_bt/cache_sr/
+oddsportal_bt/*_log.txt
+oddsportal_bt/all_leagues_done.txt
+oddsportal_bt/reports/hsh_games.csv
+oddsportal_bt/reports/market_scan.json
+tracking/fdata/
+tracking/footystats/
+tracking/tdata/
+tracking/cricket/
+tracking/nhl/
+tracking/nfl/
+tracking/archive/
+tracking/sportybet_archive/
+tracking/*_log.txt
+
+# Editor / tool runtime files
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+.github/modernize/

@@ -1,0 +1,27 @@
+22 upcoming games in the 14 tested leagues, now .. 2026-12-06
+      Sat 28 23:00 usa/nba                    Washington Wizards v Orlando Magic | 1st half 113.5: Over 49%->49% (toward Over 0%) | full game 219.5: Over 50%->51% (toward Over 1%)
+      Sun 29 00:00 usa/nba                    Charlotte Hornets v Brooklyn Nets | 1st half 110.5: Over 49%->49% (toward Over 0%) | full game 213.5: Over 50%->50% (toward Over 0%)
+watch Sun 29 02:00 usa/nba                    Chicago Bulls v Indiana Pacers | 1st half 114.5: Over 49%->49% (toward Over 0%) | full game 234.5: Over 53%->50% (toward Under 3%)
+        -> full game (watch, not yet at threshold) Under 234.5: SportyBet line not offered vs OP avg 1.89 [SportyBet sr:match:73719772]
+watch Sun 29 02:00 usa/nba                    Milwaukee Bucks v Oklahoma City Thunder | 1st half 117.5: Over 55%->51% (toward Under 4%) | full game 228.5: Over 49%->50% (toward Over 1%)
+        -> 1st half (watch, not yet at threshold) Under 117.5: SportyBet 1.95 vs OP avg 1.93 [SportyBet sr:match:73719774]
+      Sun 29 02:30 usa/nba                    Houston Rockets v Philadelphia 76ers | 1st half 112.5: Over 50%->51% (toward Over 1%) | full game 219.5: Over 53%->51% (toward Under 1%)
+      Thu 03 18:30 europe/euroleague          Anadolu Efes v Valencia | 1st half: no line | full game 179.5: Over 50%->50% (toward Over 0%)
+      Thu 03 18:45 europe/euroleague          Fenerbahce v Crvena Zvezda Meridianbet | 1st half: no line | full game 162.5: Over 50%->50% (toward Over 0%)
+      Thu 03 19:45 europe/euroleague          Hapoel Tel Aviv v Olimpia Milano | 1st half: no line | full game 173.5: Over 50%->50% (toward Over 0%)
+      Thu 03 20:00 europe/euroleague          Bayern v Paris | 1st half: no line | full game 180.5: Over 50%->50% (toward Over 0%)
+      Thu 03 20:45 europe/euroleague          Real Madrid v Barcelona | 1st half: no line | full game 181.5: Over 50%->50% (toward Over 0%)
+      Thu 03 21:00 europe/euroleague          Baskonia v Maccabi Tel Aviv | 1st half: no line | full game 175.5: Over 50%->50% (toward Over 0%)
+      Thu 03 21:00 europe/euroleague          Virtus Bologna v Partizan Mozzart Bet | 1st half: no line | full game 168.5: Over 50%->50% (toward Over 0%)
+      Fri 04 18:00 europe/euroleague          Besiktas v Panathinaikos | 1st half: no line | full game 167.5: Over 50%->50% (toward Over 0%)
+      Fri 04 19:00 europe/euroleague          Zalgiris Kaunas v Dubai | 1st half: no line | full game 174.5: Over 50%->50% (toward Over 0%)
+      Fri 04 20:15 europe/euroleague          Olympiacos v Lyon-Villeurbanne | 1st half: no line | full game 169.5: Over 50%->50% (toward Over 0%)
+      Sat 05 15:00 greece/basket-league       PAOK v Promitheas | 1st half: no line | full game: no line
+      Sat 05 16:00 greece/basket-league       AEK Athens v Kolossos Rhodes | 1st half: no line | full game: no line
+      Sat 05 16:00 greece/basket-league       Peristeri v AS Karditsas | 1st half: no line | full game: no line
+      Sat 05 16:00 greece/basket-league       Maroussi v Iraklis | 1st half: no line | full game: no line
+      Sat 05 16:30 greece/basket-league       Aris v Vikos | 1st half: no line | full game: no line
+      Sun 06 13:00 greece/basket-league       Mykonos v Panathinaikos | 1st half: no line | full game: no line
+      Sun 06 16:30 greece/basket-league       Doxa Lefkadas v Olympiacos | 1st half: no line | full game: no line
+
+Rules: UNDER = bet the Under at a price >= OP avg. 'watch' = moving, recheck nearer tip-off. Never the Over on a dropped line.

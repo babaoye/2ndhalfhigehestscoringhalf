@@ -1,0 +1,16 @@
+2026-11-13: 224 fixtures, 13 with odds in backtested competitions
+2026-11-14: 1041 fixtures, 41 with odds in backtested competitions
+
+6 favourites at 70-90% (sharp) in backtested competitions
+
+  OK   Fri 13 20:45 Nations League | Serbia v Germany -> Germany (75% Pinnacle, avg 1.29 over 10 books) | SportyBet Serbia v Germany [International - UEFA Nations League] @ 1.29
+  OK   Fri 13 20:45 Nations League | Slovakia v Faroe Islands -> Slovakia (70% Pinnacle, avg 1.35 over 10 books) | SportyBet Slovakia v Faroe Islands [International - UEFA Nations League] @ 1.39
+  SKIP Fri 13 20:45 Nations League | Liechtenstein v Azerbaijan -> Azerbaijan (75% Pinnacle, avg 1.26 over 10 books) | SportyBet Liechtenstein v Azerbaijan [International - UEFA Nations League] @ 1.22 (below average: no edge)
+  OK   Fri 13 20:45 Nations League | Scotland v FYR Macedonia -> Scotland (81% Pinnacle, avg 1.19 over 10 books) | SportyBet Scotland v North Macedonia [International - UEFA Nations League] @ 1.20
+  OK   Fri 13 21:00 Copa del Rey | Salamanca UDS v Celta Vigo -> Celta Vigo (75% Pinnacle, avg 1.23 over 8 books) | SportyBet Salamanca CF UDS v Celta [Spain - Copa del Rey] @ 1.23
+  NOT ON SPORTYBET  Sat 14 18:00 Nations League | Norway v Wales -> Norway (78% Pinnacle, avg 1.22 over 10 books)
+  already booked earlier: Serbia v Germany -> Germany
+  already booked earlier: Scotland v North Macedonia -> Scotland
+  already booked earlier: Salamanca CF UDS v Celta -> Celta
+
+1 new legs pass

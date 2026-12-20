@@ -1,0 +1,122 @@
+# SportyBet markets we have not tested yet: the plan to grow Tier 1
+
+Built 20 Dec 2026 from a live catalogue of SportyBet markets (`oddsportal_bt/reports/sporty_market_catalogue.json`,
+4 sample events per sport). SportyBet currently offers:
+
+| Sport | Upcoming events | Distinct markets seen | Tested by us |
+|---|---|---|---|
+| Football | 898 | 365 | about 40 market types (see TESTED_MARKETS.md) |
+| Hockey | 155 | 35 | totals, periods, GG, handicap, double chance, favourites |
+| Tennis | 92 | 56 | games, 1st set, to win a set, total sets, favourites |
+| Basketball | 277 | 137 | totals, favourites: **failed** |
+| American football | 63 | 239 | none |
+| Cricket | 55 | 332 | none |
+| Volleyball | 104 | 36 | none |
+| Table tennis | 116 | 3 | none (winner only) |
+| Handball | 45 | 20 | none |
+| Darts | 32 | 31 | none |
+| Rugby | 26 | 52 | none |
+| Boxing / MMA | 26 / 12 | 3 | none (winner only) |
+
+**The Tier 1 rule doesn't change for new markets.** A market type joins Tier 1 only after a backtest of at least 200 games
+(ideally thousands) where it wins at least 82% on seasons held back from fitting. Anything less is Tier 2 or below.
+
+---
+
+## Where all the data goes
+
+All paths are relative to the project folder `2ndhalfhigehestscoringhalf/`.
+
+**Rules:**
+- Every source gets its own folder under `tracking/`.
+- Keep the files exactly as downloaded: original names, no editing, no renaming.
+- Never put scripts inside a data folder.
+- Anything you download by hand goes straight into its folder below. **Don't leave it in Downloads.**
+
+### Already on disk
+
+| Data | Folder / file | Filled by |
+|---|---|---|
+| football-data.co.uk CSVs (22 leagues, 2019–2026) | `tracking/fdata/` | script (curl) |
+| FootyStats Match CSVs (22 leagues × 5 seasons) | `tracking/footystats/csv/` | you, by hand; checklist in `tracking/footystats/DOWNLOAD_LIST.md` |
+| FootyStats EPL API JSON (free key) | `tracking/footystats/` | script |
+| Tennis ATP and WTA xlsx (tennis-data.co.uk) | `tracking/tdata/` | script |
+| Tennis Challenger CSVs (TennisMyLife) | `tracking/tdata/tml/` | script |
+| OddsPortal results and odds: hockey, basketball, football | `oddsportal_bt/op_backtest.db` (one SQLite database) | `oddsportal_bt/collect.py` |
+| Sportradar match stats (cache) | `oddsportal_bt/cache_sr/` | `fb_stats_picks.py`, `gap_picks.py` (automatic) |
+| SportyBet market catalogue (first sample) | `oddsportal_bt/reports/sporty_market_catalogue.json` | script |
+| **SportyBet market census**: every market by sport, with lines, short prices, data needed and our status | **`tracking/SPORTYBET_MARKETS.md`** (raw data in `oddsportal_bt/reports/sporty_census.json`) | `oddsportal_bt/sporty_census.py`, re-run monthly |
+| **SportyBet price archive**: every market and price, a few hours before kick-off | **`tracking/sportybet_archive/YYYY-MM-DD/HHMM_<sport>.jsonl.gz`** | `oddsportal_bt/sporty_archive.py`, twice a day |
+| Our own picks and results | `tracking/picks_log.csv` | `tracking/track.py` |
+| Backtest results (calibration) | `oddsportal_bt/reports/*_calib.json` | the backtest scripts |
+
+### New sources: where they go and status (checked 20 Dec 02:50)
+
+| # | Data | Folder | Status |
+|---|---|---|---|
+| B1/B2 | **Flashscore** match stats: goal kicks, throw-ins, offsides, 1H/2H corners, shots, saves, xG | `oddsportal_bt/flashscore.db`, with the raw cache in `oddsportal_bt/cache_fs/` | **Downloading** (`flashscore_client.py collect-batch1`) |
+| B1 | Sportradar match timelines (backup source, last 12 months only) | `tracking/sportradar/timelines/` | Not started |
+| B3 | Understat xG and shots | `tracking/understat/` | Not started (Flashscore xG may cover it) |
+| B4 | NHL API boxscores and player stats, 2023/24–2025/26 | `tracking/nhl/` (`nhl_boxscores.db` + `cache_boxscores/`) | **Downloading** (`collect_nhl_boxscores.py`) |
+| B5 | MoneyPuck shot CSVs | `tracking/moneypuck/` | Not started |
+| B6 | Cricsheet ball-by-ball (BBL, BPL, CPL, Hundred, IPL…) | `tracking/cricket/` (zips in `zips/`, parsed into `cricket.db`) | **Downloaded**: 12,804 matches, 25,586 innings (IPL, BBL, T20I, ODI, PSL, CPL, BPL, Hundred). Tested and wired (see TESTED_MARKETS.md). Only "both teams to score X" (T20) passes on SportyBet-priced markets, and it is mainly an IPL market |
+| B7 | nflverse games and player stats 2019–2024 | `tracking/nfl/` | **Downloaded** (12 MB) |
+| B8 | OddsPortal volleyball | `oddsportal_bt/op_backtest.db` (sport = volleyball) | **Downloaded and tested**: 3,872 matches (see TESTED_MARKETS.md) |
+| B9 | OddsPortal handball | `oddsportal_bt/op_backtest.db` (sport = handball) | **Downloaded and tested**: 3,802 matches (see TESTED_MARKETS.md) |
+| B10 | OddsPortal rugby union | `oddsportal_bt/op_backtest.db` (sport = rugby-union) | **Downloaded and tested**: 1,071 matches, 4 competitions; the United Rugby Championship has no archive (see TESTED_MARKETS.md) |
+| B11 | Darts match stats | `tracking/darts/` | Not started |
+| B12 | TennisMyLife serve stats | `tracking/tdata/tml/` | Not started |
+
+**Results always go to the same places:**
+- Backtest results: `oddsportal_bt/reports/<name>_calib.json`
+- Written summaries: `tracking/TESTED_MARKETS.md`
+
+---
+
+## A. Done on 20 Dec 2026: every market we could test from data on disk
+
+Results are in **`tracking/TESTED_MARKETS.md`** (script `oddsportal_bt/gaps_backtest.py`).
+
+Still open from this section:
+- An xG filter on the goal legs (FootyStats `team_a_xg`). It sharpens existing legs rather than adding a new market.
+- Tennis set and game handicaps.
+- Hockey "period with most goals" and 1X2 & Over/Under combos.
+
+---
+
+## B. Data from FREE sources: needs a collector or download
+
+| # | Sport and markets | Free source | Access | What's in it | Effort |
+|---|---|---|---|---|---|
+| B1 | **Football: goal kicks, throw-ins, offsides, 1st-half corners, 1H shots, saves, sending off, penalty awarded, last corner, corner range** | Sportradar gismo `match_timeline/{id}` (already used in `live_sr.py`) | No login | Every event with its minute, for the last ~12 months only | Build a collector now, plus a daily archiver so history keeps growing |
+| B2 | Football: saves, tackles, posts and crossbars, shots outside the box, player shots, player fouls, player to be carded | Sportradar gismo `match_detailsextended` and lineups | No login | Team totals per match; player stats in top leagues | Medium |
+| B3 | Football: xG and shot maps for the top 6 leagues | Understat.com | No login, JSON in the page | 2014 → now | Small (offered earlier) |
+| B4 | **NHL: player shots on goal, player saves, player points and assists, period totals** | NHL official API `api-web.nhle.com` | No login | Every game and boxscore since the 1990s | Small to medium |
+| B5 | NHL shot data, extra | MoneyPuck.com downloads | Free CSV | Shots and xG since 2008 | Small |
+| B6 | **Cricket: team innings total, total fours and sixes, extras, run outs, top batter/bowler, player runs** (332 markets on SportyBet) | Cricsheet.org | Free ball-by-ball JSON/CSV | Every BBL, IPL, international and county match, about 20k | Medium (new model) |
+| B7 | **American football: player passing, rushing and receiving yards, receptions, team totals, quarter totals** (239 markets) | nflverse (GitHub releases) | Free CSV/parquet | Play-by-play and player stats since 1999 | Medium (new model) |
+| B8 | Volleyball: total points, set total points, total sets, "will there be a 5th set", team to win a set | OddsPortal results (our collector already works there) | No login | Set scores for each match | Small: add a `volleyball` preset to `leagues.json` |
+| B9 | Handball: total goals, team totals, 1st half Over/Under | OddsPortal results | No login | FT and HT scores | Small: same collector |
+| B10 | Rugby: total points, team totals, half totals, winning margin | OddsPortal results | No login | FT and HT scores | Small: same collector |
+| B11 | Darts: total 180s, player 180s, most 180s, highest checkout, total sets/legs | dartsdatabase.co.uk (verify access) | No login | Match stats with 180s and checkouts for PDC events | Medium |
+| B12 | Tennis: aces, double faults, break points (no SportyBet market seen yet, but they sharpen game totals) | TennisMyLife (already downloaded) | Free CSV | Serve stats for each match | Small |
+| B13 | Table tennis, boxing, MMA | — | — | SportyBet offers only the winner market, so these are favourite-only | Skip unless favourites show an edge |
+
+**Not recommended:**
+- **Basketball:** it already failed out of sample on totals and favourites. Player props would need NBA data, and the pricing is sharp.
+- **Correct score, goalscorer, HT/FT and combo markets:** too unlikely to ever reach 82%.
+
+---
+
+## C. Order to work through next
+
+0. **Check SportyBet first.** Before modelling any sport or market, look it up in `SPORTYBET_MARKETS.md`. Only markets with short prices (1.15–1.45) can give Tier 1 legs. Single 50/50 lines can't.
+
+1. **Wire the hockey and tennis passes.** The football passes are live in `gap_picks.py`; see TESTED_MARKETS.md.
+2. **B8–B10:** tested on 20 Dec (see TESTED_MARKETS.md). Not wired: SportyBet offers only 50/50 lines there, and the odds-based results look in-play-contaminated (see TESTED_MARKETS.md).
+3. **B1:** the Sportradar timeline collector, which unlocks goal kicks, throw-ins, offsides and 1st-half corners. Start the daily archiver at once.
+4. **B4:** NHL player shots and saves.
+5. **B6 and B7:** cricket and American football, which need new models.
+
+Each step ends the same way: write `reports/<name>_calib.json` and add the type to the BIG set in `tiers.py` only if it
+passes the rule above, with league-level weak cells capped at Tier 2.

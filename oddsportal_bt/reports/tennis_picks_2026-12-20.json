@@ -1,0 +1,53 @@
+[
+ {
+  "ko": "2026-12-20 15:00",
+  "lg": "ATP Challenger Blumenau, Brazil Men Singles",
+  "game": "Roca Batalla, Oriol v Kicker, Nicolas",
+  "market": "Total games 25.5",
+  "stat": "tot",
+  "pick": "Under 25.5",
+  "price": 1.49,
+  "book": 0.6218274111675127,
+  "model": 0.7548343573146621,
+  "raw": 0.7400421126513423,
+  "mu": 21.78024086559815,
+  "eventId": "sr:match:77651818",
+  "marketId": "189",
+  "specifier": "total=25.5",
+  "outcomeId": "13"
+ },
+ {
+  "ko": "2026-12-20 15:30",
+  "lg": "WTA 125K Limoges, France Women Singles",
+  "game": "Alexandrova, Ekaterina v Garland, Joanna",
+  "market": "Total games 25.5",
+  "stat": "tot",
+  "pick": "Under 25.5",
+  "price": 1.5,
+  "book": 0.6153846153846154,
+  "model": 0.7370430501130338,
+  "raw": 0.7311809089313914,
+  "mu": 22.098430692737935,
+  "eventId": "sr:match:77652226",
+  "marketId": "189",
+  "specifier": "total=25.5",
+  "outcomeId": "13"
+ },
+ {
+  "ko": "2026-12-20 11:00",
+  "lg": "ATP Challenger Guanzate, Italy Men Singles",
+  "game": "Gulin, Svyatoslav v Tabacco, Giorgio",
+  "market": "Total games 25.5",
+  "stat": "tot",
+  "pick": "Under 25.5",
+  "price": 1.48,
+  "book": 0.6281407035175879,
+  "model": 0.737747656338841,
+  "raw": 0.7315318476925776,
+  "mu": 22.09349115992629,
+  "eventId": "sr:match:77651784",
+  "marketId": "189",
+  "specifier": "total=25.5",
+  "outcomeId": "13"
+ }
+]

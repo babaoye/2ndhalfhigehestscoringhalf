@@ -1,0 +1,146 @@
+{
+ "tickets": {
+  "all": [
+   "L5L36W",
+   27.67
+  ],
+  "A": [
+   "MZT9KC",
+   5.02
+  ],
+  "B": [
+   "JRNKRZ",
+   5.51
+  ]
+ },
+ "legs": [
+  {
+   "ko": "2026-12-03 18:30",
+   "lg": "International - Euroleague",
+   "game": "Anadolu Efes SK v Valencia Basket",
+   "market": "1st half - Anadolu Efes SK Over/Under",
+   "pick": "Under 46.5",
+   "price": 1.55,
+   "book": 0.5974025974025974,
+   "model": 0.746798991427162,
+   "mu": 42.125,
+   "eventId": "sr:match:73263218",
+   "marketId": "69",
+   "specifier": "total=46.5",
+   "outcomeId": "13",
+   "now": 1.55
+  },
+  {
+   "ko": "2026-12-03 19:45",
+   "lg": "International - Euroleague",
+   "game": "Hapoel Tel-Aviv v Olimpia Milano",
+   "market": "1st half - Olimpia Milano Over/Under",
+   "pick": "Over 39.5",
+   "price": 1.52,
+   "book": 0.6265356265356266,
+   "model": 0.7400235127092017,
+   "mu": 44.083333333333336,
+   "eventId": "sr:match:73263222",
+   "marketId": "70",
+   "specifier": "total=39.5",
+   "outcomeId": "12",
+   "now": 1.51
+  },
+  {
+   "ko": "2026-12-03 20:00",
+   "lg": "International - Euroleague",
+   "game": "Bayern Munich v Paris Basketball",
+   "market": "Over/Under (incl. overtime) 192.5",
+   "pick": "Under 192.5",
+   "price": 1.5,
+   "book": 0.635036496350365,
+   "model": 0.7788563746814958,
+   "mu": 181.375,
+   "eventId": "sr:match:73263224",
+   "marketId": "225",
+   "specifier": "total=192.5",
+   "outcomeId": "13",
+   "now": 1.5
+  },
+  {
+   "ko": "2026-12-03 20:45",
+   "lg": "International - Euroleague",
+   "game": "Real Madrid v FC Barcelona",
+   "market": "Over/Under (incl. overtime) 174.5",
+   "pick": "Over 174.5",
+   "price": 1.43,
+   "book": 0.6537530266343825,
+   "model": 0.7662054383096493,
+   "mu": 185.125,
+   "eventId": "sr:match:73263226",
+   "marketId": "225",
+   "specifier": "total=174.5",
+   "outcomeId": "12",
+   "now": 1.43
+  },
+  {
+   "ko": "2026-12-03 21:00",
+   "lg": "International - Euroleague",
+   "game": "Baskonia Vitoria-Gasteiz v Maccabi Tel-Aviv",
+   "market": "1st Half - Over/Under",
+   "pick": "Under 92.5",
+   "price": 1.39,
+   "book": 0.683371298405467,
+   "model": 0.7057434539520029,
+   "mu": 86.875,
+   "eventId": "sr:match:73263234",
+   "marketId": "68",
+   "specifier": "total=92.5",
+   "outcomeId": "13",
+   "now": 1.39
+  },
+  {
+   "ko": "2026-12-05 11:00",
+   "lg": "Turkiye - Super Lig",
+   "game": "Esenler Erokspor v Karsiyaka Basket",
+   "market": "Karsiyaka Basket Over/Under (incl. overtime) 78.5",
+   "pick": "Over 78.5",
+   "price": 1.6,
+   "book": 0.5949367088607596,
+   "model": 0.7234113767503579,
+   "mu": 83.27380952380952,
+   "eventId": "sr:match:73495568",
+   "marketId": "228",
+   "specifier": "total=78.5",
+   "outcomeId": "12",
+   "now": 1.6
+  },
+  {
+   "ko": "2026-12-05 18:30",
+   "lg": "France - LNB Elite",
+   "game": "Le Mans Sarthe Basket v Roanne Chorale",
+   "market": "Roanne Chorale Over/Under (incl. overtime) 85.5",
+   "pick": "Under 85.5",
+   "price": 1.62,
+   "book": 0.5813953488372092,
+   "model": 0.726143436468698,
+   "mu": 80.69047619047619,
+   "eventId": "sr:match:74295774",
+   "marketId": "228",
+   "specifier": "total=85.5",
+   "outcomeId": "13",
+   "now": 1.62
+  },
+  {
+   "ko": "2026-12-06 16:00",
+   "lg": "Italy - Serie A",
+   "game": "Pallacanestro Cantu v Pallacanestro Varese",
+   "market": "1st half - Pallacanestro Cantu Over/Under",
+   "pick": "Under 44.5",
+   "price": 1.53,
+   "book": 0.625,
+   "model": 0.7494395932083456,
+   "mu": 40.8,
+   "eventId": "sr:match:73432198",
+   "marketId": "69",
+   "specifier": "total=44.5",
+   "outcomeId": "13",
+   "now": 1.53
+  }
+ ]
+}

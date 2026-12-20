@@ -1,0 +1,62 @@
+[
+ {
+  "ko": "2026-12-06 17:30",
+  "lg": "Italy - Serie A",
+  "game": "Olimpia Milano v Basket Scafati 1969",
+  "market": "1st half - Basket Scafati 1969 Over/Under",
+  "pick": "Over 35.5",
+  "price": 1.49,
+  "book": 0.6400966183574879,
+  "model": 0.7894815802860997,
+  "mu": 41.79166666666667,
+  "eventId": "sr:match:73432188",
+  "marketId": "70",
+  "specifier": "total=35.5",
+  "outcomeId": "12"
+ },
+ {
+  "ko": "2026-12-06 18:00",
+  "lg": "Spain - Primera FEB",
+  "game": "San Sebastian Gipuzkoa BC v Caja 87 Baloncesto",
+  "market": "1st Half - Over/Under",
+  "pick": "Over 75.5",
+  "price": 1.57,
+  "book": 0.5943152454780362,
+  "model": 0.7050435588255874,
+  "mu": 81.6190476190476,
+  "eventId": "sr:match:73575336",
+  "marketId": "68",
+  "specifier": "total=75.5",
+  "outcomeId": "12"
+ },
+ {
+  "ko": "2026-12-06 21:30",
+  "lg": "USA - NBA",
+  "game": "Houston Rockets v Phoenix Suns",
+  "market": "1st Half - Over/Under",
+  "pick": "Under 118.5",
+  "price": 1.47,
+  "book": 0.6474820143884892,
+  "model": 0.7903869373716077,
+  "mu": 111.125,
+  "eventId": "sr:match:77265440",
+  "marketId": "68",
+  "specifier": "total=118.5",
+  "outcomeId": "13"
+ },
+ {
+  "ko": "2026-12-07 01:00",
+  "lg": "Argentina - LNB",
+  "game": "Quimsa Santiogo Del Estero v CA San Lorenzo de Almagro",
+  "market": "Quimsa Santiogo Del Estero Over/Under (incl. overtime) 88.5",
+  "pick": "Under 88.5",
+  "price": 1.56,
+  "book": 0.5958549222797928,
+  "model": 0.7399257291569933,
+  "mu": 81.28571428571428,
+  "eventId": "sr:match:75910048",
+  "marketId": "227",
+  "specifier": "total=88.5",
+  "outcomeId": "13"
+ }
+]

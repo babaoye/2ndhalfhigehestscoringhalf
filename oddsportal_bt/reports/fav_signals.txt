@@ -1,0 +1,20 @@
+rule favourites with open+close odds: 1902
+  ALL                                            n= 1902 won 81.2% vs exp 77.0%  edge +4.2%  ROI +1.5%
+-- price movement open->close (fair chance)
+  drifted 1-4 pts                                n=   93 won 87.1% vs exp 76.6%  edge +10.5%  ROI +9.3%
+  no move                                        n=  188 won 82.4% vs exp 77.1%  edge +5.4%  ROI +3.0%
+  shortened 1-4 pts                              n=  477 won 80.9% vs exp 76.6%  edge +4.3%  ROI +1.6%
+  shortened >4 pts (money ON fav)                n= 1113 won 80.9% vs exp 77.2%  edge +3.6%  ROI +0.8%
+-- home vs away favourite
+  home favourite                                 n= 1531 won 81.1% vs exp 77.3%  edge +3.8%  ROI +0.9%
+  away favourite                                 n=  371 won 81.4% vs exp 75.6%  edge +5.8%  ROI +3.8%
+-- chance band
+  70%-75%                                        n=  809 won 75.8% vs exp 72.4%  edge +3.4%  ROI +0.6%
+  75%-80%                                        n=  579 won 82.7% vs exp 77.5%  edge +5.3%  ROI +2.8%
+  80%-85%                                        n=  347 won 86.2% vs exp 82.2%  edge +4.0%  ROI +1.0%
+  85%-90%                                        n=  167 won 91.6% vs exp 86.9%  edge +4.7%  ROI +1.7%
+-- shortened >2 pts, by season
+  shortened>2 2023/2024                          n=  434 won 81.3% vs exp 77.4%  edge +3.9%  ROI +1.8%
+  shortened>2 2024/2025                          n=  441 won 82.5% vs exp 77.8%  edge +4.7%  ROI +2.8%
+  shortened>2 2025/2026                          n=  350 won 74.3% vs exp 76.1%  edge -1.8%  ROI -7.0%
+  shortened>2 2026/2027                          n=  160 won 86.2% vs exp 77.8%  edge +8.5%  ROI +5.5%

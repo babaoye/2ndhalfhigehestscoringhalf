@@ -1,0 +1,158 @@
+missing booked_today_2026-12-19.json [Errno 2] No such file or directory: 'reports/booked_today_2026-12-19.json'
+140 candidate legs, 119 distinct games
+price gone/too low: Racing 92 v Rugby Club Vannes
+price gone/too low: Northampton Saints v Exeter RC Chiefs
+vet FAIL best=Kiekko-Pojat v KeuPa NS | Kiekko-Espoo v HPK Hameenlinna
+{'jackpot': ('L1WD6A', 304426.57, 33), 'all': ('MV2S9S', 1.4232377890346518e+16, 116), 'top15': ('M4LLNY', 1310.72, 15), 'top22': ('RFFNE8', 19006.11, 22)}
+33 legs, odds 304,427 | 500 stake -> 152,213,284 before bonus | chance all win: our models 1 in 417, SportyBet prices 1 in 304,427
+ 1 12-19 11:00 BKPTS   Korfez Basket v Bursaspor              | Korfez Basket Over/Under (incl Under 88.5       @1.62 p 82% | OK Basketbol Süper Ligi
+ 2 12-19 12:30 BKPTS   Arka Gdynia v Wilki Morskie Szczecin   | Arka Gdynia Over/Under (incl.  Under 87.5       @1.63 p 82% | OK Energa Basket Liga
+ 3 12-19 13:30 BKPTS   Petkim Spor Aliaga v Karsiyaka Basket  | Petkim Spor Aliaga Over/Under  Under 88.5       @1.63 p 82% | OK Basketbol Süper Ligi
+ 4 12-19 14:00 FBSTATS Sevilla v Racing Santander             | 1st Half Home Team Total Booki Under 1.5        @1.30 p 85% | OK La Liga
+ 5 12-19 15:00 BKPTS   Legia Warszawa v Twarde Pierniki Torun | Legia Warszawa Over/Under (inc Under 88.5       @1.65 p 82% | OK Energa Basket Liga
+ 6 12-19 15:30 FBSTATS Mainz v Cologne                        | Mainz Over/Under               Under 2.5        @1.35 p 85% | OK Bundesliga
+ 7 12-19 16:00 BKPTS   Pyrinto Tampere v Kataja Basket Joensu | Kataja Basket Joensuu Over/Und Over 79.5        @1.58 p 82% | OK Korisliiga
+ 8 12-19 16:00 FBSTATS St Mirren FC v Falkirk FC              | St Mirren FC Over/Under        Under 2.5        @1.22 p 89% | OK Premiership
+ 9 12-19 16:00 FBSTATS Volos NPS v APO Levadiakos FC          | Away Team Total Corners        Over 3.5         @1.40 p 80% | OK Super League 1
+10 12-19 16:30 FBSTATS Excelsior Rotterdam v Alkmaar          | 1st half - Alkmaar Over/Under  Under 1.5        @1.21 p 88% | OK Eredivisie
+11 12-19 17:00 BKPTS   Budapesti Honved SE v SZTE-Szedeak     | SZTE-Szedeak Over/Under (incl. Over 78.5        @1.53 p 82% | OK NB I A
+12 12-19 17:00 BKPTS   Keila KK v Vef Riga                    | Keila KK Over/Under (incl. ove Over 71.5        @1.53 p 82% | OK Latvia-Estonian Leagu
+13 12-19 18:00 BKPTS   BK Decin v BK Hradec Kralove           | BK Decin Over/Under (incl. ove Under 93.5       @1.58 p 82% | OK NBL
+14 12-19 18:00 FBSTATS FC Botosani v Fotbal Club FCSB         | Offsides Over/Under            Under 5.5        @1.25 p 86% | OK Liga I
+15 12-19 18:30 FBSTATS Osasuna v Villarreal                   | 1st Half Home Team Total Booki Under 1.5        @1.36 p 83% | OK La Liga
+16 12-19 18:30 FBSTATS Asteras Tripolis v PAOK                | Home Team Offsides Over/Under  Under 2.5        @1.34 p 83% | OK Super League 1
+17 12-19 19:00 BKPTS   Club Ourense Baloncesto Sad v Albacete | Albacete Basket Over/Under (in Over 72.5        @1.58 p 82% | OK Primera FEB
+18 12-19 19:00 BKPTS   BC Prievidza v BK Iskra Svit           | BK Iskra Svit Over/Under (incl Over 72.5        @1.51 p 82% | OK Extraliga
+19 12-19 20:30 BKPTS   Pallacanestro Cantu v Aquila Basket Tr | Aquila Basket Trento Over/Unde Over 82.5        @1.60 p 82% | OK Lega A
+20 12-19 20:30 BKPTS   Leuven Bears v Cb Liege                | Leuven Bears Over/Under (incl. Under 84.5       @1.58 p 82% | OK BNXT League
+21 12-19 20:30 BKPTS   Kangoeroes Basket Mechelen v Spirou Ch | Spirou Charleroi Over/Under (i Over 80.5        @1.51 p 82% | OK BNXT League
+22 12-19 20:30 FBSTATS Basel v FC Zurich                      | Basel Over/Under               Under 2.5        @1.27 p 85% | OK Super League
+23 12-19 21:00 BKPTS   Caxias Do Sul v Sao Jose dos Campos    | Sao Jose dos Campos Over/Under Over 72.5        @1.56 p 82% | OK NBB
+24 12-19 21:00 FBSTATS Barcelona v Real Sociedad              | Barcelona Over/Under           Under 4.5        @1.33 p 84% | OK La Liga
+25 12-20 09:00 FBSTATS Adelaide United FC v Newcastle United  | Newcastle United Jets Over/Und Under 2.5        @1.27 p 85% | OK A-League
+26 12-20 12:30 BKPTS   Granada v Menorca Basquet              | Granada Over/Under (incl. over Under 81.5       @1.62 p 82% | OK Primera FEB
+27 12-20 15:00 BKPTS   Baskets Bonn v Skyliners Frankfurt     | Skyliners Frankfurt Over/Under Over 78.5        @1.61 p 82% | OK BBL
+28 12-20 15:00 BKPTS   Sesi/Franca BC SP v Fortaleza Basquete | Sesi/Franca BC SP Over/Under ( Under 91.5       @1.58 p 82% | OK NBB
+29 12-20 16:30 BKPTS   ASVEL Lyon-Villeurbanne v Nanterre 92  | Nanterre 92 Over/Under (incl.  Over 85.5        @1.63 p 82% | OK LNB
+30 12-20 17:00 BKPTS   Bilbao Basket v FC Barcelona           | FC Barcelona Over/Under (incl. Under 93.5       @1.67 p 82% | OK ACB
+31 12-20 19:30 BKPTS   Pallacanestro Reggiana v Virtus Bologn | Virtus Bologna Over/Under (inc Under 92.5       @1.65 p 82% | OK Lega A
+32 12-20 19:30 FBSTATS Schalke v Borussia M´gladbach          | Schalke Over/Under             Under 2.5        @1.29 p 87% | OK Bundesliga
+33 12-20 20:00 FBSTATS PSV Eindhoven v PEC Zwolle             | 1st half - PSV Eindhoven Over/ Under 2.5        @1.22 p 90% | OK Eredivisie
+
+ALL 116 qualifying legs, odds 14,232,377,890,346,518, real-record chance 1 in 309,146,881,004
+ 1 12-19 11:00 BKPTS   Korfez Basket v Bursaspor              | Korfez Basket Over/Under (incl Under 88.5       @1.62 p 82% *JP
+ 2 12-19 11:30 FBSTATS Konyaspor v Eyupspor                   | 1st half - Konyaspor Over/Unde Under 1.5        @1.30 p 80%
+ 3 12-19 12:10 TENNIS  Tabacco, Giorgio v Debru, Gabriel      | Total games 25.5               Under 25.5       @1.47 p 75%
+ 4 12-19 12:30 BKPTS   Arka Gdynia v Wilki Morskie Szczecin   | Arka Gdynia Over/Under (incl.  Under 87.5       @1.63 p 82% *JP
+ 5 12-19 13:00 BKPTS   TED Ankara Kolejliler v Gaziantep Bask | TED Ankara Kolejliler Over/Und Over 68.5        @1.50 p 82%
+ 6 12-19 13:00 FBSTATS Karlsruher SC v Dynamo Dresden         | 1st Half Home Team Corners     Under 3.5        @1.34 p 80%
+ 7 12-19 13:20 TENNIS  Travaglia, Stefano v Gulin, Svyatoslav | Total games 25.5               Under 25.5       @1.51 p 75%
+ 8 12-19 13:30 BKPTS   Petkim Spor Aliaga v Karsiyaka Basket  | Petkim Spor Aliaga Over/Under  Under 88.5       @1.63 p 82% *JP
+ 9 12-19 13:30 FBSTATS Bristol City v Cardiff City            | 1st Half Away Team Total Booki Under 1.5        @1.26 p 84%
+10 12-19 13:30 FBSTATS Brentford v Newcastle                  | Away Team Offsides Over/Under  Under 2.5        @1.30 p 80%
+11 12-19 13:30 FBSTATS Millwall FC v Charlton Athletic        | 1st Half Home Team Corners     Under 4.5        @1.21 p 80%
+12 12-19 14:00 FBSTATS Sevilla v Racing Santander             | 1st Half Home Team Total Booki Under 1.5        @1.30 p 85% *JP
+13 12-19 14:00 FBSTATS CE Sabadell FC v Las Palmas            | CE Sabadell FC Over/Under      Under 2.5        @1.21 p 85%
+14 12-19 14:00 FBSTATS Istanbul BB v Erzurumspor FK           | 1st Half Home Team Corners     Over 1.5         @1.30 p 78%
+15 12-19 14:30 RUGBY   Lyon Ou v RC Toulonnais                | Over/Under                     Under 58.5       @1.44 p 74%
+16 12-19 15:00 BKPTS   Legia Warszawa v Twarde Pierniki Torun | Legia Warszawa Over/Under (inc Under 88.5       @1.65 p 82% *JP
+17 12-19 15:00 RUGBY   Stormers v Lions                       | Over/Under                     Under 59.5       @1.48 p 74%
+18 12-19 15:00 HOCKEY  Torpedo N. Novgorod v Lokomotiv Yarosl | Lokomotiv Yaroslavl Over/Under Under 3.5        @1.34 p 79%
+19 12-19 15:00 FBSTATS Juve Stabia v Mantova 1911             | Mantova 1911 Over/Under        Under 2.5        @1.23 p 82%
+20 12-19 15:00 HOCKEY  Shanghai Dragons v Spartak Moscow      | Spartak Moscow Over/Under      Under 4.5        @1.21 p 79%
+21 12-19 15:10 HOCKEY  HC Dinamo Minsk v CSKA Moscow          | CSKA Moscow Over/Under         Under 3.5        @1.39 p 79%
+22 12-19 15:30 FBSTATS Mainz v Cologne                        | Mainz Over/Under               Under 2.5        @1.35 p 85% *JP
+23 12-19 16:00 BKPTS   Pyrinto Tampere v Kataja Basket Joensu | Kataja Basket Joensuu Over/Und Over 79.5        @1.58 p 82% *JP
+24 12-19 16:00 FBSTATS St Mirren FC v Falkirk FC              | St Mirren FC Over/Under        Under 2.5        @1.22 p 89% *JP
+25 12-19 16:00 FBSTATS Volos NPS v APO Levadiakos FC          | Away Team Total Corners        Over 3.5         @1.40 p 80% *JP
+26 12-19 16:00 RUGBY   Gloucester Rugby v Saracens FC         | Over/Under                     Under 63.5       @1.44 p 75%
+27 12-19 16:00 FBSTATS Southampton v Blackburn Rovers         | Home Team Total Corners        Under 8.5        @1.32 p 80%
+28 12-19 16:00 HOCKEY  Vaasan Sport v Karpat Oulu             | Karpat Oulu Over/Under         Under 3.5        @1.37 p 78%
+29 12-19 16:00 HOCKEY  Gruner IL Oslo v Gjovik Mammuts        | Gjovik Mammuts Over/Under      Under 4.5        @1.44 p 74%
+30 12-19 16:00 HOCKEY  Lillehammer IK v Stavanger Oilers      | Stavanger Oilers Over/Under    Under 4.5        @1.39 p 76%
+31 12-19 16:00 HOCKEY  KalPa Hockey v Tappara Tampere         | Tappara Tampere Over/Under     Under 3.5        @1.43 p 74%
+32 12-19 16:00 HOCKEY  KooKoo v Pelicans Lahti                | KooKoo Over/Under              Under 3.5        @1.31 p 79%
+33 12-19 16:00 FBSTATS Motherwell FC v Dundee FC              | 1st Half Home Team Corners     Over 1.5         @1.29 p 80%
+34 12-19 16:00 FBSTATS Man City v Hull City                   | Away Team Total Corners        Over 1.5         @1.26 p 80%
+35 12-19 16:00 HOCKEY  HK Zemgale/Llu v HS Riga               | HK Zemgale/Llu Over/Under      Under 6.5        @1.30 p 77%
+36 12-19 16:00 FBSTATS Dundee United v Kilmarnock FC          | 1st Half Home Team Corners     Under 4.5        @1.22 p 80%
+37 12-19 16:00 HOCKEY  Kongsvinger IL v Lorenskog IK          | Kongsvinger IL Over/Under      Under 3.5        @1.21 p 79%
+38 12-19 16:10 TENNIS  Roca Batalla, Oriol v Guillen Meza, Al | Total games 23.5               Under 23.5       @1.55 p 72%
+39 12-19 16:30 FBSTATS Excelsior Rotterdam v Alkmaar          | 1st half - Alkmaar Over/Under  Under 1.5        @1.21 p 88% *JP
+40 12-19 16:35 RUGBY   Asm Clermont Auvergne v Montpellier He | Over/Under                     Under 58.5       @1.43 p 75%
+41 12-19 16:35 RUGBY   Bayonne v USA Perpignan                | Over/Under                     Under 61.5       @1.46 p 74%
+42 12-19 17:00 BKPTS   Budapesti Honved SE v SZTE-Szedeak     | SZTE-Szedeak Over/Under (incl. Over 78.5        @1.53 p 82% *JP
+43 12-19 17:00 BKPTS   Keila KK v Vef Riga                    | Keila KK Over/Under (incl. ove Over 71.5        @1.53 p 82% *JP
+44 12-19 17:00 TENNIS  Alves, Mateus v Hernandez, Alex        | Total games 25.5               Under 25.5       @1.50 p 75%
+45 12-19 17:00 HOCKEY  Milano HC v EC Graz 99Ers              | EC Graz 99Ers Over/Under       Under 4.5        @1.27 p 79%
+46 12-19 18:00 BKPTS   BK Decin v BK Hradec Kralove           | BK Decin Over/Under (incl. ove Under 93.5       @1.58 p 82% *JP
+47 12-19 18:00 FBSTATS FC Botosani v Fotbal Club FCSB         | Offsides Over/Under            Under 5.5        @1.25 p 86% *JP
+48 12-19 18:00 FBSTATS Lausanne-Sport v FC St. Gallen 1879    | FC St. Gallen 1879 Over/Under  Under 2.5        @1.31 p 81%
+49 12-19 18:00 HOCKEY  New Jersey Devils v Boston Bruins      | Boston Bruins Over/Under       Under 3.5        @1.34 p 79%
+50 12-19 18:00 HOCKEY  Malmo IF v Skelleftea AIK              | Over/Under                     Under 6.5        @1.29 p 79%
+51 12-19 18:30 FBSTATS Osasuna v Villarreal                   | 1st Half Home Team Total Booki Under 1.5        @1.36 p 83% *JP
+52 12-19 18:30 FBSTATS Asteras Tripolis v PAOK                | Home Team Offsides Over/Under  Under 2.5        @1.34 p 83% *JP
+53 12-19 18:30 RUGBY   Leinster v Glasgow Warriors            | Over/Under                     Under 54.5       @1.47 p 74%
+54 12-19 18:30 TENNIS  Garland, Joanna v Minnen, Greet        | Total games 24.5               Under 24.5       @1.48 p 71%
+55 12-19 18:30 HOCKEY  Frisk Asker v Vaalerenga IF Oslo       | Frisk Asker Over/Under         Under 3.5        @1.28 p 77%
+56 12-19 18:40 HOCKEY  Valenciennes v CS Villard-De-Lans      | CS Villard-De-Lans Over/Under  Under 3.5        @1.37 p 79%
+57 12-19 19:00 BKPTS   Club Ourense Baloncesto Sad v Albacete | Albacete Basket Over/Under (in Over 72.5        @1.58 p 82% *JP
+58 12-19 19:00 BKPTS   BC Prievidza v BK Iskra Svit           | BK Iskra Svit Over/Under (incl Over 72.5        @1.51 p 82% *JP
+59 12-19 19:00 HOCKEY  Florida Panthers v Calgary Flames      | Calgary Flames Over/Under      Under 3.5        @1.26 p 79%
+60 12-19 19:45 HOCKEY  HC Lausanne v HC Lugano                | HC Lausanne Over/Under         Under 3.5        @1.46 p 75%
+61 12-19 19:45 HOCKEY  EV Zug v SCL Tigers Langnau            | Over/Under                     Under 7.5        @1.30 p 79%
+62 12-19 19:45 HOCKEY  Geneve-Servette HC v HC Fribourg-Gotte | Over/Under                     Under 7.5        @1.22 p 79%
+63 12-19 20:00 HOCKEY  Fife Flyers v Guildford Flames         | Guildford Flames Over/Under    Under 3.5        @1.44 p 75%
+64 12-19 20:00 HOCKEY  Nottingham Panthers v Dundee Stars     | Dundee Stars Over/Under        Under 2.5        @1.34 p 74%
+65 12-19 20:00 HOCKEY  Meudon Hockey Club v CSG Strasbourg    | Meudon Hockey Club Over/Under  Under 4.5        @1.28 p 78%
+66 12-19 20:30 BKPTS   Pallacanestro Cantu v Aquila Basket Tr | Aquila Basket Trento Over/Unde Over 82.5        @1.60 p 82% *JP
+67 12-19 20:30 BKPTS   Leuven Bears v Cb Liege                | Leuven Bears Over/Under (incl. Under 84.5       @1.58 p 82% *JP
+68 12-19 20:30 BKPTS   Kangoeroes Basket Mechelen v Spirou Ch | Spirou Charleroi Over/Under (i Over 80.5        @1.51 p 82% *JP
+69 12-19 20:30 BKPTS   Basket Mestre 1958 v AS Pistoia Basket | Basket Mestre 1958 Over/Under  Under 78.5       @1.51 p 82%
+70 12-19 20:30 FBSTATS Basel v FC Zurich                      | Basel Over/Under               Under 2.5        @1.27 p 85% *JP
+71 12-19 20:30 HOCKEY  Morzine-Avoriaz v HC Cholet Dogs       | Morzine-Avoriaz Over/Under     Under 4.5        @1.28 p 79%
+72 12-19 20:30 HOCKEY  HC Gherdeina v EC Die Adler Kitzbuhel  | HC Gherdeina Over/Under        Under 4.5        @1.22 p 79%
+73 12-19 21:00 BKPTS   Caxias Do Sul v Sao Jose dos Campos    | Sao Jose dos Campos Over/Under Over 72.5        @1.56 p 82% *JP
+74 12-19 21:00 FBSTATS Barcelona v Real Sociedad              | Barcelona Over/Under           Under 4.5        @1.33 p 84% *JP
+75 12-19 21:00 FBSTATS FC Utrecht v SC Heerenveen             | 1st Half Home Team Corners     Under 3.5        @1.32 p 80%
+76 12-19 22:00 HOCKEY  Charlotte Checkers v Springfield Thund | Charlotte Checkers Over/Under  Under 3.5        @1.41 p 77%
+77 12-20 01:00 HOCKEY  Washington Capitals v St. Louis Blues  | Over/Under                     Under 7.5        @1.39 p 75%
+78 12-20 01:00 HOCKEY  Toronto Maple Leafs v Tampa Bay Lightn | Over/Under                     Under 7.5        @1.30 p 79%
+79 12-20 01:00 HOCKEY  Iowa Wild v Lehigh Valley Phantoms     | Lehigh Valley Phantoms Over/Un Under 3.5        @1.36 p 75%
+80 12-20 01:00 HOCKEY  Minnesota Wild v Montreal Canadiens    | Over/Under                     Under 7.5        @1.27 p 79%
+81 12-20 01:00 HOCKEY  Hershey Bears v Wilkes-Barre/Scranton  | Wilkes-Barre/Scranton Penguins Under 3.5        @1.27 p 77%
+82 12-20 01:05 HOCKEY  Providence Bruins v Hartford Wolf Pack | Hartford Wolf Pack Over/Under  Under 3.5        @1.25 p 79%
+83 12-20 02:00 HOCKEY  Texas Stars v Chicago Wolves           | Texas Stars Over/Under         Under 3.5        @1.36 p 77%
+84 12-20 03:00 HOCKEY  Henderson Silver Knights v Ontario Rei | Ontario Reign Over/Under       Under 3.5        @1.26 p 78%
+85 12-20 04:00 HOCKEY  Vancouver Canucks v San Jose Sharks    | San Jose Sharks Over/Under     Under 4.5        @1.40 p 74%
+86 12-20 09:00 FBSTATS Adelaide United FC v Newcastle United  | Newcastle United Jets Over/Und Under 2.5        @1.27 p 85% *JP
+87 12-20 12:15 FBSTATS NEC Nijmegen v ADO Den Haag            | Home Team Total Corners        Under 8.5        @1.32 p 80%
+88 12-20 12:30 BKPTS   Granada v Menorca Basquet              | Granada Over/Under (incl. over Under 81.5       @1.62 p 82% *JP
+89 12-20 13:00 FBSTATS Aberdeen v Celtic                      | Away Team Total Corners        Under 9.5        @1.23 p 80%
+90 12-20 13:00 HOCKEY  Toros Neftekamsk v CSK VVS Samara      | Toros Neftekamsk Over/Under    Under 4.5        @1.24 p 79%
+91 12-20 14:00 HOCKEY  Eisbaren Berlin v ERC Ingolstadt       | Eisbaren Berlin Over/Under     Under 4.5        @1.37 p 79%
+92 12-20 14:00 HOCKEY  Augsburger Panther v Fischtown Pinguin | Fischtown Pinguins Over/Under  Under 3.5        @1.37 p 75%
+93 12-20 14:00 FBSTATS Samsunspor v Gaziantep FK              | Away Team Total Corners        Over 2.5         @1.26 p 80%
+94 12-20 14:00 FBSTATS FC Vaduz v Lugano                      | 1st Half - Over/Under          Under 2.5        @1.24 p 80%
+95 12-20 14:30 FBSTATS Feyenoord v FC Twente Enschede         | 1st half - Feyenoord Rotterdam Under 1.5        @1.22 p 87%
+96 12-20 15:00 BKPTS   Baskets Bonn v Skyliners Frankfurt     | Skyliners Frankfurt Over/Under Over 78.5        @1.61 p 82% *JP
+97 12-20 15:00 BKPTS   Sesi/Franca BC SP v Fortaleza Basquete | Sesi/Franca BC SP Over/Under ( Under 91.5       @1.58 p 82% *JP
+98 12-20 15:00 BKPTS   Kortrijk Spurs  v Okapi Aalst          | Okapi Aalst Over/Under (incl.  Under 91.5       @1.53 p 82%
+99 12-20 15:00 FBSTATS US Catanzaro v SS Arezzo               | 1st Half Home Team Corners     Over 1.5         @1.38 p 78%
+100 12-20 15:00 HOCKEY  Ocelari Trinec v HC Kometa Brno        | Ocelari Trinec Over/Under      Under 4.5        @1.22 p 79%
+101 12-20 16:00 FBSTATS Olympiacos v Panaitolikos Agrinio      | Home Team Total Corners        Under 9.5        @1.38 p 80%
+102 12-20 16:00 FBSTATS St. Truidense VV v KV Kortrijk         | Home Team Total Corners        Under 8.5        @1.32 p 80%
+103 12-20 16:30 BKPTS   ASVEL Lyon-Villeurbanne v Nanterre 92  | Nanterre 92 Over/Under (incl.  Over 85.5        @1.63 p 82% *JP
+104 12-20 16:30 HOCKEY  Nuremberg Ice Tigers v Straubing Tiger | Over/Under                     Under 6.5        @1.45 p 76%
+105 12-20 16:30 FBSTATS Servette Geneva v Young Boys Bern      | 1st half - Young Boys Bern Ove Under 1.5        @1.21 p 81%
+106 12-20 17:00 BKPTS   Bilbao Basket v FC Barcelona           | FC Barcelona Over/Under (incl. Under 93.5       @1.67 p 82% *JP
+107 12-20 17:00 HOCKEY  HC Olomouc v HC Plzen                  | HC Plzen Over/Under            Under 3.5        @1.33 p 76%
+108 12-20 17:15 FBSTATS Palermo FC v Virtus Entella            | 1st Half Home Team Corners     Over 1.5         @1.33 p 80%
+109 12-20 17:30 BKPTS   USK Prague B v Slavoj BK Litomerice    | USK Prague B Over/Under (incl. Under 84.5       @1.55 p 82%
+110 12-20 18:00 BKPTS   San Sebastian Gipuzkoa BC v CB Zamora  | San Sebastian Gipuzkoa BC Over Under 84.5       @1.57 p 82%
+111 12-20 18:00 BKPTS   New Basket Brindisi v Juvecaserta 2021 | Juvecaserta 2021 Over/Under (i Over 71.5        @1.51 p 82%
+112 12-20 19:00 HOCKEY  Lowen Frankfurt v Grizzlys Wolfsburg   | Over/Under                     Under 6.5        @1.40 p 74%
+113 12-20 19:30 BKPTS   Pallacanestro Reggiana v Virtus Bologn | Virtus Bologna Over/Under (inc Under 92.5       @1.65 p 82% *JP
+114 12-20 19:30 FBSTATS Schalke v Borussia M´gladbach          | Schalke Over/Under             Under 2.5        @1.29 p 87% *JP
+115 12-20 20:00 FBSTATS PSV Eindhoven v PEC Zwolle             | 1st half - PSV Eindhoven Over/ Under 2.5        @1.22 p 90% *JP
+116 12-20 20:45 FBSTATS Atalanta v Napoli                      | Home Team Total Corners        Over 3.5         @1.33 p 80%

@@ -1,0 +1,12 @@
+[
+  {"name": "1H Over 0.5, bookies >= 70%", "sport": "football", "market": "OU_1H", "sel": "over", "line": 0.5, "min_prob": 0.70},
+  {"name": "2H Over 0.5, bookies >= 75%", "sport": "football", "market": "OU_2H", "sel": "over", "line": 0.5, "min_prob": 0.75},
+  {"name": "FT Over 1.5, bookies >= 70%", "sport": "football", "market": "OU_FT", "sel": "over", "line": 1.5, "min_prob": 0.70},
+  {"name": "FT Under 3.5, bookies >= 70%", "sport": "football", "market": "OU_FT", "sel": "under", "line": 3.5, "min_prob": 0.70},
+  {"name": "FT Under 4.5, bookies >= 70%", "sport": "football", "market": "OU_FT", "sel": "under", "line": 4.5, "min_prob": 0.70},
+  {"name": "Double chance most likely option (1X, 12 or X2) >= 75%", "sport": "football", "market": "DC_FT", "sel": "fav", "min_prob": 0.75},
+  {"name": "Home win, bookies 55-75%", "sport": "football", "market": "1X2_FT", "sel": "home", "min_prob": 0.55, "max_prob": 0.75},
+  {"name": "BTTS Yes, bookies >= 60%", "sport": "football", "market": "BTTS_FT", "sel": "yes", "min_prob": 0.60},
+  {"name": "Steam: Over 2.5 shortened >= 4 pts open->close", "sport": "football", "market": "OU_FT", "sel": "over", "line": 2.5, "move_min": 0.04},
+  {"name": "1xBet value vs consensus (edge >= 3%)", "sport": "football", "market": "1X2_FT", "sel": "all", "price": "bk:417", "min_edge": 0.03}
+]

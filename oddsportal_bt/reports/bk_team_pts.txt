@@ -1,0 +1,40 @@
+
+=== FULL GAME team points vs rebuilt line (14270 games). Need > 53.5% to profit at 1.87
+  HOME Over  49.1% (n=14105) | by season 24:48.0% 25:51.2% 26:48.2% 27:47.9%
+  HOME Under 50.9% (n=14105) | by season 24:52.0% 25:48.8% 26:51.8% 27:52.1%
+  AWAY Over  48.4% (n=14112) | by season 24:49.2% 25:47.9% 26:48.4% 27:47.9%
+  AWAY Under 51.6% (n=14112) | by season 24:50.8% 25:52.1% 26:51.6% 27:52.1%
+  -- by spread / favourite (best segments, n>=300)
+  54.6% n= 2112 HOME Under | home fav spread 0-4       seasons 56% 51% 55% 59%
+  53.8% n=  493 HOME Under | away fav spread 12-99     seasons 58% 50% 54% 54%
+  53.7% n= 1749 AWAY Under | away fav spread 4-8       seasons 51% 56% 53% 57%
+  53.6% n=  813 HOME Under | away fav spread 8-12      seasons 61% 50% 51% 50%
+  53.5% n=  492 AWAY Over | away fav spread 12-99      seasons 54% 52% 59% 35%
+  53.4% n= 2074 AWAY Under | home fav spread 8-12      seasons 55% 51% 52% 62%
+  -- by league (best, n>=300)
+  55.9% n=  626 champions-league AWAY Under            seasons 60% 56% 55% 49%
+  54.8% n=  630 super-league HOME Under                seasons 59% 51% 53% 66%
+  54.1% n=  645 eurocup HOME Under                     seasons 58% 55% 48% 57%
+  54.1% n=  777 super-lig AWAY Under                   seasons 49% 57% 58% 45%
+  54.0% n=  633 champions-league HOME Under            seasons 55% 52% 56% 51%
+  53.2% n=  528 nbl AWAY Under                         seasons 54% 53% 56% 47%
+
+=== 1ST HALF team points vs rebuilt line (13895 games). Need > 53.5% to profit at 1.87
+  HOME Over  50.7% (n=13692) | by season 24:51.4% 25:51.2% 26:50.5% 27:47.5%
+  HOME Under 49.3% (n=13692) | by season 24:48.6% 25:48.8% 26:49.5% 27:52.5%
+  AWAY Over  49.5% (n=13690) | by season 24:49.5% 25:49.9% 26:49.6% 27:48.0%
+  AWAY Under 50.5% (n=13690) | by season 24:50.5% 25:50.1% 26:50.4% 27:52.0%
+  -- by spread / favourite (best segments, n>=300)
+  54.3% n=  787 HOME Over | home fav spread 8-12       seasons 58% 52% 53% 53%
+  52.9% n= 3131 HOME Over | home fav spread 4-8        seasons 54% 56% 50% 49%
+  52.3% n= 3420 AWAY Under | away fav spread 0-4       seasons 52% 53% 52% 50%
+  51.7% n=  782 AWAY Over | home fav spread 8-12       seasons 55% 51% 51% 48%
+  51.6% n= 1181 AWAY Over | away fav spread 4-8        seasons 50% 51% 55% 46%
+  51.4% n= 1178 HOME Under | away fav spread 4-8       seasons 54% 50% 49% 53%
+  -- by league (best, n>=300)
+  55.6% n=  620 champions-league AWAY Under            seasons 60% 53% 55% 54%
+  55.0% n=  556 lkl HOME Over                          seasons 56% 58% 53% 47%
+  54.6% n=  864 lnb HOME Over                          seasons 51% 55% 59% 53%
+  54.5% n=  631 eurocup AWAY Over                      seasons 58% 50% 55% 57%
+  53.7% n=  626 super-league AWAY Over                 seasons 56% 53% 53% 44%
+  52.9% n=  771 lega-a HOME Over                       seasons 56% 51% 51% 60%

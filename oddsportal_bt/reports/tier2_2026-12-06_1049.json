@@ -1,0 +1,68 @@
+{
+ "legs": [
+  {
+   "ko": "2026-12-06 14:00",
+   "lg": "soccer_denmark_superliga",
+   "home": "FC Nordsjaelland",
+   "away": "Lyngby",
+   "side": "home",
+   "p": 0.711951143831461,
+   "src": "Pinnacle",
+   "avg": 1.322,
+   "nb": 40,
+   "game": "Nordsjaelland v Lyngby BK",
+   "pick": "Nordsjaelland",
+   "odds": 1.34,
+   "vet": "OK Superliga",
+   "sel": {
+    "eventId": "sr:match:71925120",
+    "marketId": "1",
+    "specifier": "",
+    "outcomeId": "1"
+   }
+  },
+  {
+   "ko": "2026-12-06 16:30",
+   "lg": "soccer_greece_super_league",
+   "home": "Panathinaikos",
+   "away": "Aris Thessaloniki",
+   "side": "home",
+   "p": 0.7093938242795896,
+   "src": "Pinnacle",
+   "avg": 1.3254285714285714,
+   "nb": 35,
+   "game": "Panathinaikos v Aris Thessaloniki",
+   "pick": "Panathinaikos",
+   "odds": 1.38,
+   "vet": "OK Super League 1",
+   "sel": {
+    "eventId": "sr:match:72936172",
+    "marketId": "1",
+    "specifier": "",
+    "outcomeId": "1"
+   }
+  },
+  {
+   "ko": "2026-12-06 17:00",
+   "lg": "soccer_turkey_super_league",
+   "home": "Trabzonspor",
+   "away": "\u00c7orum FK",
+   "side": "home",
+   "p": 0.7330733398331708,
+   "src": "Pinnacle",
+   "avg": 1.2954285714285714,
+   "nb": 35,
+   "game": "Trabzonspor v Corum FK",
+   "pick": "Trabzonspor",
+   "odds": 1.34,
+   "vet": "OK S\u00fcper Lig",
+   "sel": {
+    "eventId": "sr:match:72723358",
+    "marketId": "1",
+    "specifier": "",
+    "outcomeId": "1"
+   }
+  }
+ ],
+ "tickets": []
+}

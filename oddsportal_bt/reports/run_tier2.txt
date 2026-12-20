@@ -1,0 +1,17 @@
+33 Odds API leagues
+  skip soccer_germany_liga3 <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_italy_serie_a <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_mexico_ligamx <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_poland_ekstraklasa <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_spain_la_liga <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_turkey_super_league <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_uefa_champs_league <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+  skip soccer_uefa_europa_conference_league <urlopen error EOF occurred in violation of protocol (_ssl.c:992)>
+4 favourites at 70-90% (Odds API credits left: 383)
+
+  already booked    Sun 06 14:00 denmark_superliga          FC Midtjylland v Silkeborg IF -> FC Midtjylland (75% Pinnacle, avg 1.27)
+  OK @ 1.34   Sun 06 14:00 denmark_superliga          FC Nordsjaelland v Lyngby -> FC Nordsjaelland (71% Pinnacle, avg 1.32) | OK Superliga
+  OK @ 1.38   Sun 06 16:30 greece_super_league        Panathinaikos v Aris Thessaloniki -> Panathinaikos (71% Pinnacle, avg 1.33) | OK Super League 1
+  already booked    Sun 06 18:30 greece_super_league        PAOK Thessaloniki v Volos FC -> PAOK Thessaloniki (81% Pinnacle, avg 1.16)
+
+2 Tier 2 legs

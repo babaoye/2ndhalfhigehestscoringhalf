@@ -1,0 +1,23 @@
+[
+  {
+    "ticket": "Flamengo",
+    "code": "GF0TSE",
+    "odds": 1.25,
+    "legs": [
+      {
+        "ko": "2026-11-19 00:30",
+        "comp": "Brazil Serie A",
+        "game": "CR Flamengo RJ v CA Paranaense PR",
+        "pick": "CR Flamengo RJ",
+        "odds": 1.25,
+        "p": 0.77,
+        "sel": {
+          "eventId": "sr:match:66887158",
+          "marketId": "1",
+          "specifier": "",
+          "outcomeId": "1"
+        }
+      }
+    ]
+  }
+]
