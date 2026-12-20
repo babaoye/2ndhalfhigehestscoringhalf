@@ -27,7 +27,33 @@ def price_now(r):
                  for o in m.get("outcomes") or [] if o["id"] == r["outcomeId"] and o.get("isActive", 1)), None)
 
 
-def book(legs):
+MIN_EV = 1.02  # value gate (user rule 2026-12-20): backtested win rate x live price must be >= this; see value_gate()
+
+
+def value_gate(legs, min_ev=MIN_EV):
+    """Research rule (reports/Proven basketball betting edges.md): a leg's break-even win rate is 1/price, so a leg is
+    worth booking only if est (its backtested real win rate) x the live price >= min_ev (1.02 = 2% buffer for backtest
+    error). Filters `legs` IN PLACE, so the caller's saved ticket matches the booked code. Legs with no `est` cannot be
+    checked: they are kept and named, so it is visible."""
+    keep = []
+    for r in legs:
+        est, now = r.get("est"), r.get("now") or r.get("price")
+        if est and now and est * float(now) < min_ev:
+            print(f"  VALUE GATE dropped: {r.get('game', r.get('eventId'))[:40]} | {r.get('pick', '')[:30]} | win {est:.1%} x @{float(now):.2f}"
+                  f" = {est * float(now):.3f} < {min_ev} (needs @{min_ev / est:.2f}+)")
+            continue
+        if not est:
+            print(f"  VALUE GATE: no backtested win rate for {r.get('game', r.get('eventId'))[:40]} | {r.get('pick', '')[:30]}: not checked")
+        keep.append(r)
+    legs[:] = keep
+    return legs
+
+
+def book(legs, min_ev=MIN_EV):
+    value_gate(legs, min_ev)
+    if not legs:
+        print("  VALUE GATE: no leg left, nothing booked")
+        return None, 1.0, 0
     sel = [{k: r[k] for k in ("eventId", "marketId", "specifier", "outcomeId")} for r in legs]
     c = None
     for i in range(4):

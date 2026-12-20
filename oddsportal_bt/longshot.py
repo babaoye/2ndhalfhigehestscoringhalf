@@ -1,7 +1,8 @@
 """Long-shot ticket from Tier 1 + Tier 2 legs only (user rule 2026-12-19): strongest first, until the odds reach TARGET.
 Pool: today's tier file (tiers.py), Tier 1 favourites (fav_t1.py), football stat legs (fb_stats_all, tiered with the same rule).
 Score = ln(est) / ln(price): the chance kept per unit of odds added (closer to 0 = better). Max CAP legs of one type.
-Every price rechecked on SportyBet just before booking.
+Every price rechecked on SportyBet just before booking. Value gate: a leg is booked only if est x live price >= 1.02
+(--min-ev=; break-even win rate = 1/price, see reports/Proven basketball betting edges.md).
 
   python longshot.py [TARGET=400000] [--book]
   python longshot.py 1e12 --tier=1 --book    one ticket of Tier 1 legs only (then --tier=2: Tier 2 only, no game repeated)
@@ -260,6 +261,11 @@ for r in legs:
     r["score"] = math.log(r["est"]) / math.log(r["now"])
 legs.sort(key=lambda r: (r["tier"], -r["score"]))
 CAP = int(next((a.split('=')[1] for a in sys.argv if a.startswith('--cap=')), CAP))
+MINP = float(next((a.split('=')[1] for a in sys.argv if a.startswith('--min-price=')), 1.15))  # booking-time price floor
+# Value gate (user rule 2026-12-20, from the research in reports/Proven basketball betting edges.md): a leg only pays if
+# its backtested win rate x the LIVE SportyBet price is above 1 (break-even win rate = 1/price: an 82% leg needs >= 1.22,
+# a 78% leg >= 1.29). 1.02 keeps a 2% buffer for backtest error. Applied to every sport at booking time.
+MINEV = float(next((a.split('=')[1] for a in sys.argv if a.startswith('--min-ev=')), 1.02))
 print(f"pool: {len(legs)} Tier 1/2 legs not started ({sum(r['tier'] == 1 for r in legs)} Tier 1)")
 
 ticket, odds, used = [], 1.0, defaultdict(int)
@@ -267,18 +273,24 @@ for r in legs:
     if odds >= TARGET: break
     if used[r["type"]] >= CAP: continue
     now = price_now(r); time.sleep(0.3)
-    if not now or now < 1.15:
+    if not now or now < MINP:
         print("  price gone:", r["game"]); continue
+    if r["est"] * now < MINEV:
+        print(f"  no value: {r['game'][:40]} | {r['type'][:30]} | win {r['est']:.1%} x @{now:.2f} = {r['est'] * now:.3f} < {MINEV}"
+              f" (needs @{MINEV / r['est']:.2f}+)"); continue
     r["now"] = now
     ticket.append(r); odds *= now; used[r["type"]] += 1
 ticket.sort(key=lambda r: r["ko"])
 ch = math.prod(r["est"] for r in ticket)
 print(f"\n{len(ticket)} legs | odds {odds:,.0f} | 500 -> {500 * odds:,.0f} | all win ~1 in {1 / ch:,.0f} (tracker records) / 1 in {odds:,.0f} (SportyBet prices)")
+if ticket:
+    print(f"expected return per 1 staked (backtest win rates x prices): {ch * odds:.2f}  (every leg >= {MINEV})")
 for r in ticket:
-    print(f"  T{r['tier']} {r['ko'][5:]} {r['game'][:38]:<38} | {(r.get('market') or '')[:28]:<28} {r['pick'][:12]:<12} @{r['now']:.2f} | {r['type'][:30]:<30} est {r['est']:.0%}")
+    print(f"  T{r['tier']} {r['ko'][5:]} {r['game'][:38]:<38} | {(r.get('market') or '')[:28]:<28} {r['pick'][:12]:<12} @{r['now']:.2f} | {r['type'][:30]:<30} est {r['est']:.0%} value {r['est'] * r['now']:.2f}")
 print("types:", dict(used))
 code = None
 if "--book" in sys.argv and ticket and (TIER or odds >= TARGET):  # a single-tier ticket is booked whatever its odds
-    code = book(ticket)[0]; print("BOOKED", code)
-out = f"reports/tier{TIER}_ticket_{D}.json" if TIER else f"reports/longshot_{D}.json"
+    code = book(ticket, MINEV)[0]; print("BOOKED", code)
+out = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--out=")), None) or \
+    (f"reports/tier{TIER}_ticket_{D}.json" if TIER else f"reports/longshot_{D}.json")
 json.dump({"code": code, "odds": odds, "legs": ticket}, open(out, "w"), indent=1)

@@ -32,7 +32,7 @@ for e in evs:
     fav = "Home" if fair["Home"] >= fair["Away"] else "Away"
     base = {"ko": f"{ko:%Y-%m-%d %H:%M}", "game": f"{e['homeTeamName']} v {e['awayTeamName']}", "league": lg, "eventId": e["eventId"], "specifier": ""}
     if fair[fav] >= 0.78 and x[fav][0] >= 1.20:
-        legs.append({**base, "rule": "FAV 86%/394", "pick": f"{fav} win", "marketId": "1", "outcomeId": x[fav][1], "now": x[fav][0], "p": fair[fav]})
+        legs.append({**base, "rule": "FAV 86%/394", "est": 0.86, "pick": f"{fav} win", "marketId": "1", "outcomeId": x[fav][1], "now": x[fav][0], "p": fair[fav]})
         continue
     dc = mk.get("10", {})
     want = "Home or Draw" if fav == "Home" else "Draw or Away"
@@ -40,7 +40,7 @@ for e in evs:
         t2 = sum(1 / v[0] for v in dc.values()) / 2  # DC outcomes each count every result twice
         p = (1 / dc[want][0]) / t2
         if p >= 0.80 and dc[want][0] >= 1.20:
-            legs.append({**base, "rule": "DC 83%/242", "pick": want, "marketId": "10", "outcomeId": dc[want][1], "now": dc[want][0], "p": p})
+            legs.append({**base, "rule": "DC 83%/242", "est": 0.83, "pick": want, "marketId": "10", "outcomeId": dc[want][1], "now": dc[want][0], "p": p})
 print(f"{len(evs)} SportyBet football games | {len(legs)} Tier 1 favourite legs up to {TO}")
 
 keys, cache, ok = apif_keys(), {}, []

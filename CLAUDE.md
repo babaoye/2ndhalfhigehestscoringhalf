@@ -14,6 +14,9 @@ rules the user agreed and every backtest result. Keep those notes up to date whe
 5. **Free data sources only. Validate everything.** Check SportyBet's real lines and prices *before* modelling a new market.
 6. Booking only creates a share code. No money is ever placed by code. Log every booked code with `track.py add`.
 7. Say plainly when a day has too few Tier 1 legs. Never lower the bar.
+8. **Value gate (user rule 2026-12-20).** A leg is booked only if its backtested real win rate × the live SportyBet price
+   ≥ 1.02. Break-even win rate = 1/price, so an 82% leg needs ≥ 1.22 and a 78% leg ≥ 1.29. Enforced in `book_batch.book()`
+   (every daily booking script) and `longshot.py --min-ev=`. Evidence: `reports/Proven basketball betting edges.md`.
 
 ## Privacy and safety
 - API keys live only in `.env` (`API_KEYS` = API-Football, `ODDS_API_KEY`). Never print them and never write them into code.

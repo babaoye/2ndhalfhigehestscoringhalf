@@ -21,3 +21,7 @@ On 2026-12-19 the user asked for "calculated risks": they still want to win big,
 
 **Why:** the user pushes for 200M jackpots, but the tracker shows the long tickets keep losing. They accepted calculated risk as the compromise. On 2026-12-19, one Tier-1-labelled leg (Osasuna first-half bookings) sat on 4 tickets and sank all of them; the user then asked for separate, non-overlapping tiers. See [[betting-tracker-scorecard]] and [[fd-calibration]].
 **How to apply:** each day, settle the tracker, rescan, then book one Tier 1 ticket and one separate Tier 2 ticket. Never repeat a game across tickets. Say plainly when a day has too few Tier 1 legs, rather than lowering the bar.
+
+**Value gate (user rule 2026-12-20):** book a leg only if backtested win rate × live price ≥ 1.02. Break-even = 1/price. When first applied, it would have removed 114 of 126 legs from that day's Tier 2 ticket and 10 of 37 from the combined Tier 1 ticket. Enforced in book_batch.book() and longshot.py.
+**Why:** the basketball research (reports/Proven basketball betting edges.md) showed that a high win rate alone loses when the price is below 1/win rate; accumulators compound that loss.
+**How to apply:** never waive the gate to fill a ticket; a short ticket is expected.
