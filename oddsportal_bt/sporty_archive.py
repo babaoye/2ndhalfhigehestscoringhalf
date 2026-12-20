@@ -5,7 +5,7 @@ Sportradar (match_detailsextended / match_timeline) or Flashscore.
 
 Output: tracking/sportybet_archive/YYYY-MM-DD/HHMM_<sport>.jsonl.gz, one line per game:
   {"eventId", "sport", "tour", "home", "away", "start" (unix ms), "captured" (unix s), "markets": [{id, desc, specifier,
-   outcomes: [{id, desc, odds, active}]}]}
+   outcomes: [{id, desc, odds, p, active}]}]}   p = SportyBet's own no-margin chance ("probability"; saved from 2026-12-20 night)
 Run twice a day (e.g. 09:00 and 17:00 Lagos): each run saves games starting within --hours (default 14), so every
 game gets a snapshot a few hours before kick-off. Virtual/SRL games are skipped.
 
@@ -71,7 +71,7 @@ def run(hours, sports):
                                       "away": e.get("awayTeamName"), "start": e.get("estimateStartTime"), "captured": int(time.time()),
                                       "markets": [{"id": str(m.get("id")), "desc": m.get("desc"), "specifier": m.get("specifier"),
                                                    "outcomes": [{"id": o.get("id"), "desc": o.get("desc"), "odds": o.get("odds"),
-                                                                 "active": o.get("isActive", 1)} for o in m.get("outcomes") or []]}
+                                                                 "p": o.get("probability"), "active": o.get("isActive", 1)} for o in m.get("outcomes") or []]}
                                                   for m in mk]}) + "\n")
         print(f"{name}: {ok}/{len(evs)} games saved -> {f.name} ({f.stat().st_size / 1e6:.1f} MB)")
 

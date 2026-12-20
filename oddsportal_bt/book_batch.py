@@ -33,8 +33,8 @@ MIN_EV = 1.02  # value gate (user rule 2026-12-20): backtested win rate x live p
 def value_gate(legs, min_ev=MIN_EV):
     """Research rule (reports/Proven basketball betting edges.md): a leg's break-even win rate is 1/price, so a leg is
     worth booking only if est (its backtested real win rate) x the live price >= min_ev (1.02 = 2% buffer for backtest
-    error). Filters `legs` IN PLACE, so the caller's saved ticket matches the booked code. Legs with no `est` cannot be
-    checked: they are kept and named, so it is visible."""
+    error). Filters `legs` IN PLACE, so the caller's saved ticket matches the booked code. Legs with no `est` (no
+    backtested win rate) are dropped too."""
     keep = []
     for r in legs:
         est, now = r.get("est"), r.get("now") or r.get("price")
@@ -42,8 +42,9 @@ def value_gate(legs, min_ev=MIN_EV):
             print(f"  VALUE GATE dropped: {r.get('game', r.get('eventId'))[:40]} | {r.get('pick', '')[:30]} | win {est:.1%} x @{float(now):.2f}"
                   f" = {est * float(now):.3f} < {min_ev} (needs @{min_ev / est:.2f}+)")
             continue
-        if not est:
-            print(f"  VALUE GATE: no backtested win rate for {r.get('game', r.get('eventId'))[:40]} | {r.get('pick', '')[:30]}: not checked")
+        if not est:  # 2026-12-20: 9 such legs on Tier 1 tickets won 5 (55.6%): a leg with no backtest is never booked
+            print(f"  VALUE GATE dropped: {r.get('game', r.get('eventId'))[:40]} | {r.get('pick', '')[:30]}: no backtested win rate")
+            continue
         keep.append(r)
     legs[:] = keep
     return legs

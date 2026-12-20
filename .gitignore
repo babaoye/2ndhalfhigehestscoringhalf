@@ -34,6 +34,7 @@ tracking/baseball/
 tracking/sportradar_history/
 tracking/archive/
 tracking/sportybet_archive/
+tracking/sportradar_results/validate_cache/
 tracking/*_log.txt
 
 # Editor / tool runtime files
