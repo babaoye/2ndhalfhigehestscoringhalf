@@ -197,6 +197,12 @@ try:  # NHL player props (nhl_props_picks.py): tier already set from nhl_props_b
             pool[r["eventId"]] = {**r, "now": r["price"]}
 except FileNotFoundError:
     pass
+try:  # darts 180s legs (darts_picks.py): tier already set from darts_backtest.py (band + World Championship format cell)
+    for r in json.load(open(f"reports/darts_picks_{D}.json")):
+        if r.get("tier") and r["ko"] >= cut and (r["eventId"] not in pool or pool[r["eventId"]]["est"] < r["est"]):
+            pool[r["eventId"]] = {**r, "now": r["price"]}
+except FileNotFoundError:
+    pass
 TNC = json.load(open("reports/tennis_calib.json"))["model"]  # tennis_backtest.py: ~76k matches, fit 2016-22, judged 2023-26
 try:  # tennis total-games legs: real win rate at the RAW model chance (player Over ~82% -> ~87%; player Under is over-confident)
     for r in json.load(open(f"reports/tennis_picks_{D}.json")):
