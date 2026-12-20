@@ -15,14 +15,17 @@ old = json.load(open(R / f"tier1_all_{D}.json"))
 new = json.load(open(R / f"tier1_ticket_{D}.json"))
 now_ko = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
 legs, seen = [], set()
-for r in old["legs"] + new["legs"]:
+# --extra FILE: also take that ticket's legs not already included, with NO 1.20 floor (user override 2026-12-20:
+# "the 3 that fell below, book them" - Sunderland +1.5, Torino 2H U1.5, OFI 2H U2.5 from M8GP8S)
+extra = json.load(open(sys.argv[sys.argv.index("--extra") + 1]))["legs"] if "--extra" in sys.argv else []
+for r in [dict(x, _x=0) for x in old["legs"] + new["legs"]] + [dict(x, _x=1) for x in extra]:
     if r["eventId"] in seen or r["ko"] <= now_ko:
         continue
     p = price_now(r)
-    if not p or p < 1.20:  # user rule: Tier 1 legs priced 1.20+
+    if not p or (p < 1.20 and not r.pop("_x")):  # user rule: Tier 1 legs priced 1.20+ (waived for --extra legs)
         print(f"  DROP {r['ko'][5:]} {r['game'][:40]} {r['pick']}: price now {p}")
         continue
-    seen.add(r["eventId"]); legs.append({**r, "now": p})
+    r.pop("_x", None); seen.add(r["eventId"]); legs.append({**r, "now": p})
 legs.sort(key=lambda r: r["ko"])
 odds = math.prod(r["now"] for r in legs)
 pe = math.prod(r.get("est") or 0.84 for r in legs)

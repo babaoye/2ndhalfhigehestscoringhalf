@@ -1,7 +1,7 @@
 {
- "code": "MWXMTC",
- "odds": 7059.467377736146,
- "replaces": "M8GP8S",
+ "code": "NTHV4X",
+ "odds": 11829.265560186532,
+ "replaces": "MWXMTC",
  "legs": [
   {
    "eventId": "sr:match:72723402",
@@ -13,7 +13,7 @@
    "outcomeId": "12",
    "tier": 1,
    "src": "earlier (LZ3QR8/WP490U)",
-   "now": 1.31
+   "now": 1.33
   },
   {
    "market": "2nd Half - Over/Under",
@@ -47,7 +47,7 @@
    "outcomeId": "31",
    "tier": 1,
    "src": "earlier (LZ3QR8/WP490U)",
-   "now": 1.44
+   "now": 1.46
   },
   {
    "ko": "2026-12-20 13:30",
@@ -226,6 +226,50 @@
    "now": 1.24,
    "gap": true,
    "score": -0.9686239130252249,
+   "src": "new market"
+  },
+  {
+   "market": "Asian Handicap -1.5",
+   "pick": "Away (+1.5)",
+   "price": 1.2,
+   "model": 0.8084906935691833,
+   "book": 0.7966101694915254,
+   "marketId": "16",
+   "specifier": "hcp=-1.5",
+   "outcomeId": "1715",
+   "type": "football AH away +1.5",
+   "est": 0.83984496124031,
+   "tier": 1,
+   "ko": "2026-12-20 15:00",
+   "lg": "England - Premier League",
+   "game": "Sunderland AFC v Crystal Palace",
+   "eventId": "sr:match:72221514",
+   "sport": "football",
+   "now": 1.18,
+   "gap": true,
+   "score": -0.9573084894682441,
+   "src": "new market"
+  },
+  {
+   "market": "2nd Half - Torino Over/Under",
+   "pick": "Under 1.5",
+   "price": 1.2,
+   "model": 0.8006505370140076,
+   "book": 0.779816513761468,
+   "marketId": "91",
+   "specifier": "total=1.5",
+   "outcomeId": "13",
+   "type": "football 2H home Under 1.5",
+   "est": 0.8210515090114109,
+   "tier": 1,
+   "ko": "2026-12-20 15:00",
+   "lg": "Italy - Serie A",
+   "game": "Torino v Cagliari",
+   "eventId": "sr:match:71945504",
+   "sport": "football",
+   "now": 1.19,
+   "gap": true,
+   "score": -1.0814378486489171,
    "src": "new market"
   },
   {
@@ -445,6 +489,28 @@
    "src": "fresh"
   },
   {
+   "market": "2nd Half - Over/Under",
+   "pick": "Under 2.5",
+   "price": 1.21,
+   "model": 0.8031059503555298,
+   "book": 0.7803992740471869,
+   "marketId": "90",
+   "specifier": "total=2.5",
+   "outcomeId": "13",
+   "type": "football 2H match Under 2.5",
+   "est": 0.8314040019844551,
+   "tier": 1,
+   "ko": "2026-12-20 17:30",
+   "lg": "Greece - Super League",
+   "game": "OFI Crete v PAE PS Kalamata",
+   "eventId": "sr:match:72936198",
+   "sport": "football",
+   "now": 1.15,
+   "gap": true,
+   "score": -0.9686239130252249,
+   "src": "new market"
+  },
+  {
    "market": "Asian Handicap -1.5",
    "pick": "Away (+1.5)",
    "price": 1.2,
@@ -528,7 +594,7 @@
    "game": "FC Andorra v Cadiz",
    "eventId": "sr:match:72477696",
    "sport": "football",
-   "now": 1.24,
+   "now": 1.25,
    "gap": true,
    "score": -1.01271315292174,
    "src": "new market"
