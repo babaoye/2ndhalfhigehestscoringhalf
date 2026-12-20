@@ -161,7 +161,7 @@ class DartsCollector:
     def collect_edition(self, slug: str, edition: str, limit: int | None = None) -> tuple[int, int]:
         url = (f"{FLASHSCORE_SITE}/darts/{slug}/results/" if edition == "current"
                else f"{FLASHSCORE_SITE}/darts/{slug}-{edition}/results/")
-        matches = self.fs.get_season_matches(url, sport="darts", league=slug, season=edition, max_pages=30)
+        matches = self.fs.get_season_matches(url, sport="darts", league=slug, season=edition, max_pages=300)
         matches = [m for m in matches if m.home_score is not None]
         if limit:
             matches = matches[:limit]
@@ -225,11 +225,14 @@ def main() -> None:
             print(slug, eds, flush=True)
             continue
         for ed in eds:
-            try:
-                n, ok = c.collect_edition(slug, ed, a.limit)
-                print(f"DONE {slug} [{ed}]: +{n} matches, {ok} with stats ({(time.time()-t0)/60:.0f} min)", flush=True)
-            except Exception as exc:
-                print(f"WARN {slug} [{ed}]: {exc}", flush=True)
+            for attempt in range(1, 4):  # Flashscore sometimes drops or times out a request: retry the edition
+                try:
+                    n, ok = c.collect_edition(slug, ed, a.limit)
+                    print(f"DONE {slug} [{ed}]: +{n} matches, {ok} with stats ({(time.time()-t0)/60:.0f} min)", flush=True)
+                    break
+                except Exception as exc:
+                    print(f"WARN {slug} [{ed}] attempt {attempt}/3: {exc}", flush=True)
+                    time.sleep(30 * attempt)
     if a.cmd == "collect":
         print("ALL DONE", flush=True)
 

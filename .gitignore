@@ -28,6 +28,9 @@ tracking/cricket/
 tracking/nhl/
 tracking/nfl/
 tracking/darts/
+tracking/moneypuck/
+tracking/understat/
+tracking/baseball/
 tracking/archive/
 tracking/sportybet_archive/
 tracking/*_log.txt
