@@ -1,0 +1,20 @@
+{
+ "code": null,
+ "legs": [
+  {
+   "ko": "2026-12-22 21:45",
+   "game": "Sporting v Estoril Praia",
+   "league": "Portugal - Liga Portugal",
+   "eventId": "sr:match:72531088",
+   "specifier": "",
+   "rule": "FAV 86%/394",
+   "est": 0.86,
+   "pick": "Home win",
+   "marketId": "1",
+   "outcomeId": "1",
+   "now": 1.21,
+   "p": 0.8050837182295851,
+   "vet": "API-Football: Primeira Liga"
+  }
+ ]
+}

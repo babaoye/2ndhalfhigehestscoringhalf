@@ -1,0 +1,16 @@
+{
+ "tickets": {
+  "jackpot": [
+   null,
+   1.0,
+   0
+  ],
+  "all": [
+   null,
+   1.0,
+   0
+  ]
+ },
+ "legs": [],
+ "all": []
+}

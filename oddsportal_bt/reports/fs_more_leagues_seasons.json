@@ -1,0 +1,859 @@
+{
+ "spain/primera-rfef-group-1": {
+  "tour": "Spain - Primera Federacion",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "spain/primera-rfef-group-2": {
+  "tour": "Spain - Primera Federacion",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "italy/serie-c-group-a": {
+  "tour": "Italy - Serie C",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "italy/serie-c-group-b": {
+  "tour": "Italy - Serie C",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 357,
+  "stats_3": 3
+ },
+ "italy/serie-c-group-c": {
+  "tour": "Italy - Serie C",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "saudi-arabia/saudi-professional-league": {
+  "tour": "Saudi Arabia - Saudi Pro League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 306,
+  "stats_3": 3
+ },
+ "russia/premier-league": {
+  "tour": "Russia - Premier League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 244,
+  "stats_3": 3
+ },
+ "australia/a-league": {
+  "tour": "Australia - A-League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 163,
+  "stats_3": 3
+ },
+ "portugal/liga-portugal-2": {
+  "tour": "Portugal - Liga Portugal 2",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 308,
+  "stats_3": 3
+ },
+ "indonesia/super-league": {
+  "tour": "Indonesia - Super League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 306,
+  "stats_3": 3
+ },
+ "austria/bundesliga": {
+  "tour": "Austria - Bundesliga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 195,
+  "stats_3": 3
+ },
+ "usa/mls": {
+  "tour": "USA - MLS",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "current"
+  ],
+  "test_season": "2026",
+  "listed": 539,
+  "stats_3": 3
+ },
+ "greece/super-league-2": {
+  "tour": "Greece - Super League 2",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 265,
+  "stats_3": 3
+ },
+ "turkey/1-lig": {
+  "tour": "Turkiye - 1. Lig",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 385,
+  "stats_3": 3
+ },
+ "cyprus/cyprus-league": {
+  "tour": "Cyprus - 1st Division",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 240,
+  "stats_3": 3
+ },
+ "india/isl": {
+  "tour": "India - Indian Super League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 91,
+  "stats_3": 3
+ },
+ "egypt/premier-league": {
+  "tour": "Egypt - Premier League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 322,
+  "stats_3": 3
+ },
+ "germany/3-liga": {
+  "tour": "Germany - 3. Liga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "england/national-league": {
+  "tour": "England - National League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 557,
+  "stats_3": 3
+ },
+ "hungary/nb-i": {
+  "tour": "Hungary - NB I",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 198,
+  "stats_3": 3
+ },
+ "south-africa/premiership": {
+  "tour": "South Africa - Premiership",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 246,
+  "stats_3": 3
+ },
+ "thailand/thai-league-1": {
+  "tour": "Thailand - Thai League 1",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 240,
+  "stats_3": 3
+ },
+ "morocco/botola-pro": {
+  "tour": "Morocco - Botola Pro D1",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 244,
+  "stats_3": 2
+ },
+ "tunisia/ligue-professionnelle-1": {
+  "tour": "Tunisia - Ligue 1",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 240,
+  "stats_3": 0
+ },
+ "argentina/liga-profesional": {
+  "tour": "Argentina - Primera LPF",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 510,
+  "stats_3": 3
+ },
+ "sweden/allsvenskan": {
+  "tour": "Sweden - Allsvenskan",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 242,
+  "stats_3": 3
+ },
+ "mexico/liga-mx": {
+  "tour": "Mexico - Liga MX",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 337,
+  "stats_3": 3
+ },
+ "belgium/challenger-pro-league": {
+  "tour": "Belgium - Challenger Pro League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 272,
+  "stats_3": 3
+ },
+ "norway/obos-ligaen": {
+  "tour": "Norway - 1st Division",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 247,
+  "stats_3": 3
+ },
+ "england/league-one": {
+  "tour": "England - League One",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 557,
+  "stats_3": 3
+ },
+ "england/league-two": {
+  "tour": "England - League Two",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 557,
+  "stats_3": 3
+ },
+ "france/ligue-2": {
+  "tour": "France - Ligue 2",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 308,
+  "stats_3": 3
+ },
+ "brazil/serie-a": {
+  "tour": "Brazil - Serie A",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "current"
+  ],
+  "test_season": "2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "brazil/serie-b": {
+  "tour": "Brazil - Serie B",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "netherlands/eerste-divisie": {
+  "tour": "Netherlands - Eerste Divisie",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 392,
+  "stats_3": 3
+ },
+ "scotland/championship": {
+  "tour": "Scotland - Championship",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 186,
+  "stats_3": 3
+ },
+ "croatia/hnl": {
+  "tour": "Croatia - HNL",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 180,
+  "stats_3": 3
+ },
+ "serbia/super-liga": {
+  "tour": "Serbia - Superliga",
+  "error": "404 Client Error: Not Found for url: https://www.flashscore.com/football/serbia/super-liga/archive/"
+ },
+ "ukraine/premier-league": {
+  "tour": "Ukraine - Premier League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 244,
+  "stats_3": 3
+ },
+ "israel/ligat-ha-al": {
+  "tour": "Israel - Premier League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 240,
+  "stats_3": 3
+ },
+ "bulgaria/parva-liga": {
+  "tour": "Bulgaria - Parva Liga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 294,
+  "stats_3": 3
+ },
+ "slovakia/nike-liga": {
+  "tour": "Slovakia - Superliga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 192,
+  "stats_3": 3
+ },
+ "slovenia/prva-liga": {
+  "tour": "Slovenia - PrvaLiga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 164,
+  "stats_3": 3
+ },
+ "south-korea/k-league-1": {
+  "tour": "Republic of Korea - K League 1",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 232,
+  "stats_3": 3
+ },
+ "china/super-league": {
+  "tour": "China - Super League",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 240,
+  "stats_3": 3
+ },
+ "japan/j2-league": {
+  "tour": "Japan - J.League 2",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 383,
+  "stats_3": 3
+ },
+ "finland/veikkausliiga": {
+  "tour": "Finland - Veikkausliiga",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026",
+   "current"
+  ],
+  "test_season": "2026",
+  "listed": 179,
+  "stats_3": 3
+ },
+ "austria/2-liga": {
+  "tour": "Austria - 2. Liga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 223,
+  "stats_3": 3
+ },
+ "switzerland/challenge-league": {
+  "tour": "Switzerland - Challenge League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 180,
+  "stats_3": 3
+ },
+ "sweden/superettan": {
+  "tour": "Sweden - Superettan",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 244,
+  "stats_3": 3
+ },
+ "denmark/1st-division": {
+  "tour": "Denmark - 1st Division",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 192,
+  "stats_3": 3
+ },
+ "chile/liga-de-primera": {
+  "tour": "Chile - Primera Division",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 252,
+  "stats_3": 3
+ },
+ "colombia/primera-a": {
+  "tour": "Colombia - Primera A",
+  "seasons": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "current"
+  ],
+  "test_season": "2025",
+  "listed": 452,
+  "stats_3": 3
+ },
+ "qatar/qsl": {
+  "tour": "Qatar - Stars League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 133,
+  "stats_3": 3
+ },
+ "united-arab-emirates/uae-league": {
+  "tour": "United Arab Emirates - Pro League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 182,
+  "stats_3": 3
+ },
+ "algeria/ligue-1": {
+  "tour": "Algeria - Ligue 1",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 240,
+  "stats_3": 3
+ },
+ "vietnam/v-league-1": {
+  "tour": "Vietnam - V-League 1",
+  "seasons": [
+   "2022",
+   "2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 183,
+  "stats_3": 3
+ },
+ "ghana/premier-league": {
+  "tour": "Ghana - Premier League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 306,
+  "stats_3": 2
+ },
+ "nigeria/npfl": {
+  "tour": "Nigeria - Premier League",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 380,
+  "stats_3": 3
+ },
+ "spain/segunda-rfef-group-1": {
+  "tour": "Spain - Segunda Federacion",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 306,
+  "stats_3": 0
+ },
+ "portugal/campeonato-de-portugal-group-a": {
+  "tour": "Portugal - Campeonato de Portugal",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 182,
+  "stats_3": 3
+ },
+ "greece/gamma-ethniki-group-1": {
+  "tour": "Greece - Gamma Ethniki",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 162,
+  "stats_3": 0
+ },
+ "italy/serie-d-group-a": {
+  "tour": "Italy - Serie D",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 311,
+  "stats_3": 0
+ },
+ "spain/division-de-honor-juvenil-group-1": {
+  "tour": "Spain - U19 Division de Honor Juvenil",
+  "error": "404 Client Error: Not Found for url: https://www.flashscore.com/football/spain/division-de-honor-juvenil-group-1/archive/"
+ },
+ "portugal/liga-3": {
+  "tour": "Portugal - Liga Portugal 3",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 296,
+  "stats_3": 3
+ },
+ "thailand/thai-league-2": {
+  "tour": "Thailand - Thai League 2",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 312,
+  "stats_3": 3
+ },
+ "serbia/mozzart-bet-super-liga": {
+  "tour": "Serbia - Superliga",
+  "seasons": [
+   "2022-2023",
+   "2023-2024",
+   "2024-2025",
+   "2025-2026",
+   "current"
+  ],
+  "test_season": "2025-2026",
+  "listed": 296,
+  "stats_3": 3
+ }
+}

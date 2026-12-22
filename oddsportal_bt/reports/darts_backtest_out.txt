@@ -1,0 +1,261 @@
+matches 67800, covered (180s/averages) 5906
+evaluated 5843; TRAIN to 2023-03-03, TEST 2045 matches
+leg-win scale a = 0.844
+prior 180/leg = 0.215 + 0.055*(Elo-1500)/100 + -0.040*MODUS
+GLM b = [-0.107, 0.91, 0.251, -0.058, -0.066] [const, log rate, Elo gap, MODUS, set fmt]; NB alpha = 0.0002
+170 checkouts per leg (TRAIN): PDC TV 0.0031, MODUS 0.0022
+
+== bias check: expected vs actual per match (total 180s, total legs)
+  europe/european-championship               n=  278  180s exp  6.73 act  6.73   legs exp 12.77 act 12.49
+  united-kingdom/uk-open                     n=  175  180s exp  9.05 act  9.53   legs exp 16.43 act 16.39
+  usa/us-darts-masters                       n=  105  180s exp  5.31 act  4.73   legs exp  9.95 act  9.71
+  world/grand-slam                           n=  567  180s exp  5.60 act  5.88   legs exp 10.70 act 10.69
+  world/modus-super-series                   n= 1435  180s exp  2.47 act  2.46   legs exp  6.86 act  6.83
+  world/pdc-world-championship               n=  922  180s exp  9.13 act  9.13   legs exp 19.49 act 18.86
+  world/pdc-world-masters                    n=  199  180s exp  7.86 act  7.97   legs exp 14.19 act 14.15
+  world/players-championship-finals          n=  567  180s exp  5.66 act  5.59   legs exp 10.94 act 10.88
+  world/premier-league                       n=  806  180s exp  5.96 act  5.85   legs exp 10.11 act 10.04
+  world/world-grand-prix                     n=  279  180s exp  7.38 act  6.15   legs exp 14.45 act 14.16
+  world/world-matchplay                      n=  279  180s exp 10.88 act 10.98   legs exp 19.90 act 19.71
+  world/world-series-finals                  n=  231  180s exp  6.28 act  6.34   legs exp 11.55 act 11.67
+  ALL TEST                                   n= 2045  180s exp  7.24 act  7.23   legs exp 13.31 act 13.07
+  WC 2017-2018                               n=   71  180s exp  9.41 act  9.21   legs exp 20.73 act 18.93
+  WC 2018-2019                               n=   95  180s exp  9.14 act  9.26   legs exp 19.88 act 19.47
+  WC 2019-2020                               n=   95  180s exp  8.93 act  9.07   legs exp 19.80 act 20.54
+  WC 2020-2021                               n=   94  180s exp  9.18 act  9.33   legs exp 20.01 act 19.40
+  WC 2021-2022                               n=   92  180s exp  9.16 act  9.34   legs exp 19.73 act 19.54
+  WC 2022-2023                               n=   95  180s exp  9.35 act  9.48   legs exp 19.73 act 18.95
+  WC 2023-2024                               n=   95  180s exp  9.30 act  9.62   legs exp 19.62 act 19.05
+  WC 2024-2025                               n=   94  180s exp  9.55 act  9.65   legs exp 19.73 act 18.93
+  WC 2025-2026                               n=  126  180s exp  9.23 act  8.94   legs exp 18.82 act 17.68
+  WC current                                 n=   65  180s exp  7.56 act  6.75   legs exp 16.41 act 15.42
+
+== 1264 170 checkout No
+  band   n_all  win_all  model   n_test win_test
+  0.85      32  0.688   0.886      13  0.462
+  0.90    5811  0.962   0.965    2032  0.950
+  -> Tier 1 from model 0.90 (TEST 0.950, n=2032)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.951 n=638 (TEST 0.937, n=287)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.915 n=213 (TEST 0.931, n=72)
+  WC world/pdc-world-championship setsFT5: 0.80+ 0.861 n=36 (TEST 0.833, n=12)
+  WC setsFT3 per band: 0.9: 0.951 n=638
+  WC setsFT4 per band: 0.9: 0.915 n=213
+  WC setsFT5 per band: 0.9: 0.861 n=36
+
+== 314 total sets Over
+  band   n_all  win_all  model   n_test win_test
+  0.70     519  0.657   0.734     233  0.682
+  0.75      81  0.741   0.764      23  0.696
+  0.80      76  0.829   0.829      32  0.781
+  0.85     170  0.782   0.869      62  0.758
+  0.90      48  0.833   0.923      20  0.850
+  -> FAIL
+  weak competitions at model 0.80+: world/pdc-world-championship setsFT4 0.796 (n=181)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.796 n=181 (TEST 0.782, n=55)
+  WC world/pdc-world-championship setsFT5: 0.80+ 0.857 n=35 (TEST 0.917, n=12)
+  WC setsFT4 per band: 0.7: 0.667 n=9, 0.75: 1.000 n=15, 0.8: 0.827 n=52, 0.85: 0.783 n=129
+  WC setsFT5 per band: 0.7: 0.444 n=9, 0.75: 0.750 n=20, 0.8: 0.750 n=4, 0.85: 1.000 n=3, 0.9: 0.857 n=28
+
+== 314 total sets Under
+  band   n_all  win_all  model   n_test win_test
+  0.70     209  0.718   0.723      98  0.724
+  0.75     115  0.774   0.774      56  0.786
+  0.80      48  0.792   0.823      30  0.833
+  0.85      20  1.000   0.873      14  1.000
+  0.90       6  1.000   0.913       4  1.000
+  -> FAIL
+
+== 372 1st set total legs Over
+  band   n_all  win_all  model   n_test win_test
+  0.70    1089  0.736   0.740     454  0.736
+  0.75      42  0.595   0.750       2  0.000
+  -> FAIL
+
+== 372 1st set total legs Under
+  band   n_all  win_all  model   n_test win_test
+  0.70      22  0.636   0.717      15  0.600
+  0.75       1  1.000   0.755       1  1.000
+  -> FAIL
+
+== 381 most 180s favourite
+  band   n_all  win_all  model   n_test win_test
+  0.70     168  0.690   0.722      91  0.747
+  0.75      75  0.707   0.775      40  0.750
+  0.80      32  0.906   0.821      25  0.920
+  0.85      26  0.769   0.870      20  0.850
+  0.90       4  1.000   0.921       4  1.000
+  -> FAIL
+
+== 384 total 180s Over
+  band   n_all  win_all  model   n_test win_test
+  0.70    1940  0.736   0.725     762  0.751
+  0.75    2100  0.772   0.775     899  0.766
+  0.80    2048  0.825   0.825     782  0.824
+  0.85    2217  0.874   0.875     837  0.879
+  0.90    2543  0.933   0.935     793  0.937
+  -> Tier 1 from model 0.80 (TEST 0.880, n=2412)
+  weak competitions at model 0.80+: world/pdc-world-masters legsFT10 0.816 (n=76); world/world-grand-prix setsFT3 0.774 (n=84)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.830 n=648 (TEST 0.824, n=278)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.850 n=40 (TEST 0.857, n=14)
+  WC setsFT3 per band: 0.7: 0.725 n=262, 0.75: 0.727 n=300, 0.8: 0.812 n=314, 0.85: 0.841 n=271, 0.9: 0.873 n=63
+  WC setsFT4 per band: 0.7: 0.778 n=117, 0.75: 0.787 n=127, 0.8: 0.838 n=37, 0.85: 1.000 n=2, 0.9: 1.000 n=1
+
+== 384 total 180s Under
+  band   n_all  win_all  model   n_test win_test
+  0.70    2441  0.744   0.725     944  0.730
+  0.75    2672  0.783   0.775    1025  0.782
+  0.80    2628  0.842   0.824     977  0.827
+  0.85    2234  0.886   0.875     719  0.882
+  0.90    1980  0.935   0.929     235  0.919
+  -> Tier 1 from model 0.80 (TEST 0.859, n=1931)
+  weak competitions at model 0.80+: united-kingdom/uk-open legsFT10 0.798 (n=104); world/grand-slam legsFT10 0.755 (n=53)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.842 n=335 (TEST 0.829, n=140)
+  WC setsFT3 per band: 0.7: 0.764 n=335, 0.75: 0.810 n=399, 0.8: 0.852 n=304, 0.85: 0.742 n=31
+
+== 385 home 180s Over
+  band   n_all  win_all  model   n_test win_test
+  0.70    1451  0.738   0.725     589  0.735
+  0.75    1476  0.777   0.775     640  0.766
+  0.80    1369  0.831   0.825     543  0.827
+  0.85    1621  0.871   0.876     673  0.869
+  0.90    3060  0.942   0.938    1481  0.937
+  -> Tier 1 from model 0.80 (TEST 0.898, n=2697)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.900 n=1094 (TEST 0.882, n=499)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.891 n=285 (TEST 0.931, n=87)
+  WC world/pdc-world-championship setsFT5: 0.80+ 0.812 n=32 (TEST 0.625, n=8)
+  WC setsFT3 per band: 0.7: 0.711 n=194, 0.75: 0.726 n=157, 0.8: 0.792 n=207, 0.85: 0.878 n=288, 0.9: 0.948 n=599
+  WC setsFT4 per band: 0.7: 0.768 n=69, 0.75: 0.767 n=86, 0.8: 0.857 n=98, 0.85: 0.895 n=105, 0.9: 0.927 n=82
+  WC setsFT5 per band: 0.7: 0.500 n=10, 0.75: 0.762 n=21, 0.8: 0.765 n=17, 0.85: 0.833 n=12, 0.9: 1.000 n=3
+
+== 385 home 180s Under
+  band   n_all  win_all  model   n_test win_test
+  0.70    1749  0.718   0.726     654  0.723
+  0.75    2073  0.779   0.776     797  0.773
+  0.80    2324  0.830   0.825     905  0.828
+  0.85    2812  0.882   0.876    1089  0.885
+  0.90    4145  0.945   0.933    1235  0.938
+  -> Tier 1 from model 0.80 (TEST 0.889, n=3229)
+  weak competitions at model 0.80+: world/grand-slam legsFT10 0.789 (n=109); world/grand-slam legsFT16 0.774 (n=62); world/pdc-world-masters setsFT3 0.818 (n=55); world/world-matchplay legsFT11 0.800 (n=100); world/world-series-finals legsFT10 0.781 (n=64)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.883 n=934 (TEST 0.887, n=390)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.834 n=211 (TEST 0.757, n=70)
+  WC setsFT3 per band: 0.7: 0.723 n=224, 0.75: 0.780 n=282, 0.8: 0.854 n=323, 0.85: 0.877 n=400, 0.9: 0.938 n=211
+  WC setsFT4 per band: 0.7: 0.734 n=94, 0.75: 0.728 n=114, 0.8: 0.839 n=124, 0.85: 0.818 n=77, 0.9: 0.900 n=10
+
+== 385+386 player 180s Over
+  band   n_all  win_all  model   n_test win_test
+  0.70    2787  0.729   0.725    1162  0.739
+  0.75    2880  0.781   0.775    1221  0.776
+  0.80    2737  0.825   0.825    1057  0.814
+  0.85    3165  0.870   0.876    1325  0.877
+  0.90    5826  0.934   0.938    2820  0.933
+  -> Tier 1 from model 0.80 (TEST 0.895, n=5202)
+  weak competitions at model 0.80+: world/pdc-world-masters legsFT11 0.779 (n=68)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.877 n=2092 (TEST 0.872, n=932)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.911 n=594 (TEST 0.917, n=193)
+  WC world/pdc-world-championship setsFT5: 0.80+ 0.838 n=68 (TEST 0.8, n=20)
+  WC setsFT3 per band: 0.7: 0.674 n=344, 0.75: 0.719 n=310, 0.8: 0.775 n=417, 0.85: 0.848 n=495, 0.9: 0.925 n=1180
+  WC setsFT4 per band: 0.7: 0.788 n=137, 0.75: 0.783 n=161, 0.8: 0.889 n=198, 0.85: 0.897 n=195, 0.9: 0.945 n=201
+  WC setsFT5 per band: 0.7: 0.615 n=26, 0.75: 0.829 n=35, 0.8: 0.789 n=38, 0.85: 0.870 n=23, 0.9: 1.000 n=7
+
+== 385+386 player 180s Under
+  band   n_all  win_all  model   n_test win_test
+  0.70    3417  0.724   0.726    1271  0.717
+  0.75    4093  0.785   0.776    1530  0.773
+  0.80    4557  0.827   0.825    1796  0.823
+  0.85    5545  0.883   0.875    2155  0.878
+  0.90    8622  0.941   0.933    2641  0.936
+  -> Tier 1 from model 0.80 (TEST 0.886, n=6592)
+  weak competitions at model 0.80+: world/grand-slam legsFT10 0.784 (n=218); world/grand-slam legsFT16 0.770 (n=122); world/pdc-world-championship setsFT4 0.812 (n=457); world/pdc-world-masters setsFT4 0.671 (n=73); world/world-matchplay legsFT16 0.797 (n=64); world/world-series-finals legsFT10 0.794 (n=131)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.888 n=2007 (TEST 0.891, n=869)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.812 n=457 (TEST 0.769, n=156)
+  WC world/pdc-world-championship setsFT5: 0.80+ 0.698 n=43 (TEST 0.615, n=13)
+  WC setsFT3 per band: 0.7: 0.747 n=450, 0.75: 0.805 n=519, 0.8: 0.847 n=626, 0.85: 0.884 n=785, 0.9: 0.936 n=596
+  WC setsFT4 per band: 0.7: 0.698 n=182, 0.75: 0.724 n=225, 0.8: 0.796 n=240, 0.85: 0.824 n=188, 0.9: 0.862 n=29
+  WC setsFT5 per band: 0.7: 0.690 n=29, 0.75: 0.647 n=51, 0.8: 0.700 n=30, 0.85: 0.692 n=13
+
+== 386 away 180s Over
+  band   n_all  win_all  model   n_test win_test
+  0.70    1336  0.720   0.725     573  0.743
+  0.75    1404  0.786   0.775     581  0.788
+  0.80    1368  0.818   0.825     514  0.800
+  0.85    1544  0.868   0.876     652  0.885
+  0.90    2766  0.924   0.939    1339  0.930
+  -> Tier 1 from model 0.85 (TEST 0.915, n=1991)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.852 n=998 (TEST 0.861, n=433)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.929 n=309 (TEST 0.906, n=106)
+  WC world/pdc-world-championship setsFT5: 0.80+ 0.861 n=36 (TEST 0.917, n=12)
+  WC setsFT3 per band: 0.7: 0.627 n=150, 0.75: 0.712 n=153, 0.8: 0.757 n=210, 0.85: 0.807 n=207, 0.9: 0.902 n=581
+  WC setsFT4 per band: 0.7: 0.809 n=68, 0.75: 0.800 n=75, 0.8: 0.920 n=100, 0.85: 0.900 n=90, 0.9: 0.958 n=119
+  WC setsFT5 per band: 0.7: 0.688 n=16, 0.75: 0.929 n=14, 0.8: 0.810 n=21, 0.85: 0.909 n=11, 0.9: 1.000 n=4
+
+== 386 away 180s Under
+  band   n_all  win_all  model   n_test win_test
+  0.70    1668  0.731   0.725     617  0.710
+  0.75    2020  0.791   0.776     733  0.772
+  0.80    2233  0.824   0.825     891  0.818
+  0.85    2733  0.884   0.875    1066  0.871
+  0.90    4477  0.938   0.933    1406  0.934
+  -> Tier 1 from model 0.80 (TEST 0.883, n=3363)
+  weak competitions at model 0.80+: united-kingdom/uk-open legsFT10 0.815 (n=222); world/grand-slam legsFT10 0.780 (n=109); world/grand-slam legsFT16 0.767 (n=60); world/pdc-world-championship setsFT4 0.793 (n=246); world/world-series-finals legsFT10 0.806 (n=67)
+  WC world/pdc-world-championship setsFT3: 0.80+ 0.892 n=1073 (TEST 0.894, n=479)
+  WC world/pdc-world-championship setsFT4: 0.80+ 0.793 n=246 (TEST 0.779, n=86)
+  WC setsFT3 per band: 0.7: 0.770 n=226, 0.75: 0.835 n=237, 0.8: 0.838 n=303, 0.85: 0.891 n=385, 0.9: 0.935 n=385
+  WC setsFT4 per band: 0.7: 0.659 n=88, 0.75: 0.721 n=111, 0.8: 0.750 n=116, 0.85: 0.829 n=111, 0.9: 0.842 n=19
+
+== total legs Over
+  band   n_all  win_all  model   n_test win_test
+  0.70    1156  0.734   0.718     501  0.737
+  0.75    1538  0.763   0.774     340  0.762
+  0.80     913  0.788   0.823     379  0.794
+  0.85    1615  0.863   0.869     593  0.867
+  0.90    1305  0.927   0.929     211  0.934
+  -> Tier 1 from model 0.85 (TEST 0.884, n=804)
+  weak competitions at model 0.80+: europe/european-championship legsFT10 0.746 (n=63); europe/european-championship legsFT6 0.795 (n=146); united-kingdom/uk-open legsFT10 0.816 (n=76); usa/us-darts-masters legsFT6 0.792 (n=72); world/players-championship-finals legsFT10 0.742 (n=66); world/premier-league legsFT7 0.761 (n=134); world/world-matchplay legsFT10 0.779 (n=68)
+
+== total legs Under
+  band   n_all  win_all  model   n_test win_test
+  0.70    1375  0.715   0.729     234  0.684
+  0.75    1825  0.800   0.768     808  0.780
+  0.80    1001  0.865   0.824     410  0.876
+  0.85     156  0.897   0.861      72  0.889
+  0.90       3  1.000   0.909       3  1.000
+  -> FAIL
+  weak competitions at model 0.80+: united-kingdom/uk-open legsFT10 0.817 (n=126); world/players-championship-finals legsFT6 0.796 (n=54)
+  ambiguous short names skipped: ['smith r']
+
+== LIVE SportyBet darts (model vs SportyBet no-margin probability)
+  skip Smith, Ross v Owen, Rob: player id False/True, format 3
+  skip Smith, Raymond v Soutar, Alan: player id False/True, format 3
+  skip Woodhouse, Luke v Leung, Man Lok: player id True/False, format 3
+  25 events, 1246 selections scored
+  mean |model - SportyBet| by market: 1264 0.021, 314 0.057, 372 0.051, 381 0.040, 384 0.066, 385 0.058, 386 0.048
+  mean (model - SportyBet) on the OVER side (negative = we expect fewer): 314 +0.052, 372 +0.051, 384 -0.036, 385 -0.034, 386 -0.013
+  selections in a passed band with model 0-15 pts above SportyBet and price >= 1.20: 27
+    Doets, Kevin v Scutt, Connor | 384 total=14.5 Under 14.5 @ 1.21 model 0.901 Sporty 0.791 (Tier 1)
+    Springer, Niko v Arihara, Ryuta | 386 total=4.5 Under 4.5 @ 1.2 model 0.890 Sporty 0.795 (Tier 1)
+    Humphries, Luke v Brooks, Bradley | 386 total=6.5 Under 6.5 @ 1.24 model 0.879 Sporty 0.767 (Tier 1)
+    Greaves, Beau v Clemens, Gabriel | 385 total=7.5 Under 7.5 @ 1.2 model 0.868 Sporty 0.794 (Tier 1)
+    Doets, Kevin v Scutt, Connor | 384 total=13.5 Under 13.5 @ 1.33 model 0.859 Sporty 0.720 (Tier 1)
+    Wattimena, Jermaine v Evans, Ricky | 386 total=5.5 Under 5.5 @ 1.24 model 0.848 Sporty 0.763 (Tier 1)
+    Anderson, Gary v Smith, Michael | 384 total=13.5 Under 13.5 @ 1.29 model 0.847 Sporty 0.735 (Tier 1)
+    Greaves, Beau v Clemens, Gabriel | 384 total=12.5 Under 12.5 @ 1.27 model 0.845 Sporty 0.757 (Tier 1)
+    O’Connor, William v Edhouse, Ritchie | 385 total=6.5 Under 6.5 @ 1.23 model 0.844 Sporty 0.773 (Tier 1)
+    Doets, Kevin v Scutt, Connor | 386 total=6.5 Under 6.5 @ 1.28 model 0.843 Sporty 0.738 (Tier 1)
+    Bunting, Stephen v Wenig, Lukas | 386 total=1.5 Over 1.5 @ 1.2 model 0.842 Sporty 0.795 (Tier 1)
+    Humphries, Luke v Brooks, Bradley | 384 total=12.5 Under 12.5 @ 1.24 model 0.836 Sporty 0.767 (Tier 1)
+    Wattimena, Jermaine v Evans, Ricky | 384 total=10.5 Under 10.5 @ 1.31 model 0.834 Sporty 0.729 (Tier 1)
+    Gawlas, Adam v Manby, Charlie | 385 total=6.5 Under 6.5 @ 1.23 model 0.831 Sporty 0.771 (Tier 1)
+    Anderson, Gary v Smith, Michael | 385 total=7.5 Under 7.5 @ 1.3 model 0.831 Sporty 0.727 (Tier 1)
+    Doets, Kevin v Scutt, Connor | 385 total=7.5 Under 7.5 @ 1.35 model 0.829 Sporty 0.697 (Tier 1)
+    Springer, Niko v Arihara, Ryuta | 384 total=9.5 Under 9.5 @ 1.26 model 0.825 Sporty 0.754 (Tier 1)
+    Schindler, Martin v Sedlacek, Karel | 384 total=12.5 Under 12.5 @ 1.24 model 0.824 Sporty 0.767 (Tier 1)
+    Zonneveld, Niels v Nebrida, Paolo | 384 total=10.5 Under 10.5 @ 1.29 model 0.823 Sporty 0.735 (Tier 1)
+    Anderson, Gary v Smith, Michael | 386 total=6.5 Under 6.5 @ 1.28 model 0.817 Sporty 0.740 (Tier 1)
+    van Gerwen, Michael v Barry, Keane | 386 total=4.5 Under 4.5 @ 1.22 model 0.812 Sporty 0.776 (Tier 1)
+    Littler, Luke v Sevada, Adam | 384 total=5.5 Over 5.5 @ 1.27 model 0.811 Sporty 0.755 (Tier 1)
+    Zonneveld, Niels v Nebrida, Paolo | 385 total=6.5 Under 6.5 @ 1.36 model 0.808 Sporty 0.691 (Tier 1)
+    van Gerwen, Michael v Barry, Keane | 385 total=2.5 Over 2.5 @ 1.21 model 0.807 Sporty 0.786 (Tier 1)
+    Gawlas, Adam v Manby, Charlie | 384 total=10.5 Under 10.5 @ 1.23 model 0.805 Sporty 0.780 (Tier 1)
+    Zonneveld, Niels v Nebrida, Paolo | 386 total=4.5 Under 4.5 @ 1.22 model 0.804 Sporty 0.778 (Tier 1)
+    Heta, Damon v Chisnall, Dave | 386 total=2.5 Over 2.5 @ 1.27 model 0.803 Sporty 0.743 (Tier 1)
+  selections with model >= 0.80: 228; of those price >= 1.20: 28; model >= SportyBet: 122

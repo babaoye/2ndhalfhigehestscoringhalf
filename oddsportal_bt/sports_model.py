@@ -239,7 +239,7 @@ def scan(sport, to, n):
             po, pu = float(oc["Over"]["odds"]), float(oc["Under"]["odds"])
             fo = (1 / po) / (1 / po + 1 / pu)
             for side, price, pb, pmod in (("Over", po, fo, pm), ("Under", pu, 1 - fo, 1 - pm)):
-                if 1.20 <= price <= 1.70 and pmod >= 0.70 and 0.04 <= pmod - pb <= 0.15:
+                if float(__import__("os").environ.get("MIN_PRICE", 1.20)) <= price <= 1.70 and pmod >= 0.70 and 0.04 <= pmod - pb <= 0.15:  # MIN_PRICE: user may waive the floor
                     c = {"ko": dt.datetime.fromtimestamp(e["estimateStartTime"] / 1000, LAGOS).strftime("%Y-%m-%d %H:%M"), "lg": e["_tour"],
                          "game": f"{e['homeTeamName']} v {e['awayTeamName']}", "market": m.get("desc") or mid, "stat": f"{per}/{who}",
                          "pick": f"{side} {line:g}", "price": price, "book": pb, "model": pmod, "mu": mu,

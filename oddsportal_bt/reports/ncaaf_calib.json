@@ -1,0 +1,575 @@
+{
+ "meta": {
+  "games": 9077,
+  "bowls": 432,
+  "train": "2015-2022",
+  "test": "2023-2026",
+  "weights": {
+   "spread": [
+    -0.028226403006549647,
+    0.11678160134120695
+   ],
+   "elo": [
+    0.4065396067266685,
+    0.0033160104900899568,
+    0.271170647463634
+   ],
+   "comb": [
+    -0.049417637861162385,
+    0.11891943440842256,
+    -3.60925707249122e-05,
+    0.007997467803217164
+   ],
+   "h1_lead": [
+    -0.15699290322127382,
+    0.08218759075215534
+   ],
+   "h1_dnb": [
+    -0.004856211166674104,
+    0.0890579470977905
+   ]
+  },
+  "pass_rule": "every band from threshold up >= 82% (T1) / 78% (T2) with n >= 200; TEST pooled n >= 100 at the bar",
+  "rules": "SportyBet American football: Winner (incl. overtime) = OT included; 1X2/1st half = regulation only"
+ },
+ "markets": {
+  "Winner incl OT | favourite | spread | all": {
+   "bands": {
+    "0.70": {
+     "n": 780,
+     "win": 0.7141,
+     "mean_model": 0.7228,
+     "n_test": 278,
+     "win_test": 0.7266
+    },
+    "0.75": {
+     "n": 790,
+     "win": 0.7823,
+     "mean_model": 0.7717,
+     "n_test": 267,
+     "win_test": 0.7416
+    },
+    "0.80": {
+     "n": 946,
+     "win": 0.8266,
+     "mean_model": 0.8261,
+     "n_test": 315,
+     "win_test": 0.8381
+    },
+    "0.85": {
+     "n": 817,
+     "win": 0.8874,
+     "mean_model": 0.8756,
+     "n_test": 247,
+     "win_test": 0.915
+    },
+    "0.90": {
+     "n": 1579,
+     "win": 0.9462,
+     "mean_model": 0.9478,
+     "n_test": 500,
+     "win_test": 0.95
+    }
+   },
+   "tier": "Tier 1",
+   "threshold": 0.8,
+   "tier1_from": {
+    "threshold": 0.8,
+    "test_n": 1062,
+    "test_win": 0.9087
+   },
+   "tier2_from": {
+    "threshold": 0.75,
+    "test_n": 1329,
+    "test_win": 0.8751
+   }
+  },
+  "Winner incl OT | favourite | spread | bowls": {
+   "bands": {
+    "0.70": {
+     "n": 52,
+     "win": 0.7115,
+     "mean_model": 0.716,
+     "n_test": 17,
+     "win_test": 0.7647
+    },
+    "0.75": {
+     "n": 29,
+     "win": 0.8276,
+     "mean_model": 0.7684,
+     "n_test": 9,
+     "win_test": 0.8889
+    },
+    "0.80": {
+     "n": 27,
+     "win": 0.8148,
+     "mean_model": 0.8222,
+     "n_test": 9,
+     "win_test": 0.6667
+    },
+    "0.85": {
+     "n": 14,
+     "win": 0.7857,
+     "mean_model": 0.8739,
+     "n_test": 7,
+     "win_test": 0.7143
+    },
+    "0.90": {
+     "n": 6,
+     "win": 1.0,
+     "mean_model": 0.9214,
+     "n_test": 4,
+     "win_test": 1.0
+    }
+   },
+   "tier": "FAIL",
+   "threshold": null,
+   "test_n_80plus": 20,
+   "test_win_80plus": 0.75
+  },
+  "Winner incl OT | favourite | elo | all": {
+   "bands": {
+    "0.70": {
+     "n": 1327,
+     "win": 0.7106,
+     "mean_model": 0.7253,
+     "n_test": 490,
+     "win_test": 0.6959
+    },
+    "0.75": {
+     "n": 1324,
+     "win": 0.7636,
+     "mean_model": 0.7752,
+     "n_test": 504,
+     "win_test": 0.754
+    },
+    "0.80": {
+     "n": 1248,
+     "win": 0.8189,
+     "mean_model": 0.8241,
+     "n_test": 434,
+     "win_test": 0.8364
+    },
+    "0.85": {
+     "n": 1012,
+     "win": 0.8962,
+     "mean_model": 0.8739,
+     "n_test": 330,
+     "win_test": 0.8879
+    },
+    "0.90": {
+     "n": 758,
+     "win": 0.9459,
+     "mean_model": 0.9307,
+     "n_test": 223,
+     "win_test": 0.9507
+    }
+   },
+   "tier": "Tier 1",
+   "threshold": 0.85,
+   "tier1_from": {
+    "threshold": 0.85,
+    "test_n": 553,
+    "test_win": 0.9132
+   },
+   "tier2_from": {
+    "threshold": 0.8,
+    "test_n": 987,
+    "test_win": 0.8794
+   }
+  },
+  "Winner incl OT | favourite | elo | bowls": {
+   "bands": {
+    "0.70": {
+     "n": 23,
+     "win": 0.5652,
+     "mean_model": 0.7232,
+     "n_test": 23,
+     "win_test": 0.5652
+    },
+    "0.75": {
+     "n": 22,
+     "win": 0.7273,
+     "mean_model": 0.7758,
+     "n_test": 22,
+     "win_test": 0.7273
+    },
+    "0.80": {
+     "n": 9,
+     "win": 0.8889,
+     "mean_model": 0.8292,
+     "n_test": 9,
+     "win_test": 0.8889
+    },
+    "0.85": {
+     "n": 3,
+     "win": 1.0,
+     "mean_model": 0.8653,
+     "n_test": 3,
+     "win_test": 1.0
+    },
+    "0.90": {
+     "n": 1,
+     "win": 0.0,
+     "mean_model": 0.9145,
+     "n_test": 1,
+     "win_test": 0.0
+    }
+   },
+   "tier": "FAIL",
+   "threshold": null,
+   "test_n_80plus": 13,
+   "test_win_80plus": 0.8462
+  },
+  "Winner incl OT | favourite | comb | all": {
+   "bands": {
+    "0.70": {
+     "n": 633,
+     "win": 0.7125,
+     "mean_model": 0.7271,
+     "n_test": 230,
+     "win_test": 0.7348
+    },
+    "0.75": {
+     "n": 758,
+     "win": 0.781,
+     "mean_model": 0.7718,
+     "n_test": 260,
+     "win_test": 0.7346
+    },
+    "0.80": {
+     "n": 921,
+     "win": 0.8284,
+     "mean_model": 0.8264,
+     "n_test": 314,
+     "win_test": 0.8471
+    },
+    "0.85": {
+     "n": 795,
+     "win": 0.8843,
+     "mean_model": 0.876,
+     "n_test": 241,
+     "win_test": 0.9087
+    },
+    "0.90": {
+     "n": 1591,
+     "win": 0.9459,
+     "mean_model": 0.9483,
+     "n_test": 505,
+     "win_test": 0.9505
+    }
+   },
+   "tier": "Tier 1",
+   "threshold": 0.8,
+   "tier1_from": {
+    "threshold": 0.8,
+    "test_n": 1060,
+    "test_win": 0.9104
+   },
+   "tier2_from": {
+    "threshold": 0.75,
+    "test_n": 1320,
+    "test_win": 0.8758
+   }
+  },
+  "Winner incl OT | favourite | comb | bowls": {
+   "bands": {
+    "0.70": {
+     "n": 9,
+     "win": 0.7778,
+     "mean_model": 0.7249,
+     "n_test": 9,
+     "win_test": 0.7778
+    },
+    "0.75": {
+     "n": 9,
+     "win": 0.8889,
+     "mean_model": 0.7673,
+     "n_test": 9,
+     "win_test": 0.8889
+    },
+    "0.80": {
+     "n": 9,
+     "win": 0.6667,
+     "mean_model": 0.8213,
+     "n_test": 9,
+     "win_test": 0.6667
+    },
+    "0.85": {
+     "n": 6,
+     "win": 0.6667,
+     "mean_model": 0.8774,
+     "n_test": 6,
+     "win_test": 0.6667
+    },
+    "0.90": {
+     "n": 5,
+     "win": 1.0,
+     "mean_model": 0.9148,
+     "n_test": 5,
+     "win_test": 1.0
+    }
+   },
+   "tier": "FAIL",
+   "threshold": null,
+   "test_n_80plus": 20,
+   "test_win_80plus": 0.75
+  },
+  "1st half 1X2 | favourite | h1_lead | all": {
+   "bands": {
+    "0.70": {
+     "n": 955,
+     "win": 0.7225,
+     "mean_model": 0.7249,
+     "n_test": 323,
+     "win_test": 0.7554
+    },
+    "0.75": {
+     "n": 747,
+     "win": 0.7898,
+     "mean_model": 0.7753,
+     "n_test": 222,
+     "win_test": 0.7613
+    },
+    "0.80": {
+     "n": 573,
+     "win": 0.8185,
+     "mean_model": 0.8251,
+     "n_test": 192,
+     "win_test": 0.8125
+    },
+    "0.85": {
+     "n": 561,
+     "win": 0.8592,
+     "mean_model": 0.873,
+     "n_test": 175,
+     "win_test": 0.8743
+    },
+    "0.90": {
+     "n": 479,
+     "win": 0.9436,
+     "mean_model": 0.9332,
+     "n_test": 142,
+     "win_test": 0.9577
+    }
+   },
+   "tier": "Tier 1",
+   "threshold": 0.85,
+   "tier1_from": {
+    "threshold": 0.85,
+    "test_n": 317,
+    "test_win": 0.9117
+   },
+   "tier2_from": {
+    "threshold": 0.75,
+    "test_n": 731,
+    "test_win": 0.8399
+   }
+  },
+  "1st half 1X2 | favourite | h1_lead | bowls": {
+   "bands": {
+    "0.70": {
+     "n": 27,
+     "win": 0.7407,
+     "mean_model": 0.7194,
+     "n_test": 9,
+     "win_test": 0.8889
+    },
+    "0.75": {
+     "n": 13,
+     "win": 0.6923,
+     "mean_model": 0.7711,
+     "n_test": 6,
+     "win_test": 0.6667
+    },
+    "0.80": {
+     "n": 5,
+     "win": 1.0,
+     "mean_model": 0.817,
+     "n_test": 4,
+     "win_test": 1.0
+    },
+    "0.85": {
+     "n": 2,
+     "win": 1.0,
+     "mean_model": 0.855,
+     "n_test": 1,
+     "win_test": 1.0
+    },
+    "0.90": {
+     "n": 0,
+     "win": null,
+     "mean_model": null,
+     "n_test": 0,
+     "win_test": null
+    }
+   },
+   "tier": "FAIL",
+   "threshold": null,
+   "test_n_80plus": 5,
+   "test_win_80plus": 1.0
+  },
+  "1st half DNB | favourite | h1_dnb | all": {
+   "bands": {
+    "0.70": {
+     "n": 824,
+     "win": 0.7148,
+     "mean_model": 0.7225,
+     "n_test": 274,
+     "win_test": 0.7153
+    },
+    "0.75": {
+     "n": 898,
+     "win": 0.7784,
+     "mean_model": 0.7738,
+     "n_test": 298,
+     "win_test": 0.8255
+    },
+    "0.80": {
+     "n": 758,
+     "win": 0.8364,
+     "mean_model": 0.8237,
+     "n_test": 225,
+     "win_test": 0.8222
+    },
+    "0.85": {
+     "n": 696,
+     "win": 0.8592,
+     "mean_model": 0.8762,
+     "n_test": 222,
+     "win_test": 0.8874
+    },
+    "0.90": {
+     "n": 757,
+     "win": 0.9485,
+     "mean_model": 0.9386,
+     "n_test": 230,
+     "win_test": 0.9565
+    }
+   },
+   "tier": "Tier 1",
+   "threshold": 0.8,
+   "tier1_from": {
+    "threshold": 0.8,
+    "test_n": 677,
+    "test_win": 0.8892
+   },
+   "tier2_from": {
+    "threshold": 0.8,
+    "test_n": 677,
+    "test_win": 0.8892
+   }
+  },
+  "1st half DNB | favourite | h1_dnb | bowls": {
+   "bands": {
+    "0.70": {
+     "n": 29,
+     "win": 0.6552,
+     "mean_model": 0.7188,
+     "n_test": 9,
+     "win_test": 0.7778
+    },
+    "0.75": {
+     "n": 28,
+     "win": 0.7857,
+     "mean_model": 0.7693,
+     "n_test": 10,
+     "win_test": 0.9
+    },
+    "0.80": {
+     "n": 13,
+     "win": 0.6923,
+     "mean_model": 0.8259,
+     "n_test": 8,
+     "win_test": 0.75
+    },
+    "0.85": {
+     "n": 4,
+     "win": 1.0,
+     "mean_model": 0.8804,
+     "n_test": 2,
+     "win_test": 1.0
+    },
+    "0.90": {
+     "n": 0,
+     "win": null,
+     "mean_model": null,
+     "n_test": 0,
+     "win_test": null
+    }
+   },
+   "tier": "FAIL",
+   "threshold": null,
+   "test_n_80plus": 10,
+   "test_win_80plus": 0.8
+  }
+ },
+ "market_check": {
+  "n_with_moneyline": 7254,
+  "mean_abs_gap_spread_model": 0.0182,
+  "gap": {
+   "model80_n": 2610,
+   "model80_win": 0.895,
+   "gap_0_15_n": 2242,
+   "gap_0_15_win": 0.8894,
+   "gap_0_15_and_mkt_le_0.80_n": 180,
+   "gap_0_15_and_mkt_le_0.80_win": 0.8389,
+   "gap_0_15_and_mkt_le_0.80_mean_mkt": 0.7877,
+   "gap_quantiles": {
+    "0.05": -0.0071,
+    "0.25": 0.0065,
+    "0.5": 0.0139,
+    "0.75": 0.0209,
+    "0.95": 0.0326
+   }
+  },
+  "gap_c": {
+   "model80_n": 2579,
+   "model80_win": 0.8961,
+   "gap_0_15_n": 2233,
+   "gap_0_15_win": 0.8907,
+   "gap_0_15_and_mkt_le_0.80_n": 171,
+   "gap_0_15_and_mkt_le_0.80_win": 0.848,
+   "gap_0_15_and_mkt_le_0.80_mean_mkt": 0.7878,
+   "gap_quantiles": {
+    "0.05": -0.0067,
+    "0.25": 0.0071,
+    "0.5": 0.0145,
+    "0.75": 0.0214,
+    "0.95": 0.0332
+   }
+  },
+  "market_prob_bands": {
+   "0.70": {
+    "n": 879,
+    "win": 0.7099,
+    "n_test": 276,
+    "win_test": 0.692
+   },
+   "0.75": {
+    "n": 849,
+    "win": 0.7927,
+    "n_test": 275,
+    "win_test": 0.7709
+   },
+   "0.80": {
+    "n": 800,
+    "win": 0.8337,
+    "n_test": 238,
+    "win_test": 0.8529
+   },
+   "0.85": {
+    "n": 695,
+    "win": 0.9036,
+    "n_test": 202,
+    "win_test": 0.9109
+   },
+   "0.90": {
+    "n": 971,
+    "win": 0.9495,
+    "n_test": 255,
+    "win_test": 0.9569
+   }
+  }
+ }
+}

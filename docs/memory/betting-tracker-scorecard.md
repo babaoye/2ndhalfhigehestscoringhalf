@@ -20,3 +20,10 @@ The original project was "Highest Scoring Half = 2nd half" (SportyBet market 52,
 
 **Why:** the data shows the leg-selection rules do not beat the bookmaker, so a long accumulator is a lottery ticket.
 **How to apply:** tell the user the real numbers plainly before booking more jackpots. Steer them toward short tickets built from leg types that hold up in [[betting-tracker-scorecard]], and keep logging every booked code with track.py.
+
+**Accumulator bonus (added 2026-12-20):** a winning stranger's ticket the user showed (15 legs of market 52 "2nd half" at
+~2.0-2.25, ₦20 -> ₦1.28M) paid a 27% bonus on top of the odds. With a 27% bonus on 15 legs, a leg only needs
+win x price >= 0.984 (not 1.00). Plain market 52 "2nd half" (45.2% over 10,279 Sportradar games, median price 2.10)
+gives 0.949, so it still loses. The best filter (hsh_team_test.txt: train 46.6%, TEST 48.7%) is near break-even to
+slightly positive WITH the bonus, but a 15-leg ticket still hits only about 1 in 50,000-150,000. SportyBet's real
+bonus table (percent per leg count, minimum odds per leg) is NOT verified yet; the user was asked for it.

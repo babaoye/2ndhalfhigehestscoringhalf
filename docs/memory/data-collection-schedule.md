@@ -46,3 +46,8 @@ Next tests the user wants pursued:
 - Flashscore football stats, compared against Sportradar first.
 
 Related: [[calculated-risk-plan]], [[fd-calibration]], [[sportradar-free-history]].
+
+**Market audit (built 2026-12-20, docs/PLAN.md step 1):** `oddsportal_bt/market_audit.py` joins the price archive with
+sportradar_results and settles via `sr_settle.py` (football + basketball). Checked against SportyBet's settled legs:
+99.5% agree; shots-on-target is the only market that disagrees (SportyBet's SOT source differs from Sportradar's), so
+SOT is flagged NOISY. Run `python market_audit.py` then `--by-market` daily. Cells need weeks of days before any tier use.

@@ -139,3 +139,19 @@ NHL player props (2026-12-20):
 - Structural finding on 20 Dec: props at 85%+ are priced 1.11–1.18, below the 1.20 floor, and SportyBet's own probability is close to ours there.
 - Props carry about 27% margin (the outcome field `probability` is SportyBet's no-margin chance).
 - Data facts are in [[sportybet-settlement-rules]].
+
+Tests of 20 Dec 2026, evening (details in tracking/TESTED_MARKETS.md, bottom section):
+- Darts 180s total/player Over/Under: Tier 1 from 0.80 (World Championship caps: Unders strong, Overs only 0.85/0.90+, round 3+ Unders Tier 2). Sets, 1st-set legs, most 180s fail.
+- Goal kicks: away Over 5.5 and home Under 10.5 pass, but SportyBet lists them on about 4 games a day at 1.39+. Almost no legs.
+- NFL: some props pass on paper, but SportyBet uses one 50/50 line per player, so there are no usable legs. NFL player props have no void if a player doesn't play.
+- MoneyPuck xG: NHL team Under Tier 1 from 0.80 (was 0.85). Tennis serve stats: new Tier 1 legs on match games Over (0.85+) and 1st set Over 8.5 (0.80+).
+- None wired yet.
+
+Darts (wired 2026-12-20, user asked): oddsportal_bt/darts_picks.py -> longshot.py. 180s markets 384/385/386 + 1264 No. Tier = strictest of the overall band, the World Championship format cell (n < 200 -> Tier 2) and the live rules. Only PDC World Championship events are scored; other formats are not wired yet. Only about 5,900 matches have 180s.
+
+Tests of 21 Dec 2026 (details in tracking/TESTED_MARKETS.md, bottom): UTR tennis winner/1st set/to win a set Tier 1; snooker fav and futsal fav Tier 1; table tennis no edge; basketball NO EDGE on picked legs (win at bookmaker rate); volleyball/handball capped Tier 2; non-NHL hockey totals + GG Tier 1, but hockey/rugby handicaps, DC, winner NO EDGE vs real closing prices (blocked); rugby totals Tier 1; baseball none; NCAA bowls Tier 2. Lesson: test picked legs against real closing prices before trusting result/handicap passes.
+
+- 22 Dec 2026: 61 extra football leagues (Flashscore, 81.7k games) backtested with fl_more_backtest.py. Every league has 11-23 league-proven stat markets; Tier 1 needs pooled band AND league own record >= 82% (n>=200, TEST >= 82%), longshot.flm_tier(). Cards capped Tier 2, Campeonato de Portugal excluded. Details: tracking/TESTED_MARKETS.md.
+- 2026-12-22 basketball consensus rule (bk_consensus_picks.py): consensus fair >=0.80 wins 83-94% (Tier 1 strength), but SportyBet prices those favourites BELOW fair (1.05-1.17), so 0 legs pass price>=1.20 + value gate. Basketball stays no-booking unless SportyBet lags the consensus.
+- 2026-12-22 basketball alt lines (bk_alt_bt.py): FT total Unders at book-fair 0.78-0.84 win 82.5-88% (only +EV group); live SportyBet short alt lines carry ~4% margin -> 0 Tier 1 legs today (bk_alt_picks.py).
+- 2026-12-22 ESPN BPI basketball (espn_bpi_bt.py, 13.3k games): ESPN fav >=90% and >= market wins 97.2% (n=217, market 90.5%) = Tier 1 quality, but SportyBet prices those at 1.01-1.06 so value gate (needs >=1.072) blocks all; espn_picks.py runs it live.

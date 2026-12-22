@@ -131,7 +131,10 @@ def main():
         home, away = TEAM.get(e["homeTeamName"]), TEAM.get(e["awayTeamName"])
         if not home or not away:
             print("  UNMAPPED team:", e["homeTeamName"], "/", e["awayTeamName"]); continue
-        d = http(f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={e['eventId']}&productId=3").get("data") or {}
+        try:
+            d = http(f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={e['eventId']}&productId=3").get("data") or {}
+        except RuntimeError as exc:  # one game whose page SportyBet will not serve must not stop the whole scan
+            print("  SKIP (no SportyBet page):", e["homeTeamName"], "v", e["awayTeamName"], str(exc)[-60:]); continue
         for m in d.get("markets") or []:
             mk = MKT.get(str(m.get("id")))
             if not mk:

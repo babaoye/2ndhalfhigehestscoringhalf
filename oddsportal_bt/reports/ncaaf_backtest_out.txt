@@ -1,0 +1,143 @@
+spread sources: CFBD 8696, books 8183, sign agreement 0.989 on 7786
+9077 FBS v FBS games with a closing spread 2015-2026 (432 bowls/playoff); TRAIN 5902, TEST 3175
+weights: {'spread': [np.float64(-0.02823), np.float64(0.11678)], 'elo': [np.float64(0.40654), np.float64(0.00332), np.float64(0.27117)], 'comb': [np.float64(-0.04942), np.float64(0.11892), np.float64(-4e-05), np.float64(0.008)], 'h1_lead': [np.float64(-0.15699), np.float64(0.08219)], 'h1_dnb': [np.float64(-0.00486), np.float64(0.08906)]}
+
+Winner incl OT | favourite | spread | all: {'tier': 'Tier 1', 'threshold': 0.8, 'tier1_from': {'threshold': 0.8, 'test_n': 1062, 'test_win': 0.9087}, 'tier2_from': {'threshold': 0.75, 'test_n': 1329, 'test_win': 0.8751}}
+   0.70: n=  780 win=0.7141 model=0.7228 | TEST n=278 win=0.7266
+   0.75: n=  790 win=0.7823 model=0.7717 | TEST n=267 win=0.7416
+   0.80: n=  946 win=0.8266 model=0.8261 | TEST n=315 win=0.8381
+   0.85: n=  817 win=0.8874 model=0.8756 | TEST n=247 win=0.915
+   0.90: n= 1579 win=0.9462 model=0.9478 | TEST n=500 win=0.95
+
+Winner incl OT | favourite | spread | bowls: {'tier': 'FAIL', 'threshold': None, 'test_n_80plus': 20, 'test_win_80plus': 0.75}
+   0.70: n=   52 win=0.7115 model=0.716 | TEST n=17 win=0.7647
+   0.75: n=   29 win=0.8276 model=0.7684 | TEST n=9 win=0.8889
+   0.80: n=   27 win=0.8148 model=0.8222 | TEST n=9 win=0.6667
+   0.85: n=   14 win=0.7857 model=0.8739 | TEST n=7 win=0.7143
+   0.90: n=    6 win=1.0 model=0.9214 | TEST n=4 win=1.0
+
+Winner incl OT | favourite | elo | all: {'tier': 'Tier 1', 'threshold': 0.85, 'tier1_from': {'threshold': 0.85, 'test_n': 553, 'test_win': 0.9132}, 'tier2_from': {'threshold': 0.8, 'test_n': 987, 'test_win': 0.8794}}
+   0.70: n= 1327 win=0.7106 model=0.7253 | TEST n=490 win=0.6959
+   0.75: n= 1324 win=0.7636 model=0.7752 | TEST n=504 win=0.754
+   0.80: n= 1248 win=0.8189 model=0.8241 | TEST n=434 win=0.8364
+   0.85: n= 1012 win=0.8962 model=0.8739 | TEST n=330 win=0.8879
+   0.90: n=  758 win=0.9459 model=0.9307 | TEST n=223 win=0.9507
+
+Winner incl OT | favourite | elo | bowls: {'tier': 'FAIL', 'threshold': None, 'test_n_80plus': 13, 'test_win_80plus': 0.8462}
+   0.70: n=   23 win=0.5652 model=0.7232 | TEST n=23 win=0.5652
+   0.75: n=   22 win=0.7273 model=0.7758 | TEST n=22 win=0.7273
+   0.80: n=    9 win=0.8889 model=0.8292 | TEST n=9 win=0.8889
+   0.85: n=    3 win=1.0 model=0.8653 | TEST n=3 win=1.0
+   0.90: n=    1 win=0.0 model=0.9145 | TEST n=1 win=0.0
+
+Winner incl OT | favourite | comb | all: {'tier': 'Tier 1', 'threshold': 0.8, 'tier1_from': {'threshold': 0.8, 'test_n': 1060, 'test_win': 0.9104}, 'tier2_from': {'threshold': 0.75, 'test_n': 1320, 'test_win': 0.8758}}
+   0.70: n=  633 win=0.7125 model=0.7271 | TEST n=230 win=0.7348
+   0.75: n=  758 win=0.781 model=0.7718 | TEST n=260 win=0.7346
+   0.80: n=  921 win=0.8284 model=0.8264 | TEST n=314 win=0.8471
+   0.85: n=  795 win=0.8843 model=0.876 | TEST n=241 win=0.9087
+   0.90: n= 1591 win=0.9459 model=0.9483 | TEST n=505 win=0.9505
+
+Winner incl OT | favourite | comb | bowls: {'tier': 'FAIL', 'threshold': None, 'test_n_80plus': 20, 'test_win_80plus': 0.75}
+   0.70: n=    9 win=0.7778 model=0.7249 | TEST n=9 win=0.7778
+   0.75: n=    9 win=0.8889 model=0.7673 | TEST n=9 win=0.8889
+   0.80: n=    9 win=0.6667 model=0.8213 | TEST n=9 win=0.6667
+   0.85: n=    6 win=0.6667 model=0.8774 | TEST n=6 win=0.6667
+   0.90: n=    5 win=1.0 model=0.9148 | TEST n=5 win=1.0
+
+1st half 1X2 | favourite | h1_lead | all: {'tier': 'Tier 1', 'threshold': 0.85, 'tier1_from': {'threshold': 0.85, 'test_n': 317, 'test_win': 0.9117}, 'tier2_from': {'threshold': 0.75, 'test_n': 731, 'test_win': 0.8399}}
+   0.70: n=  955 win=0.7225 model=0.7249 | TEST n=323 win=0.7554
+   0.75: n=  747 win=0.7898 model=0.7753 | TEST n=222 win=0.7613
+   0.80: n=  573 win=0.8185 model=0.8251 | TEST n=192 win=0.8125
+   0.85: n=  561 win=0.8592 model=0.873 | TEST n=175 win=0.8743
+   0.90: n=  479 win=0.9436 model=0.9332 | TEST n=142 win=0.9577
+
+1st half 1X2 | favourite | h1_lead | bowls: {'tier': 'FAIL', 'threshold': None, 'test_n_80plus': 5, 'test_win_80plus': 1.0}
+   0.70: n=   27 win=0.7407 model=0.7194 | TEST n=9 win=0.8889
+   0.75: n=   13 win=0.6923 model=0.7711 | TEST n=6 win=0.6667
+   0.80: n=    5 win=1.0 model=0.817 | TEST n=4 win=1.0
+   0.85: n=    2 win=1.0 model=0.855 | TEST n=1 win=1.0
+   0.90: n=    0 win=None model=None | TEST n=0 win=None
+
+1st half DNB | favourite | h1_dnb | all: {'tier': 'Tier 1', 'threshold': 0.8, 'tier1_from': {'threshold': 0.8, 'test_n': 677, 'test_win': 0.8892}, 'tier2_from': {'threshold': 0.8, 'test_n': 677, 'test_win': 0.8892}}
+   0.70: n=  824 win=0.7148 model=0.7225 | TEST n=274 win=0.7153
+   0.75: n=  898 win=0.7784 model=0.7738 | TEST n=298 win=0.8255
+   0.80: n=  758 win=0.8364 model=0.8237 | TEST n=225 win=0.8222
+   0.85: n=  696 win=0.8592 model=0.8762 | TEST n=222 win=0.8874
+   0.90: n=  757 win=0.9485 model=0.9386 | TEST n=230 win=0.9565
+
+1st half DNB | favourite | h1_dnb | bowls: {'tier': 'FAIL', 'threshold': None, 'test_n_80plus': 10, 'test_win_80plus': 0.8}
+   0.70: n=   29 win=0.6552 model=0.7188 | TEST n=9 win=0.7778
+   0.75: n=   28 win=0.7857 model=0.7693 | TEST n=10 win=0.9
+   0.80: n=   13 win=0.6923 model=0.8259 | TEST n=8 win=0.75
+   0.85: n=    4 win=1.0 model=0.8804 | TEST n=2 win=1.0
+   0.90: n=    0 win=None model=None | TEST n=0 win=None
+
+market check: {
+ "n_with_moneyline": 7254,
+ "mean_abs_gap_spread_model": 0.0182,
+ "gap": {
+  "model80_n": 2610,
+  "model80_win": 0.895,
+  "gap_0_15_n": 2242,
+  "gap_0_15_win": 0.8894,
+  "gap_0_15_and_mkt_le_0.80_n": 180,
+  "gap_0_15_and_mkt_le_0.80_win": 0.8389,
+  "gap_0_15_and_mkt_le_0.80_mean_mkt": 0.7877,
+  "gap_quantiles": {
+   "0.05": -0.0071,
+   "0.25": 0.0065,
+   "0.5": 0.0139,
+   "0.75": 0.0209,
+   "0.95": 0.0326
+  }
+ },
+ "gap_c": {
+  "model80_n": 2579,
+  "model80_win": 0.8961,
+  "gap_0_15_n": 2233,
+  "gap_0_15_win": 0.8907,
+  "gap_0_15_and_mkt_le_0.80_n": 171,
+  "gap_0_15_and_mkt_le_0.80_win": 0.848,
+  "gap_0_15_and_mkt_le_0.80_mean_mkt": 0.7878,
+  "gap_quantiles": {
+   "0.05": -0.0067,
+   "0.25": 0.0071,
+   "0.5": 0.0145,
+   "0.75": 0.0214,
+   "0.95": 0.0332
+  }
+ },
+ "market_prob_bands": {
+  "0.70": {
+   "n": 879,
+   "win": 0.7099,
+   "n_test": 276,
+   "win_test": 0.692
+  },
+  "0.75": {
+   "n": 849,
+   "win": 0.7927,
+   "n_test": 275,
+   "win_test": 0.7709
+  },
+  "0.80": {
+   "n": 800,
+   "win": 0.8337,
+   "n_test": 238,
+   "win_test": 0.8529
+  },
+  "0.85": {
+   "n": 695,
+   "win": 0.9036,
+   "n_test": 202,
+   "win_test": 0.9109
+  },
+  "0.90": {
+   "n": 971,
+   "win": 0.9495,
+   "n_test": 255,
+   "win_test": 0.9569
+  }
+ }
+}
+-> reports/ncaaf_calib.json

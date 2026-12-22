@@ -299,3 +299,124 @@ Rules a leg must meet:
 - The selections that would reach Tier 1 are priced 1.11–1.18, below the 1.20 floor.
 - No goalie-saves markets were offered on the 9 games.
 - The picker runs daily, so a Tier 1 leg is booked whenever one appears at 1.20 or more.
+
+---
+
+## Tests run 20 Dec 2026 (evening): darts, goal kicks, NFL, MoneyPuck xG, tennis serve stats
+
+Full write-ups: `tracking/results_darts.md`, `results_goal_kicks.md`, `results_nfl.md`, `results_moneypuck_tennis_serve.md`.
+Calibration: `oddsportal_bt/reports/darts_calib.json`, `gk_calib.json`, `nfl_calib.json`, `moneypuck_calib.json`, `tennis_serve_calib.json`.
+**None of these is wired into the pick scripts yet.**
+
+| Sport / market | Verdict | Key numbers | Practical use |
+|---|---|---|---|
+| Darts total 180s Over/Under (384) | **Tier 1** from model 0.80 | TEST 88.0% / 85.9% | Live today: 23 qualifying Unders at the World Championship |
+| Darts player 180s Over/Under (385/386) | **Tier 1** from 0.80 (away Over from 0.85) | TEST 88–92% | World Championship caps: player Overs only from 0.85 (home) / 0.90 (away); total Under 0.85+ is Tier 2; from round 3 (best of 7+ sets) Unders are Tier 2 |
+| Darts total sets, 1st-set legs, most 180s | FAIL | 78% or too few games | – |
+
+**Darts WIRED (20 Dec 2026):** `oddsportal_bt/darts_picks.py` -> `reports/darts_picks_{date}.json`, read by `longshot.py`. Markets 384/385/386 and 1264 "No". Each leg's tier is the strictest of (1) the market's overall band incl. TEST, (2) the World Championship band for today's format (`wc_bands`; a cell with n < 200 caps at Tier 2), (3) model 0–15 pts above SportyBet's `probability`, price ≥ 1.20. Only PDC World Championship events are scored for now (sets format from market 532); other events are skipped until their format is wired. First live run: 11 Tier 1 + 5 Tier 2 legs, all Unders; 133 lines skipped for price < 1.20.
+| Goal kicks Away Over 5.5, Home Under 10.5 | **Tier 1** from 0.80 | 85.1% / 86.9% (TEST 83.5% / 88.4%) | SportyBet lists goal kicks on about 4 big games a day; Tier 1 lines are priced 1.39+. Almost no legs |
+| Goal kicks Away/Home Over 4.5, Home/Away Under 11.5, Match Under 20.5 | Tier 1 (when offered) | 85–91% | only one year of Sportradar data, TEST = 3 months |
+| Goal kicks match Over 13.5, Under 18.5, 1st half | FAIL | 78–82% | – |
+| NFL receptions Over 0.5 / Under 2.5, passing TDs Over 0.5 / Under 2.5 | Tier 1 on paper | 86–92% | SportyBet prices NFL props at one 50/50 line; 0 live legs qualify. Rule: listed players are runners (no void if a player doesn't play) |
+| NFL passing TDs Under 1.5, anytime TD, team markets | FAIL | 72% / 61% / too few games | – |
+| NHL team Under with MoneyPuck xG | Tier 1 from 0.80 (today's model: 0.85) | 6,540 legs 84.4%, TEST 84.2% | needs a daily MoneyPuck refresh in sports_model.py |
+| Tennis player games Over with serve stats | Tier 1 (more legs) | 11,956 legs 86.8% (was 8,987 at 85.6%) | ATP/Challenger only; needs live serve stats |
+| Tennis match games Over (with serve stats) | **new Tier 1** from 0.85 | 1,107 legs 88.1%, TEST 86.6% | mostly Over 18.5 |
+| Tennis 1st set Over 8.5 (with serve stats) | **new Tier 1** from 0.80 | 2,663 legs 86.1%, TEST 85.0% | – |
+
+To check: the MoneyPuck test found today's NHL team *Over* at 0.85+ also passes (84.2%, TEST 84.9%), but only team Under is listed as Tier 1.
+
+---
+
+## Tests run 21 Dec 2026: new sports from Flashscore / Sportradar data
+
+Write-ups: `tracking/results_tennis_utr.md`, `results_minor_sports.md`, `results_court_sports.md`, `results_hockey_baseball_rugby.md`, `results_ncaaf.md`.
+Live pickers write `oddsportal_bt/reports/extra_picks_<sport>_<date>.json`, which longshot.py reads (`--skip-extra=` leaves one out).
+
+| Sport / market | Verdict | Key numbers | Live |
+|---|---|---|---|
+| UTR men winner / 1st set / to win a set | **Tier 1** from 0.80-0.85 | TEST 87.5-92.8% | `tennis_utr_picks.py`; few legs (new players lack history) |
+| UTR women winner, 1st set, 2:0, sets Under 2.5 | **Tier 1** from 0.85 | TEST 87-90% | same |
+| WTA 1st set Over 7.5 / Under 12.5, player games Under 15.5 | **Tier 1** | TEST 84-90% | off-season now |
+| WTA winner, totals | FAIL | | |
+| Snooker winner favourite | **Tier 1** from 0.85 | TEST 88.3% (814) | `minor_sports_picks.py` |
+| Futsal 1X2 favourite (regular time) | **Tier 1** from 0.80 | TEST 91.7% (374) | 5 leagues only |
+| Table tennis | FAIL / no edge (SportyBet prices game 1 exactly); Flashscore stopped Setka Cup data June 2024 | | – |
+| Basketball (all markets) | **No edge**: legs the picker would take win at the bookmaker's rate (~78%, 36k games with real closing prices) | | Tier 2 at most |
+| Volleyball, handball | pass on all games (88-93%) but price check underpowered: **capped Tier 2** | | `court_sports_picks.py` |
+| Hockey (non-NHL) team / match totals, GG | **Tier 1** from 0.80-0.85 (league caps) | TEST 85.6-90.5% | `extra_hockey_picks.py` (leagues outside the existing scan) |
+| Hockey handicaps, double chance, winner | **No edge**: selected legs win 74-78% (22k games with real closing prices) | | blocked (`NO_EDGE`) |
+| Rugby union totals, 1st-half totals | **Tier 1** from 0.80-0.85 | TEST 86.7-90.1% | offered only on some games |
+| Rugby handicaps, DC, 1X2 | **No edge** (76.8% vs market 75.6%) | | blocked |
+| Baseball | totals pass on paper, but SportyBet offers no such lines; run line fails | | none |
+| NCAA favourite (all FBS) | Tier 1 from 0.80 (TEST 90.9%); bowls alone FAIL; model = the market's spread, never above SportyBet | | `ncaaf_picks.py`, bowls Tier 2 |
+| Darts 180s (from 20 Dec) | Tier 1 with World Championship caps | | `darts_live_picks.py` |
+
+**Lesson:** a pass on all games is not enough for result/handicap markets. Check the legs the live rule would pick against real closing prices; on basketball, hockey and rugby handicaps they win only at the bookmaker's rate. Totals have no historical O/U prices yet; re-check with the SportyBet price archive in 2-3 months.
+
+## 22 Dec 2026: football stat markets in 61 extra leagues (Flashscore)
+
+`oddsportal_bt/fl_more_backtest.py` replays the live football stats model on 81,737 played games in the 61 leagues collected by `collect_fs_more_leagues.py` (2022 to now, 96% with stats). TEST = games from 1 Jul 2025. Results: `reports/fl_more_calib.json`, printout `reports/fl_more_backtest_out.txt`.
+
+Tier 1 rule, stricter than for the 22 FootyStats leagues: the pooled band must pass (n ≥ 200, ≥ 82%, TEST ≥ 82%) **and** so must the league's own record in the same model zone (n ≥ 200, ≥ 82%, TEST ≥ 82%). For a SportyBet league split into groups (Italy Serie C, Spain Primera Federacion), every group must pass. This is enforced in `longshot.flm_tier()`.
+
+| Result | Detail |
+|---|---|
+| Leagues with at least one league-proven market | all 61 (11 to 23 market types each) |
+| Most common passes | team corners Under (FT and 1H), team goals Under, match goals Over (high model bands), team shots on target Under/Over |
+| Weak pooled bands | team corners Over 0.80 band 81.4%, SOT Over 0.80 band ~81%, goals total Over 0.80 band 76% → only the higher model bands pass |
+| Capped at Tier 2 | cards (Flashscore yellow + 2×red not yet checked against Sportradar booking points); Portugal Campeonato de Portugal (only group A collected) |
+| Not tested | throw-ins (Flashscore vs Sportradar differ), goal kicks, fouls; Tunisia, Spain Segunda Federacion, Greece Gamma Ethniki, Italy Serie D (no stats on Flashscore) |
+
+Data source note: Flashscore and Sportradar corners matched exactly on 1,558 games (`fl_sr_compare.py`); SOT and offsides are close but not identical.
+
+## 22 Dec 2026: basketball favourites by bookmaker consensus (`oddsportal_bt/bk_consensus_picks.py`)
+
+On 54,785 OddsPortal basketball games (moneyline incl. OT), the de-margined consensus chance is slightly too low for heavy favourites. Consensus 0.80-0.82 won 84.1% (TEST 83.2%, n=1,776), 0.82-0.84 won 87.4% (TEST 86.5%), 0.84-0.90 won 88-94%. Consensus 0.78-0.80 failed TEST (81.6%). Even at the best price across books, the return is about 0%, so the edge exists only where SportyBet pays above consensus.
+
+**Live check, 22 Dec:** 90 games had a consensus, from The Odds API (NBA/NCAAB/Euroleague/NBL) and API-Basketball (same key, 100 calls/day). 10 had a Tier 1-strength favourite. SportyBet priced all of them below fair (for example, a fair price of 1.14 offered at 1.07), so **0 legs passed** price ≥ 1.20 and the value gate. For smaller leagues, API-Basketball usually has fewer than 3 bookmakers until near tip-off. Basketball raw price bands (median close): 1.20-1.25 won 80.1%, 1.25-1.30 won 75.9%. Every band is below 1/price.
+
+## 22 Dec 2026: basketball alternative lines (`oddsportal_bt/bk_alt_bt.py` → `reports/bk_alt_calib.json`; live `bk_alt_picks.py`)
+
+About 14k OddsPortal games, every .5 alt line priced at the close. The book's de-margined chance was compared with the real result (TEST = from 1 Jul 2025).
+- **Tier 1-strength groups:** FT total Under at fair 0.78-0.84 won 82.5-88.1% (TEST 83.0-86.7%, n=739-3,133), the only group with a positive return at book prices 1.20-1.45 (+4-6%). Also FT total Over at 0.82-0.84 (86.6%), FT handicap home +pts at 0.82-0.84 (84.2%) and 1H Under at 0.80-0.82 (83.7%).
+- **Fail:** Q1 totals, 1H handicaps and most bands below fair 0.80. Elsewhere the real rate is roughly equal to the book's fair chance.
+- **Not in the data:** 2nd half, team totals, quarter team totals, player props.
+
+**Live, 22 Dec:** 239 games and 2,700+ lines. SportyBet's short alt lines (1.18-1.23) carry a 4% margin, so the short side's fair chance is about 0.78-0.82. Those bands either fail TRAIN (handicap +pts 0.80-0.82 TRAIN 78.4%) or price below 1.20, and SportyBet offers few short-priced Under ladders. **0 legs.**
+
+Caveat: SportyBet prices are mapped through OddsPortal-book calibration. Check this against the SportyBet price archive in 2-3 months.
+
+**22 Dec, league split (from YOUTUBE_BASKETBALL_STRATEGIES_REPORT.md section 6).** Favourite minus-handicaps and FT Unders at book fair 0.70-0.84 were split by league. Alt lines exist only for NBA, Euroleague and ABA.
+- NBA favourite −handicap: 79.2% (2023/24), 77.1% (2024/25), 83.5% (2025/26, n=544). Pooled about 79.6%, not stable → Tier 2 at most.
+- NBA FT Under: 75-82% depending on the season. Euroleague FT Under: 77-81%. ABA: 73-75%.
+- No league passes 82% in both periods. Softer European leagues have no alt-line history; test them with the SportyBet archive.
+
+## 22 Dec 2026: ESPN BPI (Matchup Predictor) for basketball (`espn_bpi_collect.py`, `espn_bpi_bt.py`, live `espn_picks.py`)
+
+Data: ESPN pre-game win chance for 13,339 finished games (NBA since Oct 2023: 4,397; NCAA men since Nov 2025: 8,942), free and with no login. Stored in `tracking/espn_bpi/`. 4,185 of them joined to OddsPortal closing moneylines.
+
+Leakage check: ESPN Brier 0.1949 vs the market's 0.1897, so ESPN is slightly worse than the market. Its numbers are real pre-game values.
+
+| Rule | Result |
+|---|---|
+| ESPN favourite 80-90%, any edge vs market | Wins at the market rate; return −1% to −6% |
+| **ESPN ≥ 90% and ESPN ≥ market** | n=217: won 97.2% vs market 90.5%, return +1.9%. TRAIN (n=63) 95.2%, TEST (n=154) 98.1%. **Tier 1 quality, est 0.952** |
+
+**Live, 22 Dec:** 50 NCAA games had an ESPN favourite ≥ 90%. SportyBet priced them at 1.01-1.06, even shorter than the market. The value gate (0.952 × price ≥ 1.02) needs ≥ 1.072, so **0 legs**. The best was Rice at 1.06 (value 1.009).
+
+Other platforms checked 22 Dec:
+- Forebet and Scores24 block automated access (403). Not used; the user was asked about headless access.
+- Kalshi has open NCAA (188) and NBA (70) markets but no backtest yet. Polymarket had no basketball game markets.
+- The rest are paid or football-only.
+
+## 22 Dec 2026: basketball player milestones (points / rebounds / assists "X+")
+
+- **NBA** (`si_collect.py`, `si_props_bt.py`, live `si_props_picks.py`): StatsInsider pre-game projected box scores vs real box scores, 2,507 games and 21,828 player-games (2022-2026). Projections are honest.
+  - Tier 1: at milestone ≤ 70% of projection for 20+ point players (85-88%), and ≤ 55-60% for 12-20 point players.
+  - SportyBet's lowest NBA milestone sits near the projection (hit 55-70%), so 0 NBA Tier 1 legs on 22 Dec.
+- **Euroleague** (`euro_props.py`, official live.euroleague.net box scores, about 1,500 games E2022-E2026): projection = last-10 average. Tier 1 only at milestone ≤ about 50% of the average. 22 Dec: 1 Tier 1 leg (Tremont Waters 2+ assists @1.16, 88.5%).
+- **Value legs** (hit rate × price ≥ 1.05) are common on Euroleague props: 22 of 70+ lines checked on 22 Dec.
+  - **Caveat (not yet tested):** these are lines where SportyBet disagrees with a player's average. SportyBet may know about minutes or injuries. Track the GNGNLX-type value tickets before trusting them.
+- SportyBet sells player props only for NBA and Euroleague.

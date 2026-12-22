@@ -25,3 +25,6 @@ On 2026-12-19 the user asked for "calculated risks": they still want to win big,
 **Value gate (user rule 2026-12-20):** book a leg only if backtested win rate × live price ≥ 1.02. Break-even = 1/price. When first applied, it would have removed 114 of 126 legs from that day's Tier 2 ticket and 10 of 37 from the combined Tier 1 ticket. Enforced in book_batch.book() and longshot.py.
 **Why:** the basketball research (reports/Proven basketball betting edges.md) showed that a high win rate alone loses when the price is below 1/win rate; accumulators compound that loss.
 **How to apply:** never waive the gate to fill a ticket; a short ticket is expected.
+
+**Chance limit (user rule 2026-12-08, restated 2026-12-22):** every ticket's all-win chance (product of backtested win rates) must be 1 in 4,800 or better. On 22 Dec I booked 93- and 86-leg tickets (1 in ~500k) and the user corrected me. The 200M ticket = legs by ln(est)/ln(price) until odds 400k (58 legs, 1 in 2,390 on 22 Dec). Enforced in longshot.py (--max-chance=) and jackpot.py.
+**Max 50 selections (user 2026-12-22):** SportyBet takes at most 50 legs per ticket; booking more creates a code that cannot be played. On 22 Dec the best 50 football Tier 1 legs reached only 114k odds (₦57M), so the 200M ticket was not possible that day. longshot.py stops at 50 legs.

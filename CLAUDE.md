@@ -17,6 +17,11 @@ rules the user agreed and every backtest result. Keep those notes up to date whe
 8. **Value gate (user rule 2026-12-20).** A leg is booked only if its backtested real win rate × the live SportyBet price
    ≥ 1.02. Break-even win rate = 1/price, so an 82% leg needs ≥ 1.22 and a 78% leg ≥ 1.29. Enforced in `book_batch.book()`
    (every daily booking script) and `longshot.py --min-ev=`. Evidence: `reports/Proven basketball betting edges.md`.
+9. **Chance limit (user rule 2026-12-08, restated 2026-12-22).** A ticket is booked only if its all-win chance (product of
+   backtested win rates) is 1 in 4,800 or better. The 500 -> 200M ticket needs odds ~400,000, so pick legs by chance kept
+   per unit of odds until 400k, then check the limit. Enforced in `jackpot.py` and `longshot.py --max-chance=`.
+10. **SportyBet takes at most 50 selections per ticket** (user 2026-12-22). Never book more than 50 legs. With legs at
+   ~1.20-1.30, 50 legs reach only ~100k-135k odds, so a 400k (200M) ticket needs higher-priced Tier 1 legs; say so plainly.
 
 ## Privacy and safety
 - API keys live only in `.env` (`API_KEYS` = API-Football, `ODDS_API_KEY`). Never print them and never write them into code.

@@ -1,0 +1,18 @@
+[
+ {
+  "ko": "2026-12-22 19:00",
+  "lg": "Germany - 1st Bundesliga",
+  "game": "SWD Powervolleys Duren v TV Rottenburg",
+  "market": "Total points",
+  "stat": "ft/tot",
+  "pick": "Over 129.5",
+  "price": 1.4,
+  "book": 0.6666666666666667,
+  "model": 0.81,
+  "mu": 163.4420588164024,
+  "eventId": "sr:match:72524782",
+  "marketId": "238",
+  "specifier": "total=129.5",
+  "outcomeId": "12"
+ }
+]

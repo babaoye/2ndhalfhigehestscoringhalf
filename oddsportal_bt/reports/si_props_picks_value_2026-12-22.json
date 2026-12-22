@@ -1,0 +1,19 @@
+{
+ "legs": [
+  {
+   "eventId": "sr:match:73720024",
+   "marketId": "768",
+   "specifier": "variant=pre:playerprops:73720024:1499593",
+   "outcomeId": "pre:playerprops:73720024:1499593:10",
+   "sport": "basketball",
+   "type": "basketball player points",
+   "game": "Oklahoma City Thunder v Detroit Pistons",
+   "pick": "Williams, Kenrich 10+",
+   "tour": "USA - NBA",
+   "proj": 12.1,
+   "est": 0.63,
+   "price": 1.76,
+   "now": 1.76
+  }
+ ]
+}

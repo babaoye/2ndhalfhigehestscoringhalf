@@ -18,3 +18,5 @@ Found on 2026-12-20, when the user asked for free, no-login data sources. The ba
 - Sofascore and Flashscore have everything, but their terms forbid scraping.
 
 Related: [[fd-calibration]].
+
+- Tennis (verified 2026-12-21): config_tree_mini/41/0/5 has UTR Men (cat 2516), UTR Women (2517), WTA (6), WTA 125K (871); stats_season_fixtures2/{season} gives set scores; match_detailsextended gives aces/DF/serve/break stats. ~12 months back. Collector: oddsportal_bt/collect_sr_tennis.py -> tracking/tdata/sr_tennis.db. UTR is NOT on Flashscore.

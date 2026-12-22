@@ -1,0 +1,106 @@
+{
+ "market": "52",
+ "outcome": "2nd half",
+ "checked": "2026-12-20T23:53",
+ "rows": [
+  {
+   "code": "HZJUCV",
+   "odds": 4.52,
+   "stake": 100.0,
+   "bonus": 8.13,
+   "potential": 459.63,
+   "bonus_pct": 0.018,
+   "legs": 2
+  },
+  {
+   "code": "U30X28",
+   "odds": 9.26,
+   "stake": 100.0,
+   "bonus": 27.77,
+   "potential": 953.34,
+   "bonus_pct": 0.03,
+   "legs": 3
+  },
+  {
+   "code": "R20S8L",
+   "odds": 18.97,
+   "stake": 100.0,
+   "bonus": 91.08,
+   "potential": 1988.51,
+   "bonus_pct": 0.048,
+   "legs": 4
+  },
+  {
+   "code": "ZYACSG",
+   "odds": 39.85,
+   "stake": 100.0,
+   "bonus": 286.89,
+   "potential": 4271.49,
+   "bonus_pct": 0.072,
+   "legs": 5
+  },
+  {
+   "code": "TVGA3W",
+   "odds": 83.68,
+   "stake": 100.0,
+   "bonus": 803.3,
+   "potential": 9170.96,
+   "bonus_pct": 0.096,
+   "legs": 6
+  },
+  {
+   "code": "V1VELE",
+   "odds": 369.01,
+   "stake": 100.0,
+   "bonus": 5535.21,
+   "potential": 42436.59,
+   "bonus_pct": 0.15,
+   "legs": 8
+  },
+  {
+   "code": "VSBM8B",
+   "odds": 1666.1,
+   "stake": 100.0,
+   "bonus": 32988.73,
+   "potential": 199598.48,
+   "bonus_pct": 0.198,
+   "legs": 10
+  },
+  {
+   "code": "L34T16",
+   "odds": 6831.0,
+   "stake": 100.0,
+   "bonus": 151648.19,
+   "potential": 834748.16,
+   "bonus_pct": 0.222,
+   "legs": 12
+  },
+  {
+   "code": "MCKVGR",
+   "odds": 64094.25,
+   "stake": 100.0,
+   "bonus": 1730544.63,
+   "potential": 8139969.2,
+   "bonus_pct": 0.27,
+   "legs": 15
+  },
+  {
+   "code": "P7LQLW",
+   "odds": 3001795.99,
+   "stake": 100.0,
+   "bonus": 126075431.58,
+   "potential": 200000000.0,
+   "bonus_pct": 0.42,
+   "legs": 20
+  },
+  {
+   "code": "PV0VU5",
+   "odds": 100360777.67,
+   "stake": 100.0,
+   "bonus": 200000000.0,
+   "potential": null,
+   "bonus_pct": 0.0199,
+   "legs": 25
+  }
+ ]
+}

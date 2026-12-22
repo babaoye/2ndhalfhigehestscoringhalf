@@ -18,7 +18,9 @@ New-Launcher run_sr_results.cmd sr_results.py sr_results_log.txt "Saves Sportrad
 
 $tasks = @(
     @{ Name = "SportyBet price archive 0900"; At = "09:00"; Cmd = "run_sporty_archive.cmd"; Hours = 2 },
+    @{ Name = "SportyBet price archive 1300"; At = "13:00"; Cmd = "run_sporty_archive.cmd"; Hours = 2 },
     @{ Name = "SportyBet price archive 1700"; At = "17:00"; Cmd = "run_sporty_archive.cmd"; Hours = 2 },
+    @{ Name = "SportyBet price archive 1930"; At = "19:30"; Cmd = "run_sporty_archive.cmd"; Hours = 2 },
     @{ Name = "Sportradar results saver 0600"; At = "06:00"; Cmd = "run_sr_results.cmd"; Hours = 3 }
 )
 foreach ($t in $tasks) {

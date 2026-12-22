@@ -101,8 +101,46 @@ def fl_tier(r):
     return tier, est
 
 
+FLM = json.load(open("reports/fl_more_calib.json"))  # fl_more_backtest.py: live model2 on 81.7k Flashscore games, 61 extra leagues
+_src = open("collect_fs_more_leagues.py", encoding="utf-8").read()
+_i = _src.index("LEAGUES = {")
+FLM_LG = __import__("ast").literal_eval(_src[_i + 10:_src.index("\n}", _i) + 2])  # SportyBet tour -> [Flashscore slugs]
+# only group A of Campeonato de Portugal was collected (46% with stats): the SportyBet tour mixes untested groups
+FLM_LG.pop("Portugal - Campeonato de Portugal", None)
+MKM = {**{m: k for m, k in MKS.items() if k[0] in ("corners", "sot", "cards", "goals") and (k[0], k[1]) != ("cards", "h1")},
+       **{m: k for m, k in MKL.items() if k[0] in ("corners", "sot", "offsides")}}
+FLM_MAX_TIER2 = {"cards"}  # Flashscore yellow + 2 x red not yet checked against Sportradar's booking points
+
+
+def flm_tier(r):
+    """61 extra Flashscore leagues. Tier 1 needs BOTH the pooled band (n >= 200, >= 82%, TEST >= 82%) AND the
+    league's own record in the same model zone (n >= 200, >= 82%, TEST >= 82%): a new league never rides the pool."""
+    key = MKM.get(str(r.get("marketId")))
+    slugs = FLM_LG.get(r.get("lg") or r.get("league") or "")
+    if not key or not slugs or "model" not in r:
+        return None
+    k = f"{key[0]}/{key[1]}/{key[2]} {r['pick'].split()[0]}"
+    m = r["model"]
+    b = "0.90+" if m >= .90 else f"{math.floor(m * 20) / 20:.2f}"
+    w, n = FLM.get(k, {}).get(b, [0, 0])
+    tw, tn = FLM.get(k + " TEST", {}).get(b, [0, 0])
+    if n < 200:
+        return None
+    est = w / n
+    z = "0.80+" if m >= .80 else "0.70"
+    t1 = est >= .82 and tn >= 50 and tw / tn >= .82 and key[0] not in FLM_MAX_TIER2
+    for slug in slugs:  # a tour split into groups (Serie C A/B/C): every group must pass on its own
+        lw, ln = FLM.get(f"{slug} | {k}", {}).get(z, [0, 0])
+        ltw, ltn = FLM.get(f"{slug} | {k} TEST", {}).get(z, [0, 0])
+        if ln >= 150:
+            est = min(est, lw / ln)
+        t1 = t1 and ln >= 200 and lw / ln >= .82 and ltn >= 50 and ltw / ltn >= .82
+    t1 = t1 and est >= .82
+    return (1 if t1 else 2 if est >= .78 else None), est
+
+
 def tier_of(t, model, r=None):
-    fs = (fs_tier(r) or fl_tier(r)) if r else None
+    fs = (fs_tier(r) or fl_tier(r) or flm_tier(r)) if r else None
     if fs:
         return fs
     w, n = rec[t]
@@ -192,6 +230,13 @@ try:
                 pool[r["eventId"]] = {**r, "now": r["price"], "type": f"hockey {kind} {r['pick'].split()[0]}", "est": est, "tier": tr, "sport": "hockey"}
 except FileNotFoundError:
     pass
+SKIPX = next((a.split("=")[1].split(",") for a in sys.argv if a.startswith("--skip-extra=")), [])  # e.g. hockeyplus
+for f in __import__("glob").glob(f"reports/extra_picks_*_{D}.json"):  # new sports (darts, UTR tennis, table tennis ...):
+    if any(f"extra_picks_{s}_" in f.replace("\\", "/") for s in SKIPX):
+        continue
+    for r in json.load(open(f)):  # each file's picker sets tier/est from its own backtest (pass rule 82%, n>=200, TEST)
+        if r.get("tier") and r["ko"] >= cut and (r["eventId"] not in pool or pool[r["eventId"]]["est"] < r["est"]):
+            pool[r["eventId"]] = {**r, "now": r["price"]}
 try:  # NHL player props (nhl_props_picks.py): tier already set from nhl_props_backtest.py (overall + TEST band, rule 82%)
     for r in json.load(open(f"reports/nhl_props_picks_{D}.json")):
         if r["ko"] >= cut and (r["eventId"] not in pool or pool[r["eventId"]]["est"] < r["est"]):
@@ -244,6 +289,9 @@ for r in pool.values():  # football stat legs: re-tier with football-data; hocke
 SPORTS = next((a.split("=")[1].split(",") for a in sys.argv if a.startswith("--sports=")), None)
 TIER = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--tier=")), 0))  # user rule 2026-12-19: never mix tiers on one ticket
 pool = {k: r for k, r in pool.items() if r.get("tier") and (not SPORTS or r.get("sport") in SPORTS) and (not TIER or r["tier"] == TIER)}
+TO = next((a.split("=")[1] for a in sys.argv if a.startswith("--to=")), None)  # last kick-off date, e.g. --to=2026-12-20 (today only)
+if TO:
+    pool = {k: r for k, r in pool.items() if r["ko"][:10] <= TO}
 if TIER:  # each game on one ticket only: skip games already on another ticket booked today
     taken = set()
     # every BOOKED ticket file of the day (tier0/1/2_ticket, tier1_all, tier1_combined ...), any tier, except this
@@ -270,7 +318,7 @@ print(f"pool: {len(legs)} Tier 1/2 legs not started ({sum(r['tier'] == 1 for r i
 
 ticket, odds, used = [], 1.0, defaultdict(int)
 for r in legs:
-    if odds >= TARGET: break
+    if odds >= TARGET or len(ticket) >= 50: break  # SportyBet takes at most 50 selections per ticket (user 2026-12-22)
     if used[r["type"]] >= CAP: continue
     now = price_now(r); time.sleep(0.3)
     if not now or now < MINP:
@@ -282,7 +330,12 @@ for r in legs:
     ticket.append(r); odds *= now; used[r["type"]] += 1
 ticket.sort(key=lambda r: r["ko"])
 ch = math.prod(r["est"] for r in ticket)
-print(f"\n{len(ticket)} legs | odds {odds:,.0f} | 500 -> {500 * odds:,.0f} | all win ~1 in {1 / ch:,.0f} (tracker records) / 1 in {odds:,.0f} (SportyBet prices)")
+print(f"\n{len(ticket)} legs | odds {odds:,.0f} | 500 -> {500 * odds:,.0f} | all win ~1 in {1 / ch:,.0f} (backtest win rates) / 1 in {odds:,.0f} (SportyBet prices)")
+# user rule 2026-12-08 (jackpot.py MAXCH), restated 2026-12-22: a ticket is booked only if all-win chance is 1 in 4,800 or better
+MAXCH = float(next((a.split('=')[1] for a in sys.argv if a.startswith('--max-chance=')), 4800))
+if ticket and 1 / ch > MAXCH and "--book" in sys.argv:
+    print(f"!! chance 1 in {1 / ch:,.0f} is worse than 1 in {MAXCH:,.0f} (user rule) -> NOT booked. Use a lower target or fewer legs.")
+    sys.argv.remove("--book")
 if ticket:
     print(f"expected return per 1 staked (backtest win rates x prices): {ch * odds:.2f}  (every leg >= {MINEV})")
 for r in ticket:

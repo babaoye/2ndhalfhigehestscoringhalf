@@ -1,0 +1,19 @@
+{
+ "legs": [
+  {
+   "eventId": "sr:match:73263302",
+   "marketId": "770",
+   "specifier": "variant=pre:playerprops:73263302:1307672",
+   "outcomeId": "pre:playerprops:73263302:1307672:2",
+   "sport": "basketball",
+   "type": "basketball player assists",
+   "game": "ASVEL Lyon-Villeurbanne v FC Barcelona",
+   "pick": "Waters, Tremont 2+",
+   "tour": "International - Euroleague",
+   "avg10": 4.3,
+   "est": 0.885,
+   "price": 1.16,
+   "now": 1.16
+  }
+ ]
+}

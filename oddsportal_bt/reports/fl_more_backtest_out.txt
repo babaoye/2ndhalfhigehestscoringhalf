@@ -1,0 +1,1147 @@
+81737 finished matches, 61 leagues, TEST = from 2025-07-01
+
+=== POOLED (61 leagues): model said -> really happened   (n >= 200 shown)
+  cards/ft/team Over         0.70: 71.3% (n=31916, test 71%) | 0.75: 75.6% (n=23376, test 75%) | 0.80: 84.9% (n=43984, test 85%) | 0.85: 91.4% (n=65874, test 91%) | 0.90+: 94.9% (n=41029, test 95%)
+  cards/ft/team Under        0.70: 74.4% (n=22817, test 75%) | 0.75: 77.4% (n=39503, test 77%) | 0.80: 84.0% (n=43120, test 84%) | 0.85: 90.9% (n=9409, test 91%)
+  cards/ft/tot Over          0.70: 69.9% (n=22520, test 71%) | 0.75: 75.6% (n=25349, test 75%) | 0.80: 81.4% (n=29165, test 81%) | 0.85: 87.8% (n=23232, test 87%) | 0.90+: 92.4% (n=6980, test 92%)
+  cards/ft/tot Under         0.70: 72.8% (n=22582, test 73%) | 0.75: 76.1% (n=23442, test 76%) | 0.80: 82.6% (n=22574, test 83%) | 0.85: 89.1% (n=9706, test 88%) | 0.90+: 97.0% (n=674, test 96%)
+  corners/ft/team Over       0.70: 68.7% (n=51337, test 68%) | 0.75: 74.9% (n=54946, test 75%) | 0.80: 81.4% (n=50317, test 81%) | 0.85: 87.1% (n=29752, test 87%) | 0.90+: 92.4% (n=7264, test 93%)
+  corners/ft/team Under      0.70: 76.8% (n=50101, test 77%) | 0.75: 81.2% (n=53541, test 81%) | 0.80: 85.1% (n=49338, test 85%) | 0.85: 89.2% (n=41727, test 89%) | 0.90+: 93.8% (n=21580, test 94%)
+  corners/ft/tot Over        0.70: 72.0% (n=34799, test 72%) | 0.75: 77.8% (n=17683, test 77%) | 0.80: 83.2% (n=1920, test 82%)
+  corners/ft/tot Under       0.70: 77.8% (n=35649, test 78%) | 0.75: 83.3% (n=31528, test 84%) | 0.80: 88.5% (n=7012, test 89%) | 0.85: 91.7% (n=954, test 94%)
+  corners/h1/team Over       0.70: 68.0% (n=29913, test 68%) | 0.75: 75.1% (n=32930, test 75%) | 0.80: 82.8% (n=49171, test 83%) | 0.85: 88.0% (n=46022, test 88%) | 0.90+: 92.4% (n=16425, test 92%)
+  corners/h1/team Under      0.70: 76.2% (n=30099, test 76%) | 0.75: 79.9% (n=38747, test 80%) | 0.80: 84.2% (n=45881, test 84%) | 0.85: 87.7% (n=48101, test 88%) | 0.90+: 92.5% (n=71776, test 93%)
+  corners/h1/tot Over        0.70: 69.3% (n=12503, test 69%) | 0.75: 79.2% (n=28602, test 79%) | 0.80: 83.0% (n=32579, test 83%) | 0.85: 86.5% (n=1454, test 85%)
+  corners/h1/tot Under       0.70: 76.6% (n=9861, test 77%) | 0.75: 80.7% (n=37892, test 81%) | 0.80: 84.3% (n=20693, test 85%) | 0.85: 90.5% (n=675, test 90%)
+  goals/ft/team Over         0.70: 67.0% (n=34350, test 67%) | 0.75: 73.8% (n=39034, test 74%) | 0.80: 78.3% (n=32889, test 79%) | 0.85: 84.5% (n=14389, test 85%) | 0.90+: 91.5% (n=2035, test 91%)
+  goals/ft/team Under        0.70: 78.1% (n=28994, test 77%) | 0.75: 82.3% (n=33059, test 82%) | 0.80: 86.5% (n=44341, test 86%) | 0.85: 90.9% (n=60539, test 91%) | 0.90+: 96.1% (n=136438, test 96%)
+  goals/ft/tot Over          0.70: 65.7% (n=7350, test 67%) | 0.75: 70.6% (n=37198, test 71%) | 0.80: 76.1% (n=28182, test 77%) | 0.85: 82.9% (n=3583, test 85%) | 0.90+: 91.8% (n=75976, test 92%)
+  goals/ft/tot Under         0.70: 79.5% (n=15562, test 79%) | 0.75: 83.0% (n=17702, test 83%) | 0.80: 87.7% (n=39819, test 87%) | 0.85: 90.9% (n=15459, test 91%)
+  offsides/ft/team Over      0.70: 69.5% (n=21895, test 70%) | 0.75: 74.7% (n=25001, test 75%) | 0.80: 79.1% (n=22051, test 79%) | 0.85: 83.8% (n=15546, test 84%) | 0.90+: 89.6% (n=11172, test 90%)
+  offsides/ft/team Under     0.70: 75.1% (n=19140, test 75%) | 0.75: 79.8% (n=24766, test 79%) | 0.80: 83.3% (n=26629, test 83%) | 0.85: 87.0% (n=26569, test 87%) | 0.90+: 92.8% (n=61534, test 93%)
+  offsides/ft/tot Over       0.70: 69.4% (n=13926, test 69%) | 0.75: 75.4% (n=15054, test 75%) | 0.80: 80.5% (n=14643, test 81%) | 0.85: 84.8% (n=11917, test 85%) | 0.90+: 90.2% (n=9299, test 91%)
+  offsides/ft/tot Under      0.70: 74.0% (n=13520, test 74%) | 0.75: 78.7% (n=15042, test 78%) | 0.80: 82.1% (n=16535, test 82%) | 0.85: 87.2% (n=17698, test 87%) | 0.90+: 92.2% (n=17352, test 92%)
+  sot/ft/team Over           0.70: 67.5% (n=45583, test 68%) | 0.75: 74.0% (n=50317, test 74%) | 0.80: 80.8% (n=57713, test 81%) | 0.85: 87.2% (n=64120, test 87%) | 0.90+: 93.7% (n=73042, test 94%)
+  sot/ft/team Under          0.70: 77.8% (n=41340, test 77%) | 0.75: 82.1% (n=41461, test 82%) | 0.80: 86.0% (n=37992, test 86%) | 0.85: 90.3% (n=31683, test 90%) | 0.90+: 94.6% (n=17117, test 95%)
+  sot/ft/tot Over            0.70: 67.7% (n=32088, test 69%) | 0.75: 74.1% (n=34778, test 75%) | 0.80: 80.4% (n=38090, test 81%) | 0.85: 86.1% (n=28665, test 87%) | 0.90+: 90.7% (n=10210, test 91%)
+  sot/ft/tot Under           0.70: 77.4% (n=30321, test 77%) | 0.75: 82.2% (n=28482, test 81%) | 0.80: 87.1% (n=19931, test 87%) | 0.85: 91.5% (n=5660, test 91%) | 0.90+: 94.0% (n=1361, test 96%)
+  sot/h1/team Over           0.70: 67.4% (n=22749, test 67%) | 0.75: 75.4% (n=33614, test 75%) | 0.80: 82.4% (n=48004, test 82%) | 0.85: 87.7% (n=38311, test 87%) | 0.90+: 92.4% (n=13301, test 92%)
+  sot/h1/team Under          0.70: 76.7% (n=36221, test 76%) | 0.75: 81.8% (n=33302, test 81%) | 0.80: 84.9% (n=25480, test 85%) | 0.85: 87.1% (n=33082, test 87%) | 0.90+: 91.9% (n=29235, test 92%)
+  sot/h1/tot Over            0.70: 69.8% (n=23034, test 70%) | 0.75: 75.1% (n=26845, test 75%) | 0.80: 82.0% (n=20192, test 82%) | 0.85: 88.8% (n=40523, test 89%) | 0.90+: 92.7% (n=15159, test 93%)
+  sot/h1/tot Under           0.70: 75.9% (n=20878, test 75%) | 0.75: 80.7% (n=26780, test 81%) | 0.80: 85.9% (n=8553, test 86%) | 0.85: 91.7% (n=672, test 88%)
+
+=== LEAGUE x MARKET that can reach Tier 1 (league's own model-80%+: n >= 200, >= 82%, TEST >= 82%)
+  algeria/ligue-1 | cards/ft/team Over                         n= 1472 89.5%  TEST n= 650 90.6%
+  algeria/ligue-1 | cards/ft/tot Over                          n=  608 83.9%  TEST n= 283 83.7%
+  algeria/ligue-1 | corners/ft/team Under                      n=  327 91.1%  TEST n= 327 91.1%
+  algeria/ligue-1 | corners/h1/team Over                       n=  237 85.2%  TEST n= 237 85.2%
+  algeria/ligue-1 | corners/h1/team Under                      n=  424 92.9%  TEST n= 424 92.9%
+  algeria/ligue-1 | goals/ft/team Under                        n= 3276 95.7%  TEST n=1079 96.8%
+  algeria/ligue-1 | goals/ft/tot Over                          n= 1142 83.8%  TEST n= 378 85.4%
+  algeria/ligue-1 | goals/ft/tot Under                         n=  920 92.4%  TEST n= 301 92.4%
+  algeria/ligue-1 | sot/ft/team Over                           n=  422 84.6%  TEST n= 422 84.6%
+  algeria/ligue-1 | sot/ft/team Under                          n=  219 91.8%  TEST n= 219 91.8%
+  algeria/ligue-1 | sot/h1/team Over                           n=  222 82.9%  TEST n= 222 82.9%
+  algeria/ligue-1 | sot/h1/team Under                          n=  226 87.6%  TEST n= 226 87.6%
+  argentina/liga-profesional | cards/ft/team Over              n= 4992 92.5%  TEST n=1876 91.8%
+  argentina/liga-profesional | cards/ft/tot Over               n= 2420 89.9%  TEST n= 937 89.4%
+  argentina/liga-profesional | corners/ft/team Under           n= 3823 90.0%  TEST n=1477 90.4%
+  argentina/liga-profesional | corners/ft/tot Under            n=  297 90.6%  TEST n= 150 91.3%
+  argentina/liga-profesional | corners/h1/team Over            n= 3563 86.0%  TEST n=1274 85.8%
+  argentina/liga-profesional | corners/h1/team Under           n= 5339 89.7%  TEST n=2027 90.4%
+  argentina/liga-profesional | corners/h1/tot Under            n=  752 85.2%  TEST n= 353 83.6%
+  argentina/liga-profesional | goals/ft/team Under             n= 6882 95.8%  TEST n=2522 96.2%
+  argentina/liga-profesional | goals/ft/tot Over               n= 2299 85.0%  TEST n= 841 85.9%
+  argentina/liga-profesional | goals/ft/tot Under              n= 1944 93.9%  TEST n= 717 94.4%
+  argentina/liga-profesional | offsides/ft/team Under          n= 5021 89.2%  TEST n=1780 88.7%
+  argentina/liga-profesional | offsides/ft/tot Over            n= 1252 82.9%  TEST n= 529 83.6%
+  argentina/liga-profesional | offsides/ft/tot Under           n= 2344 86.7%  TEST n= 797 86.4%
+  argentina/liga-profesional | sot/ft/team Over                n= 5757 86.7%  TEST n=1995 88.2%
+  argentina/liga-profesional | sot/ft/team Under               n= 2906 89.6%  TEST n=1162 91.6%
+  argentina/liga-profesional | sot/ft/tot Under                n= 1107 87.4%  TEST n= 484 88.4%
+  argentina/liga-profesional | sot/h1/team Over                n= 3062 84.6%  TEST n=1044 84.5%
+  argentina/liga-profesional | sot/h1/team Under               n= 2819 89.8%  TEST n=1094 90.4%
+  argentina/liga-profesional | sot/h1/tot Over                 n= 2269 85.8%  TEST n= 766 86.4%
+  argentina/liga-profesional | sot/h1/tot Under                n=  385 87.3%  TEST n= 190 88.4%
+  australia/a-league | cards/ft/team Over                      n= 1333 89.4%  TEST n= 396 89.4%
+  australia/a-league | cards/ft/team Under                     n=  703 87.3%  TEST n= 262 86.6%
+  australia/a-league | cards/ft/tot Under                      n=  499 89.4%  TEST n= 194 90.2%
+  australia/a-league | corners/ft/team Over                    n= 1200 87.2%  TEST n= 315 85.4%
+  australia/a-league | corners/ft/team Under                   n=  903 83.5%  TEST n= 308 85.4%
+  australia/a-league | corners/h1/team Over                    n= 1256 89.4%  TEST n= 366 89.1%
+  australia/a-league | corners/h1/team Under                   n= 1669 86.5%  TEST n= 534 87.3%
+  australia/a-league | goals/ft/team Under                     n= 2037 89.4%  TEST n= 655 91.6%
+  australia/a-league | goals/ft/tot Over                       n= 1154 89.4%  TEST n= 325 88.0%
+  australia/a-league | goals/ft/tot Under                      n=  313 83.1%  TEST n= 127 85.0%
+  australia/a-league | offsides/ft/team Under                  n= 1623 89.5%  TEST n= 465 86.2%
+  australia/a-league | offsides/ft/tot Under                   n=  737 87.1%  TEST n= 202 84.2%
+  australia/a-league | sot/ft/team Over                        n= 2516 90.7%  TEST n= 718 88.3%
+  australia/a-league | sot/ft/team Under                       n=  579 85.0%  TEST n= 200 88.0%
+  australia/a-league | sot/ft/tot Over                         n= 1247 88.7%  TEST n= 315 87.6%
+  australia/a-league | sot/h1/team Over                        n= 1260 87.5%  TEST n= 365 84.9%
+  australia/a-league | sot/h1/tot Over                         n=  996 90.4%  TEST n= 262 90.8%
+  austria/2-liga | cards/ft/team Over                          n= 2266 91.2%  TEST n= 722 89.1%
+  austria/2-liga | corners/ft/team Over                        n= 1407 84.3%  TEST n= 438 84.2%
+  austria/2-liga | corners/ft/team Under                       n= 1641 86.4%  TEST n= 572 87.2%
+  austria/2-liga | corners/h1/team Over                        n= 1766 86.5%  TEST n= 571 86.5%
+  austria/2-liga | corners/h1/team Under                       n= 2430 86.5%  TEST n= 839 88.3%
+  austria/2-liga | goals/ft/team Under                         n= 3018 90.1%  TEST n=1035 90.7%
+  austria/2-liga | goals/ft/tot Over                           n= 1584 87.8%  TEST n= 521 86.8%
+  austria/2-liga | goals/ft/tot Under                          n=  565 82.8%  TEST n= 209 86.1%
+  austria/2-liga | sot/ft/team Over                            n= 3824 86.2%  TEST n=1067 84.3%
+  austria/2-liga | sot/ft/team Under                           n= 1035 86.2%  TEST n= 423 87.5%
+  austria/2-liga | sot/ft/tot Under                            n=  280 88.9%  TEST n= 154 90.3%
+  austria/2-liga | sot/h1/team Over                            n= 1849 86.3%  TEST n= 537 83.1%
+  austria/2-liga | sot/h1/team Under                           n= 1099 85.6%  TEST n= 417 87.8%
+  austria/2-liga | sot/h1/tot Over                             n= 1492 88.7%  TEST n= 428 86.7%
+  austria/bundesliga | cards/ft/team Over                      n= 1741 90.8%  TEST n= 573 89.4%
+  austria/bundesliga | cards/ft/team Under                     n=  587 83.0%  TEST n= 254 84.3%
+  austria/bundesliga | cards/ft/tot Over                       n=  717 84.8%  TEST n= 207 84.1%
+  austria/bundesliga | corners/ft/team Over                    n= 1185 86.2%  TEST n= 418 84.7%
+  austria/bundesliga | corners/ft/team Under                   n= 1414 88.8%  TEST n= 489 87.5%
+  austria/bundesliga | corners/h1/team Over                    n= 1440 89.0%  TEST n= 509 89.6%
+  austria/bundesliga | corners/h1/team Under                   n= 2143 88.3%  TEST n= 743 87.5%
+  austria/bundesliga | corners/h1/tot Under                    n=  224 83.9%  TEST n=  60 85.0%
+  austria/bundesliga | goals/ft/team Under                     n= 2601 91.3%  TEST n= 914 91.0%
+  austria/bundesliga | goals/ft/tot Over                       n= 1260 88.5%  TEST n= 439 90.7%
+  austria/bundesliga | goals/ft/tot Under                      n=  541 87.1%  TEST n= 198 85.9%
+  austria/bundesliga | offsides/ft/team Under                  n= 1772 87.4%  TEST n= 683 88.1%
+  austria/bundesliga | offsides/ft/tot Over                    n=  800 83.6%  TEST n= 206 83.5%
+  austria/bundesliga | sot/ft/team Over                        n= 2447 86.6%  TEST n= 825 87.2%
+  austria/bundesliga | sot/ft/team Under                       n= 1170 89.0%  TEST n= 424 88.7%
+  austria/bundesliga | sot/ft/tot Over                         n=  898 83.5%  TEST n= 288 84.7%
+  austria/bundesliga | sot/ft/tot Under                        n=  323 88.5%  TEST n= 143 90.2%
+  austria/bundesliga | sot/h1/team Over                        n= 1221 85.3%  TEST n= 418 88.0%
+  austria/bundesliga | sot/h1/team Under                       n= 1149 87.9%  TEST n= 394 88.3%
+  austria/bundesliga | sot/h1/tot Over                         n=  923 89.3%  TEST n= 320 92.5%
+  belgium/challenger-pro-league | cards/ft/team Over           n= 2049 91.8%  TEST n= 748 92.0%
+  belgium/challenger-pro-league | cards/ft/tot Over            n=  909 85.4%  TEST n= 309 82.5%
+  belgium/challenger-pro-league | corners/ft/team Over         n= 1434 83.9%  TEST n= 500 83.6%
+  belgium/challenger-pro-league | corners/ft/team Under        n= 1503 86.9%  TEST n= 610 88.0%
+  belgium/challenger-pro-league | corners/h1/team Over         n= 1685 86.8%  TEST n= 641 87.4%
+  belgium/challenger-pro-league | corners/h1/team Under        n= 2364 86.6%  TEST n= 897 87.7%
+  belgium/challenger-pro-league | corners/h1/tot Over          n=  570 86.3%  TEST n= 214 87.4%
+  belgium/challenger-pro-league | corners/h1/tot Under         n=  236 86.0%  TEST n=  96 82.3%
+  belgium/challenger-pro-league | goals/ft/team Under          n= 2911 91.4%  TEST n=1107 91.1%
+  belgium/challenger-pro-league | goals/ft/tot Over            n= 1519 88.3%  TEST n= 574 89.2%
+  belgium/challenger-pro-league | offsides/ft/team Over        n= 1909 83.9%  TEST n= 612 84.5%
+  belgium/challenger-pro-league | offsides/ft/team Under       n= 1408 84.4%  TEST n= 612 87.3%
+  belgium/challenger-pro-league | offsides/ft/tot Over         n= 1596 87.6%  TEST n= 500 87.0%
+  belgium/challenger-pro-league | sot/ft/team Over             n= 3259 89.0%  TEST n=1168 87.3%
+  belgium/challenger-pro-league | sot/ft/team Under            n=  909 85.8%  TEST n= 385 87.5%
+  belgium/challenger-pro-league | sot/ft/tot Over              n= 1501 86.9%  TEST n= 492 86.4%
+  belgium/challenger-pro-league | sot/h1/team Over             n= 1570 85.6%  TEST n= 579 86.7%
+  belgium/challenger-pro-league | sot/h1/team Under            n= 1198 84.6%  TEST n= 459 85.2%
+  belgium/challenger-pro-league | sot/h1/tot Over              n= 1174 89.3%  TEST n= 420 90.2%
+  brazil/serie-a | cards/ft/team Over                          n= 4366 92.1%  TEST n=1458 92.5%
+  brazil/serie-a | cards/ft/tot Over                           n= 2092 87.1%  TEST n= 671 85.4%
+  brazil/serie-a | corners/ft/team Over                        n= 2962 86.2%  TEST n= 993 85.5%
+  brazil/serie-a | corners/ft/team Under                       n= 2542 86.2%  TEST n= 941 86.5%
+  brazil/serie-a | corners/h1/team Over                        n= 3382 88.3%  TEST n=1181 88.0%
+  brazil/serie-a | corners/h1/team Under                       n= 4356 86.9%  TEST n=1549 88.0%
+  brazil/serie-a | corners/h1/tot Over                         n= 1345 86.8%  TEST n= 420 86.4%
+  brazil/serie-a | goals/ft/team Under                         n= 5839 94.5%  TEST n=2028 93.9%
+  brazil/serie-a | goals/ft/tot Over                           n= 2414 88.4%  TEST n= 895 89.6%
+  brazil/serie-a | goals/ft/tot Under                          n= 1467 90.4%  TEST n= 479 87.9%
+  brazil/serie-a | offsides/ft/team Under                      n= 4675 90.9%  TEST n=1714 91.9%
+  brazil/serie-a | offsides/ft/tot Over                        n=  907 83.2%  TEST n= 241 84.2%
+  brazil/serie-a | offsides/ft/tot Under                       n= 2280 89.3%  TEST n= 876 89.8%
+  brazil/serie-a | sot/ft/team Over                            n= 5720 89.6%  TEST n=2034 89.5%
+  brazil/serie-a | sot/ft/team Under                           n= 2034 88.8%  TEST n= 708 89.7%
+  brazil/serie-a | sot/ft/tot Over                             n= 2395 86.4%  TEST n= 862 87.6%
+  brazil/serie-a | sot/h1/team Over                            n= 3001 87.2%  TEST n=1034 87.7%
+  brazil/serie-a | sot/h1/team Under                           n= 2300 88.3%  TEST n= 829 87.7%
+  brazil/serie-a | sot/h1/tot Over                             n= 2143 89.4%  TEST n= 749 90.4%
+  brazil/serie-b | cards/ft/team Over                          n= 4214 91.9%  TEST n=1441 91.8%
+  brazil/serie-b | cards/ft/tot Over                           n= 2038 88.0%  TEST n= 668 87.3%
+  brazil/serie-b | corners/ft/team Over                        n= 2833 85.6%  TEST n= 981 83.5%
+  brazil/serie-b | corners/ft/team Under                       n= 2439 85.9%  TEST n= 862 85.4%
+  brazil/serie-b | corners/h1/team Over                        n= 3330 87.7%  TEST n=1150 87.0%
+  brazil/serie-b | corners/h1/team Under                       n= 4239 86.9%  TEST n=1511 87.1%
+  brazil/serie-b | corners/h1/tot Over                         n= 1303 86.6%  TEST n= 425 84.7%
+  brazil/serie-b | goals/ft/team Under                         n= 5910 96.1%  TEST n=2035 95.3%
+  brazil/serie-b | goals/ft/tot Over                           n= 2000 87.2%  TEST n= 730 88.9%
+  brazil/serie-b | goals/ft/tot Under                          n= 1682 93.9%  TEST n= 578 93.9%
+  brazil/serie-b | offsides/ft/team Under                      n= 4673 90.8%  TEST n=1607 91.5%
+  brazil/serie-b | offsides/ft/tot Under                       n= 2318 88.8%  TEST n= 783 89.4%
+  brazil/serie-b | sot/ft/team Over                            n= 4852 88.6%  TEST n=1781 89.1%
+  brazil/serie-b | sot/ft/team Under                           n= 2478 91.2%  TEST n= 786 91.6%
+  brazil/serie-b | sot/ft/tot Under                            n=  906 88.0%  TEST n= 240 88.3%
+  brazil/serie-b | sot/h1/team Over                            n= 2745 85.0%  TEST n= 983 85.4%
+  brazil/serie-b | sot/h1/team Under                           n= 2349 89.9%  TEST n= 802 90.1%
+  brazil/serie-b | sot/h1/tot Over                             n= 1888 89.0%  TEST n= 692 89.6%
+  bulgaria/parva-liga | cards/ft/team Over                     n= 2779 91.5%  TEST n= 845 92.1%
+  bulgaria/parva-liga | cards/ft/team Under                    n=  573 83.1%  TEST n= 235 83.0%
+  bulgaria/parva-liga | cards/ft/tot Over                      n= 1284 87.1%  TEST n= 368 88.6%
+  bulgaria/parva-liga | corners/ft/team Over                   n= 1634 84.8%  TEST n= 506 85.0%
+  bulgaria/parva-liga | corners/ft/team Under                  n= 2234 90.7%  TEST n= 752 89.4%
+  bulgaria/parva-liga | corners/h1/team Over                   n= 2031 87.1%  TEST n= 648 89.2%
+  bulgaria/parva-liga | corners/h1/team Under                  n= 3057 88.7%  TEST n=1023 90.9%
+  bulgaria/parva-liga | corners/h1/tot Under                   n=  356 85.7%  TEST n= 155 87.7%
+  bulgaria/parva-liga | goals/ft/team Under                    n= 3893 94.1%  TEST n=1276 93.9%
+  bulgaria/parva-liga | goals/ft/tot Over                      n= 1583 85.6%  TEST n= 516 85.5%
+  bulgaria/parva-liga | goals/ft/tot Under                     n=  955 91.1%  TEST n= 319 91.5%
+  bulgaria/parva-liga | offsides/ft/team Under                 n= 2686 90.5%  TEST n=1217 92.4%
+  bulgaria/parva-liga | offsides/ft/tot Under                  n= 1394 89.6%  TEST n= 681 92.1%
+  bulgaria/parva-liga | sot/ft/team Over                       n= 3260 87.2%  TEST n=1095 86.8%
+  bulgaria/parva-liga | sot/ft/team Under                      n= 1915 91.6%  TEST n= 591 91.4%
+  bulgaria/parva-liga | sot/ft/tot Under                       n=  657 88.3%  TEST n= 183 88.5%
+  bulgaria/parva-liga | sot/h1/team Over                       n= 1665 85.3%  TEST n= 561 85.9%
+  bulgaria/parva-liga | sot/h1/team Under                      n= 1753 90.6%  TEST n= 563 90.1%
+  bulgaria/parva-liga | sot/h1/tot Over                        n= 1302 86.7%  TEST n= 436 86.2%
+  bulgaria/parva-liga | sot/h1/tot Under                       n=  230 89.1%  TEST n=  71 93.0%
+  chile/liga-de-primera | cards/ft/team Over                   n= 3013 93.6%  TEST n= 951 93.8%
+  chile/liga-de-primera | cards/ft/tot Over                    n= 1610 90.5%  TEST n= 517 90.1%
+  chile/liga-de-primera | corners/ft/team Over                 n= 1525 83.4%  TEST n= 517 86.8%
+  chile/liga-de-primera | corners/ft/team Under                n= 1865 86.6%  TEST n= 596 84.7%
+  chile/liga-de-primera | corners/h1/team Over                 n= 1974 87.0%  TEST n= 642 84.9%
+  chile/liga-de-primera | corners/h1/team Under                n= 2898 88.5%  TEST n= 902 87.6%
+  chile/liga-de-primera | goals/ft/team Under                  n= 3601 92.5%  TEST n=1138 92.1%
+  chile/liga-de-primera | goals/ft/tot Over                    n= 1668 87.3%  TEST n= 543 88.0%
+  chile/liga-de-primera | goals/ft/tot Under                   n=  796 88.3%  TEST n= 245 85.7%
+  chile/liga-de-primera | offsides/ft/team Under               n= 2657 88.0%  TEST n= 833 87.8%
+  chile/liga-de-primera | offsides/ft/tot Over                 n=  808 83.4%  TEST n= 291 83.8%
+  chile/liga-de-primera | offsides/ft/tot Under                n= 1154 85.4%  TEST n= 348 85.3%
+  chile/liga-de-primera | sot/ft/team Over                     n= 4316 90.5%  TEST n=1142 89.5%
+  chile/liga-de-primera | sot/ft/team Under                    n=  997 87.3%  TEST n= 420 89.5%
+  chile/liga-de-primera | sot/ft/tot Over                      n= 2200 88.9%  TEST n= 472 86.7%
+  chile/liga-de-primera | sot/h1/team Over                     n= 2048 88.7%  TEST n= 569 85.9%
+  chile/liga-de-primera | sot/h1/team Under                    n= 1310 83.1%  TEST n= 482 87.8%
+  chile/liga-de-primera | sot/h1/tot Over                      n= 1618 91.0%  TEST n= 417 89.4%
+  china/super-league | cards/ft/team Over                      n= 2225 88.4%  TEST n= 678 87.5%
+  china/super-league | cards/ft/team Under                     n= 1106 86.3%  TEST n= 326 85.9%
+  china/super-league | cards/ft/tot Under                      n=  822 84.7%  TEST n= 241 83.8%
+  china/super-league | corners/ft/team Over                    n= 1765 84.9%  TEST n= 518 84.2%
+  china/super-league | corners/ft/team Under                   n= 2080 88.8%  TEST n= 550 87.5%
+  china/super-league | corners/h1/team Over                    n= 2029 88.3%  TEST n= 627 86.6%
+  china/super-league | corners/h1/team Under                   n= 2954 88.8%  TEST n= 844 88.2%
+  china/super-league | goals/ft/team Over                      n=  941 85.2%  TEST n= 288 86.5%
+  china/super-league | goals/ft/team Under                     n= 3535 90.7%  TEST n= 999 88.0%
+  china/super-league | goals/ft/tot Over                       n= 1916 89.1%  TEST n= 591 89.8%
+  china/super-league | offsides/ft/team Over                   n= 1395 84.2%  TEST n= 447 83.4%
+  china/super-league | offsides/ft/team Under                  n= 2499 87.8%  TEST n= 684 86.3%
+  china/super-league | offsides/ft/tot Over                    n= 1075 84.8%  TEST n= 355 83.7%
+  china/super-league | offsides/ft/tot Under                   n= 1020 84.9%  TEST n= 264 84.5%
+  china/super-league | sot/ft/team Over                        n= 3734 88.3%  TEST n=1136 87.8%
+  china/super-league | sot/ft/team Under                       n= 1512 90.6%  TEST n= 369 89.2%
+  china/super-league | sot/ft/tot Over                         n= 1540 84.6%  TEST n= 492 83.5%
+  china/super-league | sot/ft/tot Under                        n=  330 88.2%  TEST n=  56 89.3%
+  china/super-league | sot/h1/team Over                        n= 1849 86.9%  TEST n= 560 85.5%
+  china/super-league | sot/h1/team Under                       n= 1609 88.8%  TEST n= 439 87.7%
+  china/super-league | sot/h1/tot Over                         n= 1473 88.9%  TEST n= 437 87.4%
+  colombia/primera-a | cards/ft/team Over                      n= 5772 92.8%  TEST n=1803 92.6%
+  colombia/primera-a | cards/ft/tot Over                       n= 3189 90.8%  TEST n=1081 90.9%
+  colombia/primera-a | corners/ft/team Under                   n= 3867 89.8%  TEST n=1209 90.5%
+  colombia/primera-a | corners/ft/tot Under                    n=  331 87.9%  TEST n= 112 91.1%
+  colombia/primera-a | corners/h1/team Over                    n= 3794 87.7%  TEST n=1131 87.9%
+  colombia/primera-a | corners/h1/team Under                   n= 5434 89.0%  TEST n=1646 89.7%
+  colombia/primera-a | corners/h1/tot Over                     n= 1167 82.8%  TEST n= 341 84.5%
+  colombia/primera-a | corners/h1/tot Under                    n=  627 84.2%  TEST n= 192 85.4%
+  colombia/primera-a | goals/ft/team Under                     n= 7045 95.2%  TEST n=2074 94.9%
+  colombia/primera-a | goals/ft/tot Over                       n= 2617 85.7%  TEST n= 859 87.0%
+  colombia/primera-a | goals/ft/tot Under                      n= 1912 91.9%  TEST n= 521 89.3%
+  colombia/primera-a | offsides/ft/team Under                  n= 4926 89.8%  TEST n=1378 88.7%
+  colombia/primera-a | offsides/ft/tot Over                    n= 1569 84.8%  TEST n= 555 86.1%
+  colombia/primera-a | offsides/ft/tot Under                   n= 2209 87.3%  TEST n= 579 85.8%
+  colombia/primera-a | sot/ft/team Over                        n= 5903 88.6%  TEST n=1875 89.8%
+  colombia/primera-a | sot/ft/team Under                       n= 3004 91.3%  TEST n= 845 91.6%
+  colombia/primera-a | sot/ft/tot Over                         n= 2018 82.7%  TEST n= 706 85.7%
+  colombia/primera-a | sot/ft/tot Under                        n= 1081 88.4%  TEST n= 242 84.7%
+  colombia/primera-a | sot/h1/team Over                        n= 3440 86.5%  TEST n=1042 86.8%
+  colombia/primera-a | sot/h1/team Under                       n= 2746 89.7%  TEST n= 829 88.3%
+  colombia/primera-a | sot/h1/tot Over                         n= 2434 89.2%  TEST n= 765 89.7%
+  croatia/hnl | cards/ft/team Over                             n= 1579 89.1%  TEST n= 519 89.6%
+  croatia/hnl | cards/ft/team Under                            n=  569 84.2%  TEST n= 204 84.3%
+  croatia/hnl | corners/ft/team Over                           n=  945 84.2%  TEST n= 360 82.8%
+  croatia/hnl | corners/ft/team Under                          n= 1536 90.2%  TEST n= 497 88.3%
+  croatia/hnl | corners/h1/team Over                           n= 1257 84.1%  TEST n= 428 82.2%
+  croatia/hnl | corners/h1/team Under                          n= 2039 89.9%  TEST n= 698 89.8%
+  croatia/hnl | corners/h1/tot Under                           n=  348 84.5%  TEST n= 116 83.6%
+  croatia/hnl | goals/ft/team Under                            n= 2466 93.0%  TEST n= 831 92.9%
+  croatia/hnl | goals/ft/tot Over                              n= 1064 86.6%  TEST n= 374 89.6%
+  croatia/hnl | goals/ft/tot Under                             n=  573 90.1%  TEST n= 185 89.2%
+  croatia/hnl | offsides/ft/team Under                         n= 1934 89.2%  TEST n= 697 89.7%
+  croatia/hnl | offsides/ft/tot Under                          n=  907 87.7%  TEST n= 335 89.0%
+  croatia/hnl | sot/ft/team Over                               n= 2139 88.0%  TEST n= 754 88.1%
+  croatia/hnl | sot/ft/team Under                              n= 1200 92.1%  TEST n= 394 95.4%
+  croatia/hnl | sot/ft/tot Under                               n=  385 87.8%  TEST n= 123 87.8%
+  croatia/hnl | sot/h1/team Over                               n= 1130 85.2%  TEST n= 400 85.2%
+  croatia/hnl | sot/h1/team Under                              n= 1100 88.5%  TEST n= 381 88.2%
+  croatia/hnl | sot/h1/tot Over                                n=  853 87.5%  TEST n= 296 88.9%
+  cyprus/cyprus-league | cards/ft/team Over                    n= 2362 92.5%  TEST n= 762 92.7%
+  cyprus/cyprus-league | cards/ft/team Under                   n=  566 82.7%  TEST n= 175 84.6%
+  cyprus/cyprus-league | cards/ft/tot Over                     n= 1073 87.1%  TEST n= 350 87.4%
+  cyprus/cyprus-league | corners/ft/team Over                  n= 1414 83.5%  TEST n= 446 82.1%
+  cyprus/cyprus-league | corners/ft/team Under                 n= 1994 89.7%  TEST n= 652 89.7%
+  cyprus/cyprus-league | corners/h1/team Over                  n= 1801 86.7%  TEST n= 571 86.9%
+  cyprus/cyprus-league | corners/h1/team Under                 n= 2710 88.9%  TEST n= 874 90.4%
+  cyprus/cyprus-league | corners/h1/tot Under                  n=  361 83.7%  TEST n= 133 83.5%
+  cyprus/cyprus-league | goals/ft/team Under                   n= 3317 92.6%  TEST n=1064 93.0%
+  cyprus/cyprus-league | goals/ft/tot Over                     n= 1555 87.1%  TEST n= 517 87.6%
+  cyprus/cyprus-league | goals/ft/tot Under                    n=  701 87.7%  TEST n= 219 86.8%
+  cyprus/cyprus-league | offsides/ft/team Under                n= 2349 90.8%  TEST n= 970 90.9%
+  cyprus/cyprus-league | offsides/ft/tot Under                 n= 1221 89.5%  TEST n= 507 88.2%
+  cyprus/cyprus-league | sot/ft/team Over                      n= 3532 89.6%  TEST n=1161 90.4%
+  cyprus/cyprus-league | sot/ft/team Under                     n= 1230 89.1%  TEST n= 380 87.1%
+  cyprus/cyprus-league | sot/ft/tot Over                       n= 1562 87.8%  TEST n= 529 89.0%
+  cyprus/cyprus-league | sot/h1/team Over                      n= 1777 88.2%  TEST n= 568 90.3%
+  cyprus/cyprus-league | sot/h1/team Under                     n= 1358 86.5%  TEST n= 441 87.3%
+  cyprus/cyprus-league | sot/h1/tot Over                       n= 1379 88.9%  TEST n= 442 89.8%
+  denmark/1st-division | cards/ft/team Over                    n= 1426 88.8%  TEST n= 495 88.3%
+  denmark/1st-division | cards/ft/team Under                   n=  971 90.4%  TEST n= 364 91.5%
+  denmark/1st-division | cards/ft/tot Under                    n=  678 91.3%  TEST n= 251 92.8%
+  denmark/1st-division | corners/ft/team Over                  n= 1121 84.7%  TEST n= 397 85.1%
+  denmark/1st-division | corners/ft/team Under                 n= 1344 87.3%  TEST n= 431 86.3%
+  denmark/1st-division | corners/h1/team Over                  n= 1380 86.6%  TEST n= 476 87.2%
+  denmark/1st-division | corners/h1/team Under                 n= 2006 88.7%  TEST n= 710 88.7%
+  denmark/1st-division | corners/h1/tot Under                  n=  231 82.3%  TEST n=  77 84.4%
+  denmark/1st-division | goals/ft/team Under                   n= 2432 90.1%  TEST n= 860 92.4%
+  denmark/1st-division | goals/ft/tot Over                     n= 1247 86.3%  TEST n= 416 86.5%
+  denmark/1st-division | goals/ft/tot Under                    n=  477 82.6%  TEST n= 189 85.7%
+  denmark/1st-division | offsides/ft/team Over                 n= 1270 86.2%  TEST n= 514 87.0%
+  denmark/1st-division | offsides/ft/team Under                n= 1433 86.3%  TEST n= 450 83.1%
+  denmark/1st-division | offsides/ft/tot Over                  n=  990 88.3%  TEST n= 406 88.7%
+  denmark/1st-division | sot/ft/team Over                      n= 2678 89.2%  TEST n= 924 88.7%
+  denmark/1st-division | sot/ft/team Under                     n=  844 85.4%  TEST n= 288 84.0%
+  denmark/1st-division | sot/ft/tot Over                       n= 1226 86.2%  TEST n= 415 85.8%
+  denmark/1st-division | sot/h1/team Over                      n= 1332 87.9%  TEST n= 459 88.7%
+  denmark/1st-division | sot/h1/team Under                     n= 1011 84.1%  TEST n= 352 84.4%
+  denmark/1st-division | sot/h1/tot Over                       n= 1007 90.6%  TEST n= 329 90.3%
+  egypt/premier-league | cards/ft/team Over                    n= 2382 88.7%  TEST n= 853 88.2%
+  egypt/premier-league | cards/ft/tot Under                    n=  723 83.7%  TEST n= 202 83.7%
+  egypt/premier-league | corners/ft/team Under                 n= 2166 87.8%  TEST n= 779 88.8%
+  egypt/premier-league | corners/h1/team Over                  n= 1958 84.5%  TEST n= 673 85.0%
+  egypt/premier-league | corners/h1/team Under                 n= 3161 89.6%  TEST n=1100 88.9%
+  egypt/premier-league | corners/h1/tot Under                  n=  556 84.4%  TEST n= 209 84.7%
+  egypt/premier-league | goals/ft/team Under                   n= 3917 95.8%  TEST n=1360 96.9%
+  egypt/premier-league | goals/ft/tot Over                     n= 1434 82.4%  TEST n= 482 83.0%
+  egypt/premier-league | goals/ft/tot Under                    n= 1035 92.5%  TEST n= 367 93.7%
+  egypt/premier-league | offsides/ft/team Over                 n= 1214 84.7%  TEST n= 500 83.8%
+  egypt/premier-league | offsides/ft/team Under                n= 1827 88.4%  TEST n= 849 88.9%
+  egypt/premier-league | offsides/ft/tot Over                  n=  938 85.8%  TEST n= 382 85.3%
+  egypt/premier-league | offsides/ft/tot Under                 n=  687 82.8%  TEST n= 342 83.6%
+  egypt/premier-league | sot/ft/team Over                      n= 2669 84.6%  TEST n= 857 85.6%
+  egypt/premier-league | sot/ft/team Under                     n= 2235 93.1%  TEST n= 821 94.2%
+  egypt/premier-league | sot/ft/tot Under                      n= 1173 92.4%  TEST n= 471 94.5%
+  egypt/premier-league | sot/h1/team Under                     n= 1908 92.9%  TEST n= 690 93.2%
+  egypt/premier-league | sot/h1/tot Under                      n=  547 91.2%  TEST n= 244 91.4%
+  england/league-one | cards/ft/team Over                      n= 4463 88.3%  TEST n=1451 88.8%
+  england/league-one | cards/ft/team Under                     n= 2295 87.4%  TEST n= 840 88.6%
+  england/league-one | cards/ft/tot Under                      n= 1709 85.6%  TEST n= 645 87.0%
+  england/league-one | corners/ft/team Over                    n= 3544 86.2%  TEST n=1158 86.3%
+  england/league-one | corners/ft/team Under                   n= 3506 87.3%  TEST n=1103 86.9%
+  england/league-one | corners/h1/team Over                    n= 4147 87.7%  TEST n=1393 88.2%
+  england/league-one | corners/h1/team Under                   n= 5764 87.6%  TEST n=1850 85.9%
+  england/league-one | corners/h1/tot Over                     n= 1485 83.8%  TEST n= 513 85.4%
+  england/league-one | goals/ft/team Under                     n= 7326 92.9%  TEST n=2361 92.3%
+  england/league-one | goals/ft/tot Over                       n= 3274 88.1%  TEST n=1090 88.8%
+  england/league-one | goals/ft/tot Under                      n= 1737 88.5%  TEST n= 546 88.5%
+  england/league-one | offsides/ft/team Over                   n= 2630 84.2%  TEST n= 923 84.3%
+  england/league-one | offsides/ft/team Under                  n= 4685 88.2%  TEST n=1577 87.5%
+  england/league-one | offsides/ft/tot Over                    n= 1973 84.2%  TEST n= 700 84.0%
+  england/league-one | offsides/ft/tot Under                   n= 1921 85.5%  TEST n= 639 85.8%
+  england/league-one | sot/ft/team Over                        n= 6104 85.8%  TEST n=2035 86.4%
+  england/league-one | sot/ft/team Under                       n= 3627 90.1%  TEST n=1169 89.5%
+  england/league-one | sot/ft/tot Under                        n= 1469 88.9%  TEST n= 442 88.9%
+  england/league-one | sot/h1/team Over                        n= 3141 82.8%  TEST n=1048 83.0%
+  england/league-one | sot/h1/team Under                       n= 3397 90.2%  TEST n=1109 90.0%
+  england/league-one | sot/h1/tot Over                         n= 2396 85.2%  TEST n= 800 85.9%
+  england/league-one | sot/h1/tot Under                        n=  539 88.1%  TEST n= 172 88.4%
+  england/league-two | cards/ft/team Over                      n= 4488 89.1%  TEST n=1469 89.9%
+  england/league-two | cards/ft/team Under                     n= 2226 86.8%  TEST n= 729 86.3%
+  england/league-two | cards/ft/tot Under                      n= 1687 85.4%  TEST n= 583 85.9%
+  england/league-two | corners/ft/team Over                    n= 3277 84.7%  TEST n=1102 84.3%
+  england/league-two | corners/ft/team Under                   n= 3780 87.5%  TEST n=1255 87.6%
+  england/league-two | corners/h1/team Over                    n= 4053 86.8%  TEST n=1314 87.7%
+  england/league-two | corners/h1/team Under                   n= 5989 88.8%  TEST n=1969 88.6%
+  england/league-two | goals/ft/team Under                     n= 7413 92.8%  TEST n=2422 93.1%
+  england/league-two | goals/ft/tot Over                       n= 3275 87.5%  TEST n=1087 88.0%
+  england/league-two | goals/ft/tot Under                      n= 1739 88.0%  TEST n= 559 87.1%
+  england/league-two | offsides/ft/team Over                   n= 2407 84.3%  TEST n=1016 84.4%
+  england/league-two | offsides/ft/team Under                  n= 4948 88.1%  TEST n=1519 86.9%
+  england/league-two | offsides/ft/tot Over                    n= 1761 84.0%  TEST n= 765 84.4%
+  england/league-two | offsides/ft/tot Under                   n= 2115 85.2%  TEST n= 559 82.1%
+  england/league-two | sot/ft/team Over                        n= 6128 86.3%  TEST n=2024 86.1%
+  england/league-two | sot/ft/team Under                       n= 3605 90.5%  TEST n=1184 89.4%
+  england/league-two | sot/ft/tot Under                        n= 1429 90.5%  TEST n= 434 89.6%
+  england/league-two | sot/h1/team Under                       n= 3339 89.9%  TEST n=1106 89.9%
+  england/league-two | sot/h1/tot Over                         n= 2418 86.3%  TEST n= 783 85.6%
+  england/league-two | sot/h1/tot Under                        n=  527 87.9%  TEST n= 186 88.2%
+  england/national-league | cards/ft/team Over                 n= 4502 88.8%  TEST n=1512 90.1%
+  england/national-league | cards/ft/team Under                n= 2278 86.9%  TEST n= 684 84.5%
+  england/national-league | cards/ft/tot Under                 n= 1728 84.9%  TEST n= 533 82.7%
+  england/national-league | corners/ft/team Over               n= 1545 85.0%  TEST n=1203 84.1%
+  england/national-league | corners/ft/team Under              n= 1673 87.7%  TEST n=1223 87.7%
+  england/national-league | corners/h1/team Over               n= 1843 86.1%  TEST n=1393 86.4%
+  england/national-league | corners/h1/team Under              n= 2548 87.0%  TEST n=1902 86.6%
+  england/national-league | corners/h1/tot Over                n=  670 84.6%  TEST n= 522 85.1%
+  england/national-league | corners/h1/tot Under               n=  221 85.5%  TEST n= 152 84.2%
+  england/national-league | goals/ft/team Over                 n= 1674 83.6%  TEST n= 578 87.4%
+  england/national-league | goals/ft/team Under                n= 7226 91.4%  TEST n=2390 91.1%
+  england/national-league | goals/ft/tot Over                  n= 3683 90.1%  TEST n=1271 91.0%
+  england/national-league | goals/ft/tot Under                 n= 1433 85.6%  TEST n= 430 84.7%
+  england/national-league | offsides/ft/team Under             n=  332 85.2%  TEST n= 332 85.2%
+  england/national-league | sot/ft/team Over                   n= 3320 87.7%  TEST n=2609 88.7%
+  england/national-league | sot/ft/team Under                  n= 1251 86.7%  TEST n= 867 85.9%
+  england/national-league | sot/ft/tot Over                    n= 1418 84.1%  TEST n=1172 85.3%
+  england/national-league | sot/ft/tot Under                   n=  256 85.9%  TEST n= 130 82.3%
+  england/national-league | sot/h1/team Over                   n= 1658 87.2%  TEST n=1303 88.0%
+  england/national-league | sot/h1/team Under                  n= 1365 86.8%  TEST n= 987 86.4%
+  england/national-league | sot/h1/tot Over                    n= 1292 89.0%  TEST n=1015 89.8%
+  finland/veikkausliiga | cards/ft/team Over                   n= 1620 88.7%  TEST n= 521 88.3%
+  finland/veikkausliiga | cards/ft/team Under                  n=  738 84.6%  TEST n= 328 86.6%
+  finland/veikkausliiga | cards/ft/tot Under                   n=  539 86.5%  TEST n= 254 88.2%
+  finland/veikkausliiga | corners/ft/team Over                 n= 1300 85.9%  TEST n= 460 85.2%
+  finland/veikkausliiga | corners/h1/team Over                 n= 1434 88.6%  TEST n= 519 87.7%
+  finland/veikkausliiga | corners/h1/team Under                n= 2040 87.8%  TEST n= 673 85.9%
+  finland/veikkausliiga | corners/h1/tot Over                  n=  491 84.7%  TEST n= 195 87.2%
+  finland/veikkausliiga | goals/ft/team Over                   n=  604 82.3%  TEST n= 212 84.4%
+  finland/veikkausliiga | goals/ft/team Under                  n= 2488 92.1%  TEST n= 839 91.8%
+  finland/veikkausliiga | goals/ft/tot Over                    n= 1283 87.8%  TEST n= 441 89.6%
+  finland/veikkausliiga | goals/ft/tot Under                   n=  479 82.5%  TEST n= 162 82.1%
+  finland/veikkausliiga | offsides/ft/team Over                n= 1000 82.7%  TEST n= 357 85.2%
+  finland/veikkausliiga | offsides/ft/team Under               n= 1778 88.0%  TEST n= 584 88.9%
+  finland/veikkausliiga | offsides/ft/tot Over                 n=  729 84.1%  TEST n= 257 86.8%
+  finland/veikkausliiga | offsides/ft/tot Under                n=  721 85.0%  TEST n= 232 86.2%
+  finland/veikkausliiga | sot/ft/team Over                     n= 2438 89.2%  TEST n= 892 89.7%
+  finland/veikkausliiga | sot/ft/team Under                    n= 1059 89.0%  TEST n= 322 88.5%
+  finland/veikkausliiga | sot/ft/tot Over                      n=  997 83.4%  TEST n= 392 83.9%
+  finland/veikkausliiga | sot/ft/tot Under                     n=  247 84.2%  TEST n=  50 84.0%
+  finland/veikkausliiga | sot/h1/team Over                     n= 1231 85.1%  TEST n= 450 83.8%
+  finland/veikkausliiga | sot/h1/team Under                    n= 1131 89.5%  TEST n= 378 88.1%
+  finland/veikkausliiga | sot/h1/tot Over                      n=  904 86.7%  TEST n= 321 86.9%
+  france/ligue-2 | cards/ft/team Over                          n= 2740 90.1%  TEST n= 836 92.2%
+  france/ligue-2 | cards/ft/team Under                         n= 1385 85.8%  TEST n= 371 82.5%
+  france/ligue-2 | corners/ft/team Over                        n= 1605 83.4%  TEST n= 488 84.6%
+  france/ligue-2 | corners/ft/team Under                       n= 2544 89.4%  TEST n= 738 90.8%
+  france/ligue-2 | corners/ft/tot Under                        n=  206 89.8%  TEST n=  45 91.1%
+  france/ligue-2 | corners/h1/team Over                        n= 2384 86.7%  TEST n= 728 87.8%
+  france/ligue-2 | corners/h1/team Under                       n= 3628 89.5%  TEST n=1066 89.8%
+  france/ligue-2 | corners/h1/tot Under                        n=  492 85.0%  TEST n= 102 85.3%
+  france/ligue-2 | goals/ft/team Under                         n= 4527 92.8%  TEST n=1343 91.6%
+  france/ligue-2 | goals/ft/tot Over                           n= 1851 85.8%  TEST n= 582 83.7%
+  france/ligue-2 | goals/ft/tot Under                          n= 1145 88.3%  TEST n= 328 85.4%
+  france/ligue-2 | offsides/ft/team Over                       n= 1910 85.5%  TEST n= 649 84.9%
+  france/ligue-2 | offsides/ft/team Under                      n= 2862 88.9%  TEST n= 789 89.0%
+  france/ligue-2 | offsides/ft/tot Over                        n= 1491 86.5%  TEST n= 520 87.3%
+  france/ligue-2 | offsides/ft/tot Under                       n= 1090 86.0%  TEST n= 266 83.1%
+  france/ligue-2 | sot/ft/team Over                            n= 3796 87.2%  TEST n=1118 87.3%
+  france/ligue-2 | sot/ft/team Under                           n= 2041 89.0%  TEST n= 624 88.1%
+  france/ligue-2 | sot/ft/tot Under                            n=  768 87.1%  TEST n= 251 86.1%
+  france/ligue-2 | sot/h1/team Over                            n= 2044 84.5%  TEST n= 622 83.9%
+  france/ligue-2 | sot/h1/team Under                           n= 1931 89.3%  TEST n= 572 89.2%
+  france/ligue-2 | sot/h1/tot Over                             n= 1499 86.5%  TEST n= 439 85.2%
+  germany/3-liga | cards/ft/team Over                          n= 3568 92.4%  TEST n=1224 92.2%
+  germany/3-liga | cards/ft/tot Over                           n= 1645 88.8%  TEST n= 566 88.0%
+  germany/3-liga | corners/ft/team Over                        n= 2496 85.4%  TEST n= 848 87.3%
+  germany/3-liga | corners/ft/team Under                       n= 2288 84.8%  TEST n= 778 85.2%
+  germany/3-liga | corners/h1/team Over                        n= 2913 88.5%  TEST n= 967 89.1%
+  germany/3-liga | corners/h1/team Under                       n= 3851 87.0%  TEST n=1309 87.9%
+  germany/3-liga | corners/h1/tot Over                         n= 1144 85.7%  TEST n= 375 86.4%
+  germany/3-liga | goals/ft/team Over                          n= 1174 82.7%  TEST n= 452 83.4%
+  germany/3-liga | goals/ft/team Under                         n= 4781 89.9%  TEST n=1549 89.0%
+  germany/3-liga | goals/ft/tot Over                           n= 2597 89.5%  TEST n= 933 89.8%
+  germany/3-liga | goals/ft/tot Under                          n=  828 84.1%  TEST n= 198 82.3%
+  germany/3-liga | offsides/ft/team Over                       n= 1491 85.4%  TEST n= 826 86.4%
+  germany/3-liga | offsides/ft/team Under                      n= 2583 86.9%  TEST n= 963 85.8%
+  germany/3-liga | offsides/ft/tot Over                        n= 1185 85.3%  TEST n= 670 87.6%
+  germany/3-liga | offsides/ft/tot Under                       n= 1027 84.4%  TEST n= 299 83.3%
+  germany/3-liga | sot/ft/team Over                            n= 5784 90.1%  TEST n=2065 90.8%
+  germany/3-liga | sot/ft/team Under                           n= 1342 84.2%  TEST n= 380 83.4%
+  germany/3-liga | sot/ft/tot Over                             n= 2909 87.9%  TEST n=1099 90.6%
+  germany/3-liga | sot/h1/team Over                            n= 2893 89.1%  TEST n= 983 90.0%
+  germany/3-liga | sot/h1/team Under                           n= 1811 83.5%  TEST n= 599 82.8%
+  germany/3-liga | sot/h1/tot Over                             n= 2291 90.0%  TEST n= 801 90.0%
+  ghana/premier-league | cards/ft/team Over                    n= 1340 87.3%  TEST n= 368 89.4%
+  ghana/premier-league | cards/ft/team Under                   n=  895 91.4%  TEST n= 239 92.5%
+  ghana/premier-league | cards/ft/tot Under                    n=  633 90.2%  TEST n= 175 90.9%
+  ghana/premier-league | corners/ft/team Under                 n= 2022 92.7%  TEST n= 949 92.3%
+  ghana/premier-league | corners/ft/tot Under                  n=  913 92.2%  TEST n= 389 92.3%
+  ghana/premier-league | corners/h1/team Under                 n= 1854 93.0%  TEST n= 873 91.5%
+  ghana/premier-league | corners/h1/tot Under                  n=  558 91.0%  TEST n= 251 89.2%
+  ghana/premier-league | goals/ft/team Under                   n= 4275 96.5%  TEST n=1386 97.3%
+  ghana/premier-league | goals/ft/tot Under                    n= 1217 94.2%  TEST n= 386 95.9%
+  ghana/premier-league | sot/ft/team Under                     n= 2117 94.0%  TEST n= 929 92.8%
+  ghana/premier-league | sot/ft/tot Under                      n= 1577 93.3%  TEST n= 657 92.5%
+  ghana/premier-league | sot/h1/team Under                     n= 1287 94.6%  TEST n= 544 94.5%
+  ghana/premier-league | sot/h1/tot Under                      n=  520 92.9%  TEST n= 206 93.2%
+  greece/super-league-2 | corners/ft/team Under                n=  828 93.0%  TEST n= 828 93.0%
+  greece/super-league-2 | corners/ft/tot Under                 n=  315 92.4%  TEST n= 315 92.4%
+  greece/super-league-2 | corners/h1/team Under                n=  828 91.3%  TEST n= 828 91.3%
+  greece/super-league-2 | corners/h1/tot Under                 n=  228 88.6%  TEST n= 228 88.6%
+  greece/super-league-2 | goals/ft/team Over                   n=  742 82.1%  TEST n= 215 86.5%
+  greece/super-league-2 | goals/ft/team Under                  n= 4192 94.5%  TEST n=1194 95.2%
+  greece/super-league-2 | goals/ft/tot Over                    n= 1647 85.9%  TEST n= 461 87.0%
+  greece/super-league-2 | goals/ft/tot Under                   n= 1046 91.3%  TEST n= 301 91.0%
+  greece/super-league-2 | sot/ft/team Under                    n=  740 93.2%  TEST n= 740 93.2%
+  greece/super-league-2 | sot/ft/tot Under                     n=  458 89.5%  TEST n= 458 89.5%
+  greece/super-league-2 | sot/h1/team Under                    n=  504 93.5%  TEST n= 504 93.5%
+  hungary/nb-i | cards/ft/team Over                            n= 1835 92.4%  TEST n= 654 93.3%
+  hungary/nb-i | cards/ft/team Under                           n=  498 85.1%  TEST n= 174 82.8%
+  hungary/nb-i | cards/ft/tot Over                             n=  798 86.7%  TEST n= 298 87.6%
+  hungary/nb-i | corners/ft/team Over                          n= 1262 85.2%  TEST n= 433 84.5%
+  hungary/nb-i | corners/ft/team Under                         n= 1363 88.3%  TEST n= 509 89.6%
+  hungary/nb-i | corners/h1/team Over                          n= 1539 88.1%  TEST n= 551 88.9%
+  hungary/nb-i | corners/h1/team Under                         n= 2090 88.4%  TEST n= 741 88.5%
+  hungary/nb-i | corners/h1/tot Over                           n=  557 82.6%  TEST n= 202 83.2%
+  hungary/nb-i | goals/ft/team Under                           n= 2580 91.5%  TEST n= 920 90.7%
+  hungary/nb-i | goals/ft/tot Over                             n= 1366 87.6%  TEST n= 504 89.3%
+  hungary/nb-i | offsides/ft/team Under                        n=  803 88.4%  TEST n= 632 88.4%
+  hungary/nb-i | offsides/ft/tot Over                          n=  285 86.0%  TEST n= 250 88.0%
+  hungary/nb-i | offsides/ft/tot Under                         n=  334 82.9%  TEST n= 253 83.0%
+  hungary/nb-i | sot/ft/team Over                              n= 2678 88.8%  TEST n=1030 90.8%
+  hungary/nb-i | sot/ft/team Under                             n=  992 88.1%  TEST n= 312 86.5%
+  hungary/nb-i | sot/ft/tot Over                               n= 1109 83.0%  TEST n= 460 86.3%
+  hungary/nb-i | sot/h1/team Over                              n= 1339 86.8%  TEST n= 520 86.9%
+  hungary/nb-i | sot/h1/team Under                             n= 1098 85.0%  TEST n= 370 82.2%
+  hungary/nb-i | sot/h1/tot Over                               n= 1008 88.7%  TEST n= 396 91.2%
+  india/isl | cards/ft/team Over                               n= 1054 88.6%  TEST n= 251 84.9%
+  india/isl | cards/ft/team Under                              n=  410 85.6%  TEST n= 136 86.8%
+  india/isl | cards/ft/tot Under                               n=  270 82.2%  TEST n=  97 88.7%
+  india/isl | corners/ft/team Over                             n=  791 85.6%  TEST n= 208 86.5%
+  india/isl | corners/ft/team Under                            n=  809 84.2%  TEST n= 221 86.4%
+  india/isl | corners/h1/team Over                             n=  911 86.7%  TEST n= 239 90.4%
+  india/isl | corners/h1/team Under                            n= 1279 88.0%  TEST n= 319 88.1%
+  india/isl | corners/h1/tot Over                              n=  308 86.0%  TEST n=  99 88.9%
+  india/isl | goals/ft/team Under                              n= 1598 91.6%  TEST n= 434 92.9%
+  india/isl | goals/ft/tot Over                                n=  792 87.9%  TEST n= 189 85.2%
+  india/isl | goals/ft/tot Under                               n=  320 86.2%  TEST n= 101 87.1%
+  india/isl | offsides/ft/team Under                           n= 1207 88.6%  TEST n= 310 86.8%
+  india/isl | offsides/ft/tot Under                            n=  539 87.6%  TEST n= 143 86.7%
+  india/isl | sot/ft/team Over                                 n= 1497 88.0%  TEST n= 375 87.2%
+  india/isl | sot/ft/team Under                                n=  721 86.5%  TEST n= 194 88.1%
+  india/isl | sot/ft/tot Over                                  n=  542 84.9%  TEST n= 131 82.4%
+  india/isl | sot/h1/team Over                                 n=  744 86.7%  TEST n= 185 84.9%
+  india/isl | sot/h1/team Under                                n=  732 87.0%  TEST n= 196 84.7%
+  india/isl | sot/h1/tot Over                                  n=  578 90.0%  TEST n= 150 86.7%
+  indonesia/super-league | cards/ft/team Over                  n= 2797 91.7%  TEST n= 894 90.8%
+  indonesia/super-league | cards/ft/tot Over                   n= 1242 86.0%  TEST n= 378 84.7%
+  indonesia/super-league | corners/ft/team Over                n= 1884 83.8%  TEST n= 636 85.2%
+  indonesia/super-league | corners/ft/team Under               n= 2062 87.0%  TEST n= 679 87.3%
+  indonesia/super-league | corners/h1/team Over                n= 2299 86.6%  TEST n= 748 87.0%
+  indonesia/super-league | corners/h1/team Under               n= 3194 87.4%  TEST n=1035 87.4%
+  indonesia/super-league | corners/h1/tot Over                 n=  835 84.9%  TEST n= 288 86.1%
+  indonesia/super-league | corners/h1/tot Under                n=  293 82.9%  TEST n=  86 82.6%
+  indonesia/super-league | goals/ft/team Under                 n= 4041 92.1%  TEST n=1301 91.7%
+  indonesia/super-league | goals/ft/tot Over                   n= 1966 87.2%  TEST n= 654 88.1%
+  indonesia/super-league | goals/ft/tot Under                  n=  842 84.3%  TEST n= 259 85.7%
+  indonesia/super-league | offsides/ft/team Under              n= 1239 93.1%  TEST n=1239 93.1%
+  indonesia/super-league | offsides/ft/tot Under               n=  706 93.6%  TEST n= 706 93.6%
+  indonesia/super-league | sot/ft/team Over                    n= 4040 87.6%  TEST n=1123 83.3%
+  indonesia/super-league | sot/ft/team Under                   n= 1557 87.7%  TEST n= 676 89.2%
+  indonesia/super-league | sot/ft/tot Under                    n=  334 85.0%  TEST n= 246 85.0%
+  indonesia/super-league | sot/h1/team Over                    n= 2072 87.0%  TEST n= 578 82.7%
+  indonesia/super-league | sot/h1/team Under                   n= 1670 88.0%  TEST n= 612 89.9%
+  indonesia/super-league | sot/h1/tot Over                     n= 1500 88.3%  TEST n= 439 83.1%
+  israel/ligat-ha-al | cards/ft/team Over                      n= 2326 92.5%  TEST n= 814 92.9%
+  israel/ligat-ha-al | cards/ft/tot Over                       n= 1068 88.8%  TEST n= 386 90.4%
+  israel/ligat-ha-al | corners/ft/team Over                    n= 1175 82.6%  TEST n= 417 83.5%
+  israel/ligat-ha-al | corners/ft/team Under                   n= 2013 89.9%  TEST n= 661 89.7%
+  israel/ligat-ha-al | corners/ft/tot Under                    n=  211 89.6%  TEST n=  47 85.1%
+  israel/ligat-ha-al | corners/h1/team Over                    n= 1633 85.4%  TEST n= 564 85.1%
+  israel/ligat-ha-al | corners/h1/team Under                   n= 2703 90.6%  TEST n= 903 89.9%
+  israel/ligat-ha-al | corners/h1/tot Over                     n=  363 82.6%  TEST n= 137 84.7%
+  israel/ligat-ha-al | corners/h1/tot Under                    n=  516 86.8%  TEST n= 164 85.4%
+  israel/ligat-ha-al | goals/ft/team Under                     n= 3131 91.6%  TEST n=1031 89.2%
+  israel/ligat-ha-al | goals/ft/tot Over                       n= 1488 87.4%  TEST n= 544 85.7%
+  israel/ligat-ha-al | goals/ft/tot Under                      n=  676 86.7%  TEST n= 191 83.2%
+  israel/ligat-ha-al | offsides/ft/team Under                  n= 1702 90.8%  TEST n= 847 91.9%
+  israel/ligat-ha-al | offsides/ft/tot Under                   n=  809 89.1%  TEST n= 404 90.1%
+  israel/ligat-ha-al | sot/ft/team Over                        n= 3055 86.1%  TEST n=1101 87.8%
+  israel/ligat-ha-al | sot/ft/team Under                       n= 1370 88.7%  TEST n= 414 87.4%
+  israel/ligat-ha-al | sot/ft/tot Over                         n= 1191 82.9%  TEST n= 484 85.7%
+  israel/ligat-ha-al | sot/h1/team Over                        n= 1539 84.7%  TEST n= 535 84.9%
+  israel/ligat-ha-al | sot/h1/team Under                       n= 1407 87.1%  TEST n= 461 87.0%
+  israel/ligat-ha-al | sot/h1/tot Over                         n= 1164 89.2%  TEST n= 404 89.9%
+  italy/serie-c-group-a | cards/ft/team Over                   n= 3466 92.2%  TEST n=1050 91.1%
+  italy/serie-c-group-a | cards/ft/team Under                  n= 1022 83.4%  TEST n= 492 86.4%
+  italy/serie-c-group-a | cards/ft/tot Over                    n= 1481 87.3%  TEST n= 374 82.1%
+  italy/serie-c-group-a | cards/ft/tot Under                   n=  607 83.7%  TEST n= 373 86.3%
+  italy/serie-c-group-a | corners/ft/team Under                n= 1352 90.5%  TEST n= 989 90.6%
+  italy/serie-c-group-a | corners/h1/team Over                 n= 1153 84.6%  TEST n= 860 84.7%
+  italy/serie-c-group-a | corners/h1/team Under                n= 1880 90.7%  TEST n=1395 90.8%
+  italy/serie-c-group-a | corners/h1/tot Under                 n=  344 87.5%  TEST n= 266 88.0%
+  italy/serie-c-group-a | goals/ft/team Under                  n= 5184 94.8%  TEST n=1718 94.4%
+  italy/serie-c-group-a | goals/ft/tot Over                    n= 1941 85.9%  TEST n= 664 83.9%
+  italy/serie-c-group-a | goals/ft/tot Under                   n= 1404 92.3%  TEST n= 461 91.5%
+  italy/serie-c-group-a | offsides/ft/team Under               n=  333 92.5%  TEST n= 333 92.5%
+  italy/serie-c-group-a | sot/ft/team Over                     n= 1955 84.8%  TEST n=1478 86.1%
+  italy/serie-c-group-a | sot/ft/team Under                    n= 1025 88.9%  TEST n= 732 88.0%
+  italy/serie-c-group-a | sot/ft/tot Under                     n=  369 86.4%  TEST n= 251 86.5%
+  italy/serie-c-group-a | sot/h1/team Over                     n=  985 83.6%  TEST n= 764 83.2%
+  italy/serie-c-group-a | sot/h1/team Under                    n=  988 88.3%  TEST n= 711 86.8%
+  italy/serie-c-group-a | sot/h1/tot Over                      n=  743 86.3%  TEST n= 556 87.1%
+  italy/serie-c-group-b | cards/ft/team Over                   n= 3568 93.0%  TEST n=1044 91.9%
+  italy/serie-c-group-b | cards/ft/team Under                  n=  705 82.3%  TEST n= 367 82.0%
+  italy/serie-c-group-b | cards/ft/tot Over                    n= 1686 90.1%  TEST n= 430 84.4%
+  italy/serie-c-group-b | corners/ft/team Under                n= 1327 89.2%  TEST n= 984 88.8%
+  italy/serie-c-group-b | corners/h1/team Over                 n= 1105 85.5%  TEST n= 817 85.3%
+  italy/serie-c-group-b | corners/h1/team Under                n= 1807 89.0%  TEST n=1323 88.4%
+  italy/serie-c-group-b | corners/h1/tot Under                 n=  326 86.5%  TEST n= 232 85.8%
+  italy/serie-c-group-b | goals/ft/team Under                  n= 5031 94.2%  TEST n=1620 94.9%
+  italy/serie-c-group-b | goals/ft/tot Over                    n= 1896 85.3%  TEST n= 609 87.4%
+  italy/serie-c-group-b | goals/ft/tot Under                   n= 1349 91.3%  TEST n= 436 91.7%
+  italy/serie-c-group-b | offsides/ft/team Under               n=  284 87.7%  TEST n= 284 87.7%
+  italy/serie-c-group-b | sot/ft/team Over                     n= 1893 85.2%  TEST n=1388 86.9%
+  italy/serie-c-group-b | sot/ft/team Under                    n=  925 86.9%  TEST n= 670 86.4%
+  italy/serie-c-group-b | sot/ft/tot Under                     n=  299 86.6%  TEST n= 212 85.4%
+  italy/serie-c-group-b | sot/h1/team Over                     n= 1026 83.9%  TEST n= 759 84.2%
+  italy/serie-c-group-b | sot/h1/team Under                    n=  891 88.7%  TEST n= 643 88.6%
+  italy/serie-c-group-b | sot/h1/tot Over                      n=  738 86.3%  TEST n= 554 87.5%
+  italy/serie-c-group-c | cards/ft/team Over                   n= 3607 92.7%  TEST n=1068 91.5%
+  italy/serie-c-group-c | cards/ft/team Under                  n=  767 82.3%  TEST n= 428 84.6%
+  italy/serie-c-group-c | cards/ft/tot Over                    n= 1616 89.6%  TEST n= 423 85.1%
+  italy/serie-c-group-c | cards/ft/tot Under                   n=  338 82.2%  TEST n= 297 83.2%
+  italy/serie-c-group-c | corners/ft/team Under                n= 1389 89.4%  TEST n=1072 89.2%
+  italy/serie-c-group-c | corners/ft/tot Under                 n=  221 88.7%  TEST n= 182 89.6%
+  italy/serie-c-group-c | corners/h1/team Over                 n= 1147 84.2%  TEST n= 874 83.5%
+  italy/serie-c-group-c | corners/h1/team Under                n= 1842 89.8%  TEST n=1414 90.3%
+  italy/serie-c-group-c | corners/h1/tot Under                 n=  357 85.2%  TEST n= 288 85.8%
+  italy/serie-c-group-c | goals/ft/team Under                  n= 5050 93.9%  TEST n=1682 94.1%
+  italy/serie-c-group-c | goals/ft/tot Over                    n= 2077 84.7%  TEST n= 725 86.1%
+  italy/serie-c-group-c | goals/ft/tot Under                   n= 1258 90.5%  TEST n= 399 91.7%
+  italy/serie-c-group-c | offsides/ft/team Under               n=  309 89.3%  TEST n= 309 89.3%
+  italy/serie-c-group-c | sot/ft/team Over                     n= 1929 85.2%  TEST n=1464 86.7%
+  italy/serie-c-group-c | sot/ft/team Under                    n=  972 87.2%  TEST n= 739 86.9%
+  italy/serie-c-group-c | sot/ft/tot Under                     n=  316 87.3%  TEST n= 244 88.1%
+  italy/serie-c-group-c | sot/h1/team Over                     n= 1066 84.1%  TEST n= 820 84.8%
+  italy/serie-c-group-c | sot/h1/team Under                    n=  937 87.7%  TEST n= 702 87.5%
+  italy/serie-c-group-c | sot/h1/tot Over                      n=  764 86.8%  TEST n= 582 86.9%
+  japan/j2-league | cards/ft/team Under                        n= 2982 94.2%  TEST n= 656 93.9%
+  japan/j2-league | cards/ft/tot Under                         n= 2054 95.0%  TEST n= 429 94.2%
+  japan/j2-league | corners/ft/team Over                       n= 2384 82.9%  TEST n= 530 82.8%
+  japan/j2-league | corners/ft/team Under                      n= 3016 86.8%  TEST n= 612 86.3%
+  japan/j2-league | corners/h1/team Over                       n= 2972 86.0%  TEST n= 624 86.4%
+  japan/j2-league | corners/h1/team Under                      n= 4766 89.3%  TEST n= 984 88.2%
+  japan/j2-league | corners/h1/tot Under                       n=  786 86.1%  TEST n= 131 87.0%
+  japan/j2-league | goals/ft/team Under                        n= 5764 93.4%  TEST n=1197 93.4%
+  japan/j2-league | goals/ft/tot Over                          n= 2461 86.4%  TEST n= 536 87.7%
+  japan/j2-league | goals/ft/tot Under                         n= 1424 88.2%  TEST n= 283 86.9%
+  japan/j2-league | offsides/ft/team Under                     n= 4364 90.1%  TEST n= 903 90.8%
+  japan/j2-league | offsides/ft/tot Over                       n= 1112 84.2%  TEST n= 245 85.3%
+  japan/j2-league | offsides/ft/tot Under                      n= 2052 87.9%  TEST n= 423 87.7%
+  japan/j2-league | sot/ft/team Over                           n= 4743 86.3%  TEST n=1137 86.9%
+  japan/j2-league | sot/ft/team Under                          n= 2816 90.0%  TEST n= 472 85.6%
+  japan/j2-league | sot/ft/tot Under                           n= 1158 91.1%  TEST n=  89 86.5%
+  japan/j2-league | sot/h1/team Over                           n= 2499 83.9%  TEST n= 595 86.2%
+  japan/j2-league | sot/h1/team Under                          n= 2587 89.1%  TEST n= 492 86.6%
+  japan/j2-league | sot/h1/tot Over                            n= 1892 86.7%  TEST n= 426 88.7%
+  japan/j2-league | sot/h1/tot Under                           n=  413 87.7%  TEST n=  30 83.3%
+  mexico/liga-mx | cards/ft/team Over                          n= 3341 91.0%  TEST n=1129 89.8%
+  mexico/liga-mx | cards/ft/tot Over                           n= 1480 86.0%  TEST n= 487 85.0%
+  mexico/liga-mx | corners/ft/team Over                        n= 2140 85.8%  TEST n= 702 85.3%
+  mexico/liga-mx | corners/ft/team Under                       n= 2357 87.6%  TEST n= 828 88.0%
+  mexico/liga-mx | corners/h1/team Over                        n= 2616 87.2%  TEST n= 886 88.3%
+  mexico/liga-mx | corners/h1/team Under                       n= 3714 88.2%  TEST n=1258 88.7%
+  mexico/liga-mx | corners/h1/tot Over                         n=  891 83.8%  TEST n= 291 86.3%
+  mexico/liga-mx | corners/h1/tot Under                        n=  366 84.4%  TEST n= 134 87.3%
+  mexico/liga-mx | goals/ft/team Over                          n= 1043 83.4%  TEST n= 346 82.7%
+  mexico/liga-mx | goals/ft/team Under                         n= 4550 92.1%  TEST n=1528 91.3%
+  mexico/liga-mx | goals/ft/tot Over                           n= 2315 88.6%  TEST n= 799 88.9%
+  mexico/liga-mx | goals/ft/tot Under                          n=  929 84.2%  TEST n= 297 83.2%
+  mexico/liga-mx | offsides/ft/team Under                      n= 3842 90.6%  TEST n=1216 91.0%
+  mexico/liga-mx | offsides/ft/tot Under                       n= 1866 88.0%  TEST n= 572 87.1%
+  mexico/liga-mx | sot/ft/team Over                            n= 4747 88.7%  TEST n=1644 89.5%
+  mexico/liga-mx | sot/ft/team Under                           n= 1685 87.8%  TEST n= 547 89.4%
+  mexico/liga-mx | sot/ft/tot Over                             n= 1996 86.5%  TEST n= 717 88.7%
+  mexico/liga-mx | sot/ft/tot Under                            n=  273 84.2%  TEST n=  65 87.7%
+  mexico/liga-mx | sot/h1/team Over                            n= 2414 86.2%  TEST n= 841 86.1%
+  mexico/liga-mx | sot/h1/team Under                           n= 1894 86.8%  TEST n= 633 87.8%
+  mexico/liga-mx | sot/h1/tot Over                             n= 1811 89.0%  TEST n= 630 89.0%
+  morocco/botola-pro | cards/ft/team Over                      n= 2159 90.7%  TEST n= 695 92.1%
+  morocco/botola-pro | cards/ft/tot Over                       n=  987 85.6%  TEST n= 330 88.5%
+  morocco/botola-pro | corners/ft/team Under                   n= 1983 90.7%  TEST n= 693 92.2%
+  morocco/botola-pro | corners/ft/tot Under                    n=  311 91.0%  TEST n= 192 91.7%
+  morocco/botola-pro | corners/h1/team Under                   n= 2642 91.6%  TEST n= 869 93.1%
+  morocco/botola-pro | corners/h1/tot Under                    n=  585 90.4%  TEST n= 257 93.8%
+  morocco/botola-pro | goals/ft/team Under                     n= 3171 96.2%  TEST n= 974 96.8%
+  morocco/botola-pro | goals/ft/tot Over                       n= 1119 84.5%  TEST n= 348 83.3%
+  morocco/botola-pro | goals/ft/tot Under                      n=  883 93.3%  TEST n= 273 94.1%
+  morocco/botola-pro | sot/ft/team Over                        n= 2234 83.8%  TEST n= 801 84.1%
+  morocco/botola-pro | sot/ft/team Under                       n= 1751 92.0%  TEST n= 430 90.5%
+  morocco/botola-pro | sot/ft/tot Under                        n=  889 89.7%  TEST n= 178 86.0%
+  morocco/botola-pro | sot/h1/team Under                       n= 1551 92.1%  TEST n= 436 90.1%
+  netherlands/eerste-divisie | cards/ft/team Over              n= 2941 86.4%  TEST n=1049 85.9%
+  netherlands/eerste-divisie | cards/ft/team Under             n= 2133 89.4%  TEST n= 790 89.5%
+  netherlands/eerste-divisie | cards/ft/tot Under              n= 1521 89.9%  TEST n= 551 90.2%
+  netherlands/eerste-divisie | corners/ft/team Over            n= 2695 86.3%  TEST n=1047 87.9%
+  netherlands/eerste-divisie | corners/ft/team Under           n= 2578 85.8%  TEST n= 807 84.1%
+  netherlands/eerste-divisie | corners/h1/team Over            n= 2980 86.8%  TEST n=1070 87.0%
+  netherlands/eerste-divisie | corners/h1/team Under           n= 4178 87.7%  TEST n=1435 87.4%
+  netherlands/eerste-divisie | corners/h1/tot Over             n= 1053 85.4%  TEST n= 443 87.4%
+  netherlands/eerste-divisie | goals/ft/team Over              n= 1370 83.4%  TEST n= 517 84.1%
+  netherlands/eerste-divisie | goals/ft/team Under             n= 4971 89.0%  TEST n=1707 87.9%
+  netherlands/eerste-divisie | goals/ft/tot Over               n= 2857 90.8%  TEST n=1047 91.6%
+  netherlands/eerste-divisie | offsides/ft/team Over           n= 1091 83.5%  TEST n= 654 83.5%
+  netherlands/eerste-divisie | offsides/ft/team Under          n= 2261 86.9%  TEST n=1267 88.0%
+  netherlands/eerste-divisie | offsides/ft/tot Over            n=  797 85.1%  TEST n= 476 85.1%
+  netherlands/eerste-divisie | offsides/ft/tot Under           n=  975 84.9%  TEST n= 536 86.6%
+  netherlands/eerste-divisie | sot/ft/team Over                n= 6639 89.6%  TEST n=2253 91.9%
+  netherlands/eerste-divisie | sot/ft/team Under               n= 1281 83.4%  TEST n= 464 82.8%
+  netherlands/eerste-divisie | sot/ft/tot Over                 n= 3597 85.3%  TEST n=1200 89.6%
+  netherlands/eerste-divisie | sot/h1/team Over                n= 3180 88.7%  TEST n=1076 88.0%
+  netherlands/eerste-divisie | sot/h1/tot Over                 n= 2597 89.6%  TEST n= 875 89.6%
+  nigeria/npfl | cards/ft/team Over                            n=  991 82.5%  TEST n= 443 83.1%
+  nigeria/npfl | cards/ft/team Under                           n=  918 91.3%  TEST n= 421 91.4%
+  nigeria/npfl | cards/ft/tot Under                            n=  593 91.2%  TEST n= 275 93.1%
+  nigeria/npfl | corners/ft/team Under                         n= 2543 91.5%  TEST n= 143 91.6%
+  nigeria/npfl | corners/h1/team Under                         n= 2601 92.8%  TEST n= 173 90.2%
+  nigeria/npfl | corners/h1/tot Under                          n=  787 90.2%  TEST n=  28 85.7%
+  nigeria/npfl | goals/ft/team Over                            n=  649 85.8%  TEST n= 241 83.8%
+  nigeria/npfl | goals/ft/team Under                           n= 4796 96.0%  TEST n=1795 95.8%
+  nigeria/npfl | goals/ft/tot Over                             n= 1576 87.3%  TEST n= 588 85.7%
+  nigeria/npfl | goals/ft/tot Under                            n= 1361 92.0%  TEST n= 516 91.5%
+  nigeria/npfl | sot/ft/team Under                             n= 2417 91.9%  TEST n= 106 87.7%
+  nigeria/npfl | sot/h1/team Under                             n= 1648 91.3%  TEST n=  98 84.7%
+  norway/obos-ligaen | cards/ft/team Over                      n= 1829 86.1%  TEST n= 625 87.2%
+  norway/obos-ligaen | cards/ft/team Under                     n= 1619 92.0%  TEST n= 504 90.7%
+  norway/obos-ligaen | cards/ft/tot Under                      n= 1072 92.7%  TEST n= 356 89.6%
+  norway/obos-ligaen | corners/ft/team Over                    n= 2035 87.6%  TEST n= 681 91.0%
+  norway/obos-ligaen | corners/ft/team Under                   n= 1527 84.7%  TEST n= 514 85.2%
+  norway/obos-ligaen | corners/h1/team Over                    n= 2086 88.3%  TEST n= 675 87.4%
+  norway/obos-ligaen | corners/h1/team Under                   n= 2641 86.0%  TEST n= 876 85.4%
+  norway/obos-ligaen | corners/h1/tot Over                     n=  854 87.7%  TEST n= 269 88.8%
+  norway/obos-ligaen | goals/ft/team Over                      n=  943 85.8%  TEST n= 347 88.5%
+  norway/obos-ligaen | goals/ft/team Under                     n= 3269 88.9%  TEST n=1038 86.3%
+  norway/obos-ligaen | goals/ft/tot Over                       n= 1920 91.2%  TEST n= 679 93.5%
+  norway/obos-ligaen | sot/ft/team Over                        n= 4134 88.2%  TEST n=1456 89.4%
+  norway/obos-ligaen | sot/ft/team Under                       n= 1068 87.0%  TEST n= 308 85.7%
+  norway/obos-ligaen | sot/ft/tot Over                         n= 2091 85.7%  TEST n= 777 86.2%
+  norway/obos-ligaen | sot/h1/team Over                        n= 2022 86.8%  TEST n= 705 87.7%
+  norway/obos-ligaen | sot/h1/team Under                       n= 1333 83.9%  TEST n= 418 83.3%
+  norway/obos-ligaen | sot/h1/tot Over                         n= 1652 90.3%  TEST n= 591 89.8%
+  portugal/campeonato-de-portugal-group-a | corners/ft/team Over n=  240 83.3%  TEST n= 240 83.3%
+  portugal/campeonato-de-portugal-group-a | corners/ft/team Under n=  361 90.3%  TEST n= 361 90.3%
+  portugal/campeonato-de-portugal-group-a | corners/h1/team Over n=  342 86.0%  TEST n= 342 86.0%
+  portugal/campeonato-de-portugal-group-a | corners/h1/team Under n=  512 88.9%  TEST n= 512 88.9%
+  portugal/campeonato-de-portugal-group-a | goals/ft/team Under n= 2209 93.8%  TEST n= 721 94.2%
+  portugal/campeonato-de-portugal-group-a | goals/ft/tot Over  n=  899 85.0%  TEST n= 311 85.2%
+  portugal/campeonato-de-portugal-group-a | goals/ft/tot Under n=  580 89.1%  TEST n= 186 89.8%
+  portugal/campeonato-de-portugal-group-a | sot/ft/team Over   n=  510 86.3%  TEST n= 510 86.3%
+  portugal/campeonato-de-portugal-group-a | sot/ft/team Under  n=  337 89.6%  TEST n= 337 89.6%
+  portugal/campeonato-de-portugal-group-a | sot/h1/team Over   n=  279 84.9%  TEST n= 279 84.9%
+  portugal/campeonato-de-portugal-group-a | sot/h1/team Under  n=  278 86.3%  TEST n= 278 86.3%
+  portugal/campeonato-de-portugal-group-a | sot/h1/tot Over    n=  206 89.8%  TEST n= 206 89.8%
+  portugal/liga-3 | cards/ft/team Over                         n= 2950 91.2%  TEST n= 843 89.3%
+  portugal/liga-3 | corners/ft/team Over                       n=  651 82.9%  TEST n= 474 83.1%
+  portugal/liga-3 | corners/ft/team Under                      n=  875 87.7%  TEST n= 646 87.8%
+  portugal/liga-3 | corners/h1/team Over                       n=  873 85.3%  TEST n= 631 85.9%
+  portugal/liga-3 | corners/h1/team Under                      n= 1305 88.6%  TEST n= 964 87.9%
+  portugal/liga-3 | corners/h1/tot Over                        n=  246 84.6%  TEST n= 172 82.6%
+  portugal/liga-3 | goals/ft/team Under                        n= 3983 94.0%  TEST n=1286 95.3%
+  portugal/liga-3 | goals/ft/tot Over                          n= 1573 87.3%  TEST n= 486 86.4%
+  portugal/liga-3 | goals/ft/tot Under                         n= 1052 90.4%  TEST n= 352 92.3%
+  portugal/liga-3 | sot/ft/team Over                           n= 1364 86.2%  TEST n= 961 86.3%
+  portugal/liga-3 | sot/ft/team Under                          n=  762 90.2%  TEST n= 589 91.0%
+  portugal/liga-3 | sot/ft/tot Under                           n=  292 88.4%  TEST n= 247 90.3%
+  portugal/liga-3 | sot/h1/team Over                           n=  710 85.9%  TEST n= 503 85.1%
+  portugal/liga-3 | sot/h1/team Under                          n=  728 90.9%  TEST n= 547 92.3%
+  portugal/liga-3 | sot/h1/tot Over                            n=  530 87.5%  TEST n= 387 86.6%
+  portugal/liga-portugal-2 | cards/ft/team Over                n= 3230 92.8%  TEST n=1124 92.2%
+  portugal/liga-portugal-2 | cards/ft/tot Over                 n= 1719 90.6%  TEST n= 613 91.0%
+  portugal/liga-portugal-2 | corners/ft/team Over              n= 1855 84.2%  TEST n= 515 82.3%
+  portugal/liga-portugal-2 | corners/ft/team Under             n= 1860 85.4%  TEST n= 729 88.8%
+  portugal/liga-portugal-2 | corners/h1/team Over              n= 2290 87.9%  TEST n= 726 86.6%
+  portugal/liga-portugal-2 | corners/h1/team Under             n= 3103 87.7%  TEST n=1104 89.4%
+  portugal/liga-portugal-2 | goals/ft/team Under               n= 4026 94.0%  TEST n=1359 93.7%
+  portugal/liga-portugal-2 | goals/ft/tot Over                 n= 1667 87.8%  TEST n= 554 86.1%
+  portugal/liga-portugal-2 | goals/ft/tot Under                n= 1037 89.3%  TEST n= 357 87.4%
+  portugal/liga-portugal-2 | offsides/ft/team Under            n= 2348 90.2%  TEST n=1045 90.0%
+  portugal/liga-portugal-2 | offsides/ft/tot Over              n=  563 82.8%  TEST n= 210 83.8%
+  portugal/liga-portugal-2 | offsides/ft/tot Under             n= 1108 86.9%  TEST n= 505 88.9%
+  portugal/liga-portugal-2 | sot/ft/team Over                  n= 3833 88.9%  TEST n=1313 89.9%
+  portugal/liga-portugal-2 | sot/ft/team Under                 n= 1498 87.0%  TEST n= 481 87.9%
+  portugal/liga-portugal-2 | sot/ft/tot Over                   n= 1547 84.7%  TEST n= 545 87.7%
+  portugal/liga-portugal-2 | sot/ft/tot Under                  n=  344 87.2%  TEST n=  99 89.9%
+  portugal/liga-portugal-2 | sot/h1/team Over                  n= 2036 86.3%  TEST n= 688 86.3%
+  portugal/liga-portugal-2 | sot/h1/team Under                 n= 1620 87.5%  TEST n= 534 86.0%
+  portugal/liga-portugal-2 | sot/h1/tot Over                   n= 1443 89.2%  TEST n= 499 91.4%
+  qatar/qsl | cards/ft/team Over                               n= 1179 89.8%  TEST n= 435 90.8%
+  qatar/qsl | cards/ft/tot Over                                n=  517 85.5%  TEST n= 195 90.3%
+  qatar/qsl | corners/ft/team Over                             n=  828 85.5%  TEST n= 285 87.7%
+  qatar/qsl | corners/ft/team Under                            n=  955 86.5%  TEST n= 338 89.3%
+  qatar/qsl | corners/h1/team Over                             n=  948 88.7%  TEST n= 341 88.0%
+  qatar/qsl | corners/h1/team Under                            n= 1414 87.8%  TEST n= 511 88.3%
+  qatar/qsl | corners/h1/tot Over                              n=  330 85.5%  TEST n= 135 85.2%
+  qatar/qsl | goals/ft/team Over                               n=  495 84.0%  TEST n= 178 86.5%
+  qatar/qsl | goals/ft/team Under                              n= 1584 88.0%  TEST n= 570 88.9%
+  qatar/qsl | goals/ft/tot Over                                n= 1004 90.8%  TEST n= 364 90.9%
+  qatar/qsl | offsides/ft/team Under                           n=  915 86.7%  TEST n= 429 87.4%
+  qatar/qsl | offsides/ft/tot Over                             n=  422 84.8%  TEST n= 179 84.4%
+  qatar/qsl | offsides/ft/tot Under                            n=  359 82.5%  TEST n= 179 82.7%
+  qatar/qsl | sot/ft/team Over                                 n= 2044 91.3%  TEST n= 741 93.7%
+  qatar/qsl | sot/ft/team Under                                n=  506 82.8%  TEST n= 178 84.8%
+  qatar/qsl | sot/ft/tot Over                                  n= 1014 91.5%  TEST n= 369 93.0%
+  qatar/qsl | sot/h1/team Over                                 n=  955 89.0%  TEST n= 342 92.1%
+  qatar/qsl | sot/h1/tot Over                                  n=  775 90.6%  TEST n= 284 91.9%
+  russia/premier-league | cards/ft/team Over                   n= 2194 88.9%  TEST n= 818 88.9%
+  russia/premier-league | cards/ft/tot Over                    n=  927 83.1%  TEST n= 342 85.7%
+  russia/premier-league | corners/ft/team Under                n= 1801 88.2%  TEST n= 698 90.1%
+  russia/premier-league | corners/h1/team Over                 n= 1778 86.4%  TEST n= 632 84.8%
+  russia/premier-league | corners/h1/team Under                n= 2654 88.7%  TEST n= 971 90.0%
+  russia/premier-league | corners/h1/tot Over                  n=  541 82.4%  TEST n= 162 82.1%
+  russia/premier-league | goals/ft/team Over                   n=  731 84.8%  TEST n= 243 84.4%
+  russia/premier-league | goals/ft/team Under                  n= 3259 93.0%  TEST n=1193 93.8%
+  russia/premier-league | goals/ft/tot Over                    n= 1555 88.3%  TEST n= 545 89.5%
+  russia/premier-league | goals/ft/tot Under                   n=  679 86.9%  TEST n= 256 90.2%
+  russia/premier-league | offsides/ft/team Over                n= 1090 84.2%  TEST n= 422 83.4%
+  russia/premier-league | offsides/ft/team Under               n= 2387 88.6%  TEST n= 814 85.9%
+  russia/premier-league | offsides/ft/tot Over                 n=  797 84.9%  TEST n= 318 85.8%
+  russia/premier-league | offsides/ft/tot Under                n= 1062 86.0%  TEST n= 349 84.2%
+  russia/premier-league | sot/ft/team Over                     n= 3270 88.4%  TEST n=1064 86.9%
+  russia/premier-league | sot/ft/team Under                    n= 1322 89.1%  TEST n= 547 90.9%
+  russia/premier-league | sot/ft/tot Over                      n= 1366 85.3%  TEST n= 376 82.7%
+  russia/premier-league | sot/ft/tot Under                     n=  297 89.2%  TEST n= 174 91.4%
+  russia/premier-league | sot/h1/team Over                     n= 1670 86.3%  TEST n= 555 84.0%
+  russia/premier-league | sot/h1/team Under                    n= 1378 87.2%  TEST n= 516 88.4%
+  russia/premier-league | sot/h1/tot Over                      n= 1298 88.2%  TEST n= 431 85.2%
+  saudi-arabia/saudi-professional-league | cards/ft/team Over  n= 2388 89.7%  TEST n= 852 88.4%
+  saudi-arabia/saudi-professional-league | cards/ft/team Under n= 1058 85.3%  TEST n= 369 83.2%
+  saudi-arabia/saudi-professional-league | corners/ft/team Over n= 1851 85.2%  TEST n= 693 87.0%
+  saudi-arabia/saudi-professional-league | corners/ft/team Under n= 2114 88.7%  TEST n= 728 90.4%
+  saudi-arabia/saudi-professional-league | corners/h1/team Over n= 2064 87.5%  TEST n= 750 87.9%
+  saudi-arabia/saudi-professional-league | corners/h1/team Under n= 3060 89.1%  TEST n=1064 88.9%
+  saudi-arabia/saudi-professional-league | corners/h1/tot Over n=  690 83.5%  TEST n= 269 85.1%
+  saudi-arabia/saudi-professional-league | goals/ft/team Over  n=  930 85.7%  TEST n= 348 86.8%
+  saudi-arabia/saudi-professional-league | goals/ft/team Under n= 3671 91.7%  TEST n=1273 91.1%
+  saudi-arabia/saudi-professional-league | goals/ft/tot Over   n= 1844 90.5%  TEST n= 675 89.3%
+  saudi-arabia/saudi-professional-league | offsides/ft/team Over n= 2024 84.5%  TEST n= 695 84.9%
+  saudi-arabia/saudi-professional-league | offsides/ft/team Under n= 2127 84.3%  TEST n= 769 84.4%
+  saudi-arabia/saudi-professional-league | offsides/ft/tot Over n= 1618 86.4%  TEST n= 538 85.9%
+  saudi-arabia/saudi-professional-league | offsides/ft/tot Under n=  651 82.0%  TEST n= 253 82.6%
+  saudi-arabia/saudi-professional-league | sot/ft/team Over    n= 3799 90.2%  TEST n=1367 89.4%
+  saudi-arabia/saudi-professional-league | sot/ft/team Under   n= 1616 90.0%  TEST n= 562 90.4%
+  saudi-arabia/saudi-professional-league | sot/ft/tot Over     n= 1544 85.8%  TEST n= 573 84.1%
+  saudi-arabia/saudi-professional-league | sot/h1/team Over    n= 1827 87.4%  TEST n= 666 89.0%
+  saudi-arabia/saudi-professional-league | sot/h1/team Under   n= 1697 88.2%  TEST n= 579 88.3%
+  saudi-arabia/saudi-professional-league | sot/h1/tot Over     n= 1439 89.2%  TEST n= 530 90.2%
+  scotland/championship | cards/ft/team Over                   n= 1498 89.5%  TEST n= 540 89.3%
+  scotland/championship | corners/ft/team Over                 n= 1222 85.7%  TEST n= 374 82.6%
+  scotland/championship | corners/ft/team Under                n= 1197 86.3%  TEST n= 472 88.8%
+  scotland/championship | corners/h1/team Over                 n= 1392 87.3%  TEST n= 464 85.3%
+  scotland/championship | corners/h1/team Under                n= 1875 87.4%  TEST n= 674 88.6%
+  scotland/championship | goals/ft/team Under                  n= 2460 92.7%  TEST n= 883 93.8%
+  scotland/championship | goals/ft/tot Over                    n= 1102 85.8%  TEST n= 337 85.2%
+  scotland/championship | goals/ft/tot Under                   n=  576 87.2%  TEST n= 238 88.2%
+  scotland/championship | sot/ft/team Over                     n= 2081 85.4%  TEST n= 641 83.2%
+  scotland/championship | sot/ft/team Under                    n= 1176 90.8%  TEST n= 479 92.3%
+  scotland/championship | sot/ft/tot Under                     n=  441 90.0%  TEST n= 222 90.5%
+  scotland/championship | sot/h1/team Over                     n= 1129 84.7%  TEST n= 351 84.0%
+  scotland/championship | sot/h1/team Under                    n= 1085 88.1%  TEST n= 405 91.6%
+  scotland/championship | sot/h1/tot Over                      n=  871 86.8%  TEST n= 274 83.2%
+  serbia/mozzart-bet-super-liga | cards/ft/team Over           n= 2634 90.6%  TEST n= 911 90.6%
+  serbia/mozzart-bet-super-liga | cards/ft/tot Over            n= 1127 83.2%  TEST n= 413 83.5%
+  serbia/mozzart-bet-super-liga | corners/ft/team Over         n= 1554 83.3%  TEST n= 504 83.7%
+  serbia/mozzart-bet-super-liga | corners/ft/team Under        n= 2414 90.9%  TEST n= 812 90.4%
+  serbia/mozzart-bet-super-liga | corners/h1/team Over         n= 2049 85.5%  TEST n= 677 85.8%
+  serbia/mozzart-bet-super-liga | corners/h1/team Under        n= 3284 89.6%  TEST n=1098 89.8%
+  serbia/mozzart-bet-super-liga | corners/h1/tot Under         n=  506 84.8%  TEST n= 162 85.8%
+  serbia/mozzart-bet-super-liga | goals/ft/team Over           n=  855 83.6%  TEST n= 282 84.0%
+  serbia/mozzart-bet-super-liga | goals/ft/team Under          n= 3890 92.9%  TEST n=1301 92.5%
+  serbia/mozzart-bet-super-liga | goals/ft/tot Over            n= 1782 87.1%  TEST n= 591 85.8%
+  serbia/mozzart-bet-super-liga | goals/ft/tot Under           n=  884 87.7%  TEST n= 299 86.3%
+  serbia/mozzart-bet-super-liga | offsides/ft/team Over        n=  458 83.4%  TEST n= 344 83.7%
+  serbia/mozzart-bet-super-liga | offsides/ft/team Under       n= 1265 89.5%  TEST n=1057 89.3%
+  serbia/mozzart-bet-super-liga | offsides/ft/tot Over         n=  324 83.6%  TEST n= 235 82.1%
+  serbia/mozzart-bet-super-liga | offsides/ft/tot Under        n=  568 88.6%  TEST n= 484 87.8%
+  serbia/mozzart-bet-super-liga | sot/ft/team Over             n= 3799 87.7%  TEST n=1306 88.1%
+  serbia/mozzart-bet-super-liga | sot/ft/team Under            n= 1725 89.9%  TEST n= 532 89.7%
+  serbia/mozzart-bet-super-liga | sot/ft/tot Over              n= 1502 82.3%  TEST n= 532 85.2%
+  serbia/mozzart-bet-super-liga | sot/ft/tot Under             n=  492 88.4%  TEST n= 104 88.5%
+  serbia/mozzart-bet-super-liga | sot/h1/team Over             n= 1994 86.4%  TEST n= 680 86.2%
+  serbia/mozzart-bet-super-liga | sot/h1/team Under            n= 1645 86.3%  TEST n= 556 86.7%
+  serbia/mozzart-bet-super-liga | sot/h1/tot Over              n= 1579 88.5%  TEST n= 513 90.1%
+  slovakia/nike-liga | cards/ft/team Over                      n= 1689 89.3%  TEST n= 604 86.9%
+  slovakia/nike-liga | cards/ft/team Under                     n=  627 86.0%  TEST n= 206 83.5%
+  slovakia/nike-liga | corners/ft/team Over                    n= 1269 83.5%  TEST n= 454 85.2%
+  slovakia/nike-liga | corners/ft/team Under                   n= 1297 86.7%  TEST n= 460 86.1%
+  slovakia/nike-liga | corners/h1/team Over                    n= 1548 87.9%  TEST n= 539 88.1%
+  slovakia/nike-liga | corners/h1/team Under                   n= 2040 87.5%  TEST n= 729 88.2%
+  slovakia/nike-liga | corners/h1/tot Over                     n=  592 84.8%  TEST n= 196 85.2%
+  slovakia/nike-liga | goals/ft/team Under                     n= 2582 91.6%  TEST n= 906 90.5%
+  slovakia/nike-liga | goals/ft/tot Over                       n= 1303 87.7%  TEST n= 484 90.1%
+  slovakia/nike-liga | goals/ft/tot Under                      n=  515 84.1%  TEST n= 157 84.7%
+  slovakia/nike-liga | offsides/ft/team Under                  n= 2005 88.9%  TEST n= 772 89.0%
+  slovakia/nike-liga | offsides/ft/tot Over                    n=  390 84.1%  TEST n= 145 85.5%
+  slovakia/nike-liga | offsides/ft/tot Under                   n=  984 87.5%  TEST n= 371 88.4%
+  slovakia/nike-liga | sot/ft/team Over                        n= 2700 87.6%  TEST n= 963 89.4%
+  slovakia/nike-liga | sot/ft/team Under                       n=  980 86.8%  TEST n= 333 88.9%
+  slovakia/nike-liga | sot/ft/tot Over                         n= 1146 84.9%  TEST n= 423 88.2%
+  slovakia/nike-liga | sot/h1/team Over                        n= 1392 86.6%  TEST n= 509 88.2%
+  slovakia/nike-liga | sot/h1/team Under                       n= 1084 87.0%  TEST n= 379 86.3%
+  slovakia/nike-liga | sot/h1/tot Over                         n= 1041 88.5%  TEST n= 379 90.0%
+  slovenia/prva-liga | cards/ft/team Over                      n= 1573 90.8%  TEST n= 555 90.5%
+  slovenia/prva-liga | cards/ft/tot Over                       n=  649 85.1%  TEST n= 249 85.1%
+  slovenia/prva-liga | corners/ft/team Over                    n= 1009 85.1%  TEST n= 314 83.1%
+  slovenia/prva-liga | corners/ft/team Under                   n= 1366 89.2%  TEST n= 481 89.8%
+  slovenia/prva-liga | corners/h1/team Over                    n= 1273 86.6%  TEST n= 417 84.7%
+  slovenia/prva-liga | corners/h1/team Under                   n= 1922 88.9%  TEST n= 646 89.9%
+  slovenia/prva-liga | corners/h1/tot Over                     n=  384 85.9%  TEST n= 112 83.0%
+  slovenia/prva-liga | corners/h1/tot Under                    n=  239 84.1%  TEST n=  95 84.2%
+  slovenia/prva-liga | goals/ft/team Over                      n=  540 82.4%  TEST n= 193 82.9%
+  slovenia/prva-liga | goals/ft/team Under                     n= 2304 92.3%  TEST n= 753 91.8%
+  slovenia/prva-liga | goals/ft/tot Over                       n= 1130 87.4%  TEST n= 393 88.0%
+  slovenia/prva-liga | goals/ft/tot Under                      n=  476 87.6%  TEST n= 137 86.1%
+  slovenia/prva-liga | offsides/ft/team Under                  n= 2043 91.6%  TEST n= 648 90.9%
+  slovenia/prva-liga | offsides/ft/tot Over                    n=  215 83.3%  TEST n= 130 85.4%
+  slovenia/prva-liga | offsides/ft/tot Under                   n= 1083 90.2%  TEST n= 320 86.2%
+  slovenia/prva-liga | sot/ft/team Over                        n= 2529 88.7%  TEST n= 810 87.3%
+  slovenia/prva-liga | sot/ft/team Under                       n=  811 86.6%  TEST n= 297 86.9%
+  slovenia/prva-liga | sot/ft/tot Over                         n= 1158 86.3%  TEST n= 360 84.7%
+  slovenia/prva-liga | sot/h1/team Over                        n= 1260 88.9%  TEST n= 401 86.5%
+  slovenia/prva-liga | sot/h1/team Under                       n=  953 85.1%  TEST n= 327 86.2%
+  slovenia/prva-liga | sot/h1/tot Over                         n= 1007 90.8%  TEST n= 312 92.0%
+  south-africa/premiership | cards/ft/team Over                n= 1795 89.5%  TEST n= 594 87.5%
+  south-africa/premiership | cards/ft/team Under               n= 1113 88.1%  TEST n= 403 88.3%
+  south-africa/premiership | cards/ft/tot Under                n=  820 88.5%  TEST n= 299 88.3%
+  south-africa/premiership | corners/ft/team Under             n= 1914 88.5%  TEST n= 664 88.9%
+  south-africa/premiership | corners/ft/tot Under              n=  229 84.7%  TEST n= 100 85.0%
+  south-africa/premiership | corners/h1/team Over              n= 1602 86.3%  TEST n= 540 86.5%
+  south-africa/premiership | corners/h1/team Under             n= 2610 89.9%  TEST n= 874 88.9%
+  south-africa/premiership | goals/ft/team Under               n= 3267 96.2%  TEST n=1109 95.8%
+  south-africa/premiership | goals/ft/tot Over                 n= 1110 86.2%  TEST n= 382 85.9%
+  south-africa/premiership | goals/ft/tot Under                n=  900 94.1%  TEST n= 300 93.7%
+  south-africa/premiership | offsides/ft/team Over             n= 1796 84.7%  TEST n= 682 85.2%
+  south-africa/premiership | offsides/ft/team Under            n= 1555 85.2%  TEST n= 497 85.1%
+  south-africa/premiership | offsides/ft/tot Over              n= 1457 86.3%  TEST n= 560 86.6%
+  south-africa/premiership | sot/ft/team Over                  n= 2146 83.9%  TEST n= 773 85.9%
+  south-africa/premiership | sot/ft/team Under                 n= 1939 93.5%  TEST n= 631 93.5%
+  south-africa/premiership | sot/ft/tot Under                  n= 1007 93.1%  TEST n= 309 92.2%
+  south-africa/premiership | sot/h1/team Over                  n= 1161 83.5%  TEST n= 413 85.0%
+  south-africa/premiership | sot/h1/team Under                 n= 1535 92.0%  TEST n= 510 91.0%
+  south-africa/premiership | sot/h1/tot Over                   n=  970 84.5%  TEST n= 337 84.6%
+  south-africa/premiership | sot/h1/tot Under                  n=  402 90.5%  TEST n= 109 91.7%
+  south-korea/k-league-1 | cards/ft/team Over                  n= 2067 87.0%  TEST n= 640 87.3%
+  south-korea/k-league-1 | cards/ft/team Under                 n= 1340 88.1%  TEST n= 377 86.2%
+  south-korea/k-league-1 | cards/ft/tot Under                  n=  946 87.5%  TEST n= 274 85.0%
+  south-korea/k-league-1 | corners/ft/team Under               n= 2159 89.7%  TEST n= 668 89.7%
+  south-korea/k-league-1 | corners/ft/tot Under                n=  234 87.2%  TEST n=  84 89.3%
+  south-korea/k-league-1 | corners/h1/team Over                n= 1672 83.4%  TEST n= 512 82.6%
+  south-korea/k-league-1 | corners/h1/team Under               n= 3090 92.8%  TEST n= 927 92.0%
+  south-korea/k-league-1 | corners/h1/tot Under                n=  803 89.3%  TEST n= 233 90.6%
+  south-korea/k-league-1 | goals/ft/team Under                 n= 3527 93.5%  TEST n=1054 93.6%
+  south-korea/k-league-1 | goals/ft/tot Over                   n= 1519 86.8%  TEST n= 465 85.4%
+  south-korea/k-league-1 | goals/ft/tot Under                  n=  871 88.6%  TEST n= 253 86.6%
+  south-korea/k-league-1 | offsides/ft/team Under              n= 3175 92.3%  TEST n= 944 91.2%
+  south-korea/k-league-1 | offsides/ft/tot Under               n= 1703 90.0%  TEST n= 490 88.4%
+  south-korea/k-league-1 | sot/ft/team Over                    n= 4160 90.1%  TEST n=1153 90.0%
+  south-korea/k-league-1 | sot/ft/tot Over                     n= 2157 86.8%  TEST n= 528 86.4%
+  south-korea/k-league-1 | sot/h1/team Over                    n= 1862 85.1%  TEST n= 515 84.5%
+  south-korea/k-league-1 | sot/h1/team Under                   n= 1368 84.6%  TEST n= 441 86.6%
+  south-korea/k-league-1 | sot/h1/tot Over                     n= 1385 88.8%  TEST n= 402 89.3%
+  spain/primera-rfef-group-1 | cards/ft/team Over              n= 3642 92.5%  TEST n=1283 93.1%
+  spain/primera-rfef-group-1 | cards/ft/tot Over               n= 1768 89.4%  TEST n= 644 90.7%
+  spain/primera-rfef-group-1 | corners/ft/team Under           n= 1283 88.8%  TEST n= 900 88.9%
+  spain/primera-rfef-group-1 | corners/h1/team Over            n= 1140 84.6%  TEST n= 839 85.3%
+  spain/primera-rfef-group-1 | corners/h1/team Under           n= 1801 90.6%  TEST n=1263 89.9%
+  spain/primera-rfef-group-1 | corners/h1/tot Over             n=  241 83.0%  TEST n= 211 83.4%
+  spain/primera-rfef-group-1 | corners/h1/tot Under            n=  338 87.0%  TEST n= 195 88.2%
+  spain/primera-rfef-group-1 | goals/ft/team Under             n= 4995 94.6%  TEST n=1638 93.3%
+  spain/primera-rfef-group-1 | goals/ft/tot Over               n= 1910 86.9%  TEST n= 661 86.5%
+  spain/primera-rfef-group-1 | goals/ft/tot Under              n= 1337 91.7%  TEST n= 425 89.9%
+  spain/primera-rfef-group-1 | offsides/ft/team Under          n=  269 88.8%  TEST n= 269 88.8%
+  spain/primera-rfef-group-1 | sot/ft/team Over                n= 1859 85.9%  TEST n=1298 85.4%
+  spain/primera-rfef-group-1 | sot/ft/team Under               n=  961 88.4%  TEST n= 711 89.5%
+  spain/primera-rfef-group-1 | sot/ft/tot Under                n=  346 89.9%  TEST n= 278 91.0%
+  spain/primera-rfef-group-1 | sot/h1/team Over                n=  957 84.5%  TEST n= 695 85.8%
+  spain/primera-rfef-group-1 | sot/h1/team Under               n=  939 89.2%  TEST n= 676 89.5%
+  spain/primera-rfef-group-1 | sot/h1/tot Over                 n=  696 83.9%  TEST n= 501 85.2%
+  spain/primera-rfef-group-2 | cards/ft/team Over              n= 3732 93.0%  TEST n=1276 93.4%
+  spain/primera-rfef-group-2 | cards/ft/tot Over               n= 1886 90.1%  TEST n= 665 89.8%
+  spain/primera-rfef-group-2 | corners/ft/team Under           n= 1390 89.7%  TEST n= 992 89.2%
+  spain/primera-rfef-group-2 | corners/ft/tot Under            n=  244 87.3%  TEST n= 147 86.4%
+  spain/primera-rfef-group-2 | corners/h1/team Over            n= 1103 82.7%  TEST n= 807 82.9%
+  spain/primera-rfef-group-2 | corners/h1/team Under           n= 1842 90.9%  TEST n=1327 90.7%
+  spain/primera-rfef-group-2 | corners/h1/tot Under            n=  386 86.0%  TEST n= 263 85.2%
+  spain/primera-rfef-group-2 | goals/ft/team Under             n= 4980 94.6%  TEST n=1626 94.3%
+  spain/primera-rfef-group-2 | goals/ft/tot Over               n= 1852 84.8%  TEST n= 637 87.0%
+  spain/primera-rfef-group-2 | goals/ft/tot Under              n= 1344 90.6%  TEST n= 422 90.8%
+  spain/primera-rfef-group-2 | offsides/ft/team Under          n=  293 88.4%  TEST n= 293 88.4%
+  spain/primera-rfef-group-2 | sot/ft/team Over                n= 1863 85.8%  TEST n=1379 86.9%
+  spain/primera-rfef-group-2 | sot/ft/team Under               n=  967 88.2%  TEST n= 679 90.0%
+  spain/primera-rfef-group-2 | sot/ft/tot Under                n=  347 87.0%  TEST n= 219 87.7%
+  spain/primera-rfef-group-2 | sot/h1/team Over                n= 1032 83.8%  TEST n= 783 84.3%
+  spain/primera-rfef-group-2 | sot/h1/team Under               n=  938 87.5%  TEST n= 657 86.8%
+  spain/primera-rfef-group-2 | sot/h1/tot Over                 n=  736 87.2%  TEST n= 549 87.1%
+  sweden/allsvenskan | cards/ft/team Over                      n= 2068 86.2%  TEST n= 658 84.0%
+  sweden/allsvenskan | cards/ft/team Under                     n= 1481 89.3%  TEST n= 528 90.0%
+  sweden/allsvenskan | cards/ft/tot Under                      n= 1052 90.3%  TEST n= 354 91.5%
+  sweden/allsvenskan | corners/ft/team Over                    n= 2015 87.9%  TEST n= 650 87.4%
+  sweden/allsvenskan | corners/ft/team Under                   n= 1608 86.9%  TEST n= 562 87.2%
+  sweden/allsvenskan | corners/h1/team Over                    n= 2135 88.9%  TEST n= 683 88.1%
+  sweden/allsvenskan | corners/h1/team Under                   n= 2696 86.4%  TEST n= 908 87.9%
+  sweden/allsvenskan | corners/h1/tot Over                     n=  923 85.8%  TEST n= 284 84.5%
+  sweden/allsvenskan | goals/ft/team Under                     n= 3510 91.6%  TEST n=1144 91.1%
+  sweden/allsvenskan | goals/ft/tot Over                       n= 1753 88.9%  TEST n= 594 88.4%
+  sweden/allsvenskan | goals/ft/tot Under                      n=  716 87.2%  TEST n= 221 85.1%
+  sweden/allsvenskan | offsides/ft/team Under                  n= 3172 90.9%  TEST n=1071 91.1%
+  sweden/allsvenskan | offsides/ft/tot Under                   n= 1638 88.3%  TEST n= 552 88.9%
+  sweden/allsvenskan | sot/ft/team Over                        n= 3720 88.7%  TEST n=1255 88.1%
+  sweden/allsvenskan | sot/ft/team Under                       n= 1283 86.1%  TEST n= 407 86.5%
+  sweden/allsvenskan | sot/ft/tot Over                         n= 1665 83.7%  TEST n= 564 84.6%
+  sweden/allsvenskan | sot/h1/team Over                        n= 1876 86.7%  TEST n= 618 86.9%
+  sweden/allsvenskan | sot/h1/team Under                       n= 1482 86.0%  TEST n= 484 84.7%
+  sweden/allsvenskan | sot/h1/tot Over                         n= 1382 89.8%  TEST n= 469 91.0%
+  sweden/superettan | cards/ft/team Over                       n= 2114 87.8%  TEST n= 623 86.2%
+  sweden/superettan | cards/ft/team Under                      n= 1206 87.5%  TEST n= 493 90.5%
+  sweden/superettan | cards/ft/tot Under                       n=  839 85.3%  TEST n= 334 89.8%
+  sweden/superettan | corners/ft/team Under                    n= 1651 84.3%  TEST n= 567 83.8%
+  sweden/superettan | corners/h1/team Over                     n= 2012 87.2%  TEST n= 630 84.9%
+  sweden/superettan | corners/h1/team Under                    n= 2732 86.9%  TEST n= 911 87.4%
+  sweden/superettan | goals/ft/team Under                      n= 3399 91.6%  TEST n=1082 91.2%
+  sweden/superettan | goals/ft/tot Over                        n= 1711 87.0%  TEST n= 576 87.5%
+  sweden/superettan | goals/ft/tot Under                       n=  681 85.8%  TEST n= 202 82.7%
+  sweden/superettan | offsides/ft/team Under                   n=  724 92.8%  TEST n= 724 92.8%
+  sweden/superettan | offsides/ft/tot Under                    n=  395 91.4%  TEST n= 395 91.4%
+  sweden/superettan | sot/ft/team Over                         n= 4019 87.6%  TEST n=1365 84.8%
+  sweden/superettan | sot/ft/team Under                        n=  994 84.6%  TEST n= 314 85.0%
+  sweden/superettan | sot/h1/team Over                         n= 1938 86.2%  TEST n= 651 83.9%
+  sweden/superettan | sot/h1/team Under                        n= 1302 84.4%  TEST n= 396 83.3%
+  sweden/superettan | sot/h1/tot Over                          n= 1503 88.4%  TEST n= 527 83.9%
+  switzerland/challenge-league | cards/ft/team Over            n= 1726 92.8%  TEST n= 569 92.3%
+  switzerland/challenge-league | cards/ft/tot Over             n=  787 89.5%  TEST n= 246 87.0%
+  switzerland/challenge-league | corners/ft/team Over          n= 1020 84.1%  TEST n= 300 82.7%
+  switzerland/challenge-league | corners/ft/team Under         n= 1352 88.6%  TEST n= 511 90.8%
+  switzerland/challenge-league | corners/h1/team Over          n= 1279 86.8%  TEST n= 407 84.5%
+  switzerland/challenge-league | corners/h1/team Under         n= 1939 89.1%  TEST n= 687 90.5%
+  switzerland/challenge-league | corners/h1/tot Under          n=  259 84.6%  TEST n= 125 88.0%
+  switzerland/challenge-league | goals/ft/team Under           n= 2260 90.1%  TEST n= 772 90.4%
+  switzerland/challenge-league | goals/ft/tot Over             n= 1259 89.4%  TEST n= 422 89.6%
+  switzerland/challenge-league | goals/ft/tot Under            n=  367 84.7%  TEST n= 125 83.2%
+  switzerland/challenge-league | offsides/ft/team Under        n= 1514 87.2%  TEST n= 580 88.4%
+  switzerland/challenge-league | offsides/ft/tot Over          n=  785 86.6%  TEST n= 206 89.8%
+  switzerland/challenge-league | offsides/ft/tot Under         n=  564 83.7%  TEST n= 256 87.1%
+  switzerland/challenge-league | sot/ft/team Over              n= 2433 89.7%  TEST n= 863 90.5%
+  switzerland/challenge-league | sot/ft/team Under             n=  847 87.6%  TEST n= 273 87.9%
+  switzerland/challenge-league | sot/ft/tot Over               n= 1049 86.7%  TEST n= 392 89.3%
+  switzerland/challenge-league | sot/h1/team Over              n= 1242 87.4%  TEST n= 446 88.1%
+  switzerland/challenge-league | sot/h1/team Under             n=  971 87.2%  TEST n= 323 86.7%
+  switzerland/challenge-league | sot/h1/tot Over               n=  914 89.8%  TEST n= 342 92.7%
+  thailand/thai-league-1 | cards/ft/team Over                  n= 2020 90.8%  TEST n= 638 91.7%
+  thailand/thai-league-1 | cards/ft/team Under                 n=  693 85.4%  TEST n= 225 83.1%
+  thailand/thai-league-1 | corners/ft/team Over                n= 1217 85.8%  TEST n= 449 86.9%
+  thailand/thai-league-1 | corners/ft/team Under               n= 1496 89.4%  TEST n= 539 88.1%
+  thailand/thai-league-1 | corners/h1/team Over                n= 1427 88.2%  TEST n= 523 87.4%
+  thailand/thai-league-1 | corners/h1/team Under               n= 2202 90.2%  TEST n= 807 90.8%
+  thailand/thai-league-1 | corners/h1/tot Under                n=  302 84.1%  TEST n= 110 84.5%
+  thailand/thai-league-1 | goals/ft/team Over                  n=  716 86.9%  TEST n= 227 85.9%
+  thailand/thai-league-1 | goals/ft/team Under                 n= 2998 91.7%  TEST n= 968 92.4%
+  thailand/thai-league-1 | goals/ft/tot Over                   n= 1524 88.3%  TEST n= 492 87.6%
+  thailand/thai-league-1 | goals/ft/tot Under                  n=  606 83.7%  TEST n= 196 83.2%
+  thailand/thai-league-1 | offsides/ft/team Under              n= 2551 90.8%  TEST n= 911 91.4%
+  thailand/thai-league-1 | offsides/ft/tot Under               n= 1353 89.3%  TEST n= 463 90.9%
+  thailand/thai-league-1 | sot/ft/team Over                    n= 2846 89.8%  TEST n=1070 89.3%
+  thailand/thai-league-1 | sot/ft/team Under                   n=  999 90.1%  TEST n= 342 90.1%
+  thailand/thai-league-1 | sot/ft/tot Over                     n= 1259 85.4%  TEST n= 485 82.7%
+  thailand/thai-league-1 | sot/h1/team Over                    n= 1370 87.7%  TEST n= 519 86.7%
+  thailand/thai-league-1 | sot/h1/team Under                   n= 1156 88.5%  TEST n= 413 89.1%
+  thailand/thai-league-1 | sot/h1/tot Over                     n= 1021 88.5%  TEST n= 389 87.1%
+  thailand/thai-league-2 | corners/ft/team Over                n=  455 83.7%  TEST n= 455 83.7%
+  thailand/thai-league-2 | corners/ft/team Under               n=  698 87.8%  TEST n= 698 87.8%
+  thailand/thai-league-2 | corners/h1/team Over                n=  603 85.1%  TEST n= 603 85.1%
+  thailand/thai-league-2 | corners/h1/team Under               n=  964 89.4%  TEST n= 964 89.4%
+  thailand/thai-league-2 | goals/ft/team Under                 n= 3923 92.8%  TEST n=1318 92.2%
+  thailand/thai-league-2 | goals/ft/tot Over                   n= 1830 86.0%  TEST n= 648 86.4%
+  thailand/thai-league-2 | goals/ft/tot Under                  n=  886 86.2%  TEST n= 267 85.8%
+  thailand/thai-league-2 | sot/ft/team Over                    n= 1241 86.0%  TEST n=1241 86.0%
+  thailand/thai-league-2 | sot/ft/team Under                   n=  423 85.6%  TEST n= 423 85.6%
+  thailand/thai-league-2 | sot/h1/team Over                    n=  605 84.1%  TEST n= 605 84.1%
+  thailand/thai-league-2 | sot/h1/team Under                   n=  452 87.4%  TEST n= 452 87.4%
+  thailand/thai-league-2 | sot/h1/tot Over                     n=  444 87.2%  TEST n= 444 87.2%
+  turkey/1-lig | cards/ft/team Over                            n= 3057 90.2%  TEST n=1112 89.8%
+  turkey/1-lig | cards/ft/tot Over                             n= 1357 84.2%  TEST n= 500 83.0%
+  turkey/1-lig | corners/ft/team Over                          n= 1584 83.7%  TEST n= 606 82.0%
+  turkey/1-lig | corners/ft/team Under                         n= 2987 91.8%  TEST n=1119 91.5%
+  turkey/1-lig | corners/ft/tot Under                          n=  415 90.6%  TEST n= 160 92.5%
+  turkey/1-lig | corners/h1/team Over                          n= 2316 86.6%  TEST n= 839 86.1%
+  turkey/1-lig | corners/h1/team Under                         n= 3847 91.0%  TEST n=1388 90.7%
+  turkey/1-lig | corners/h1/tot Under                          n=  768 86.5%  TEST n= 266 86.5%
+  turkey/1-lig | goals/ft/team Over                            n= 1023 82.0%  TEST n= 410 86.1%
+  turkey/1-lig | goals/ft/team Under                           n= 4635 92.4%  TEST n=1583 91.2%
+  turkey/1-lig | goals/ft/tot Over                             n= 2153 87.2%  TEST n= 823 88.3%
+  turkey/1-lig | goals/ft/tot Under                            n= 1024 87.2%  TEST n= 294 84.7%
+  turkey/1-lig | offsides/ft/team Over                         n= 1803 83.4%  TEST n= 740 85.7%
+  turkey/1-lig | offsides/ft/team Under                        n= 3023 87.6%  TEST n=1056 89.1%
+  turkey/1-lig | offsides/ft/tot Over                          n= 1372 84.6%  TEST n= 578 87.9%
+  turkey/1-lig | offsides/ft/tot Under                         n= 1204 85.4%  TEST n= 394 86.8%
+  turkey/1-lig | sot/ft/team Over                              n= 4003 87.7%  TEST n=1517 88.3%
+  turkey/1-lig | sot/ft/team Under                             n= 2155 90.3%  TEST n= 752 89.9%
+  turkey/1-lig | sot/ft/tot Over                               n= 1347 82.5%  TEST n= 534 86.1%
+  turkey/1-lig | sot/ft/tot Under                              n=  691 87.1%  TEST n= 203 86.7%
+  turkey/1-lig | sot/h1/team Over                              n= 2073 86.5%  TEST n= 756 87.2%
+  turkey/1-lig | sot/h1/team Under                             n= 2049 88.9%  TEST n= 738 88.8%
+  turkey/1-lig | sot/h1/tot Over                               n= 1526 88.3%  TEST n= 567 89.1%
+  ukraine/premier-league | cards/ft/team Over                  n= 2011 89.4%  TEST n= 649 89.2%
+  ukraine/premier-league | cards/ft/team Under                 n=  754 84.4%  TEST n= 329 84.2%
+  ukraine/premier-league | corners/ft/team Over                n= 1279 83.3%  TEST n= 492 82.7%
+  ukraine/premier-league | corners/ft/team Under               n= 1974 89.8%  TEST n= 669 87.9%
+  ukraine/premier-league | corners/ft/tot Under                n=  202 88.1%  TEST n=  34 82.4%
+  ukraine/premier-league | corners/h1/team Over                n= 1698 85.9%  TEST n= 613 88.4%
+  ukraine/premier-league | corners/h1/team Under               n= 2583 89.6%  TEST n= 884 88.3%
+  ukraine/premier-league | corners/h1/tot Over                 n=  481 83.4%  TEST n= 210 85.2%
+  ukraine/premier-league | corners/h1/tot Under                n=  378 84.4%  TEST n=  93 83.9%
+  ukraine/premier-league | goals/ft/team Under                 n= 3240 93.9%  TEST n=1114 92.7%
+  ukraine/premier-league | goals/ft/tot Over                   n= 1364 86.4%  TEST n= 491 84.5%
+  ukraine/premier-league | goals/ft/tot Under                  n=  773 90.9%  TEST n= 256 90.6%
+  ukraine/premier-league | offsides/ft/team Under              n= 2495 93.5%  TEST n=1130 92.6%
+  ukraine/premier-league | offsides/ft/tot Under               n= 1428 93.2%  TEST n= 642 92.2%
+  ukraine/premier-league | sot/ft/team Under                   n= 2116 92.9%  TEST n= 743 91.1%
+  ukraine/premier-league | sot/ft/tot Under                    n= 1138 90.5%  TEST n= 382 86.4%
+  ukraine/premier-league | sot/h1/team Under                   n= 1720 92.7%  TEST n= 596 90.8%
+  ukraine/premier-league | sot/h1/tot Under                    n=  518 89.0%  TEST n= 162 87.7%
+  united-arab-emirates/uae-league | cards/ft/team Over         n= 1477 89.0%  TEST n= 499 89.0%
+  united-arab-emirates/uae-league | cards/ft/team Under        n=  591 85.8%  TEST n= 215 87.0%
+  united-arab-emirates/uae-league | cards/ft/tot Under         n=  414 82.1%  TEST n= 141 85.1%
+  united-arab-emirates/uae-league | corners/ft/team Over       n= 1150 85.0%  TEST n= 324 84.6%
+  united-arab-emirates/uae-league | corners/ft/team Under      n= 1276 87.3%  TEST n= 485 89.7%
+  united-arab-emirates/uae-league | corners/h1/team Over       n= 1309 87.1%  TEST n= 419 86.9%
+  united-arab-emirates/uae-league | corners/h1/team Under      n= 1830 88.2%  TEST n= 643 91.4%
+  united-arab-emirates/uae-league | goals/ft/team Over         n=  596 87.2%  TEST n= 184 85.9%
+  united-arab-emirates/uae-league | goals/ft/team Under        n= 2192 90.8%  TEST n= 759 92.8%
+  united-arab-emirates/uae-league | goals/ft/tot Over          n= 1240 90.3%  TEST n= 401 89.0%
+  united-arab-emirates/uae-league | offsides/ft/team Under     n= 1848 89.3%  TEST n= 625 88.5%
+  united-arab-emirates/uae-league | offsides/ft/tot Under      n=  869 86.3%  TEST n= 307 87.9%
+  united-arab-emirates/uae-league | sot/ft/team Over           n= 2342 89.1%  TEST n= 720 88.6%
+  united-arab-emirates/uae-league | sot/ft/team Under          n=  966 87.2%  TEST n= 372 86.3%
+  united-arab-emirates/uae-league | sot/h1/team Over           n= 1171 86.8%  TEST n= 361 85.6%
+  united-arab-emirates/uae-league | sot/h1/team Under          n= 1019 85.7%  TEST n= 374 88.5%
+  united-arab-emirates/uae-league | sot/h1/tot Over            n=  900 88.4%  TEST n= 263 84.4%
+  usa/mls | cards/ft/team Over                                 n= 5169 90.6%  TEST n=1599 88.8%
+  usa/mls | cards/ft/team Under                                n= 2005 83.2%  TEST n= 671 83.0%
+  usa/mls | cards/ft/tot Under                                 n= 1440 83.1%  TEST n= 492 83.7%
+  usa/mls | corners/ft/team Over                               n= 3610 84.2%  TEST n=1169 84.1%
+  usa/mls | corners/ft/team Under                              n= 4012 87.8%  TEST n=1238 87.3%
+  usa/mls | corners/h1/team Over                               n= 4439 86.2%  TEST n=1382 86.8%
+  usa/mls | corners/h1/team Under                              n= 6465 88.6%  TEST n=2015 88.4%
+  usa/mls | corners/h1/tot Over                                n= 1412 82.2%  TEST n= 440 82.5%
+  usa/mls | corners/h1/tot Under                               n=  774 83.2%  TEST n= 235 85.5%
+  usa/mls | goals/ft/team Over                                 n= 1948 83.6%  TEST n= 668 85.5%
+  usa/mls | goals/ft/team Under                                n= 7608 90.4%  TEST n=2294 89.6%
+  usa/mls | goals/ft/tot Over                                  n= 4242 88.8%  TEST n=1402 90.4%
+  usa/mls | offsides/ft/team Over                              n= 2503 83.6%  TEST n= 708 83.3%
+  usa/mls | offsides/ft/team Under                             n= 5975 89.0%  TEST n=1902 88.5%
+  usa/mls | offsides/ft/tot Over                               n= 1824 84.4%  TEST n= 511 84.1%
+  usa/mls | offsides/ft/tot Under                              n= 2677 87.5%  TEST n= 874 87.8%
+  usa/mls | sot/ft/team Over                                   n= 8553 90.0%  TEST n=2775 90.5%
+  usa/mls | sot/ft/team Under                                  n= 2543 86.6%  TEST n= 713 83.3%
+  usa/mls | sot/ft/tot Over                                    n= 3910 87.6%  TEST n=1324 89.0%
+  usa/mls | sot/h1/team Over                                   n= 4264 86.7%  TEST n=1390 87.1%
+  usa/mls | sot/h1/team Under                                  n= 3180 87.0%  TEST n= 955 86.0%
+  usa/mls | sot/h1/tot Over                                    n= 3141 89.6%  TEST n=1021 90.3%
+  vietnam/v-league-1 | cards/ft/team Over                      n= 1569 88.9%  TEST n= 475 93.1%
+  vietnam/v-league-1 | cards/ft/team Under                     n= 1025 87.4%  TEST n= 249 83.9%
+  vietnam/v-league-1 | corners/ft/team Under                   n=  728 91.6%  TEST n= 543 90.6%
+  vietnam/v-league-1 | corners/h1/team Under                   n=  926 92.0%  TEST n= 686 91.1%
+  vietnam/v-league-1 | corners/h1/tot Under                    n=  221 91.0%  TEST n= 156 89.1%
+  vietnam/v-league-1 | goals/ft/team Under                     n= 2772 93.4%  TEST n= 793 93.3%
+  vietnam/v-league-1 | goals/ft/tot Over                       n= 1191 87.0%  TEST n= 368 88.6%
+  vietnam/v-league-1 | goals/ft/tot Under                      n=  655 90.1%  TEST n= 172 91.9%
+  vietnam/v-league-1 | sot/ft/team Over                        n= 1127 87.5%  TEST n= 867 87.0%
+  vietnam/v-league-1 | sot/ft/team Under                       n=  367 88.8%  TEST n= 267 89.5%
+  vietnam/v-league-1 | sot/ft/tot Over                         n=  503 84.1%  TEST n= 390 83.3%
+  vietnam/v-league-1 | sot/h1/team Over                        n=  584 87.7%  TEST n= 447 86.8%
+  vietnam/v-league-1 | sot/h1/team Under                       n=  415 85.1%  TEST n= 307 84.7%
+  vietnam/v-league-1 | sot/h1/tot Over                         n=  447 89.5%  TEST n= 344 88.1%
+
+61 of 65 leagues have at least one league-proven market
+leagues with none: ['tunisia/ligue-professionnelle-1', 'spain/segunda-rfef-group-1', 'greece/gamma-ethniki-group-1', 'italy/serie-d-group-a']

@@ -1,0 +1,118 @@
+{
+ "tier1": {
+  "code": "MPLS2C",
+  "legs": [
+   {
+    "eventId": "sr:match:73263302",
+    "marketId": "770",
+    "specifier": "variant=pre:playerprops:73263302:1307672",
+    "outcomeId": "pre:playerprops:73263302:1307672:2",
+    "sport": "basketball",
+    "type": "basketball player assists",
+    "game": "ASVEL Lyon-Villeurbanne v FC Barcelona",
+    "pick": "Waters, Tremont 2+",
+    "tour": "International - Euroleague",
+    "avg10": 4.3,
+    "est": 0.885,
+    "price": 1.16,
+    "now": 1.16
+   }
+  ]
+ },
+ "value": {
+  "code": "GNGNLX",
+  "legs": [
+   {
+    "eventId": "sr:match:73263298",
+    "marketId": "768",
+    "specifier": "variant=pre:playerprops:73263298:1320568",
+    "outcomeId": "pre:playerprops:73263298:1320568:8",
+    "sport": "basketball",
+    "type": "basketball player points",
+    "game": "Besiktas JK v Fenerbahce Istanbul",
+    "pick": "Nowell, Jaylen 8+",
+    "tour": "International - Euroleague",
+    "avg10": 10.2,
+    "est": 0.635,
+    "price": 1.67,
+    "now": 1.67
+   },
+   {
+    "eventId": "sr:match:73263300",
+    "marketId": "768",
+    "specifier": "variant=pre:playerprops:73263300:1586664",
+    "outcomeId": "pre:playerprops:73263300:1586664:7",
+    "sport": "basketball",
+    "type": "basketball player points",
+    "game": "Hapoel Tel-Aviv v KK Partizan Belgrade",
+    "pick": "Thompson, Ethan 7+",
+    "tour": "International - Euroleague",
+    "avg10": 8.9,
+    "est": 0.635,
+    "price": 1.71,
+    "now": 1.71
+   },
+   {
+    "eventId": "sr:match:73263304",
+    "marketId": "772",
+    "specifier": "variant=pre:playerprops:73263304:1608324",
+    "outcomeId": "pre:playerprops:73263304:1608324:3",
+    "sport": "basketball",
+    "type": "basketball player rebounds",
+    "game": "Bayern Munich v BC Olympiakos Piraeus",
+    "pick": "Ndiaye, Mbaye 3+",
+    "tour": "International - Euroleague",
+    "avg10": 3.8,
+    "est": 0.652,
+    "price": 1.7,
+    "now": 1.7
+   },
+   {
+    "eventId": "sr:match:73263306",
+    "marketId": "768",
+    "specifier": "variant=pre:playerprops:73263306:924754",
+    "outcomeId": "pre:playerprops:73263306:924754:5",
+    "sport": "basketball",
+    "type": "basketball player points",
+    "game": "Virtus Bologna v Real Madrid",
+    "pick": "Abalde, Alberto 5+",
+    "tour": "International - Euroleague",
+    "avg10": 9.5,
+    "est": 0.798,
+    "price": 1.36,
+    "now": 1.36
+   },
+   {
+    "eventId": "sr:match:73263312",
+    "marketId": "768",
+    "specifier": "variant=pre:playerprops:73263312:1608042",
+    "outcomeId": "pre:playerprops:73263312:1608042:8",
+    "sport": "basketball",
+    "type": "basketball player points",
+    "game": "KK Crvena zvezda Belgrade v Baskonia Vitoria-Gasteiz",
+    "pick": "Sedekerskis, Tadas 8+",
+    "tour": "International - Euroleague",
+    "avg10": 10.2,
+    "est": 0.635,
+    "price": 1.68,
+    "now": 1.68
+   },
+   {
+    "eventId": "sr:match:73720024",
+    "marketId": "768",
+    "specifier": "variant=pre:playerprops:73720024:1499593",
+    "outcomeId": "pre:playerprops:73720024:1499593:10",
+    "sport": "basketball",
+    "type": "basketball player points",
+    "game": "Oklahoma City Thunder v Detroit Pistons",
+    "pick": "Williams, Kenrich 10+",
+    "tour": "USA - NBA",
+    "proj": 12.1,
+    "est": 0.63,
+    "price": 1.76,
+    "now": 1.76
+   }
+  ],
+  "chance": 0.08392903165773
+ }
+}

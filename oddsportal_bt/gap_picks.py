@@ -51,6 +51,9 @@ GOAL_MK = {("10", None, "Home or Draw"): "DC 1X", ("10", None, "Draw or Away"): 
 EV_IX = {k: i for i, k in enumerate(G.EV_NAMES)}
 
 
+MINP = float(next((__import__("sys").argv[i + 1] for i, a in enumerate(__import__("sys").argv) if a == "--min-price"), 1.20))  # price floor (user may waive it)
+
+
 def band(p):
     return "0.90+" if p >= .90 else f"{math.floor(p * 20) / 20:.2f}"
 
@@ -111,7 +114,7 @@ def goal_legs(e, mk, lg):
             p, price = float(PR[EV_IX[ev]]), float(o["odds"])
             fair = fair or devig(m)
             tier, est = est_of(["football[fd]", "football[fs]"], ev, p, lg)
-            if tier and price >= 1.20 and 0 <= p - fair.get(o["desc"], 1) <= 0.15:
+            if tier and price >= MINP and 0 <= p - fair.get(o["desc"], 1) <= 0.15:
                 out.append({"market": m.get("desc") or mid, "pick": o["desc"], "price": price, "model": p, "book": fair.get(o["desc"]),
                             "marketId": mid, "specifier": m.get("specifier") or "", "outcomeId": o["id"], "type": f"football {ev}",
                             "est": est, "tier": tier})
@@ -172,7 +175,7 @@ def stat_legs(e, mk, lg, H, A):
         tier, est = est_of(["football[fs-stats]"], ev, p, lg)
         fair = devig(m).get(o["desc"], 1)
         price = float(o["odds"])
-        if tier and price >= 1.20 and 0 <= p - fair <= 0.15:  # a bigger gap = our model is more likely wrong than SportyBet
+        if tier and price >= MINP and 0 <= p - fair <= 0.15:  # a bigger gap = our model is more likely wrong than SportyBet
             out.append({"market": m.get("desc"), "pick": o["desc"], "price": price, "model": p, "book": fair, "marketId": str(m["id"]),
                         "specifier": m.get("specifier") or "", "outcomeId": o["id"], "type": f"football {ev}", "est": est, "tier": tier})
 
@@ -204,7 +207,7 @@ def stat_legs(e, mk, lg, H, A):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--to", default=str(dt.date.today() + dt.timedelta(days=3)))
+    ap.add_argument("--to", default=str(dt.date.today() + dt.timedelta(days=3))); ap.add_argument("--min-price", type=float, default=1.20)
     a = ap.parse_args()
     end = dt.datetime.combine(dt.date.fromisoformat(a.to), dt.time(23, 59)).timestamp()
     now = time.time() + 30 * 60

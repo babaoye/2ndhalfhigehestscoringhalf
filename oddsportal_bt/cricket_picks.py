@@ -69,7 +69,10 @@ def main():
         cat = ((e.get("sport") or {}).get("category") or {}).get("name", "")
         if "SRL" in tour or not now <= e.get("estimateStartTime", 0) / 1000 <= end:
             continue
-        mk = (http(f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={e['eventId']}&productId=3").get("data") or {}).get("markets") or []
+        try:
+            mk = (http(f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={e['eventId']}&productId=3").get("data") or {}).get("markets") or []
+        except RuntimeError:  # one game SportyBet will not serve must not stop the scan (seen 2026-12-22)
+            print("  SKIP (no SportyBet page):", e.get("eventId")); continue
         specs = " ".join(m.get("specifier") or "" for m in mk)
         fmt = "T20" if "maxovers=20" in specs else ("ODI" if "maxovers=50" in specs else None)
         if fmt != "T20":

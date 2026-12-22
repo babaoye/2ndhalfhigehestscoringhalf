@@ -191,6 +191,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--to", default=str(dt.date.today() + dt.timedelta(days=3)))
     ap.add_argument("--n", type=int, default=20)
+    ap.add_argument("--min-price", type=float, default=1.20, help="price floor (user may waive it for a day)")
     ap.add_argument("--min-gap", type=float, default=0.04, help="model minus SportyBet chance, lower bound (user rule allows 0)")
     a = ap.parse_args()
     end = dt.datetime.combine(dt.date.fromisoformat(a.to), dt.time(23, 59)).timestamp()
@@ -210,8 +211,9 @@ def main():
         return e, {}
 
     with ThreadPoolExecutor(6) as ex:
-        det = [x for x in ex.map(detail, evs) if any(str(m.get("id")) in ("166", "900393", "139") for m in x[1].get("markets") or [])]
-    print(f"{len(det)} with stat markets (corners / shots on target / cards)")
+        # goals totals (18-20, 68-70) count too: lower leagues (fl_more_backtest.py, 61 leagues) list goals but rarely corners
+        det = [x for x in ex.map(detail, evs) if any(str(m.get("id")) in MK for m in x[1].get("markets") or [])]
+    print(f"{len(det)} with stat or goals-total markets")
 
     uids = {e[k].split(":")[-1] for e, _ in det for k in ("homeTeamId", "awayTeamId") if e.get(k)}
     with ThreadPoolExecutor(8) as ex:
@@ -245,7 +247,7 @@ def main():
             po, pu = float(oc["Over"]["odds"]), float(oc["Under"]["odds"])
             fo = (1 / po) / (1 / po + 1 / pu)
             for side, price, pb, pmod in (("Over", po, fo, pm), ("Under", pu, 1 - fo, 1 - pm)):
-                if 1.20 <= price <= 1.70 and pmod >= 0.70 and a.min_gap <= pmod - pb <= 0.15:
+                if a.min_price <= price <= 1.70 and pmod >= 0.70 and a.min_gap <= pmod - pb <= 0.15:
                     c = {"ko": dt.datetime.fromtimestamp(e["estimateStartTime"] / 1000, LAGOS).strftime("%Y-%m-%d %H:%M"),
                          "lg": e["_tour"], "game": f"{e['homeTeamName']} v {e['awayTeamName']}", "market": m.get("desc") or mid,
                          "stat": st, "pick": f"{side} {line:g}", "price": price, "book": pb, "model": pmod, "mu": mu,

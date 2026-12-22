@@ -1,0 +1,143 @@
+
+== 1H handicap away +  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 71.1% (n=2126)  TRAIN 70.5% (n=1438)  TEST 72.2% (n=688)  ret@1.20-1.45 -7.5% (n=2126)
+  fair 0.72-0.74: all 70.2% (n=2356)  TRAIN 70.9% (n=1712)  TEST 68.3% (n=644)  ret@1.20-1.45 -10.2% (n=2356)
+  fair 0.74-0.76: all 72.9% (n=1106)  TRAIN 73.4% (n=937)  TEST 69.8% (n=169)  ret@1.20-1.45 -9.4% (n=1106)
+  fair 0.76-0.78: all 77.9% (n=2263)  TRAIN 77.7% (n=1783)  TEST 78.3% (n=480)  ret@1.20-1.45 -6.4% (n=2134)
+  fair 0.78-0.80: all 77.5% (n=2967)  TRAIN 78.3% (n=2304)  TEST 74.7% (n=663)  ret@1.20-1.45 -9.9% (n=173)
+  fair 0.80-0.82: all 81.5% (n=509)  TRAIN 79.2% (n=308)  TEST 85.1% (n=201)  ret@1.20-1.45 -2.2% (n=30)
+  fair 0.82-0.84: all 81.9% (n=3185)  TRAIN 82.3% (n=2278)  TEST 81.1% (n=907)  ret@1.20-1.45 -23.5% (n=11)
+  fair 0.84-0.86: all 81.5% (n=816)  TRAIN 81.9% (n=570)  TEST 80.5% (n=246)  ret@1.20-1.45 -
+  fair 0.88-0.90: all 83.3% (n=54)  TRAIN 83.3% (n=54)  TEST -  ret@1.20-1.45 -
+  fair 0.90-0.92: all 86.8% (n=53)  TRAIN 86.8% (n=53)  TEST -  ret@1.20-1.45 -
+
+== 1H handicap away -  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.72-0.74: all 82.6% (n=69)  TRAIN 78.0% (n=50)  TEST 94.7% (n=19)  ret@1.20-1.45 +5.4% (n=69)
+  fair 0.74-0.76: all 76.2% (n=63)  TRAIN 76.6% (n=47)  TEST 75.0% (n=16)  ret@1.20-1.45 -5.1% (n=63)
+
+== 1H handicap home +  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 71.4% (n=1678)  TRAIN 71.3% (n=1158)  TEST 71.5% (n=520)  ret@1.20-1.45 -7.1% (n=1678)
+  fair 0.72-0.74: all 72.1% (n=2068)  TRAIN 72.5% (n=1504)  TEST 71.1% (n=564)  ret@1.20-1.45 -7.7% (n=2068)
+  fair 0.74-0.76: all 74.2% (n=1079)  TRAIN 75.0% (n=904)  TEST 70.3% (n=175)  ret@1.20-1.45 -7.6% (n=1079)
+  fair 0.76-0.78: all 77.7% (n=1970)  TRAIN 78.4% (n=1568)  TEST 74.9% (n=402)  ret@1.20-1.45 -6.2% (n=1821)
+  fair 0.78-0.80: all 78.7% (n=2903)  TRAIN 79.1% (n=2235)  TEST 77.5% (n=668)  ret@1.20-1.45 -2.2% (n=137)
+  fair 0.80-0.82: all 81.8% (n=412)  TRAIN 80.6% (n=294)  TEST 84.7% (n=118)  ret@1.20-1.45 -6.5% (n=30)
+  fair 0.82-0.84: all 82.2% (n=2922)  TRAIN 81.9% (n=2096)  TEST 83.1% (n=826)  ret@1.20-1.45 -0.0% (n=12)
+  fair 0.84-0.86: all 83.5% (n=983)  TRAIN 84.3% (n=696)  TEST 81.5% (n=287)  ret@1.20-1.45 -
+  fair 0.86-0.88: all 84.7% (n=59)  TRAIN 86.0% (n=57)  TEST 50.0% (n=2)  ret@1.20-1.45 -
+  fair 0.90-0.92: all 91.1% (n=79)  TRAIN 91.1% (n=79)  TEST -  ret@1.20-1.45 -
+
+== 1H handicap home -  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 79.0% (n=157)  TRAIN 79.1% (n=86)  TEST 78.9% (n=71)  ret@1.20-1.45 +2.8% (n=157)
+  fair 0.72-0.74: all 78.4% (n=222)  TRAIN 73.9% (n=138)  TEST 85.7% (n=84)  ret@1.20-1.45 -0.2% (n=222)
+  fair 0.74-0.76: all 72.2% (n=180)  TRAIN 69.2% (n=133)  TEST 80.9% (n=47)  ret@1.20-1.45 -10.1% (n=180)
+  fair 0.76-0.78: all 71.2% (n=66)  TRAIN 73.2% (n=56)  TEST 60.0% (n=10)  ret@1.20-1.45 -14.9% (n=50)
+  fair 0.78-0.80: all 84.4% (n=109)  TRAIN 81.0% (n=84)  TEST 96.0% (n=25)  ret@1.20-1.45 -60.0% (n=3)
+  fair 0.80-0.82: all 82.4% (n=68)  TRAIN 54.5% (n=11)  TEST 87.7% (n=57)  ret@1.20-1.45 +22.0% (n=1)
+
+== 1H total Over  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 72.3% (n=1725)  TRAIN 71.9% (n=1306)  TEST 73.7% (n=419)  ret@1.20-1.45 -5.0% (n=1725)
+  fair 0.72-0.74: all 76.4% (n=1043)  TRAIN 76.6% (n=807)  TEST 75.8% (n=236)  ret@1.20-1.45 -2.2% (n=1042)
+  fair 0.74-0.76: all 77.1% (n=2904)  TRAIN 78.0% (n=2001)  TEST 75.2% (n=903)  ret@1.20-1.45 -3.9% (n=2897)
+  fair 0.76-0.78: all 80.8% (n=1526)  TRAIN 80.2% (n=1284)  TEST 83.9% (n=242)  ret@1.20-1.45 -1.7% (n=1475)
+  fair 0.78-0.80: all 82.2% (n=3142)  TRAIN 82.2% (n=2093)  TEST 82.4% (n=1049)  ret@1.20-1.45 +1.3% (n=126)
+  fair 0.80-0.82: all 82.4% (n=881)  TRAIN 82.8% (n=615)  TEST 81.6% (n=266)  ret@1.20-1.45 +10.9% (n=44)
+  fair 0.82-0.84: all 83.0% (n=100)  TRAIN 85.7% (n=70)  TEST 76.7% (n=30)  ret@1.20-1.45 +1.5% (n=13)
+  fair 0.86-0.88: all 93.5% (n=62)  TRAIN 93.5% (n=62)  TEST -  ret@1.20-1.45 -
+
+== 1H total Under  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 73.7% (n=1306)  TRAIN 73.2% (n=904)  TEST 74.9% (n=402)  ret@1.20-1.45 -3.5% (n=1299)
+  fair 0.72-0.74: all 72.9% (n=1753)  TRAIN 72.9% (n=1380)  TEST 72.9% (n=373)  ret@1.20-1.45 -6.8% (n=1750)
+  fair 0.74-0.76: all 78.2% (n=2457)  TRAIN 77.9% (n=1747)  TEST 78.9% (n=710)  ret@1.20-1.45 -2.5% (n=2451)
+  fair 0.76-0.78: all 79.0% (n=1718)  TRAIN 79.1% (n=1262)  TEST 78.9% (n=456)  ret@1.20-1.45 -4.4% (n=1695)
+  fair 0.78-0.80: all 81.2% (n=2653)  TRAIN 81.0% (n=1788)  TEST 81.5% (n=865)  ret@1.20-1.45 -3.1% (n=55)
+  fair 0.80-0.82: all 83.7% (n=535)  TRAIN 82.7% (n=306)  TEST 85.2% (n=229)  ret@1.20-1.45 +4.5% (n=42)
+  fair 0.82-0.84: all 87.5% (n=56)  TRAIN 87.5% (n=56)  TEST -  ret@1.20-1.45 -8.1% (n=17)
+  fair 0.84-0.86: all 89.7% (n=58)  TRAIN 89.7% (n=58)  TEST -  ret@1.20-1.45 -
+  fair 0.86-0.88: all 89.7% (n=68)  TRAIN 89.7% (n=68)  TEST -  ret@1.20-1.45 -
+  fair 0.88-0.90: all 90.8% (n=65)  TRAIN 90.8% (n=65)  TEST -  ret@1.20-1.45 -
+
+== FT handicap away +  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 70.1% (n=3197)  TRAIN 69.3% (n=2291)  TEST 72.1% (n=906)  ret@1.20-1.45 -7.9% (n=3197)
+  fair 0.72-0.74: all 71.3% (n=2550)  TRAIN 70.4% (n=1884)  TEST 73.6% (n=666)  ret@1.20-1.45 -8.6% (n=2550)
+  fair 0.74-0.76: all 72.6% (n=2167)  TRAIN 72.8% (n=1572)  TEST 72.1% (n=595)  ret@1.20-1.45 -9.4% (n=2167)
+  fair 0.76-0.78: all 77.7% (n=2347)  TRAIN 77.4% (n=1729)  TEST 78.5% (n=618)  ret@1.20-1.45 -6.3% (n=2186)
+  fair 0.78-0.80: all 78.5% (n=2390)  TRAIN 77.8% (n=1814)  TEST 80.9% (n=576)  ret@1.20-1.45 -0.5% (n=299)
+  fair 0.80-0.82: all 80.6% (n=578)  TRAIN 75.1% (n=217)  TEST 83.9% (n=361)  ret@1.20-1.45 +0.5% (n=28)
+  fair 0.82-0.84: all 83.1% (n=792)  TRAIN 84.5% (n=348)  TEST 82.0% (n=444)  ret@1.20-1.45 +5.2% (n=24)
+  fair 0.84-0.86: all 85.4% (n=1471)  TRAIN 85.9% (n=892)  TEST 84.6% (n=579)  ret@1.20-1.45 -
+  fair 0.86-0.88: all 89.6% (n=2170)  TRAIN 88.9% (n=1409)  TEST 90.8% (n=761)  ret@1.20-1.45 -
+  fair 0.88-0.90: all 90.0% (n=2539)  TRAIN 89.9% (n=1804)  TEST 90.2% (n=735)  ret@1.20-1.45 -
+  fair 0.90-0.92: all 93.8% (n=3632)  TRAIN 93.4% (n=2645)  TEST 94.7% (n=987)  ret@1.20-1.45 -
+  fair 0.92-0.94: all 96.6% (n=1664)  TRAIN 96.3% (n=1223)  TEST 97.3% (n=441)  ret@1.20-1.45 -
+
+== FT handicap away -  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 78.9% (n=360)  TRAIN 77.7% (n=264)  TEST 82.3% (n=96)  ret@1.20-1.45 +3.9% (n=360)
+  fair 0.72-0.74: all 76.7% (n=301)  TRAIN 76.0% (n=246)  TEST 80.0% (n=55)  ret@1.20-1.45 -1.6% (n=301)
+  fair 0.74-0.76: all 82.1% (n=156)  TRAIN 79.7% (n=123)  TEST 90.9% (n=33)  ret@1.20-1.45 +2.7% (n=156)
+  fair 0.76-0.78: all 81.0% (n=121)  TRAIN 74.3% (n=74)  TEST 91.5% (n=47)  ret@1.20-1.45 +0.1% (n=101)
+  fair 0.78-0.80: all 83.0% (n=141)  TRAIN 82.8% (n=116)  TEST 84.0% (n=25)  ret@1.20-1.45 +4.3% (n=14)
+
+== FT handicap home +  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 70.5% (n=2535)  TRAIN 70.6% (n=1822)  TEST 70.0% (n=713)  ret@1.20-1.45 -7.2% (n=2535)
+  fair 0.72-0.74: all 73.1% (n=1764)  TRAIN 73.8% (n=1217)  TEST 71.5% (n=547)  ret@1.20-1.45 -6.2% (n=1764)
+  fair 0.74-0.76: all 74.1% (n=1662)  TRAIN 74.2% (n=1217)  TEST 73.9% (n=445)  ret@1.20-1.45 -7.6% (n=1662)
+  fair 0.76-0.78: all 77.0% (n=2337)  TRAIN 77.1% (n=1706)  TEST 76.7% (n=631)  ret@1.20-1.45 -6.3% (n=2234)
+  fair 0.78-0.80: all 79.3% (n=1791)  TRAIN 78.6% (n=1352)  TEST 81.5% (n=439)  ret@1.20-1.45 -3.9% (n=299)
+  fair 0.80-0.82: all 82.5% (n=445)  TRAIN 78.4% (n=116)  TEST 83.9% (n=329)  ret@1.20-1.45 -3.5% (n=29)
+  fair 0.82-0.84: all 84.2% (n=784)  TRAIN 82.5% (n=372)  TEST 85.7% (n=412)  ret@1.20-1.45 -16.0% (n=10)
+  fair 0.84-0.86: all 86.4% (n=1481)  TRAIN 85.4% (n=893)  TEST 87.8% (n=588)  ret@1.20-1.45 -
+  fair 0.86-0.88: all 89.0% (n=2230)  TRAIN 88.3% (n=1463)  TEST 90.2% (n=767)  ret@1.20-1.45 -
+  fair 0.88-0.90: all 91.5% (n=2368)  TRAIN 91.2% (n=1652)  TEST 92.0% (n=716)  ret@1.20-1.45 -
+  fair 0.90-0.92: all 94.1% (n=3644)  TRAIN 94.1% (n=2671)  TEST 94.1% (n=973)  ret@1.20-1.45 -
+  fair 0.92-0.94: all 96.7% (n=1705)  TRAIN 96.6% (n=1231)  TEST 96.8% (n=474)  ret@1.20-1.45 -
+
+== FT handicap home -  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 74.6% (n=862)  TRAIN 73.5% (n=649)  TEST 77.9% (n=213)  ret@1.20-1.45 -1.9% (n=862)
+  fair 0.72-0.74: all 76.6% (n=706)  TRAIN 75.3% (n=567)  TEST 82.0% (n=139)  ret@1.20-1.45 -1.7% (n=705)
+  fair 0.74-0.76: all 81.2% (n=474)  TRAIN 79.8% (n=356)  TEST 85.6% (n=118)  ret@1.20-1.45 +1.4% (n=474)
+  fair 0.76-0.78: all 82.5% (n=268)  TRAIN 79.0% (n=186)  TEST 90.2% (n=82)  ret@1.20-1.45 +1.4% (n=211)
+  fair 0.78-0.80: all 81.5% (n=362)  TRAIN 79.1% (n=296)  TEST 92.4% (n=66)  ret@1.20-1.45 -0.5% (n=33)
+  fair 0.80-0.82: all 88.5% (n=165)  TRAIN 86.0% (n=121)  TEST 95.5% (n=44)  ret@1.20-1.45 -14.8% (n=10)
+
+== FT total Over  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 70.9% (n=3421)  TRAIN 71.6% (n=1735)  TEST 70.1% (n=1686)  ret@1.20-1.45 -6.5% (n=3421)
+  fair 0.72-0.74: all 73.8% (n=2894)  TRAIN 73.4% (n=1472)  TEST 74.1% (n=1422)  ret@1.20-1.45 -4.4% (n=2894)
+  fair 0.74-0.76: all 73.6% (n=662)  TRAIN 74.5% (n=290)  TEST 72.8% (n=372)  ret@1.20-1.45 -7.4% (n=662)
+  fair 0.76-0.78: all 79.9% (n=1225)  TRAIN 80.4% (n=852)  TEST 78.8% (n=373)  ret@1.20-1.45 -1.8% (n=1151)
+  fair 0.78-0.80: all 79.8% (n=2624)  TRAIN 80.7% (n=1783)  TEST 78.0% (n=841)  ret@1.20-1.45 -3.0% (n=311)
+  fair 0.80-0.82: all 82.5% (n=1523)  TRAIN 82.4% (n=1120)  TEST 82.6% (n=403)  ret@1.20-1.45 -1.9% (n=51)
+  fair 0.82-0.84: all 86.6% (n=962)  TRAIN 86.7% (n=698)  TEST 86.4% (n=264)  ret@1.20-1.45 +20.0% (n=6)
+  fair 0.84-0.86: all 85.8% (n=692)  TRAIN 85.7% (n=300)  TEST 86.0% (n=392)  ret@1.20-1.45 -
+  fair 0.86-0.88: all 89.1% (n=3764)  TRAIN 88.8% (n=2745)  TEST 89.8% (n=1019)  ret@1.20-1.45 -
+  fair 0.88-0.90: all 92.7% (n=2149)  TRAIN 93.3% (n=1528)  TEST 91.1% (n=621)  ret@1.20-1.45 -
+  fair 0.90-0.92: all 92.8% (n=1703)  TRAIN 93.3% (n=1363)  TEST 90.9% (n=340)  ret@1.20-1.45 -
+  fair 0.92-0.94: all 96.0% (n=126)  TRAIN 92.2% (n=51)  TEST 98.7% (n=75)  ret@1.20-1.45 -
+
+== FT total Under  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 73.4% (n=3874)  TRAIN 73.5% (n=2098)  TEST 73.3% (n=1776)  ret@1.20-1.45 -3.2% (n=3874)
+  fair 0.72-0.74: all 75.1% (n=1757)  TRAIN 75.2% (n=476)  TEST 75.1% (n=1281)  ret@1.20-1.45 -2.2% (n=1757)
+  fair 0.74-0.76: all 79.4% (n=1055)  TRAIN 79.9% (n=658)  TEST 78.6% (n=397)  ret@1.20-1.45 -0.5% (n=1055)
+  fair 0.76-0.78: all 79.5% (n=1354)  TRAIN 79.2% (n=961)  TEST 80.4% (n=393)  ret@1.20-1.45 -2.7% (n=1293)
+  fair 0.78-0.80: all 82.5% (n=3133)  TRAIN 82.3% (n=2260)  TEST 83.0% (n=873)  ret@1.20-1.45 +4.7% (n=203)
+  fair 0.80-0.82: all 87.2% (n=878)  TRAIN 87.6% (n=574)  TEST 86.5% (n=304)  ret@1.20-1.45 +6.4% (n=62)
+  fair 0.82-0.84: all 88.1% (n=739)  TRAIN 89.0% (n=453)  TEST 86.7% (n=286)  ret@1.20-1.45 +3.8% (n=22)
+  fair 0.84-0.86: all 89.4% (n=2690)  TRAIN 89.1% (n=1838)  TEST 90.0% (n=852)  ret@1.20-1.45 -
+  fair 0.86-0.88: all 91.3% (n=2010)  TRAIN 92.1% (n=1410)  TEST 89.5% (n=600)  ret@1.20-1.45 -
+  fair 0.88-0.90: all 93.7% (n=3302)  TRAIN 93.8% (n=2461)  TEST 93.2% (n=841)  ret@1.20-1.45 -
+  fair 0.90-0.92: all 91.4% (n=256)  TRAIN 92.7% (n=150)  TEST 89.6% (n=106)  ret@1.20-1.45 -
+  fair 0.92-0.94: all 91.0% (n=156)  TRAIN 95.2% (n=63)  TEST 88.2% (n=93)  ret@1.20-1.45 -
+
+== Q1 total Over  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 70.0% (n=1049)  TRAIN 69.9% (n=794)  TEST 70.2% (n=255)  ret@1.20-1.45 -8.0% (n=1049)
+  fair 0.72-0.74: all 77.9% (n=367)  TRAIN 77.3% (n=322)  TEST 82.2% (n=45)  ret@1.20-1.45 -0.6% (n=367)
+  fair 0.74-0.76: all 79.6% (n=1375)  TRAIN 79.6% (n=1018)  TEST 79.6% (n=357)  ret@1.20-1.45 -1.0% (n=1372)
+  fair 0.76-0.78: all 78.5% (n=2427)  TRAIN 77.8% (n=1689)  TEST 80.1% (n=738)  ret@1.20-1.45 -5.3% (n=2374)
+  fair 0.78-0.80: all 81.1% (n=455)  TRAIN 82.2% (n=371)  TEST 76.2% (n=84)  ret@1.20-1.45 -4.5% (n=38)
+
+== Q1 total Under  (book fair chance -> real win rate; return at book price 1.20-1.45)
+  fair 0.70-0.72: all 74.5% (n=568)  TRAIN 75.0% (n=444)  TEST 72.6% (n=124)  ret@1.20-1.45 -2.3% (n=568)
+  fair 0.72-0.74: all 74.9% (n=919)  TRAIN 75.3% (n=761)  TEST 72.8% (n=158)  ret@1.20-1.45 -4.4% (n=919)
+  fair 0.74-0.76: all 77.3% (n=1770)  TRAIN 77.5% (n=1245)  TEST 77.0% (n=525)  ret@1.20-1.45 -3.5% (n=1760)
+  fair 0.76-0.78: all 79.2% (n=1531)  TRAIN 80.3% (n=1033)  TEST 76.7% (n=498)  ret@1.20-1.45 -3.9% (n=1519)
+  fair 0.78-0.80: all 83.5% (n=200)  TRAIN 82.8% (n=186)  TEST 92.9% (n=14)  ret@1.20-1.45 -13.9% (n=41)

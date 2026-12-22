@@ -31,6 +31,8 @@ tracking/darts/
 tracking/moneypuck/
 tracking/understat/
 tracking/baseball/
+tracking/fs_sports/
+tracking/ncaaf/
 tracking/sportradar_history/
 tracking/archive/
 tracking/sportybet_archive/
@@ -41,3 +43,12 @@ tracking/*_log.txt
 .claude/scheduled_tasks.lock
 .claude/settings.local.json
 .github/modernize/
+tracking/espn_bpi/
+tracking/statsinsider/
+tracking/euroleague/
+tracking/forebet/
+oddsportal_bt/cache_si/
+oddsportal_bt/*_stdout.txt
+oddsportal_bt/*_stderr.txt
+oddsportal_bt/*_run.txt
+oddsportal_bt/pickers_run_log.txt

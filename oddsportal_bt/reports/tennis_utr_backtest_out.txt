@@ -1,0 +1,94 @@
+UTR Men|1st set games Over               TIER 1 from 0.80: 2926 legs 83.6%, TEST 1244 84.5%
+      0.70: 73.9% n758 (T 75% n320) | 0.75: 80.2% n805 (T 81% n323) | 0.80: 82.8% n1903 (T 84% n781) | 0.85: 84.5% n919 (T 85% n424) | 0.90+: 90.4% n104 (T 92% n39)
+UTR Men|1st set games Under              TIER 1 from 0.80: 5656 legs 87.9%, TEST 2329 88.5%
+      0.70: 70.7% n573 (T 72% n238) | 0.75: 78.7% n2705 (T 80% n1140) | 0.80: 84.0% n1567 (T 84% n664) | 0.85: 88.9% n3122 (T 90% n1291) | 0.90+: 90.9% n967 (T 91% n374)
+UTR Men|1st set winner                   TIER 1 from 0.80: 580 legs 85.9%, TEST 233 84.1%
+      0.70: 70.1% n492 (T 71% n219) | 0.75: 80.4% n322 (T 81% n129) | 0.80: 84.3% n287 (T 82% n117) | 0.85: 83.2% n173 (T 83% n71) | 0.90+: 93.3% n120 (T 91% n45)
+UTR Men|correct score 2:0                FAIL
+      0.70: 75.9% n212 (T 75% n89) | 0.75: 74.5% n157 (T 75% n64) | 0.80: 82.8% n99 (T 75% n44) | 0.85: 82.4% n68 (T 81% n26) | 0.90+: 95.2% n42 (T 86% n14)
+UTR Men|player games Over                TIER 1 from 0.90+: 1206 legs 90.9%, TEST 503 88.7%
+      0.70: 74.0% n1464 (T 73% n586) | 0.75: 73.5% n1152 (T 73% n489) | 0.80: 76.1% n1017 (T 76% n434) | 0.85: 81.6% n843 (T 80% n360) | 0.90+: 90.9% n1206 (T 89% n503)
+UTR Men|player games Under               TIER 1 from 0.80: 5372 legs 84.2%, TEST 2195 84.0%
+      0.70: 73.0% n3628 (T 73% n1510) | 0.75: 79.6% n4005 (T 81% n1659) | 0.80: 84.3% n4060 (T 85% n1692) | 0.85: 83.3% n994 (T 81% n385) | 0.90+: 86.8% n318 (T 85% n118)
+UTR Men|to win a set                     TIER 1 from 0.85: 1418 legs 92.0%, TEST 590 92.9%
+      0.70: 73.4% n854 (T 73% n344) | 0.75: 77.1% n713 (T 79% n301) | 0.80: 80.8% n745 (T 80% n327) | 0.85: 87.8% n631 (T 89% n266) | 0.90+: 95.4% n787 (T 96% n324)
+UTR Men|total games Under                FAIL
+      0.70: 73.3% n4099 (T 74% n1708) | 0.75: 76.2% n3047 (T 76% n1246) | 0.80: 74.8% n723 (T 74% n286) | 0.85: 73.1% n271 (T 73% n102) | 0.90+: 84.8% n46 (T 88% n16)
+UTR Men|total sets Under                 FAIL
+      0.70: 69.3% n1023 (T 69% n450) | 0.75: 77.1% n497 (T 77% n204) | 0.80: 80.2% n273 (T 72% n109) | 0.85: 85.4% n123 (T 83% n48) | 0.90+: 93.6% n47 (T 94% n16)
+UTR Men|winner                           TIER 1 from 0.80: 990 legs 88.6%, TEST 402 88.1%
+      0.70: 68.6% n503 (T 65% n211) | 0.75: 76.3% n435 (T 76% n197) | 0.80: 83.9% n323 (T 85% n136) | 0.85: 89.1% n303 (T 91% n120) | 0.90+: 92.3% n364 (T 88% n146)
+UTR Women|1st set games Over             Tier 2 from 0.75: 2257 legs 79.4%, TEST 826 80.5%
+      0.70: 76.7% n477 (T 76% n189) | 0.75: 78.6% n926 (T 80% n348) | 0.80: 79.9% n1305 (T 81% n466) | 0.85: 84.6% n26 (T 75% n12)
+UTR Women|1st set games Under            TIER 1 from 0.80: 6276 legs 88.3%, TEST 2417 88.3%
+      0.70: 67.1% n432 (T 66% n181) | 0.75: 77.1% n1098 (T 76% n419) | 0.80: 82.1% n1924 (T 83% n714) | 0.85: 88.8% n1977 (T 88% n759) | 0.90+: 92.8% n2375 (T 92% n944)
+UTR Women|1st set winner                 TIER 1 from 0.85: 653 legs 90.7%, TEST 277 88.4%
+      0.70: 72.8% n397 (T 70% n149) | 0.75: 76.9% n355 (T 78% n141) | 0.80: 79.4% n320 (T 77% n149) | 0.85: 86.9% n289 (T 85% n123) | 0.90+: 93.7% n364 (T 92% n154)
+UTR Women|correct score 2:0              TIER 1 from 0.85: 324 legs 91.0%, TEST 134 89.6%
+      0.70: 70.1% n224 (T 73% n103) | 0.75: 74.9% n215 (T 74% n93) | 0.80: 82.9% n164 (T 76% n72) | 0.85: 88.5% n157 (T 84% n57) | 0.90+: 93.4% n167 (T 94% n77)
+UTR Women|player games Over              TIER 1 from 0.85: 2046 legs 88.7%, TEST 828 86.5%
+      0.70: 74.1% n1093 (T 75% n380) | 0.75: 73.1% n823 (T 77% n292) | 0.80: 77.8% n771 (T 78% n285) | 0.85: 83.4% n697 (T 83% n277) | 0.90+: 91.4% n1349 (T 88% n551)
+UTR Women|player games Under             TIER 1 from 0.80: 5128 legs 85.4%, TEST 1998 85.5%
+      0.70: 72.8% n2893 (T 74% n1095) | 0.75: 80.1% n3228 (T 81% n1225) | 0.80: 84.6% n3367 (T 84% n1281) | 0.85: 85.0% n1224 (T 86% n499) | 0.90+: 91.2% n537 (T 91% n218)
+UTR Women|to win a set                   TIER 1 from 0.85: 1678 legs 91.6%, TEST 692 89.5%
+      0.70: 74.1% n537 (T 70% n184) | 0.75: 77.4% n508 (T 81% n191) | 0.80: 81.6% n553 (T 85% n197) | 0.85: 87.0% n532 (T 84% n197) | 0.90+: 93.7% n1146 (T 92% n495)
+UTR Women|total games Under              Tier 2 from 0.85: 704 legs 82.0%, TEST 293 80.9%
+      0.70: 72.9% n3297 (T 73% n1252) | 0.75: 78.4% n3366 (T 79% n1279) | 0.80: 78.0% n1027 (T 79% n428) | 0.85: 80.9% n529 (T 79% n212) | 0.90+: 85.1% n175 (T 85% n81)
+UTR Women|total sets Under               TIER 1 from 0.85: 438 legs 91.3%, TEST 182 91.8%
+      0.70: 73.2% n773 (T 72% n289) | 0.75: 76.8% n479 (T 77% n191) | 0.80: 79.4% n340 (T 82% n144) | 0.85: 88.1% n236 (T 88% n95) | 0.90+: 95.0% n202 (T 95% n87)
+UTR Women|winner                         TIER 1 from 0.85: 977 legs 90.4%, TEST 426 87.8%
+      0.70: 72.9% n347 (T 74% n126) | 0.75: 75.4% n341 (T 70% n122) | 0.80: 81.5% n330 (T 82% n133) | 0.85: 83.6% n318 (T 84% n152) | 0.90+: 93.6% n659 (T 90% n274)
+WTA|1st set games Over                   TIER 1 from 0.80: 3817 legs 84.7%, TEST 982 85.1%
+      0.70: 71.2% n937 (T 70% n209) | 0.75: 80.6% n459 (T 82% n101) | 0.80: 83.5% n1868 (T 83% n512) | 0.85: 85.7% n1891 (T 87% n462) | 0.90+: 89.7% n58 (T 88% n8)
+WTA|1st set games Under                  TIER 1 from 0.80: 4992 legs 87.5%, TEST 1250 89.5%
+      0.70: 73.1% n551 (T 75% n107) | 0.75: 78.6% n3223 (T 79% n866) | 0.80: 82.0% n1063 (T 85% n226) | 0.85: 89.2% n3461 (T 91% n922) | 0.90+: 87.4% n468 (T 87% n102)
+WTA|1st set winner                       FAIL
+      0.70: 68.2% n170 (T 58% n31) | 0.75: 63.6% n77 (T 56% n16) | 0.80: 93.8% n16 (T 100% n4) | 0.85: 50.0% n2 (T 0% n1)
+WTA|correct score 2:0                    FAIL
+      0.70: 83.3% n12 (T 75% n4) | 0.80: 50.0% n2 (T 0% n1)
+WTA|player games Over                    FAIL
+      0.70: 72.5% n2138 (T 71% n571) | 0.75: 74.2% n1689 (T 74% n437) | 0.80: 76.2% n1301 (T 75% n331) | 0.85: 79.8% n949 (T 75% n229) | 0.90+: 83.6% n690 (T 77% n141)
+WTA|player games Under                   TIER 1 from 0.80: 2221 legs 82.8%, TEST 543 82.1%
+      0.70: 75.0% n4204 (T 75% n1057) | 0.75: 79.8% n4119 (T 80% n1027) | 0.80: 82.9% n2068 (T 82% n510) | 0.85: 78.3% n129 (T 85% n26) | 0.90+: 91.7% n24 (T 100% n7)
+WTA|to win a set                         FAIL
+      0.70: 74.1% n1507 (T 72% n406) | 0.75: 75.4% n1234 (T 78% n313) | 0.80: 82.0% n749 (T 78% n190) | 0.85: 84.4% n377 (T 76% n68) | 0.90+: 88.2% n144 (T 77% n31)
+WTA|total games Under                    FAIL
+      0.70: 72.8% n3970 (T 74% n1015) | 0.75: 70.2% n813 (T 67% n181) | 0.80: 69.6% n135 (T 82% n28) | 0.85: 77.8% n27 (T 75% n8) | 0.90+: 33.3% n3 (T 50% n2)
+WTA|total sets Under                     FAIL
+      0.70: 68.0% n150 (T 70% n30) | 0.75: 80.8% n26 (T 83% n6) | 0.80: 50.0% n2 (T 0% n1) | 0.85: 100.0% n1 (T 100% n1)
+WTA|winner                               FAIL
+      0.70: 72.6% n368 (T 67% n84) | 0.75: 75.0% n212 (T 71% n35) | 0.80: 79.6% n103 (T 75% n20) | 0.85: 80.0% n50 (T 50% n8) | 0.90+: 91.7% n12 (T 80% n5)
+
+Per line (games markets are tiered PER LINE: the family pool mixes easy and hard lines):
+  UTR Men|1st set games Over|7.5               TIER 1 from 0.80: 2908 legs 83.7%, TEST 1240 84.5%  (Tier 2 from 0.70)
+  UTR Men|1st set games Under|10.5             TIER 1 from 0.80: 1460 legs 84.2%, TEST 577 83.4%  (Tier 2 from 0.75)
+  UTR Men|1st set games Under|12.5             TIER 1 from 0.80: 4076 legs 89.4%, TEST 1705 90.5%
+  UTR Men|player games Over|10.5               TIER 1 from 0.85: 287 legs 84.7%, TEST 118 83.9%
+  UTR Men|player games Over|11.5               TIER 1 from 0.85: 1371 legs 88.9%, TEST 575 85.9%
+  UTR Men|player games Over|9.5                TIER 1 from 0.85: 389 legs 82.3%, TEST 168 82.7%
+  UTR Men|player games Under|13.5              TIER 1 from 0.80: 458 legs 83.8%, TEST 198 86.4%  (Tier 2 from 0.70)
+  UTR Men|player games Under|14.5              TIER 1 from 0.75: 2964 legs 84.0%, TEST 1238 85.2%  (Tier 2 from 0.70)
+  UTR Men|player games Under|15.5              TIER 1 from 0.80: 2886 legs 88.7%, TEST 1178 89.2%
+  UTR Men|total games Under|26.5               Tier 2 from 0.70: 1899 legs 78.9%, TEST 791 78.9%
+  UTR Men|total games Under|27.5               Tier 2 from 0.70: 1279 legs 81.1%, TEST 509 80.4%
+  UTR Women|1st set games Over|7.5             Tier 2 from 0.75: 2257 legs 79.4%, TEST 826 80.5%
+  UTR Women|1st set games Under|10.5           TIER 1 from 0.80: 2734 legs 84.9%, TEST 1059 85.6%  (Tier 2 from 0.75)
+  UTR Women|1st set games Under|12.5           TIER 1 from 0.85: 3138 legs 92.1%, TEST 1191 91.7%
+  UTR Women|1st set games Under|9.5            Tier 2 from 0.80: 342 legs 80.7%, TEST 140 80.7%
+  UTR Women|player games Over|11.5             TIER 1 from 0.85: 1475 legs 90.0%, TEST 605 87.3%  (Tier 2 from 0.80)
+  UTR Women|player games Over|9.5              TIER 1 from 0.85: 322 legs 85.1%, TEST 124 84.7%  (Tier 2 from 0.80)
+  UTR Women|player games Under|12.5            TIER 1 from 0.80: 495 legs 85.3%, TEST 209 85.6%
+  UTR Women|player games Under|13.5            TIER 1 from 0.75: 928 legs 84.8%, TEST 337 86.1%  (Tier 2 from 0.70)
+  UTR Women|player games Under|14.5            TIER 1 from 0.75: 2490 legs 85.1%, TEST 931 86.4%
+  UTR Women|player games Under|15.5            TIER 1 from 0.80: 2188 legs 90.1%, TEST 830 90.4%
+  UTR Women|total games Under|19.5             Tier 2 from 0.80: 280 legs 80.0%, TEST 113 78.8%
+  UTR Women|total games Under|24.5             Tier 2 from 0.75: 265 legs 78.9%, TEST 115 80.9%
+  UTR Women|total games Under|25.5             Tier 2 from 0.75: 346 legs 82.9%, TEST 130 80.8%
+  UTR Women|total games Under|26.5             Tier 2 from 0.75: 571 legs 81.6%, TEST 207 83.6%
+  UTR Women|total games Under|27.5             Tier 2 from 0.75: 1097 legs 81.9%, TEST 387 82.7%
+  WTA|1st set games Over|7.5                   TIER 1 from 0.80: 3814 legs 84.7%, TEST 982 85.1%  (Tier 2 from 0.75)
+  WTA|1st set games Under|12.5                 TIER 1 from 0.80: 4322 legs 89.0%, TEST 1098 90.5%
+  WTA|player games Over|9.5                    Tier 2 from 0.85: 472 legs 81.6%, TEST 107 80.4%
+  WTA|player games Under|13.5                  Tier 2 from 0.75: 728 legs 79.7%, TEST 185 81.1%
+  WTA|player games Under|14.5                  Tier 2 from 0.70: 4302 legs 80.1%, TEST 1097 80.2%
+  WTA|player games Under|15.5                  TIER 1 from 0.75: 3320 legs 84.8%, TEST 823 84.1%
