@@ -1,0 +1,103 @@
+
+1st dismissal caught: fail
+   0.700 n=   814 won  70.6%  TEST n=  169  71.0%
+   0.725 n=   428 won  71.7%  TEST n=  142  81.0%
+   0.750 n=   141 won  69.5%  TEST n=   78  66.7%
+   0.775 n=    12 won  75.0%  TEST n=   12  75.0%
+   0.800 n=    36 won  75.0%  TEST n=   36  75.0%
+   0.825 n=    48 won  81.2%  TEST n=   48  81.2%
+   0.850 n=    10 won  70.0%  TEST n=   10  70.0%
+
+player 50 No: TIER1 from 0.825
+   0.700 n=   806 won  75.8%  TEST n=  158  78.5%
+   0.725 n=   815 won  77.8%  TEST n=  225  76.9%
+   0.750 n=  1528 won  80.5%  TEST n=  417  78.9%
+   0.775 n=  2094 won  81.1%  TEST n=  448  78.1%
+   0.800 n=  5701 won  81.5%  TEST n= 1161  80.0%
+   0.825 n=  4564 won  85.1%  TEST n=  968  85.7%
+   0.850 n=  6341 won  86.5%  TEST n= 1401  86.4%
+   0.875 n=  7358 won  87.5%  TEST n= 1666  87.3%
+   0.900 n= 12983 won  89.5%  TEST n= 3064  89.8%
+   0.925 n=  7058 won  91.9%  TEST n= 1877  93.1%
+   0.950 n= 17579 won  96.6%  TEST n= 4687  97.0%
+   0.975 n=  5459 won  97.8%  TEST n= 1599  98.3%
+
+pp10 Over main-10: fail
+   0.700 n=  4940 won  71.3%  TEST n=  495  71.9%
+   0.725 n=  1749 won  73.7%  TEST n=   87  67.8%
+   0.750 n=     1 won 100.0%  TEST n=    0   0.0%
+
+pp10 Under main+10: fail
+   0.700 n=  4223 won  71.7%  TEST n= 1064  69.4%
+   0.725 n=  4501 won  73.9%  TEST n=  334  71.9%
+   0.750 n=  1016 won  73.5%  TEST n=   40  52.5%
+
+pp6 Over main-10: fail
+   0.700 n=   124 won  67.7%  TEST n=  124  67.7%
+   0.725 n=  2703 won  76.1%  TEST n= 1526  76.5%
+   0.750 n=  5181 won  75.8%  TEST n= 1038  76.5%
+   0.775 n=  3480 won  78.9%  TEST n=  215  80.5%
+   0.800 n=   182 won  83.0%  TEST n=    0   0.0%
+
+pp6 Under main+10: fail
+   0.725 n=   271 won  75.3%  TEST n=  271  75.3%
+   0.750 n=  3090 won  76.6%  TEST n= 1540  75.9%
+   0.775 n=  5144 won  78.9%  TEST n=  917  76.2%
+   0.800 n=  3034 won  80.1%  TEST n=  175  76.6%
+   0.825 n=   131 won  79.4%  TEST n=    0   0.0%
+
+pp6 Under main+5: fail
+   0.700 n=    15 won  60.0%  TEST n=    0   0.0%
+
+pp8 Over main-10: fail
+   0.700 n=  3801 won  72.7%  TEST n= 1275  73.9%
+   0.725 n=  4628 won  73.6%  TEST n=  583  72.0%
+   0.750 n=  2241 won  76.6%  TEST n=  129  74.4%
+   0.775 n=     1 won 100.0%  TEST n=    0   0.0%
+
+pp8 Under main+10: fail
+   0.700 n=  1408 won  72.9%  TEST n= 1250  73.7%
+   0.725 n=  4091 won  73.2%  TEST n= 1143  69.6%
+   0.750 n=  4291 won  76.6%  TEST n=  376  77.7%
+   0.775 n=  1795 won  77.4%  TEST n=  107  74.8%
+
+team run outs Under 0.5: fail
+   0.700 n=   996 won  67.7%  TEST n=  248  69.4%
+   0.725 n=   562 won  68.5%  TEST n=  280  71.1%
+   0.750 n=   168 won  67.9%  TEST n=  136  69.1%
+   0.775 n=    36 won  72.2%  TEST n=   36  72.2%
+
+total ducks Over 0.5: fail
+   0.700 n=   527 won  72.9%  TEST n=  114  70.2%
+   0.725 n=   858 won  73.9%  TEST n=  117  70.1%
+   0.750 n=   824 won  76.2%  TEST n=  135  76.3%
+   0.775 n=   694 won  78.7%  TEST n=  242  81.8%
+   0.800 n=   909 won  81.1%  TEST n=  369  80.5%
+   0.825 n=   717 won  79.5%  TEST n=  177  81.9%
+   0.850 n=   329 won  80.2%  TEST n=  187  81.8%
+   0.875 n=   119 won  86.6%  TEST n=  119  86.6%
+   0.900 n=     4 won  75.0%  TEST n=    4  75.0%
+
+By competition, model >= 0.80:
+   1st dismissal caught         ipl    n=    94  77.7%
+   player 50 No                 bbl    n=  7593  89.9%
+   player 50 No                 bpl    n=  5554  91.0%
+   player 50 No                 cpl    n=  5278  91.0%
+   player 50 No                 ipl    n= 13311  89.3%
+   player 50 No                 psl    n=  4149  89.4%
+   player 50 No                 t20i   n= 31158  91.8%
+   pp6 Over main-10             bbl    n=    29  79.3%
+   pp6 Over main-10             bpl    n=    83  83.1%
+   pp6 Over main-10             cpl    n=    20  95.0%
+   pp6 Over main-10             ipl    n=    31  83.9%
+   pp6 Over main-10             psl    n=    19  73.7%
+   pp6 Under main+10            bbl    n=   942  81.1%
+   pp6 Under main+10            bpl    n=   538  79.2%
+   pp6 Under main+10            cpl    n=   150  78.7%
+   pp6 Under main+10            ipl    n=  1148  80.3%
+   pp6 Under main+10            psl    n=   189  78.3%
+   pp6 Under main+10            t20i   n=   198  79.3%
+   total ducks Over 0.5         bpl    n=    11  63.6%
+   total ducks Over 0.5         cpl    n=     1   0.0%
+   total ducks Over 0.5         psl    n=    58  75.9%
+   total ducks Over 0.5         t20i   n=  2008  81.0%

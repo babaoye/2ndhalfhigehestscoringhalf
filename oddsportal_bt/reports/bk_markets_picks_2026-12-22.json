@@ -1,0 +1,20 @@
+{
+ "legs": [
+  {
+   "eventId": "sr:match:74290224",
+   "marketId": "86",
+   "specifier": "",
+   "outcomeId": "4",
+   "sport": "basketball",
+   "type": "basketball 2H reg DNB fav",
+   "game": "Bahcesehir Koleji v KK Bosna Royal Sarajevo",
+   "pick": "2nd Half - Draw No Bet: Home",
+   "tour": "International - Eurocup",
+   "est": 0.898,
+   "price": 1.16,
+   "ko": "Tue 17:00",
+   "now": 1.16
+  }
+ ],
+ "chance": 0.898
+}

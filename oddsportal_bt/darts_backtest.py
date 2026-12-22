@@ -75,8 +75,12 @@ def load() -> pd.DataFrame:
     st = S[(S.stage != "match") & (S.stat == "legs")]
     nsets = st.groupby("event_id").stage.nunique().rename("nsets")
     s1 = st[st.stage == "set1"].pivot_table(index="event_id", columns="side", values="raw").fillna(0)
-    s1 = (s1.get("home", 0) + s1.get("away", 0)).rename("set1_legs")
-    D = M.set_index("event_id").join(mt).join(nsets).join(s1)
+    s1h = s1.get("home", 0)
+    s1a = s1.get("away", 0)
+    s1h = s1h.rename("set1_h") if hasattr(s1h, "rename") else s1h
+    s1a = s1a.rename("set1_a") if hasattr(s1a, "rename") else s1a
+    s1 = (s1h + s1a).rename("set1_legs")
+    D = M.set_index("event_id").join(mt).join(nsets).join(s1).join(s1h).join(s1a)
     D["setfmt"] = D.nsets.notna()
     D["tour"] = D.tournament.str.replace(r"players-championship-\d+$", "players-championship", regex=True)
     D["covered"] = (D.home_avg.fillna(0) > 0) & (D.away_avg.fillna(0) > 0)
@@ -361,6 +365,16 @@ def run(live: bool = False):
                 cand.append((mk, "Under", line, 1 - po, y < line))
         fav = 0 if most[0] >= most[1] else 1
         cand.append(("381 most 180s", "favourite", 0, most[fav], (y_h > y_a) if fav == 0 else (y_a > y_h)))
+        # 186 match winner and 202 1st set winner, favourite side (added 22 Dec 2026)
+        if setfmt:
+            s_a = sum(a for _, a, _ in _first_to(set_T, round(p, 3)))
+            pw = sum(a for _, a, _ in _first_to(T, s_a))  # deciding-set win-by-2 ignored (small)
+            if pd.notna(r.get("set1_h")) and pd.notna(r.get("set1_a")) and r.set1_h != r.set1_a:
+                ps1 = max(s_a, 1 - s_a)
+                cand.append(("202 1st set winner", "favourite", 0, ps1, (r.set1_h > r.set1_a) == (s_a >= 0.5)))
+        else:
+            pw = sum(a for _, a, _ in _first_to(T, round(p, 3)))
+        cand.append(("186 winner", "favourite", 0, max(pw, 1 - pw), (r.home_score > r.away_score) == (pw >= 0.5)))
         Lpmf = np.zeros(80)
         for k, v in legs_pmf.items():
             Lpmf[k] += v

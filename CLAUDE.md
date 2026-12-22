@@ -62,6 +62,8 @@ python darts_picks.py               # darts 180s legs (PDC World Championship) -
 python tennis_model.py       # tennis_picks_{date}.json
 python gap_picks.py          # backtest-passed extra football markets
 python cricket_picks.py      # T20 legs (IPL season mainly)
+python cricket_more_picks.py # T20 'player to score 50: No' legs (Tier 1 from model 0.825; BBL now)
+python fb_more_picks.py      # football goal bounds / excluded goals / goals-in-a-row etc. (usually 0: SportyBet prices them fair)
 python longshot.py 1e12 --tier=1 --book     # Tier 1 ticket
 python longshot.py 1e12 --tier=2 --book     # Tier 2 ticket (skips games already on Tier 1)
 cd ../tracking && python track.py add <CODE> mixed                    # log each code

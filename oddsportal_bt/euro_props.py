@@ -16,7 +16,7 @@ from pathlib import Path
 
 DIR = Path(__file__).parent.parent / "tracking" / "euroleague"
 HERE = Path(__file__).parent
-ST = {"points": "Points", "rebounds": "TotalRebounds", "assists": "Assistances"}
+ST = {"points": "Points", "rebounds": "TotalRebounds", "assists": "Assistances", "threes": "FieldGoalsMade3"}
 
 
 def get(u):
@@ -70,6 +70,8 @@ def games():
 def size(stat, p):
     if stat == "points":
         return "pts<8" if p < 8 else "pts8-14" if p < 14 else "pts14+"
+    if stat == "threes":
+        return "3pt<1.5" if p < 1.5 else "3pt1.5-2.5" if p < 2.5 else "3pt2.5+"
     return "lo<3" if p < 3 else "mid3-5" if p < 5 else "hi5+"
 
 
@@ -98,7 +100,7 @@ def bt():
                     for st, col in ST.items():
                         avg = sum(x[st] for x in h) / len(h)
                         real = p.get(col) or 0
-                        if avg < 1:
+                        if avg < (0.5 if st == "threes" else 1):
                             continue
                         for k in range(1, int(avg * 1.3) + 1):
                             r = k / avg
@@ -127,13 +129,44 @@ def bt():
     json.dump(out, open(HERE / "reports" / "euro_props_calib.json", "w"), indent=1)
 
 
+def team_bt():
+    """Assists / Rebounds 1X2 (incl. OT): d = home last-10 avg - away last-10 avg (team totals); real home/draw/away."""
+    H = defaultdict(lambda: deque(maxlen=10))
+    R = defaultdict(lambda: [0, 0, 0, 0])
+    for y, d in games():
+        test = y >= 2025
+        tt = [t.get("totr") or {} for t in d["Stats"]]
+        names = [t["Team"] for t in d["Stats"]]
+        if len(tt) != 2:
+            continue
+        for st, col in (("assists", "Assistances"), ("rebounds", "TotalRebounds")):
+            hh, ha = H[(names[0], st)], H[(names[1], st)]
+            if len(hh) >= 5 and len(ha) >= 5:
+                diff = sum(hh) / len(hh) - sum(ha) / len(ha)
+                a, b = tt[0].get(col) or 0, tt[1].get(col) or 0
+                for side, sd, won in (("home", diff, a > b), ("away", -diff, b > a)):
+                    bb = f"{max(-10, min(10, int(sd // 2) * 2))}"
+                    x = R[(st, side, bb)]; x[2 if test else 0] += 1; x[3 if test else 1] += won
+        for i, nm in enumerate(names):
+            for st, col in (("assists", "Assistances"), ("rebounds", "TotalRebounds")):
+                H[(nm, st)].append(tt[i].get(col) or 0)
+    out = {}
+    for k in sorted(R, key=lambda k: (k[0], k[1], int(k[2]))):
+        x = R[k]
+        if x[0] >= 50 and x[2] >= 30:
+            tr, te = x[1] / x[0], x[3] / x[2]
+            out["|".join(k)] = {"n_train": x[0], "train": tr, "n_test": x[2], "test": te}
+            print(f"  {k[0]:8} {k[1]:4} diff {k[2]:>3}..: TRAIN {tr:.1%} ({x[0]})  TEST {te:.1%} ({x[2]})")
+    json.dump(out, open(HERE / "reports" / "euro_team_calib.json", "w"), indent=1)
+
+
 def picks(a):
     from book_favs import sporty_all, http, LAGOS
     from book_batch import book, price_now
     CAL = json.load(open(HERE / "reports" / "euro_props_calib.json"))
     bar = {1: 0.82, 2: 0.78, 0: 0.0}[a.tier]
     H = history()
-    MK = {"768": "points", "772": "rebounds", "770": "assists"}
+    MK = {"768": "points", "772": "rebounds", "770": "assists", "774": "threes"}
     now = dt.datetime.now(LAGOS).timestamp() + 1200
     sb = [e for e in sporty_all(2, "219") if "Euroleague" in e["_tour"] and e["estimateStartTime"] / 1000 > now]
     print(f"SportyBet: {len(sb)} Euroleague games to come")
@@ -152,7 +185,7 @@ def picks(a):
                     continue
                 avg = sum(g[stat] for g in h) / len(h)
                 k, price = int(x.group(3)), float(o["odds"])
-                b = round(0.05 * int(k / avg / 0.05), 2) if avg >= 1 else None
+                b = round(0.05 * int(k / avg / 0.05), 2) if avg >= (0.5 if stat == "threes" else 1) else None
                 c = CAL.get(f"{stat}|{size(stat, avg)}|{b:.2f}") if b is not None else None
                 if not c or c["n_train"] < 200 or c["n_test"] < 200:
                     continue
@@ -189,6 +222,8 @@ if __name__ == "__main__":
         collect(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "bt":
         bt()
+    elif sys.argv[1] == "teambt":
+        team_bt()
     else:
         ap = argparse.ArgumentParser()
         ap.add_argument("mode"); ap.add_argument("--tier", type=int, default=1)

@@ -1,0 +1,23 @@
+=== StatsInsider NHL Backtest (1798 finished games) ===
+Split <2025-07-01: 890 | >=2025-07-01: 908
+Brier ALL:   SI=0.2422 vs Market=0.2415
+Brier OLDER: SI=0.2379 vs Market=0.2376
+Brier NEWER: SI=0.2464 vs Market=0.2453
+
+-- SI Favourite Chance & ROI --
+  50-60%: ALL 53.6% (n=1293, ROI -6.3%) | OLD 55.1% (n= 579, ROI -4.3%) | NEW 52.4% (n= 714, ROI -7.9%)
+  60-70%: ALL 61.6% (n= 456, ROI -8.6%) | OLD 63.1% (n= 279, ROI -6.4%) | NEW 59.3% (n= 177, ROI -12.1%)
+  70-80%: ALL 77.6% (n=  49, ROI -0.0%) | OLD 81.2% (n=  32, ROI +3.7%) | NEW 70.6% (n=  17, ROI -7.1%)
+  80-90%: ALL  -  | OLD  -  | NEW  - 
+
+-- SI Favourite > Market (edge >= 3% / 5%) --
+  SI>=60% +0%: won 58.3% vs mkt 61.3% ROI -6.1% (n=60)
+  SI>=60% +3%: won 100.0% vs mkt 57.2% ROI +98.0% (n=1)
+  SI>=60% +5%: won 100.0% vs mkt 57.2% ROI +98.0% (n=1)
+  SI>=65% +0%: won 60.0% vs mkt 66.7% ROI -13.2% (n=5)
+  SI>=70% +0%: won 100.0% vs mkt 70.1% ROI +38.5% (n=1)
+
+-- Totals (PredTotal vs TotalLine) --
+  |edge|>=0.3 goals: 52.5% ROI -1.4% (n=942)
+  |edge|>=0.5 goals: 51.0% ROI -4.9% (n=543)
+  |edge|>=0.8 goals: 58.8% ROI +7.6% (n=80)

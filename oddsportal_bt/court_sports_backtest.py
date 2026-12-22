@@ -220,6 +220,8 @@ def vb_raw(q):
         "home -1.5 sets": p30 + p31, "away -1.5 sets": p03 + p13,
         "home +1.5 sets": 1 - p03 - p13, "away +1.5 sets": 1 - p30 - p31,
         "1st set home": q, "1st set away": r,
+        "home exactly 1 set No": 1 - p13, "away exactly 1 set No": 1 - p31,
+        "home exactly 2 sets No": 1 - p23, "away exactly 2 sets No": 1 - p32,
     }
 
 
@@ -232,6 +234,8 @@ def vb_won(m, hs, as_, P):
         "home -1.5 sets": hs == 3 and as_ <= 1, "away -1.5 sets": as_ == 3 and hs <= 1,
         "home +1.5 sets": hs >= 2, "away +1.5 sets": as_ >= 2,
         "1st set home": P[0][0] > P[0][1], "1st set away": P[0][1] > P[0][0],
+        "home exactly 1 set No": hs != 1, "away exactly 1 set No": as_ != 1,
+        "home exactly 2 sets No": hs != 2, "away exactly 2 sets No": as_ != 2,
     }[m]
 
 

@@ -420,3 +420,55 @@ Other platforms checked 22 Dec:
 - **Value legs** (hit rate × price ≥ 1.05) are common on Euroleague props: 22 of 70+ lines checked on 22 Dec.
   - **Caveat (not yet tested):** these are lines where SportyBet disagrees with a player's average. SportyBet may know about minutes or injuries. Track the GNGNLX-type value tickets before trusting them.
 - SportyBet sells player props only for NBA and Euroleague.
+
+## 22 Dec 2026: every SportyBet basketball half / quarter / team-total market (`bk_markets_bt.py`, live `bk_markets_picks.py`)
+
+Data: op_backtest.db. 54,559 games have a closing moneyline and quarter scores; 14,333 also have a main total.
+- Anchors: favourite chance (moneyline), main total and main handicap. Live, these come from SportyBet's own prices.
+- Bands: favourite chance in 0.025 steps, line / expected in 0.02 steps. Backtests use the worse of TRAIN and TEST, with n ≥ 200 each.
+- 2nd-half markets use the worse of the regular-time and incl.-OT versions.
+
+Markets tested:
+- **Results:** FT regular-time 1X2 and DNB, 1st/2nd half 1X2 and DNB, quarter 1X2, DNB and ±0.5 handicap, win both halves No, win all quarters No (team or any), HT/FT fav/fav.
+- **Totals:** 2nd half total, quarter 1-4 totals, highest and lowest quarter O/U, team 1st-half totals, team 1st-quarter totals.
+
+Most have Tier 1-level hit rates far from the line (for example, underdog win both halves No at fav 0.55+ wins 82-99%). The deciding factor is SportyBet's price.
+
+**Live, 22 Dec:** 240 games → 1 Tier 1 leg passing the value gate: Bahcesehir 2nd Half DNB @1.16, real 89.8%.
+- With 0.05-wide bands, 2 more legs passed (UCF 1X2, a CBA 2H leg). They were removed after the bands were narrowed to 0.025, because the band average flattered games at the bottom of a band.
+
+Not tested:
+- Odd/even (50/50 by design) and combination markets (1175-1178).
+- Assists/rebounds 1X2 and player 3-pointers: still to do from the Euroleague box scores.
+- Euroleague player 3-pointers (market 774): Tier 1-level only at milestone ≤ about 40% of the last-10 average (85-88%, small n). Near-average lines hit 50-65%. 0 legs on 22 Dec.
+- Euroleague assists / rebounds 1X2 (900874/900877): 37-62% by team-average gap, unstable between TRAIN and TEST → no edge.
+
+## 22 Dec 2026: all-sports sweep. Every SportyBet market that prices short (1.15–1.45), checked against our tests
+
+How: `sporty_census.py` re-run on 22 Dec (`reports/sporty_census.json`; the 20 Dec copy is `sporty_census_2026-12-20.json`).
+Every short-priced market in every sport was checked against this file and `results_*.md`. Already covered before today:
+American football (`nfl_backtest --live`, `ncaaf`), ice hockey (hk_tier / hockeyplus), rugby, handball, snooker, tennis,
+volleyball winner/set/total markets, darts 180s/sets/legs/170 checkout, basketball (all markets). Boxing / MMA / Dota:
+winner-type only, no free history. The gaps found and tested today:
+
+| Sport | Market (SportyBet id) | Result | Why |
+|---|---|---|---|
+| Football | Goal Bounds 450001-3, 810001; Excluded Number of Goals 450004-6, 810002; team/half Multigoals 549/550/552/553; team scores in both halves Yes 56/57; X-or-O/U 854-859; No draw & GG 900041; 1H or FT result 1179; Away No Bet 13; N goals in a row 60010-60021; lead by N at any time 60302-60307 | **Pass on accuracy, FAIL value gate** | `fb_more_bt.py` (85k matches, market-implied Poisson): honest, e.g. "away 3+ in a row: No" 0.825 band wins 84.0% (TEST 85.1%). But `fb_more_picks.py` on 6,251 live outcomes: SportyBet prices them AT the real rate, best est × price = 1.01. 0 legs. |
+| Football | Early Goals 60180 | not tested | settlement rule unclear (Over 1.5 within "10" at 1.25 cannot be first-10-minutes goals) |
+| Football | Penalty Awarded 900987 (No) | **FAIL** | Sportradar 12 months: No wins 69.5% Portugal, 71.7% Greece, 75.5% Serie A, 69.3% LaLiga (the leagues SportyBet lists it for). Watch: Championship 84.4%, Eredivisie 83.6% (one season only) |
+| Cricket | Player to score 50: **No** (662) | **TIER 1 from model 0.825** | `cricket_more_bt.py`, Cricsheet 6,751 men's T20: player's 50+ rate over last 40 innings batted. 0.825 band 85.1% (TEST 85.7%), 0.85 86.5%, 0.90 89.5%; every competition 89–92% at 0.80+. Only innings the player batted are counted (SportyBet's help page does not say how "did not bat" settles). Live `cricket_more_picks.py`. Caveat: legs are where SportyBet rates the batter higher than we do; no SportyBet cricket price history yet to run the selection test |
+| Cricket | Total ducks 695, 1st dismissal caught 816/817, team run outs Under 0.5 668/669, powerplay totals 1229/1230 (0-6/0-8/0-10 alt pairs) | **FAIL** | SportyBet prices at the real rate. BBL 2023+: ≥1 duck 69.9% (SB 1.42), 1st dismissal caught 71.1% (SB 1.40), no run out 66.9% (SB 1.35); powerplay alt lines never reach 82% |
+| Volleyball | Team to win exactly 1 / 2 sets: **No** (850-853) | Pass from 0.85 (86.6–88.0%, TEST agrees) → **Tier 2 cap** like all volleyball | added to `court_sports_backtest.py` + `court_sports_picks.py`; 3 Tier 2 legs on 22 Dec |
+| Table tennis | Extra points 1st game: No (900111) | **FAIL value gate** | real No 83.4% (167k matches, 82.9–84.1% every league) but SportyBet prices it 1.15 (78 of 83 games) → value 0.95 |
+| Darts | Match winner favourite (186) | **FAIL** | model 0.80 band wins 78.0% (TEST 75.5%): overconfident |
+| Darts | 1st set winner favourite (202) | **FAIL** (too few) | only 13 matches at 0.80+ with per-set data |
+| Darts | Set 1 leg 1 winner (375), highest checkout (1246) | not tested | no throw-order data; highest checkout is a coin-flip line |
+
+**Kalshi (22 Dec): the first calibration was INVALID.** The `previous_price` / `previous_yes_bid` fields saved by
+`kalshi_collect.py` mean "24 h before the download", which for most settled markets is AFTER the game (0.72 'won' 98%).
+Output kept as `reports/kalshi_*_INVALID_postgame_prices.*`. Fix: `kalshi_candles.py` downloads the real pre-game price
+(last hourly candle ending at the start; start = occurrence_datetime − 3 h, verified on NBA, EPL, NHL games) into
+`tracking/kalshi_pre/`; `kalshi_bt.py` now reads only that. Re-run `kalshi_bt.py` when the download finishes.
+
+**Booked 22 Dec:** combined Tier 1 **G5C9CG** (5 legs, odds 2.30, all-win chance 53.9%): Waters 2+ assists, Bahcesehir
+2H DNB, Zhejiang 2H 1X2 Away @1.24 (82.4%), Stokes 50 No @1.22, Fraser-McGurk 50 No @1.14. It replaces UBDN6G.

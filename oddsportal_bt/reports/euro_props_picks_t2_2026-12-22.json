@@ -1,0 +1,34 @@
+{
+ "legs": [
+  {
+   "eventId": "sr:match:73263302",
+   "marketId": "770",
+   "specifier": "variant=pre:playerprops:73263302:1307672",
+   "outcomeId": "pre:playerprops:73263302:1307672:2",
+   "sport": "basketball",
+   "type": "basketball player assists",
+   "game": "ASVEL Lyon-Villeurbanne v FC Barcelona",
+   "pick": "Waters, Tremont 2+",
+   "tour": "International - Euroleague",
+   "avg10": 4.3,
+   "est": 0.881,
+   "price": 1.16,
+   "now": 1.16
+  },
+  {
+   "eventId": "sr:match:73263306",
+   "marketId": "768",
+   "specifier": "variant=pre:playerprops:73263306:924754",
+   "outcomeId": "pre:playerprops:73263306:924754:5",
+   "sport": "basketball",
+   "type": "basketball player points",
+   "game": "Virtus Bologna v Real Madrid",
+   "pick": "Abalde, Alberto 5+",
+   "tour": "International - Euroleague",
+   "avg10": 9.5,
+   "est": 0.802,
+   "price": 1.36,
+   "now": 1.36
+  }
+ ]
+}

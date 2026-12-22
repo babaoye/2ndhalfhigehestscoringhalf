@@ -1,0 +1,38 @@
+{
+ "code": "UBDN6G",
+ "odds": 1.35,
+ "legs": [
+  {
+   "eventId": "sr:match:73263302",
+   "marketId": "770",
+   "specifier": "variant=pre:playerprops:73263302:1307672",
+   "outcomeId": "pre:playerprops:73263302:1307672:2",
+   "sport": "basketball",
+   "type": "basketball player assists",
+   "game": "ASVEL Lyon-Villeurbanne v FC Barcelona",
+   "pick": "Waters, Tremont 2+",
+   "tour": "International - Euroleague",
+   "avg10": 4.3,
+   "est": 0.885,
+   "price": 1.16,
+   "now": 1.16
+  },
+  {
+   "eventId": "sr:match:74290224",
+   "marketId": "86",
+   "specifier": "",
+   "outcomeId": "4",
+   "sport": "basketball",
+   "type": "basketball 2H reg DNB fav",
+   "game": "Bahcesehir Koleji v KK Bosna Royal Sarajevo",
+   "pick": "2nd Half - Draw No Bet: Home",
+   "tour": "International - Eurocup",
+   "est": 0.898,
+   "price": 1.16,
+   "ko": "Tue 17:00",
+   "now": 1.16
+  }
+ ],
+ "chance": 0.79473,
+ "replaces": "MPLS2C"
+}

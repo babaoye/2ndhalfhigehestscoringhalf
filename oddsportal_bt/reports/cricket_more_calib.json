@@ -1,0 +1,502 @@
+{
+ "markets": {
+  "1st dismissal caught": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 575,
+     "n": 814,
+     "test_won": 120,
+     "test_n": 169
+    },
+    "0.725": {
+     "won": 307,
+     "n": 428,
+     "test_won": 115,
+     "test_n": 142
+    },
+    "0.750": {
+     "won": 98,
+     "n": 141,
+     "test_won": 52,
+     "test_n": 78
+    },
+    "0.775": {
+     "won": 9,
+     "n": 12,
+     "test_won": 9,
+     "test_n": 12
+    },
+    "0.800": {
+     "won": 27,
+     "n": 36,
+     "test_won": 27,
+     "test_n": 36
+    },
+    "0.825": {
+     "won": 39,
+     "n": 48,
+     "test_won": 39,
+     "test_n": 48
+    },
+    "0.850": {
+     "won": 7,
+     "n": 10,
+     "test_won": 7,
+     "test_n": 10
+    }
+   }
+  },
+  "player 50 No": {
+   "T1_from": "0.825",
+   "T2_from": "0.750",
+   "bands": {
+    "0.700": {
+     "won": 611,
+     "n": 806,
+     "test_won": 124,
+     "test_n": 158
+    },
+    "0.725": {
+     "won": 634,
+     "n": 815,
+     "test_won": 173,
+     "test_n": 225
+    },
+    "0.750": {
+     "won": 1230,
+     "n": 1528,
+     "test_won": 329,
+     "test_n": 417
+    },
+    "0.775": {
+     "won": 1699,
+     "n": 2094,
+     "test_won": 350,
+     "test_n": 448
+    },
+    "0.800": {
+     "won": 4649,
+     "n": 5701,
+     "test_won": 929,
+     "test_n": 1161
+    },
+    "0.825": {
+     "won": 3883,
+     "n": 4564,
+     "test_won": 830,
+     "test_n": 968
+    },
+    "0.850": {
+     "won": 5487,
+     "n": 6341,
+     "test_won": 1210,
+     "test_n": 1401
+    },
+    "0.875": {
+     "won": 6437,
+     "n": 7358,
+     "test_won": 1455,
+     "test_n": 1666
+    },
+    "0.900": {
+     "won": 11621,
+     "n": 12983,
+     "test_won": 2751,
+     "test_n": 3064
+    },
+    "0.925": {
+     "won": 6489,
+     "n": 7058,
+     "test_won": 1747,
+     "test_n": 1877
+    },
+    "0.950": {
+     "won": 16989,
+     "n": 17579,
+     "test_won": 4547,
+     "test_n": 4687
+    },
+    "0.975": {
+     "won": 5341,
+     "n": 5459,
+     "test_won": 1572,
+     "test_n": 1599
+    }
+   }
+  },
+  "pp10 Over main-10": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 3524,
+     "n": 4940,
+     "test_won": 356,
+     "test_n": 495
+    },
+    "0.725": {
+     "won": 1289,
+     "n": 1749,
+     "test_won": 59,
+     "test_n": 87
+    },
+    "0.750": {
+     "won": 1,
+     "n": 1,
+     "test_won": 0,
+     "test_n": 0
+    }
+   }
+  },
+  "pp10 Under main+10": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 3029,
+     "n": 4223,
+     "test_won": 738,
+     "test_n": 1064
+    },
+    "0.725": {
+     "won": 3327,
+     "n": 4501,
+     "test_won": 240,
+     "test_n": 334
+    },
+    "0.750": {
+     "won": 747,
+     "n": 1016,
+     "test_won": 21,
+     "test_n": 40
+    }
+   }
+  },
+  "pp6 Over main-10": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 84,
+     "n": 124,
+     "test_won": 84,
+     "test_n": 124
+    },
+    "0.725": {
+     "won": 2057,
+     "n": 2703,
+     "test_won": 1168,
+     "test_n": 1526
+    },
+    "0.750": {
+     "won": 3929,
+     "n": 5181,
+     "test_won": 794,
+     "test_n": 1038
+    },
+    "0.775": {
+     "won": 2745,
+     "n": 3480,
+     "test_won": 173,
+     "test_n": 215
+    },
+    "0.800": {
+     "won": 151,
+     "n": 182,
+     "test_won": 0,
+     "test_n": 0
+    }
+   }
+  },
+  "pp6 Under main+10": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.725": {
+     "won": 204,
+     "n": 271,
+     "test_won": 204,
+     "test_n": 271
+    },
+    "0.750": {
+     "won": 2368,
+     "n": 3090,
+     "test_won": 1169,
+     "test_n": 1540
+    },
+    "0.775": {
+     "won": 4060,
+     "n": 5144,
+     "test_won": 699,
+     "test_n": 917
+    },
+    "0.800": {
+     "won": 2431,
+     "n": 3034,
+     "test_won": 134,
+     "test_n": 175
+    },
+    "0.825": {
+     "won": 104,
+     "n": 131,
+     "test_won": 0,
+     "test_n": 0
+    }
+   }
+  },
+  "pp6 Under main+5": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 9,
+     "n": 15,
+     "test_won": 0,
+     "test_n": 0
+    }
+   }
+  },
+  "pp8 Over main-10": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 2762,
+     "n": 3801,
+     "test_won": 942,
+     "test_n": 1275
+    },
+    "0.725": {
+     "won": 3407,
+     "n": 4628,
+     "test_won": 420,
+     "test_n": 583
+    },
+    "0.750": {
+     "won": 1717,
+     "n": 2241,
+     "test_won": 96,
+     "test_n": 129
+    },
+    "0.775": {
+     "won": 1,
+     "n": 1,
+     "test_won": 0,
+     "test_n": 0
+    }
+   }
+  },
+  "pp8 Under main+10": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 1026,
+     "n": 1408,
+     "test_won": 921,
+     "test_n": 1250
+    },
+    "0.725": {
+     "won": 2995,
+     "n": 4091,
+     "test_won": 795,
+     "test_n": 1143
+    },
+    "0.750": {
+     "won": 3288,
+     "n": 4291,
+     "test_won": 292,
+     "test_n": 376
+    },
+    "0.775": {
+     "won": 1390,
+     "n": 1795,
+     "test_won": 80,
+     "test_n": 107
+    }
+   }
+  },
+  "team run outs Under 0.5": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 674,
+     "n": 996,
+     "test_won": 172,
+     "test_n": 248
+    },
+    "0.725": {
+     "won": 385,
+     "n": 562,
+     "test_won": 199,
+     "test_n": 280
+    },
+    "0.750": {
+     "won": 114,
+     "n": 168,
+     "test_won": 94,
+     "test_n": 136
+    },
+    "0.775": {
+     "won": 26,
+     "n": 36,
+     "test_won": 26,
+     "test_n": 36
+    }
+   }
+  },
+  "total ducks Over 0.5": {
+   "T1_from": null,
+   "T2_from": null,
+   "bands": {
+    "0.700": {
+     "won": 384,
+     "n": 527,
+     "test_won": 80,
+     "test_n": 114
+    },
+    "0.725": {
+     "won": 634,
+     "n": 858,
+     "test_won": 82,
+     "test_n": 117
+    },
+    "0.750": {
+     "won": 628,
+     "n": 824,
+     "test_won": 103,
+     "test_n": 135
+    },
+    "0.775": {
+     "won": 546,
+     "n": 694,
+     "test_won": 198,
+     "test_n": 242
+    },
+    "0.800": {
+     "won": 737,
+     "n": 909,
+     "test_won": 297,
+     "test_n": 369
+    },
+    "0.825": {
+     "won": 570,
+     "n": 717,
+     "test_won": 145,
+     "test_n": 177
+    },
+    "0.850": {
+     "won": 264,
+     "n": 329,
+     "test_won": 153,
+     "test_n": 187
+    },
+    "0.875": {
+     "won": 103,
+     "n": 119,
+     "test_won": 103,
+     "test_n": 119
+    },
+    "0.900": {
+     "won": 3,
+     "n": 4,
+     "test_won": 3,
+     "test_n": 4
+    }
+   }
+  }
+ },
+ "comps": {
+  "1st dismissal caught @ ipl": [
+   73,
+   94
+  ],
+  "player 50 No @ bbl": [
+   6828,
+   7593
+  ],
+  "player 50 No @ bpl": [
+   5054,
+   5554
+  ],
+  "player 50 No @ cpl": [
+   4804,
+   5278
+  ],
+  "player 50 No @ ipl": [
+   11886,
+   13311
+  ],
+  "player 50 No @ psl": [
+   3709,
+   4149
+  ],
+  "player 50 No @ t20i": [
+   28615,
+   31158
+  ],
+  "pp6 Over main-10 @ bbl": [
+   23,
+   29
+  ],
+  "pp6 Over main-10 @ bpl": [
+   69,
+   83
+  ],
+  "pp6 Over main-10 @ cpl": [
+   19,
+   20
+  ],
+  "pp6 Over main-10 @ ipl": [
+   26,
+   31
+  ],
+  "pp6 Over main-10 @ psl": [
+   14,
+   19
+  ],
+  "pp6 Under main+10 @ bbl": [
+   764,
+   942
+  ],
+  "pp6 Under main+10 @ bpl": [
+   426,
+   538
+  ],
+  "pp6 Under main+10 @ cpl": [
+   118,
+   150
+  ],
+  "pp6 Under main+10 @ ipl": [
+   922,
+   1148
+  ],
+  "pp6 Under main+10 @ psl": [
+   148,
+   189
+  ],
+  "pp6 Under main+10 @ t20i": [
+   157,
+   198
+  ],
+  "total ducks Over 0.5 @ bpl": [
+   7,
+   11
+  ],
+  "total ducks Over 0.5 @ cpl": [
+   0,
+   1
+  ],
+  "total ducks Over 0.5 @ psl": [
+   44,
+   58
+  ],
+  "total ducks Over 0.5 @ t20i": [
+   1626,
+   2008
+  ]
+ }
+}

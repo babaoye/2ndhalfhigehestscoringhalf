@@ -1,14 +1,30 @@
 {
  "legs": [
   {
+   "eventId": "sr:match:74290224",
+   "marketId": "223",
+   "specifier": "hcp=-11.5",
+   "outcomeId": "1714",
+   "sport": "basketball",
+   "type": "basketball FT handicap home -",
+   "game": "Bahcesehir Koleji v KK Bosna Royal Sarajevo",
+   "pick": "FT handicap Home (-11.5)",
+   "tour": "International - Eurocup",
+   "est": 0.798,
+   "fair_sb": 0.75,
+   "price": 1.28,
+   "ko": "Tue 17:00",
+   "now": 1.28
+  },
+  {
    "eventId": "sr:match:72902616",
    "marketId": "223",
-   "specifier": "hcp=-3.5",
+   "specifier": "hcp=-2.5",
    "outcomeId": "1714",
    "sport": "basketball",
    "type": "basketball FT handicap home -",
    "game": "BC Lietkabelis Panevezys v Balkan Botevgrad",
-   "pick": "FT handicap Home (-3.5)",
+   "pick": "FT handicap Home (-2.5)",
    "tour": "International - Eurocup",
    "est": 0.798,
    "fair_sb": 0.747,
@@ -33,7 +49,5 @@
    "now": 1.28
   }
  ],
- "chance": 0.636804,
- "code": "ZJ876J",
- "odds": 1.65
+ "chance": 0.508169592
 }

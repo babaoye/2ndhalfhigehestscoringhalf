@@ -215,6 +215,9 @@ def outcome_market(sport, mid, desc, spec, P):
             return "sets under 4.5", P["sets under 4.5"]
         if mid in ("192", "193") and d == "Yes":
             m = f"{'home' if mid == '192' else 'away'} win a set"; return m, P[m]
+        if mid in ("850", "851", "852", "853") and d == "No":  # <team> to win exactly 1 / 2 set(s): No
+            m = f"{'home' if mid in ('850', '852') else 'away'} exactly {'1 set' if mid in ('850', '851') else '2 sets'} No"
+            return m, P.get(m)
         if mid == "188":
             x = re.match(r"(Home|Away) \(([+-]1\.5)\)$", d)
             if x:

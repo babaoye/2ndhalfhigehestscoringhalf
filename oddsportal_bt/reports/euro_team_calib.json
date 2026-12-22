@@ -1,0 +1,122 @@
+{
+ "assists|away|-4": {
+  "n_train": 130,
+  "train": 0.33076923076923076,
+  "n_test": 81,
+  "test": 0.30864197530864196
+ },
+ "assists|away|-2": {
+  "n_train": 211,
+  "train": 0.3696682464454976,
+  "n_test": 125,
+  "test": 0.48
+ },
+ "assists|away|0": {
+  "n_train": 189,
+  "train": 0.43386243386243384,
+  "n_test": 128,
+  "test": 0.4296875
+ },
+ "assists|away|2": {
+  "n_train": 146,
+  "train": 0.5684931506849316,
+  "n_test": 91,
+  "test": 0.45054945054945056
+ },
+ "assists|home|-4": {
+  "n_train": 146,
+  "train": 0.3698630136986301,
+  "n_test": 85,
+  "test": 0.4823529411764706
+ },
+ "assists|home|-2": {
+  "n_train": 184,
+  "train": 0.4945652173913043,
+  "n_test": 127,
+  "test": 0.44881889763779526
+ },
+ "assists|home|0": {
+  "n_train": 215,
+  "train": 0.6,
+  "n_test": 127,
+  "test": 0.4881889763779528
+ },
+ "assists|home|2": {
+  "n_train": 137,
+  "train": 0.6204379562043796,
+  "n_test": 83,
+  "test": 0.6144578313253012
+ },
+ "rebounds|away|-6": {
+  "n_train": 64,
+  "train": 0.375,
+  "n_test": 40,
+  "test": 0.3
+ },
+ "rebounds|away|-4": {
+  "n_train": 129,
+  "train": 0.35658914728682173,
+  "n_test": 79,
+  "test": 0.4430379746835443
+ },
+ "rebounds|away|-2": {
+  "n_train": 216,
+  "train": 0.5092592592592593,
+  "n_test": 88,
+  "test": 0.375
+ },
+ "rebounds|away|0": {
+  "n_train": 160,
+  "train": 0.46875,
+  "n_test": 99,
+  "test": 0.5454545454545454
+ },
+ "rebounds|away|2": {
+  "n_train": 140,
+  "train": 0.5428571428571428,
+  "n_test": 76,
+  "test": 0.5789473684210527
+ },
+ "rebounds|away|4": {
+  "n_train": 67,
+  "train": 0.47761194029850745,
+  "n_test": 45,
+  "test": 0.5111111111111111
+ },
+ "rebounds|home|-6": {
+  "n_train": 64,
+  "train": 0.5,
+  "n_test": 45,
+  "test": 0.4222222222222222
+ },
+ "rebounds|home|-4": {
+  "n_train": 139,
+  "train": 0.37410071942446044,
+  "n_test": 73,
+  "test": 0.3698630136986301
+ },
+ "rebounds|home|-2": {
+  "n_train": 158,
+  "train": 0.46835443037974683,
+  "n_test": 99,
+  "test": 0.45454545454545453
+ },
+ "rebounds|home|0": {
+  "n_train": 218,
+  "train": 0.46788990825688076,
+  "n_test": 88,
+  "test": 0.625
+ },
+ "rebounds|home|2": {
+  "n_train": 135,
+  "train": 0.5703703703703704,
+  "n_test": 80,
+  "test": 0.4875
+ },
+ "rebounds|home|4": {
+  "n_train": 62,
+  "train": 0.5483870967741935,
+  "n_test": 44,
+  "test": 0.6363636363636364
+ }
+}

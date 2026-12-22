@@ -1,0 +1,20 @@
+{
+ "legs": [
+  {
+   "eventId": "sr:match:74786640",
+   "marketId": "83",
+   "specifier": "",
+   "outcomeId": "3",
+   "sport": "basketball",
+   "type": "basketball 2H reg 1X2 fav",
+   "game": "Ningbo Rockets v Zhejiang Golden Bulls",
+   "pick": "2nd Half - 1X2: Away",
+   "tour": "China - CBA",
+   "est": 0.824,
+   "price": 1.24,
+   "ko": "Wed 12:35",
+   "now": 1.24
+  }
+ ],
+ "chance": 0.824
+}

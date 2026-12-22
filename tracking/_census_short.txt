@@ -1,0 +1,247 @@
+== American Football 10
+      920 Metchie PLAYER(incl. overtime)             cov0.12 sh1.0 | downloaded, not tested
+     1235 Player Touchdowns (incl. Overtime)         cov0.50 sh0.8 | downloaded, not tested
+       64 #st Half - Draw No Bet                     cov0.88 sh0.6 | downloaded, not tested
+      916 PLAYER(incl. overtime)                     cov0.50 sh0.5 | downloaded, not tested
+      920 PLAYER(incl. overtime)                     cov0.50 sh0.5 | downloaded, not tested
+       47 Half Time/Full Time                        cov0.88 sh0.4 | downloaded, not tested
+      219 Winner (incl. overtime)                    cov1.00 sh0.4 | downloaded, not tested
+        1 #X#                                        cov1.00 sh0.4 | downloaded, not tested
+       60 #st Half - #X#                             cov0.75 sh0.3 | downloaded, not tested
+       83 #nd Half - #X#                             cov0.88 sh0.3 | downloaded, not tested
+== Baseball 0
+== Basketball 29
+      225 Over/Under (incl. overtime) #              cov0.91 sh4.7 | totals + favourites FAILED out of sample
+      223 Handicap (incl. overtime) -#               cov0.58 sh2.1 | totals + favourites FAILED out of sample
+      223 Handicap (incl. overtime) #                cov0.53 sh1.5 | totals + favourites FAILED out of sample
+      756 #st quarter - HOME Over/Under              cov0.28 sh1.1 | totals + favourites FAILED out of sample
+      757 #st quarter - AWAY Over/Under              cov0.28 sh1.1 | totals + favourites FAILED out of sample
+       66 #st Half - Asian Handicap                  cov0.52 sh0.6 | totals + favourites FAILED out of sample
+       88 #nd Half - Asian Handicap                  cov0.52 sh0.6 | totals + favourites FAILED out of sample
+       68 #st Half - Over/Under                      cov0.73 sh0.6 | totals + favourites FAILED out of sample
+       11 Draw No Bet                                cov0.55 sh0.4 | totals + favourites FAILED out of sample
+       90 #nd Half - Over/Under                      cov0.47 sh0.4 | totals + favourites FAILED out of sample
+       48 Home Team to Win Both Halves               cov0.33 sh0.4 | totals + favourites FAILED out of sample
+      219 Winner (incl. overtime)                    cov0.97 sh0.4 | totals + favourites FAILED out of sample
+       86 #nd Half - Draw No Bet                     cov0.52 sh0.4 | totals + favourites FAILED out of sample
+       64 #st Half - Draw No Bet                     cov0.50 sh0.4 | totals + favourites FAILED out of sample
+        1 #X#                                        cov0.61 sh0.4 | totals + favourites FAILED out of sample
+       60 #st Half - #X#                             cov0.52 sh0.3 | totals + favourites FAILED out of sample
+       83 #nd Half - #X#                             cov0.52 sh0.3 | totals + favourites FAILED out of sample
+       49 Away Team to Win Both Halves               cov0.32 sh0.3 | totals + favourites FAILED out of sample
+      302 #st quarter - draw no bet                  cov0.51 sh0.3 | totals + favourites FAILED out of sample
+      302 #nd quarter - draw no bet                  cov0.51 sh0.3 | totals + favourites FAILED out of sample
+      302 #rd quarter - draw no bet                  cov0.51 sh0.3 | totals + favourites FAILED out of sample
+      290 Winning margin (incl. overtime)            cov0.13 sh0.3 | totals + favourites FAILED out of sample
+     1199 Any team to win all quarters               cov0.33 sh0.3 | totals + favourites FAILED out of sample
+     1203 Team to win all quarters                   cov0.33 sh0.2 | totals + favourites FAILED out of sample
+      235 #st quarter - #x#                          cov0.51 sh0.2 | totals + favourites FAILED out of sample
+      235 #nd quarter - #x#                          cov0.51 sh0.2 | totals + favourites FAILED out of sample
+      235 #rd quarter - #x#                          cov0.51 sh0.2 | totals + favourites FAILED out of sample
+       47 Half Time/Full Time                        cov0.81 sh0.2 | totals + favourites FAILED out of sample
+      302 #th quarter - draw no bet                  cov0.51 sh0.2 | totals + favourites FAILED out of sample
+== Boxing 2
+       18 Over/Under                                 cov0.25 sh1.0 | not tested: winner-type markets
+      911 Will the fight go the distance             cov0.25 sh1.0 | not tested: winner-type markets
+== Cricket 17
+      662 #st innings - PLAYER#                      cov0.74 sh6.1 | not tested
+      642 #st innings over # - AWAY dismissal        cov0.74 sh2.2 | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+
+     1229 #st innings overs # to # - HOME total      cov0.23 sh2.0 | not tested
+      641 #st innings over # - HOME dismissal        cov0.74 sh1.9 | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+
+     1230 #st innings overs # to # - AWAY total      cov0.23 sh1.9 | not tested
+     1131 Both teams to score #                      cov0.26 sh1.6 | TESTED pass + WIRED (cricket_picks); edge mainly IPL
+      700 #st innings - any player to score #        cov0.77 sh1.4 | ODI 1st-inns any 50 Yes: TESTED pass, not wired
+      669 #st innings - AWAY total run outs          cov0.55 sh0.6 | mostly single 50/50 lines: low Tier 1 potential
+      695 Total ducks                                cov0.42 sh0.5 | mostly single 50/50 lines: low Tier 1 potential
+      668 #st innings - HOME total run outs          cov0.55 sh0.5 | mostly single 50/50 lines: low Tier 1 potential
+      340 Winner (incl. super over)                  cov1.00 sh0.4 | mostly single 50/50 lines: low Tier 1 potential
+      701 Any player to score #                      cov0.77 sh0.4 | ODI 1st-inns any 50 Yes: TESTED pass, not wired
+      816 #st innings - HOME #st dismissal method (e cov0.81 sh0.3 | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+
+      356 #st innings over # - HOME total            cov0.74 sh0.2 | mostly single 50/50 lines: low Tier 1 potential
+      357 #st innings over # - AWAY total            cov0.74 sh0.2 | mostly single 50/50 lines: low Tier 1 potential
+      351 #st innings overs # to # - #x#             cov0.45 sh0.2 | not tested
+      817 #st innings - AWAY #st dismissal method (e cov0.81 sh0.2 | T20 per-over no dismissal: FAIL; ODI: pass but rarely offered at 1.20+
+== Darts 11
+      384 Total #s                                   cov1.00 sh3.8 | not tested
+      385 HOME total #s                              cov1.00 sh2.5 | not tested
+      386 AWAY total #s                              cov1.00 sh2.5 | not tested
+      372 #st set - total legs                       cov1.00 sh1.0 | not tested
+      314 Total sets                                 cov1.00 sh0.8 | not tested
+      371 #st set - leg handicap                     cov1.00 sh0.5 | not tested
+      391 set # leg # - any player to score a #      cov1.00 sh0.5 | not tested
+      188 Set handicap #                             cov0.75 sh0.3 | not tested
+      186 Winner                                     cov1.00 sh0.2 | not tested
+      381 Most #s                                    cov1.00 sh0.2 | not tested
+     1244 King of the Oche (Match Treble)            cov1.00 sh0.2 | not tested
+== ESport Dota 1
+      186 Winner                                     cov1.00 sh0.3 | not tested
+== Football 102
+      548 Multigoals                                 cov0.48 sh4.8 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   450004 Excluded Number of Goals                   cov0.81 sh3.3 | skip: too unlikely to reach 82%
+   450001 Goal Bounds                                cov0.81 sh3.3 | skip: too unlikely to reach 82%
+   450005 Excluded Number of Goals - Home            cov0.78 sh2.6 | skip: too unlikely to reach 82%
+   810002 Excluded Number of Goals - First Half      cov0.59 sh2.6 | skip: too unlikely to reach 82%
+   900300 Home Team Total Corners                    cov0.12 sh2.5 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+   900301 Away Team Total Corners                    cov0.12 sh2.5 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+       90 #nd Half - Over/Under                      cov0.59 sh2.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       18 Over/Under                                 cov0.94 sh2.2 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   450006 Excluded Number of Goals - Away            cov0.78 sh2.1 | skip: too unlikely to reach 82%
+   900302 #st Half Home Team Corners                 cov0.12 sh2.1 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+    60110 Double Chance - #UP                        cov0.52 sh1.9 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       68 #st Half - Over/Under                      cov0.59 sh1.9 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       85 #nd Half - Double Chance                   cov0.61 sh1.8 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   900303 #st Half Away Team Corners                 cov0.12 sh1.8 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+       10 Double Chance                              cov0.87 sh1.7 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      547 Double Chance & Over/Under #               cov0.48 sh1.7 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   810001 Goal Bounds - #st Half                     cov0.59 sh1.6 | skip: too unlikely to reach 82%
+      166 Corners - Over/Under                       cov0.11 sh1.6 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+       63 #st Half - Double Chance                   cov0.61 sh1.5 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60180 Over/Under - Early Goals                   cov0.52 sh1.5 | different from the tested market: NOT wired
+   450002 Goal Bounds - Home                         cov0.78 sh1.5 | skip: too unlikely to reach 82%
+       66 #st Half - Asian Handicap                  cov0.59 sh1.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   450003 Goal Bounds - Away                         cov0.78 sh1.4 | skip: too unlikely to reach 82%
+      177 #st Half Corners - Over/Under              cov0.11 sh1.3 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+       16 Asian Handicap #                           cov0.56 sh1.2 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       88 #nd Half - Asian Handicap                  cov0.59 sh1.1 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       16 Asian Handicap -#                          cov0.68 sh1.1 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       14 Handicap #:#                               cov0.80 sh1.0 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       19 HOME Over/Under                            cov0.74 sh1.0 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      553 #nd Half - Multigoals                      cov0.47 sh1.0 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       65 #st Half - Handicap                        cov0.59 sh1.0 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       20 AWAY Over/Under                            cov0.74 sh1.0 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   900987 Penalty Awarded                            cov0.14 sh1.0 | not tested
+       87 #nd Half - Handicap #:#                    cov0.59 sh0.9 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      552 #st Half - Multigoals                      cov0.47 sh0.9 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      856 Draw or Over #                             cov0.48 sh0.9 | not tested
+      549 Home Multigoals                            cov0.48 sh0.9 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       95 #nd Half - GG/NG                           cov0.61 sh0.9 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       75 #st Half - GG/NG                           cov0.61 sh0.8 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60020 Any Team To Score # or More Goals in a Row cov0.51 sh0.8 | not tested
+      550 Away Multigoals                            cov0.48 sh0.7 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       91 #nd Half - HOME Over/Under                 cov0.53 sh0.7 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      176 #st Half - Corner Handicap                 cov0.10 sh0.7 | FT corners O/U: TESTED + WIRED; most corners home: TESTED + WIRED; 1H 
+   900037 #st Half Away Team to Win to Nil           cov0.60 sh0.7 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60302 Any Team to lead by # Goals at any time    cov0.51 sh0.7 | skip: too unlikely to reach 82%
+      854 Home Team or Over #                        cov0.48 sh0.7 | not tested
+   900036 #st Half Home Team to Win to Nil           cov0.60 sh0.7 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       32 Away Team Clean Sheet                      cov0.80 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      862 Away Team or GG                            cov0.48 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       56 Home Team to Score In Both Halves          cov0.61 sh0.6 | No side: TESTED + WIRED (gap_picks); Yes side: not tested
+      858 Away or Over #                             cov0.48 sh0.6 | not tested
+      860 Home Team or GG                            cov0.48 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      540 Double Chance & #st Half GG/NG             cov0.47 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       58 Both Halves Over #                         cov0.61 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60012 Away Team To Score # or More Goals in a Ro cov0.51 sh0.6 | not tested
+       57 Away Team to Score In Both Halves          cov0.61 sh0.6 | No side: TESTED + WIRED (gap_picks); Yes side: not tested
+   900038 #nd Half Home Team to Win to Nil           cov0.60 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       31 Home Team Clean Sheet                      cov0.80 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      855 Home Team or Under #                       cov0.48 sh0.6 | not tested
+   900052 #nd Half Away Team to Win to Nil           cov0.50 sh0.6 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       33 Home Team to Win to Nil                    cov0.48 sh0.5 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   900031 Half-time Away Team Total Goals Odd or Eve cov0.60 sh0.5 | not tested
+    60304 Home Team to lead by # Goals at any time   cov0.51 sh0.5 | skip: too unlikely to reach 82%
+       59 Both Halves Under #                        cov0.61 sh0.5 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      863 Home Team or Any Clean Sheet               cov0.48 sh0.5 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      859 Away or Under #                            cov0.48 sh0.5 | not tested
+    60307 Away Team to lead by # Goals at any time   cov0.51 sh0.5 | skip: too unlikely to reach 82%
+       69 #st half - HOME Over/Under                 cov0.53 sh0.5 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      542 #st Half - Double Chance & GG/NG           cov0.47 sh0.5 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       92 #nd Half - AWAY Over/Under                 cov0.53 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60011 Home Team To Score # or More Goals in a Ro cov0.51 sh0.4 | not tested
+    60200 #X# - #UP                                  cov0.51 sh0.4 | not tested
+      864 Draw or Any Clean Sheet                    cov0.48 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       70 #st half - AWAY Over/Under                 cov0.53 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       11 Draw No Bet                                cov0.87 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   900041 No Draw Both Teams To Score Yes/No         cov0.51 sh0.4 | not tested
+       34 Away Team to Win to Nil                    cov0.48 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       51 Away Team to Win Either Half               cov0.47 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       50 Home Team to Win Either Half               cov0.47 sh0.4 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       13 Away No Bet                                cov0.49 sh0.3 | not tested
+   900030 #nd Half Away Team Total Goals Odd or Even cov0.60 sh0.3 | not tested
+    60000 GG/NG #+                                   cov0.80 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       64 #st Half - Draw No Bet                     cov0.61 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60303 Home Team to lead by # Goal at any time    cov0.51 sh0.3 | skip: too unlikely to reach 82%
+    60021 Home Team To Score # or More Goals in a Ro cov0.51 sh0.3 | not tested
+      541 Double Chance & #nd Half GG/NG             cov0.47 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   900984 Goal in Both Halves                        cov0.15 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+   900032 Half-time Home Team Total Goals Odd or Eve cov0.60 sh0.3 | not tested
+       76 #st Half - Home Team Clean Sheet           cov0.61 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       86 #nd Half - Draw No Bet                     cov0.61 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       97 #nd Half - Away Team Clean Sheet           cov0.61 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+      865 Away Team or Any Clean Sheet               cov0.48 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60306 Away Team to lead by # Goal at any time    cov0.51 sh0.3 | skip: too unlikely to reach 82%
+      861 Draw or GG                                 cov0.48 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+       48 Home Team to Win Both Halves               cov0.47 sh0.3 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+     1179 #st Half Result or Match Result            cov0.47 sh0.3 | not tested
+       55 #st/#nd Half GG/NG                         cov0.47 sh0.2 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60010 Any Team To Score # or More Goals in a Row cov0.51 sh0.2 | not tested
+       77 #st Half - Away Team Clean Sheet           cov0.61 sh0.2 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+    60305 Home Team to lead by # Goals at any time   cov0.51 sh0.2 | skip: too unlikely to reach 82%
+       96 #nd Half - Home Team Clean Sheet           cov0.61 sh0.2 | DC, AH +1.5, win either half, win to nil No, score both halves No, 2H 
+== Futsal 0
+== Handball 3
+       10 Double Chance                              cov0.82 sh0.7 | form model honest, but SportyBet offers single 50/50 lines: NOT wired
+       60 #st Half - #X#                             cov0.73 sh0.3 | form model honest, but SportyBet offers single 50/50 lines: NOT wired
+        1 #X#                                        cov0.94 sh0.3 | form model honest, but SportyBet offers single 50/50 lines: NOT wired
+== Ice Hockey 10
+       19 HOME Over/Under                            cov0.77 sh1.6 | team/match totals: TESTED + WIRED (hk_tier)
+       10 Double Chance                              cov0.80 sh1.5 | GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no
+       20 AWAY Over/Under                            cov0.78 sh1.4 | team/match totals: TESTED + WIRED (hk_tier)
+      410 Handicap (incl. overtime and penalties)    cov0.92 sh0.7 | GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no
+       18 Over/Under                                 cov0.94 sh0.6 | team/match totals: TESTED + WIRED (hk_tier)
+      412 Total (incl. overtime and penalties)       cov0.92 sh0.4 | team/match totals: TESTED + WIRED (hk_tier)
+      406 Winner (incl. overtime and penalties)      cov0.91 sh0.4 | GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no
+       14 Handicap #:#                               cov0.94 sh0.3 | GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no
+       16 Asian Handicap #                           cov0.50 sh0.3 | GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no
+       29 GG/NG                                      cov0.27 sh0.3 | GG, AH home +1.5 (85%+), DC 1X: TESTED pass, not wired; favourites: no
+== MMA 1
+      186 Winner                                     cov1.00 sh0.3 | not tested: winner-type markets
+== Rugby 13
+       14 Handicap #:#                               cov0.94 sh2.3 | form-only test to do: NOT wired
+       16 Asian Handicap -#                          cov0.78 sh2.2 | form-only test to do: NOT wired
+       66 #st Half - Asian Handicap                  cov0.67 sh2.0 | form-only test to do: NOT wired
+       16 Asian Handicap #                           cov0.50 sh1.3 | form-only test to do: NOT wired
+       18 Over/Under                                 cov0.28 sh1.0 | form-only test to do: NOT wired
+       10 Double Chance                              cov0.94 sh0.5 | form-only test to do: NOT wired
+       11 Draw No Bet                                cov0.94 sh0.5 | form-only test to do: NOT wired
+      406 Winner (incl. overtime and penalties)      cov0.94 sh0.5 | form-only test to do: NOT wired
+        1 #X#                                        cov1.00 sh0.4 | form-only test to do: NOT wired
+       60 #st Half - #X#                             cov0.94 sh0.4 | form-only test to do: NOT wired
+       64 #st Half - Draw No Bet                     cov0.67 sh0.3 | form-only test to do: NOT wired
+       47 Half Time/Full Time                        cov0.67 sh0.3 | form-only test to do: NOT wired
+      563 Race to # points                           cov0.56 sh0.3 | form-only test to do: NOT wired
+== Snooker 1
+      186 Winner                                     cov1.00 sh1.0 | not tested
+== Table Tennis 4
+      247 #st game - total points                    cov0.56 sh2.0 | not tested: mostly winner/handicap/totals
+   900111 Extra points - #st game                    cov0.56 sh1.0 | not tested: mostly winner/handicap/totals
+      246 #st game - point handicap                  cov0.33 sh1.0 | not tested: mostly winner/handicap/totals
+      186 Winner                                     cov1.00 sh0.3 | not tested: mostly winner/handicap/totals
+== Tennis 11
+      204 #st set - total games                      cov0.14 sh2.0 | player games Over: TESTED + WIRED; 1st set Over 7.5: TESTED pass, not 
+      188 Set handicap #                             cov0.15 sh0.8 | fav to win a set, fav wins 1st set: TESTED pass, not wired; dog to win
+      192 HOME to win a set                          cov0.15 sh0.8 | fav to win a set, fav wins 1st set: TESTED pass, not wired; dog to win
+      189 Total games #                              cov0.14 sh0.8 | player games Over: TESTED + WIRED; 1st set Over 7.5: TESTED pass, not 
+      190 HOME total games                           cov0.14 sh0.8 | player games Over: TESTED + WIRED; 1st set Over 7.5: TESTED pass, not 
+      191 AWAY total games                           cov0.14 sh0.6 | player games Over: TESTED + WIRED; 1st set Over 7.5: TESTED pass, not 
+      186 Winner                                     cov1.00 sh0.4 | favourites: small edge, loses at SportyBet prices
+      202 #st set - winner                           cov1.00 sh0.4 | fav to win a set, fav wins 1st set: TESTED pass, not wired; dog to win
+      188 Set handicap -#                            cov0.15 sh0.3 | fav to win a set, fav wins 1st set: TESTED pass, not wired; dog to win
+      193 AWAY to win a set                          cov0.15 sh0.3 | fav to win a set, fav wins 1st set: TESTED pass, not wired; dog to win
+      199 Correct Score                              cov1.00 sh0.2 | not tested
+== Volleyball 15
+      314 Total sets                                 cov0.58 sh1.4 | odds-based tests untrusted (in-play closing prices); form-only test to
+      526 Will there be a #th set                    cov0.18 sh0.8 | odds-based tests untrusted (in-play closing prices); form-only test to
+      525 Will there be a #th set                    cov0.18 sh0.7 | odds-based tests untrusted (in-play closing prices); form-only test to
+      851 AWAY to win exactly # set                  cov0.18 sh0.6 | odds-based tests untrusted (in-play closing prices); form-only test to
+      850 HOME to win exactly # set                  cov0.21 sh0.5 | odds-based tests untrusted (in-play closing prices); form-only test to
+      202 #th set - winner                           cov0.21 sh0.5 | odds-based tests untrusted (in-play closing prices); form-only test to
+      186 Winner                                     cov1.00 sh0.5 | odds-based tests untrusted (in-play closing prices); form-only test to
+      202 #st set - winner                           cov0.76 sh0.4 | odds-based tests untrusted (in-play closing prices); form-only test to
+      202 #nd set - winner                           cov0.21 sh0.4 | odds-based tests untrusted (in-play closing prices); form-only test to
+      853 AWAY to win exactly # sets                 cov0.18 sh0.4 | odds-based tests untrusted (in-play closing prices); form-only test to
+      202 #rd set - winner                           cov0.21 sh0.4 | odds-based tests untrusted (in-play closing prices); form-only test to
+      201 Double result (#st set/match)              cov0.75 sh0.3 | odds-based tests untrusted (in-play closing prices); form-only test to
+      852 HOME to win exactly # sets                 cov0.21 sh0.3 | odds-based tests untrusted (in-play closing prices); form-only test to
+      193 AWAY to win a set                          cov0.54 sh0.3 | odds-based tests untrusted (in-play closing prices); form-only test to
+      192 HOME to win a set                          cov0.59 sh0.3 | odds-based tests untrusted (in-play closing prices); form-only test to

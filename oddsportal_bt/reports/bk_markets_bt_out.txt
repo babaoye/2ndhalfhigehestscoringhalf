@@ -1,0 +1,450 @@
+result markets: 54559 games with moneyline; total markets: 14333 games with a main total
+
+== 1H 1X2 fav
+    pf 0.875: TRAIN 82.9% (1372)  TEST 84.3% (1100)  <- TIER 1 level
+    pf 0.900: TRAIN 86.0% (1468)  TEST 89.5% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 88.8% (572)  TEST 92.4% (634)  <- TIER 1 level
+
+== 1H DNB fav
+    pf 0.825: TRAIN 79.0% (1303)  TEST 79.7% (1039)
+    pf 0.850: TRAIN 80.2% (1340)  TEST 83.1% (987)
+    pf 0.875: TRAIN 84.9% (1340)  TEST 86.6% (1071)  <- TIER 1 level
+    pf 0.900: TRAIN 88.2% (1432)  TEST 91.5% (1018)  <- TIER 1 level
+    pf 0.925: TRAIN 90.9% (559)  TEST 93.6% (626)  <- TIER 1 level
+
+== 2H incl OT 1X2 fav
+    pf 0.900: TRAIN 82.4% (1468)  TEST 82.9% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 87.4% (572)  TEST 89.3% (634)  <- TIER 1 level
+
+== 2H incl OT DNB fav
+    pf 0.875: TRAIN 78.0% (1325)  TEST 80.3% (1071)
+    pf 0.900: TRAIN 84.1% (1438)  TEST 84.8% (1017)  <- TIER 1 level
+    pf 0.925: TRAIN 89.8% (557)  TEST 90.3% (627)  <- TIER 1 level
+
+== 2H reg 1X2 fav
+    pf 0.900: TRAIN 82.4% (1468)  TEST 82.9% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 87.4% (572)  TEST 89.3% (634)  <- TIER 1 level
+
+== 2H reg DNB fav
+    pf 0.875: TRAIN 78.0% (1325)  TEST 80.3% (1071)
+    pf 0.900: TRAIN 84.1% (1438)  TEST 84.8% (1017)  <- TIER 1 level
+    pf 0.925: TRAIN 89.8% (557)  TEST 90.3% (627)  <- TIER 1 level
+
+== FT reg 1X2 fav
+    pf 0.750: TRAIN 78.2% (1714)  TEST 79.1% (1220)
+    pf 0.775: TRAIN 83.3% (1468)  TEST 81.2% (976)
+    pf 0.800: TRAIN 84.4% (1323)  TEST 82.9% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 87.7% (1347)  TEST 88.4% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 88.3% (1393)  TEST 89.2% (1022)  <- TIER 1 level
+    pf 0.875: TRAIN 92.3% (1372)  TEST 93.9% (1100)  <- TIER 1 level
+    pf 0.900: TRAIN 95.0% (1468)  TEST 96.9% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 97.0% (572)  TEST 98.9% (634)  <- TIER 1 level
+
+== FT reg DNB fav
+    pf 0.750: TRAIN 78.2% (1714)  TEST 79.1% (1220)
+    pf 0.775: TRAIN 83.4% (1467)  TEST 81.2% (976)
+    pf 0.800: TRAIN 84.4% (1323)  TEST 82.9% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 87.7% (1347)  TEST 88.4% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 88.3% (1393)  TEST 89.2% (1022)  <- TIER 1 level
+    pf 0.875: TRAIN 92.3% (1372)  TEST 93.9% (1100)  <- TIER 1 level
+    pf 0.900: TRAIN 95.0% (1468)  TEST 96.9% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 97.0% (572)  TEST 98.9% (634)  <- TIER 1 level
+
+== HT/FT fav/fav
+    pf 0.875: TRAIN 80.0% (1372)  TEST 81.9% (1100)
+    pf 0.900: TRAIN 84.5% (1468)  TEST 88.5% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 87.6% (572)  TEST 92.4% (634)  <- TIER 1 level
+
+== Q1 +0.5 fav
+    pf 0.900: TRAIN 81.0% (1468)  TEST 81.9% (1040)
+    pf 0.925: TRAIN 82.0% (572)  TEST 89.3% (634)
+
+== Q1 DNB fav
+    pf 0.900: TRAIN 80.3% (1415)  TEST 80.8% (981)
+    pf 0.925: TRAIN 81.3% (551)  TEST 87.3% (534)
+
+== Q2 +0.5 fav
+    pf 0.900: TRAIN 80.0% (1468)  TEST 84.8% (1040)
+    pf 0.925: TRAIN 83.6% (572)  TEST 88.8% (634)  <- TIER 1 level
+
+== Q2 1X2 fav
+    pf 0.925: TRAIN 79.7% (572)  TEST 84.9% (634)
+
+== Q2 DNB fav
+    pf 0.900: TRAIN 78.8% (1390)  TEST 84.3% (1007)
+    pf 0.925: TRAIN 82.9% (550)  TEST 88.3% (609)  <- TIER 1 level
+
+== Q3 +0.5 fav
+    pf 0.900: TRAIN 79.9% (1468)  TEST 80.5% (1040)
+    pf 0.925: TRAIN 85.5% (572)  TEST 89.0% (634)  <- TIER 1 level
+
+== Q3 DNB fav
+    pf 0.900: TRAIN 79.0% (1403)  TEST 78.9% (964)
+    pf 0.925: TRAIN 84.8% (547)  TEST 87.0% (537)  <- TIER 1 level
+
+== any team all quarters No
+    pf 0.500: TRAIN 94.1% (1741)  TEST 93.3% (1292)  <- TIER 1 level
+    pf 0.525: TRAIN 92.4% (2242)  TEST 92.5% (1530)  <- TIER 1 level
+    pf 0.550: TRAIN 92.8% (2159)  TEST 93.3% (1503)  <- TIER 1 level
+    pf 0.575: TRAIN 93.0% (2076)  TEST 93.2% (1525)  <- TIER 1 level
+    pf 0.600: TRAIN 92.6% (2103)  TEST 91.4% (1455)  <- TIER 1 level
+    pf 0.625: TRAIN 91.9% (2331)  TEST 91.5% (1454)  <- TIER 1 level
+    pf 0.650: TRAIN 91.8% (2269)  TEST 90.4% (1417)  <- TIER 1 level
+    pf 0.675: TRAIN 91.3% (2251)  TEST 89.9% (1502)  <- TIER 1 level
+    pf 0.700: TRAIN 90.2% (2186)  TEST 89.2% (1445)  <- TIER 1 level
+    pf 0.725: TRAIN 90.1% (1946)  TEST 88.4% (1294)  <- TIER 1 level
+    pf 0.750: TRAIN 88.2% (1714)  TEST 87.7% (1220)  <- TIER 1 level
+    pf 0.775: TRAIN 89.1% (1468)  TEST 89.3% (976)  <- TIER 1 level
+    pf 0.800: TRAIN 85.8% (1323)  TEST 85.9% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 83.3% (1347)  TEST 83.5% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 81.6% (1393)  TEST 83.2% (1022)
+
+== dog win all quarters No
+    pf 0.500: TRAIN 96.8% (1741)  TEST 96.4% (1292)  <- TIER 1 level
+    pf 0.525: TRAIN 96.6% (2242)  TEST 97.1% (1530)  <- TIER 1 level
+    pf 0.550: TRAIN 97.3% (2159)  TEST 97.6% (1503)  <- TIER 1 level
+    pf 0.575: TRAIN 97.4% (2076)  TEST 97.9% (1525)  <- TIER 1 level
+    pf 0.600: TRAIN 97.9% (2103)  TEST 97.3% (1455)  <- TIER 1 level
+    pf 0.625: TRAIN 98.1% (2331)  TEST 98.0% (1454)  <- TIER 1 level
+    pf 0.650: TRAIN 98.7% (2269)  TEST 98.1% (1417)  <- TIER 1 level
+    pf 0.675: TRAIN 98.3% (2251)  TEST 97.8% (1502)  <- TIER 1 level
+    pf 0.700: TRAIN 98.9% (2186)  TEST 98.7% (1445)  <- TIER 1 level
+    pf 0.725: TRAIN 98.9% (1946)  TEST 99.3% (1294)  <- TIER 1 level
+    pf 0.750: TRAIN 99.2% (1714)  TEST 99.1% (1220)  <- TIER 1 level
+    pf 0.775: TRAIN 99.5% (1468)  TEST 99.2% (976)  <- TIER 1 level
+    pf 0.800: TRAIN 99.0% (1323)  TEST 99.6% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 99.7% (1347)  TEST 99.4% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 99.8% (1393)  TEST 99.8% (1022)  <- TIER 1 level
+    pf 0.875: TRAIN 99.6% (1372)  TEST 100.0% (1100)  <- TIER 1 level
+    pf 0.900: TRAIN 99.9% (1468)  TEST 100.0% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 100.0% (572)  TEST 99.8% (634)  <- TIER 1 level
+
+== dog win both halves No (incl OT)
+    pf 0.500: TRAIN 79.8% (1741)  TEST 79.3% (1292)
+    pf 0.525: TRAIN 80.4% (2242)  TEST 80.5% (1530)
+    pf 0.550: TRAIN 83.0% (2159)  TEST 82.7% (1503)  <- TIER 1 level
+    pf 0.575: TRAIN 84.2% (2076)  TEST 81.8% (1525)
+    pf 0.600: TRAIN 85.9% (2103)  TEST 84.4% (1455)  <- TIER 1 level
+    pf 0.625: TRAIN 86.5% (2331)  TEST 85.1% (1454)  <- TIER 1 level
+    pf 0.650: TRAIN 88.6% (2269)  TEST 86.5% (1417)  <- TIER 1 level
+    pf 0.675: TRAIN 88.4% (2251)  TEST 89.1% (1502)  <- TIER 1 level
+    pf 0.700: TRAIN 90.2% (2186)  TEST 89.5% (1445)  <- TIER 1 level
+    pf 0.725: TRAIN 91.6% (1946)  TEST 92.9% (1294)  <- TIER 1 level
+    pf 0.750: TRAIN 92.6% (1714)  TEST 92.9% (1220)  <- TIER 1 level
+    pf 0.775: TRAIN 94.0% (1468)  TEST 93.0% (976)  <- TIER 1 level
+    pf 0.800: TRAIN 94.4% (1323)  TEST 95.0% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 96.7% (1347)  TEST 96.4% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 96.6% (1393)  TEST 96.9% (1022)  <- TIER 1 level
+    pf 0.875: TRAIN 97.4% (1372)  TEST 98.4% (1100)  <- TIER 1 level
+    pf 0.900: TRAIN 98.5% (1468)  TEST 99.1% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 99.7% (572)  TEST 99.5% (634)  <- TIER 1 level
+
+== dog win both halves No (reg)
+    pf 0.500: TRAIN 79.8% (1741)  TEST 79.3% (1292)
+    pf 0.525: TRAIN 80.4% (2242)  TEST 80.5% (1530)
+    pf 0.550: TRAIN 83.0% (2159)  TEST 82.7% (1503)  <- TIER 1 level
+    pf 0.575: TRAIN 84.2% (2076)  TEST 81.8% (1525)
+    pf 0.600: TRAIN 85.9% (2103)  TEST 84.4% (1455)  <- TIER 1 level
+    pf 0.625: TRAIN 86.5% (2331)  TEST 85.1% (1454)  <- TIER 1 level
+    pf 0.650: TRAIN 88.6% (2269)  TEST 86.5% (1417)  <- TIER 1 level
+    pf 0.675: TRAIN 88.4% (2251)  TEST 89.1% (1502)  <- TIER 1 level
+    pf 0.700: TRAIN 90.2% (2186)  TEST 89.5% (1445)  <- TIER 1 level
+    pf 0.725: TRAIN 91.6% (1946)  TEST 92.9% (1294)  <- TIER 1 level
+    pf 0.750: TRAIN 92.6% (1714)  TEST 92.9% (1220)  <- TIER 1 level
+    pf 0.775: TRAIN 94.0% (1468)  TEST 93.0% (976)  <- TIER 1 level
+    pf 0.800: TRAIN 94.4% (1323)  TEST 95.0% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 96.7% (1347)  TEST 96.4% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 96.6% (1393)  TEST 96.9% (1022)  <- TIER 1 level
+    pf 0.875: TRAIN 97.4% (1372)  TEST 98.4% (1100)  <- TIER 1 level
+    pf 0.900: TRAIN 98.5% (1468)  TEST 99.1% (1040)  <- TIER 1 level
+    pf 0.925: TRAIN 99.7% (572)  TEST 99.5% (634)  <- TIER 1 level
+
+== fav win all quarters No
+    pf 0.500: TRAIN 97.2% (1741)  TEST 96.9% (1292)  <- TIER 1 level
+    pf 0.525: TRAIN 95.8% (2242)  TEST 95.5% (1530)  <- TIER 1 level
+    pf 0.550: TRAIN 95.5% (2159)  TEST 95.7% (1503)  <- TIER 1 level
+    pf 0.575: TRAIN 95.5% (2076)  TEST 95.3% (1525)  <- TIER 1 level
+    pf 0.600: TRAIN 94.7% (2103)  TEST 94.1% (1455)  <- TIER 1 level
+    pf 0.625: TRAIN 93.8% (2331)  TEST 93.5% (1454)  <- TIER 1 level
+    pf 0.650: TRAIN 93.1% (2269)  TEST 92.3% (1417)  <- TIER 1 level
+    pf 0.675: TRAIN 93.0% (2251)  TEST 92.1% (1502)  <- TIER 1 level
+    pf 0.700: TRAIN 91.3% (2186)  TEST 90.5% (1445)  <- TIER 1 level
+    pf 0.725: TRAIN 91.2% (1946)  TEST 89.1% (1294)  <- TIER 1 level
+    pf 0.750: TRAIN 89.0% (1714)  TEST 88.6% (1220)  <- TIER 1 level
+    pf 0.775: TRAIN 89.6% (1468)  TEST 90.2% (976)  <- TIER 1 level
+    pf 0.800: TRAIN 86.8% (1323)  TEST 86.3% (998)  <- TIER 1 level
+    pf 0.825: TRAIN 83.6% (1347)  TEST 84.1% (1074)  <- TIER 1 level
+    pf 0.850: TRAIN 81.8% (1393)  TEST 83.4% (1022)
+
+== 2H total incl OT Over
+    r  0.70: TRAIN 99.0% (8870)  TEST 98.9% (5463)  <- TIER 1 level
+    r  0.72: TRAIN 98.4% (8870)  TEST 98.5% (5463)  <- TIER 1 level
+    r  0.74: TRAIN 97.7% (8870)  TEST 97.7% (5463)  <- TIER 1 level
+    r  0.76: TRAIN 96.8% (8870)  TEST 96.9% (5463)  <- TIER 1 level
+    r  0.78: TRAIN 95.5% (8870)  TEST 95.3% (5463)  <- TIER 1 level
+    r  0.80: TRAIN 93.9% (8870)  TEST 93.2% (5463)  <- TIER 1 level
+    r  0.82: TRAIN 91.3% (8870)  TEST 90.9% (5463)  <- TIER 1 level
+    r  0.84: TRAIN 88.5% (8870)  TEST 88.0% (5463)  <- TIER 1 level
+    r  0.86: TRAIN 85.0% (8870)  TEST 84.1% (5463)  <- TIER 1 level
+    r  0.88: TRAIN 80.7% (8870)  TEST 80.3% (5463)
+
+== 2H total incl OT Under
+    r  1.10: TRAIN 81.5% (8870)  TEST 81.5% (5463)
+    r  1.12: TRAIN 85.4% (8870)  TEST 85.7% (5463)  <- TIER 1 level
+    r  1.14: TRAIN 88.9% (8870)  TEST 89.0% (5463)  <- TIER 1 level
+    r  1.16: TRAIN 91.5% (8870)  TEST 91.6% (5463)  <- TIER 1 level
+    r  1.18: TRAIN 93.6% (8870)  TEST 93.4% (5463)  <- TIER 1 level
+    r  1.20: TRAIN 95.2% (8870)  TEST 95.2% (5463)  <- TIER 1 level
+    r  1.22: TRAIN 96.5% (8870)  TEST 96.4% (5463)  <- TIER 1 level
+    r  1.24: TRAIN 97.3% (8870)  TEST 97.5% (5463)  <- TIER 1 level
+    r  1.26: TRAIN 98.2% (8870)  TEST 98.2% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 98.6% (8870)  TEST 98.6% (5463)  <- TIER 1 level
+    r  1.30: TRAIN 99.1% (8870)  TEST 98.8% (5463)  <- TIER 1 level
+
+== 2H total reg Over
+    r  0.70: TRAIN 99.0% (8870)  TEST 98.9% (5463)  <- TIER 1 level
+    r  0.72: TRAIN 98.4% (8870)  TEST 98.5% (5463)  <- TIER 1 level
+    r  0.74: TRAIN 97.7% (8870)  TEST 97.7% (5463)  <- TIER 1 level
+    r  0.76: TRAIN 96.8% (8870)  TEST 96.9% (5463)  <- TIER 1 level
+    r  0.78: TRAIN 95.5% (8870)  TEST 95.3% (5463)  <- TIER 1 level
+    r  0.80: TRAIN 93.9% (8870)  TEST 93.2% (5463)  <- TIER 1 level
+    r  0.82: TRAIN 91.3% (8870)  TEST 90.9% (5463)  <- TIER 1 level
+    r  0.84: TRAIN 88.5% (8870)  TEST 88.0% (5463)  <- TIER 1 level
+    r  0.86: TRAIN 85.0% (8870)  TEST 84.1% (5463)  <- TIER 1 level
+    r  0.88: TRAIN 80.7% (8870)  TEST 80.3% (5463)
+
+== 2H total reg Under
+    r  1.10: TRAIN 81.5% (8870)  TEST 81.5% (5463)
+    r  1.12: TRAIN 85.4% (8870)  TEST 85.7% (5463)  <- TIER 1 level
+    r  1.14: TRAIN 88.9% (8870)  TEST 89.0% (5463)  <- TIER 1 level
+    r  1.16: TRAIN 91.5% (8870)  TEST 91.6% (5463)  <- TIER 1 level
+    r  1.18: TRAIN 93.6% (8870)  TEST 93.4% (5463)  <- TIER 1 level
+    r  1.20: TRAIN 95.2% (8870)  TEST 95.2% (5463)  <- TIER 1 level
+    r  1.22: TRAIN 96.5% (8870)  TEST 96.4% (5463)  <- TIER 1 level
+    r  1.24: TRAIN 97.3% (8870)  TEST 97.5% (5463)  <- TIER 1 level
+    r  1.26: TRAIN 98.2% (8870)  TEST 98.2% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 98.6% (8870)  TEST 98.6% (5463)  <- TIER 1 level
+    r  1.30: TRAIN 99.1% (8870)  TEST 98.8% (5463)  <- TIER 1 level
+
+== Q1 total Over
+    r  0.70: TRAIN 96.8% (7915)  TEST 92.4% (4842)  <- TIER 1 level
+    r  0.72: TRAIN 95.8% (8685)  TEST 91.0% (5438)  <- TIER 1 level
+    r  0.74: TRAIN 94.3% (8796)  TEST 89.7% (5434)  <- TIER 1 level
+    r  0.76: TRAIN 92.7% (9115)  TEST 88.0% (5585)  <- TIER 1 level
+    r  0.78: TRAIN 90.9% (8636)  TEST 86.4% (5332)  <- TIER 1 level
+    r  0.80: TRAIN 88.4% (9025)  TEST 84.3% (5581)  <- TIER 1 level
+    r  0.82: TRAIN 86.0% (8763)  TEST 81.8% (5338)
+    r  0.84: TRAIN 83.2% (9080)  TEST 78.7% (5601)
+
+== Q1 total Under
+    r  1.14: TRAIN 81.6% (9203)  TEST 82.3% (5541)
+    r  1.16: TRAIN 84.4% (8700)  TEST 85.8% (5402)  <- TIER 1 level
+    r  1.18: TRAIN 86.8% (8739)  TEST 88.2% (5424)  <- TIER 1 level
+    r  1.20: TRAIN 89.2% (8939)  TEST 90.9% (5476)  <- TIER 1 level
+    r  1.22: TRAIN 90.9% (9013)  TEST 92.1% (5464)  <- TIER 1 level
+    r  1.24: TRAIN 92.6% (8845)  TEST 93.7% (5496)  <- TIER 1 level
+    r  1.26: TRAIN 94.1% (8796)  TEST 95.3% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 95.3% (8894)  TEST 96.1% (5470)  <- TIER 1 level
+    r  1.30: TRAIN 96.5% (8790)  TEST 97.1% (5468)  <- TIER 1 level
+    r  1.32: TRAIN 96.0% (1136)  TEST 97.2% (580)  <- TIER 1 level
+
+== Q2 total Over
+    r  0.70: TRAIN 96.4% (7915)  TEST 96.9% (4842)  <- TIER 1 level
+    r  0.72: TRAIN 95.4% (8685)  TEST 96.0% (5438)  <- TIER 1 level
+    r  0.74: TRAIN 93.8% (8796)  TEST 94.8% (5434)  <- TIER 1 level
+    r  0.76: TRAIN 92.6% (9115)  TEST 93.2% (5585)  <- TIER 1 level
+    r  0.78: TRAIN 90.5% (8636)  TEST 91.5% (5332)  <- TIER 1 level
+    r  0.80: TRAIN 88.1% (9025)  TEST 89.2% (5581)  <- TIER 1 level
+    r  0.82: TRAIN 85.1% (8763)  TEST 86.6% (5338)  <- TIER 1 level
+    r  0.84: TRAIN 82.5% (9080)  TEST 83.7% (5601)  <- TIER 1 level
+    r  0.86: TRAIN 79.3% (8838)  TEST 81.1% (5424)
+
+== Q2 total Under
+    r  1.16: TRAIN 84.3% (8700)  TEST 80.7% (5402)
+    r  1.18: TRAIN 87.0% (8739)  TEST 83.4% (5424)  <- TIER 1 level
+    r  1.20: TRAIN 89.5% (8939)  TEST 84.8% (5476)  <- TIER 1 level
+    r  1.22: TRAIN 91.5% (9013)  TEST 87.1% (5464)  <- TIER 1 level
+    r  1.24: TRAIN 93.0% (8845)  TEST 87.9% (5496)  <- TIER 1 level
+    r  1.26: TRAIN 94.3% (8796)  TEST 90.3% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 95.5% (8894)  TEST 90.5% (5470)  <- TIER 1 level
+    r  1.30: TRAIN 96.7% (8790)  TEST 92.2% (5468)  <- TIER 1 level
+    r  1.32: TRAIN 96.0% (1136)  TEST 83.6% (580)  <- TIER 1 level
+
+== Q3 total Over
+    r  0.70: TRAIN 96.1% (7915)  TEST 91.4% (4842)  <- TIER 1 level
+    r  0.72: TRAIN 95.1% (8685)  TEST 89.9% (5438)  <- TIER 1 level
+    r  0.74: TRAIN 93.2% (8796)  TEST 88.5% (5434)  <- TIER 1 level
+    r  0.76: TRAIN 91.4% (9115)  TEST 86.3% (5585)  <- TIER 1 level
+    r  0.78: TRAIN 89.1% (8636)  TEST 84.6% (5332)  <- TIER 1 level
+    r  0.80: TRAIN 87.0% (9025)  TEST 82.3% (5581)  <- TIER 1 level
+    r  0.82: TRAIN 84.1% (8763)  TEST 79.4% (5338)
+
+== Q3 total Under
+    r  1.12: TRAIN 79.5% (8813)  TEST 81.6% (5538)
+    r  1.14: TRAIN 82.7% (9203)  TEST 84.0% (5541)  <- TIER 1 level
+    r  1.16: TRAIN 86.0% (8700)  TEST 86.8% (5402)  <- TIER 1 level
+    r  1.18: TRAIN 88.3% (8739)  TEST 89.5% (5424)  <- TIER 1 level
+    r  1.20: TRAIN 90.6% (8939)  TEST 90.9% (5476)  <- TIER 1 level
+    r  1.22: TRAIN 92.4% (9013)  TEST 92.9% (5464)  <- TIER 1 level
+    r  1.24: TRAIN 94.2% (8845)  TEST 94.5% (5496)  <- TIER 1 level
+    r  1.26: TRAIN 95.4% (8796)  TEST 95.0% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 96.5% (8894)  TEST 96.6% (5470)  <- TIER 1 level
+    r  1.30: TRAIN 97.0% (8790)  TEST 97.3% (5468)  <- TIER 1 level
+    r  1.32: TRAIN 97.4% (1136)  TEST 97.2% (580)  <- TIER 1 level
+
+== Q4 total Over
+    r  0.70: TRAIN 95.2% (7915)  TEST 95.3% (4842)  <- TIER 1 level
+    r  0.72: TRAIN 93.7% (8685)  TEST 94.1% (5438)  <- TIER 1 level
+    r  0.74: TRAIN 92.2% (8796)  TEST 92.2% (5434)  <- TIER 1 level
+    r  0.76: TRAIN 90.3% (9115)  TEST 90.7% (5585)  <- TIER 1 level
+    r  0.78: TRAIN 88.4% (8636)  TEST 87.9% (5332)  <- TIER 1 level
+    r  0.80: TRAIN 85.8% (9025)  TEST 85.2% (5581)  <- TIER 1 level
+    r  0.82: TRAIN 82.9% (8763)  TEST 82.6% (5338)  <- TIER 1 level
+    r  0.84: TRAIN 79.9% (9080)  TEST 79.5% (5601)
+
+== Q4 total Under
+    r  1.16: TRAIN 83.6% (8700)  TEST 80.3% (5402)
+    r  1.18: TRAIN 86.2% (8739)  TEST 82.7% (5424)  <- TIER 1 level
+    r  1.20: TRAIN 88.5% (8939)  TEST 84.2% (5476)  <- TIER 1 level
+    r  1.22: TRAIN 90.2% (9013)  TEST 86.0% (5464)  <- TIER 1 level
+    r  1.24: TRAIN 92.3% (8845)  TEST 87.3% (5496)  <- TIER 1 level
+    r  1.26: TRAIN 93.1% (8796)  TEST 89.4% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 94.5% (8894)  TEST 89.5% (5470)  <- TIER 1 level
+    r  1.30: TRAIN 95.7% (8790)  TEST 91.8% (5468)  <- TIER 1 level
+    r  1.32: TRAIN 95.4% (1136)  TEST 81.0% (580)
+
+== highest quarter Over
+    r  0.70: TRAIN 100.0% (7915)  TEST 100.0% (4842)  <- TIER 1 level
+    r  0.72: TRAIN 100.0% (8685)  TEST 100.0% (5438)  <- TIER 1 level
+    r  0.74: TRAIN 100.0% (8796)  TEST 100.0% (5434)  <- TIER 1 level
+    r  0.76: TRAIN 100.0% (9115)  TEST 100.0% (5585)  <- TIER 1 level
+    r  0.78: TRAIN 99.9% (8636)  TEST 99.9% (5332)  <- TIER 1 level
+    r  0.80: TRAIN 99.9% (9025)  TEST 99.8% (5581)  <- TIER 1 level
+    r  0.82: TRAIN 99.9% (8763)  TEST 99.9% (5338)  <- TIER 1 level
+    r  0.84: TRAIN 99.7% (9080)  TEST 99.7% (5601)  <- TIER 1 level
+    r  0.86: TRAIN 99.7% (8838)  TEST 99.5% (5424)  <- TIER 1 level
+    r  0.88: TRAIN 99.2% (8636)  TEST 99.3% (5429)  <- TIER 1 level
+    r  0.90: TRAIN 98.7% (9126)  TEST 98.5% (5563)  <- TIER 1 level
+    r  0.92: TRAIN 98.1% (8751)  TEST 97.7% (5375)  <- TIER 1 level
+    r  0.94: TRAIN 97.0% (8933)  TEST 97.0% (5513)  <- TIER 1 level
+    r  0.96: TRAIN 95.4% (8909)  TEST 95.3% (5452)  <- TIER 1 level
+    r  0.98: TRAIN 93.4% (8383)  TEST 93.6% (5207)  <- TIER 1 level
+    r  1.00: TRAIN 91.2% (9303)  TEST 91.2% (5684)  <- TIER 1 level
+    r  1.02: TRAIN 87.8% (8906)  TEST 87.3% (5511)  <- TIER 1 level
+    r  1.04: TRAIN 83.4% (8817)  TEST 82.6% (5424)  <- TIER 1 level
+    r  1.06: TRAIN 79.1% (8775)  TEST 79.2% (5430)
+
+== highest quarter Under
+    r  1.28: TRAIN 83.5% (8894)  TEST 79.7% (5470)
+    r  1.30: TRAIN 86.9% (8790)  TEST 83.9% (5468)  <- TIER 1 level
+
+== lowest quarter Over
+    r  0.70: TRAIN 85.6% (7915)  TEST 81.7% (4842)
+
+== lowest quarter Under
+    r  0.92: TRAIN 79.1% (8751)  TEST 81.3% (5375)
+    r  0.94: TRAIN 84.6% (8933)  TEST 85.8% (5513)  <- TIER 1 level
+    r  0.96: TRAIN 88.0% (8909)  TEST 89.4% (5452)  <- TIER 1 level
+    r  0.98: TRAIN 91.4% (8383)  TEST 92.6% (5207)  <- TIER 1 level
+    r  1.00: TRAIN 94.0% (9303)  TEST 94.6% (5684)  <- TIER 1 level
+    r  1.02: TRAIN 96.2% (8906)  TEST 96.4% (5511)  <- TIER 1 level
+    r  1.04: TRAIN 97.4% (8817)  TEST 97.8% (5424)  <- TIER 1 level
+    r  1.06: TRAIN 98.2% (8775)  TEST 98.4% (5430)  <- TIER 1 level
+    r  1.08: TRAIN 99.1% (9040)  TEST 99.0% (5491)  <- TIER 1 level
+    r  1.10: TRAIN 99.4% (8670)  TEST 99.4% (5377)  <- TIER 1 level
+    r  1.12: TRAIN 99.5% (8813)  TEST 99.6% (5538)  <- TIER 1 level
+    r  1.14: TRAIN 99.8% (9203)  TEST 99.7% (5541)  <- TIER 1 level
+    r  1.16: TRAIN 99.9% (8700)  TEST 99.9% (5402)  <- TIER 1 level
+    r  1.18: TRAIN 99.9% (8739)  TEST 100.0% (5424)  <- TIER 1 level
+    r  1.20: TRAIN 100.0% (8939)  TEST 100.0% (5476)  <- TIER 1 level
+    r  1.22: TRAIN 100.0% (9013)  TEST 100.0% (5464)  <- TIER 1 level
+    r  1.24: TRAIN 100.0% (8845)  TEST 100.0% (5496)  <- TIER 1 level
+    r  1.26: TRAIN 100.0% (8796)  TEST 100.0% (5463)  <- TIER 1 level
+    r  1.28: TRAIN 100.0% (8894)  TEST 100.0% (5470)  <- TIER 1 level
+    r  1.30: TRAIN 100.0% (8790)  TEST 100.0% (5468)  <- TIER 1 level
+    r  1.32: TRAIN 100.0% (1136)  TEST 100.0% (580)  <- TIER 1 level
+
+== team 1H away Over
+    r  0.70: TRAIN 96.3% (7750)  TEST 96.4% (4802)  <- TIER 1 level
+    r  0.72: TRAIN 95.2% (8769)  TEST 95.2% (5422)  <- TIER 1 level
+    r  0.74: TRAIN 93.8% (8829)  TEST 93.9% (5453)  <- TIER 1 level
+    r  0.76: TRAIN 92.0% (9071)  TEST 92.4% (5544)  <- TIER 1 level
+    r  0.78: TRAIN 90.2% (8551)  TEST 90.7% (5221)  <- TIER 1 level
+    r  0.80: TRAIN 87.8% (9095)  TEST 87.8% (5645)  <- TIER 1 level
+    r  0.82: TRAIN 85.2% (8851)  TEST 85.4% (5433)  <- TIER 1 level
+    r  0.84: TRAIN 81.2% (8932)  TEST 82.3% (5597)
+    r  0.86: TRAIN 78.1% (8841)  TEST 78.9% (5400)
+
+== team 1H away Under
+    r  1.12: TRAIN 78.4% (8784)  TEST 79.8% (5414)
+    r  1.14: TRAIN 81.6% (9121)  TEST 83.2% (5659)
+    r  1.16: TRAIN 84.4% (8713)  TEST 86.1% (5345)  <- TIER 1 level
+    r  1.18: TRAIN 87.8% (8842)  TEST 88.1% (5447)  <- TIER 1 level
+    r  1.20: TRAIN 89.1% (8921)  TEST 90.6% (5465)  <- TIER 1 level
+    r  1.22: TRAIN 91.2% (8938)  TEST 92.2% (5497)  <- TIER 1 level
+    r  1.24: TRAIN 92.7% (8906)  TEST 93.7% (5510)  <- TIER 1 level
+    r  1.26: TRAIN 94.8% (8769)  TEST 95.3% (5418)  <- TIER 1 level
+    r  1.28: TRAIN 95.4% (8875)  TEST 96.1% (5434)  <- TIER 1 level
+    r  1.30: TRAIN 96.3% (8802)  TEST 96.7% (5501)  <- TIER 1 level
+    r  1.32: TRAIN 95.6% (1247)  TEST 97.6% (668)  <- TIER 1 level
+
+== team 1H home Over
+    r  0.70: TRAIN 97.2% (7909)  TEST 96.2% (4923)  <- TIER 1 level
+    r  0.72: TRAIN 96.4% (8854)  TEST 94.5% (5457)  <- TIER 1 level
+    r  0.74: TRAIN 95.3% (8806)  TEST 93.8% (5400)  <- TIER 1 level
+    r  0.76: TRAIN 93.7% (9027)  TEST 92.0% (5581)  <- TIER 1 level
+    r  0.78: TRAIN 92.1% (8563)  TEST 90.1% (5304)  <- TIER 1 level
+    r  0.80: TRAIN 89.9% (9096)  TEST 88.0% (5574)  <- TIER 1 level
+    r  0.82: TRAIN 87.0% (8822)  TEST 85.6% (5456)  <- TIER 1 level
+    r  0.84: TRAIN 84.5% (9062)  TEST 82.8% (5566)  <- TIER 1 level
+    r  0.86: TRAIN 80.9% (8715)  TEST 78.9% (5382)
+
+== team 1H home Under
+    r  1.12: TRAIN 78.3% (8872)  TEST 78.4% (5512)
+    r  1.14: TRAIN 82.0% (9020)  TEST 81.5% (5472)
+    r  1.16: TRAIN 84.7% (8770)  TEST 84.9% (5462)  <- TIER 1 level
+    r  1.18: TRAIN 87.4% (8861)  TEST 87.4% (5394)  <- TIER 1 level
+    r  1.20: TRAIN 89.6% (8899)  TEST 89.3% (5556)  <- TIER 1 level
+    r  1.22: TRAIN 92.1% (8924)  TEST 91.5% (5405)  <- TIER 1 level
+    r  1.24: TRAIN 93.3% (8880)  TEST 93.2% (5509)  <- TIER 1 level
+    r  1.26: TRAIN 95.0% (8817)  TEST 94.9% (5501)  <- TIER 1 level
+    r  1.28: TRAIN 96.1% (8891)  TEST 96.0% (5410)  <- TIER 1 level
+    r  1.30: TRAIN 96.9% (8836)  TEST 96.9% (5496)  <- TIER 1 level
+    r  1.32: TRAIN 96.0% (979)  TEST 96.6% (494)  <- TIER 1 level
+
+== team Q1 away Over
+    r  0.70: TRAIN 89.1% (3927)  TEST 86.9% (2475)  <- TIER 1 level
+    r  0.72: TRAIN 89.0% (7780)  TEST 85.7% (4738)  <- TIER 1 level
+    r  0.74: TRAIN 85.0% (8957)  TEST 82.7% (5508)  <- TIER 1 level
+    r  0.76: TRAIN 83.1% (8974)  TEST 80.2% (5537)
+    r  0.78: TRAIN 82.4% (8366)  TEST 78.1% (5285)
+
+== team Q1 away Under
+    r  1.18: TRAIN 79.7% (8956)  TEST 81.5% (5363)
+    r  1.20: TRAIN 81.6% (8861)  TEST 82.7% (5673)
+    r  1.22: TRAIN 83.8% (8974)  TEST 86.0% (5338)  <- TIER 1 level
+    r  1.24: TRAIN 85.7% (8994)  TEST 86.5% (5589)  <- TIER 1 level
+    r  1.26: TRAIN 88.3% (8821)  TEST 88.5% (5441)  <- TIER 1 level
+    r  1.28: TRAIN 89.2% (8892)  TEST 90.5% (5365)  <- TIER 1 level
+    r  1.30: TRAIN 90.8% (8713)  TEST 91.1% (5545)  <- TIER 1 level
+    r  1.32: TRAIN 92.1% (4872)  TEST 91.8% (2914)  <- TIER 1 level
+    r  1.34: TRAIN 91.4% (1208)  TEST 95.0% (707)  <- TIER 1 level
+
+== team Q1 home Over
+    r  0.70: TRAIN 91.8% (4223)  TEST 86.8% (2576)  <- TIER 1 level
+    r  0.72: TRAIN 88.6% (7852)  TEST 85.4% (4973)  <- TIER 1 level
+    r  0.74: TRAIN 88.6% (8793)  TEST 83.1% (5489)  <- TIER 1 level
+    r  0.76: TRAIN 85.0% (9136)  TEST 81.7% (5503)
+    r  0.78: TRAIN 84.1% (8269)  TEST 78.5% (5192)
+    r  0.80: TRAIN 82.2% (9442)  TEST 78.1% (5646)
+
+== team Q1 home Under
+    r  1.18: TRAIN 78.2% (8980)  TEST 79.9% (5427)
+    r  1.20: TRAIN 79.6% (8831)  TEST 83.1% (5585)
+    r  1.22: TRAIN 83.7% (8993)  TEST 84.1% (5440)  <- TIER 1 level
+    r  1.24: TRAIN 84.7% (8898)  TEST 86.1% (5445)  <- TIER 1 level
+    r  1.26: TRAIN 87.9% (8826)  TEST 88.3% (5364)  <- TIER 1 level
+    r  1.28: TRAIN 87.7% (8857)  TEST 89.7% (5564)  <- TIER 1 level
+    r  1.30: TRAIN 90.6% (8837)  TEST 91.6% (5485)  <- TIER 1 level
+    r  1.32: TRAIN 91.8% (4741)  TEST 92.2% (2776)  <- TIER 1 level
+    r  1.34: TRAIN 91.2% (978)  TEST 92.5% (585)  <- TIER 1 level
