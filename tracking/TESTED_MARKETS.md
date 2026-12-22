@@ -483,3 +483,9 @@ kalshi_pre overlap once a few weeks have built up; until then any Kalshi-vs-Spor
 
 **Booked 22 Dec:** combined Tier 1 **G5C9CG** (5 legs, odds 2.30, all-win chance 53.9%): Waters 2+ assists, Bahcesehir
 2H DNB, Zhejiang 2H 1X2 Away @1.24 (82.4%), Stokes 50 No @1.22, Fraser-McGurk 50 No @1.14. It replaces UBDN6G.
+
+**Kalshi live picker (`kalshi_picks.py`, 22 Dec):** maps Kalshi basketball winner/total/spread/team total, soccer
+1X2/total/spread/BTTS/team total and NHL winner to SportyBet (only markets whose settlement rules were checked to
+match). First run: 137 Kalshi games matched, 119 SportyBet legs at est >= 0.78, best value 1.019, so **0 legs**: SportyBet
+prices these main lines at about Kalshi's chance. One leg (GSW-DAL handicap @1.19, value 1.033) passed on an earlier run
+minutes before and then moved. Legs are TIER 2 only until the disagreement test passes.
