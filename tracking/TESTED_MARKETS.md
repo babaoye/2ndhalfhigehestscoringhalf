@@ -468,7 +468,18 @@ winner-type only, no free history. The gaps found and tested today:
 `kalshi_collect.py` mean "24 h before the download", which for most settled markets is AFTER the game (0.72 'won' 98%).
 Output kept as `reports/kalshi_*_INVALID_postgame_prices.*`. Fix: `kalshi_candles.py` downloads the real pre-game price
 (last hourly candle ending at the start; start = occurrence_datetime − 3 h, verified on NBA, EPL, NHL games) into
-`tracking/kalshi_pre/`; `kalshi_bt.py` now reads only that. Re-run `kalshi_bt.py` when the download finishes.
+`tracking/kalshi_pre/`; `kalshi_bt.py` now reads only that.
+
+**Kalshi re-run on real pre-game prices (22 Dec, 655k prices, 21 Oct–22 Dec 2026, `reports/kalshi_calib.json`,
+`oddsportal_bt/kalshi_bt_out.txt`):** Kalshi is **well calibrated everywhere** — basketball, NFL/NCAAF/soccer ("football"),
+hockey, tennis; game lines and player props. Each 0.05 band wins within about ±1–2 points of its Kalshi price
+(e.g. NBA spread 0.85–0.90 → 86.8% n=5,589; soccer/NFL total 0.85–0.90 → 87.1% n=3,642; NHL player points 0.85–0.90 →
+88.5% n=1,824). Bands at Kalshi ≥ 0.85 meet Tier 1 strength (n ≥ 200, TEST ≥ 82%) in almost every family.
+Meaning: **betting Kalshi favourites has no edge** (they win at their price), but a Kalshi price is a trustworthy
+"true chance". A SportyBet leg would be value when Kalshi chance × SportyBet price ≥ 1.02. **Not yet proven:** the cases
+where SportyBet and Kalshi disagree are exactly the ones we would book, and the all-markets calibration does not prove
+Kalshi is right in those (the selection effect seen in basketball). Test that on the SportyBet price archive ×
+kalshi_pre overlap once a few weeks have built up; until then any Kalshi-vs-SportyBet leg is capped at Tier 2.
 
 **Booked 22 Dec:** combined Tier 1 **G5C9CG** (5 legs, odds 2.30, all-win chance 53.9%): Waters 2+ assists, Bahcesehir
 2H DNB, Zhejiang 2H 1X2 Away @1.24 (82.4%), Stokes 50 No @1.22, Fraser-McGurk 50 No @1.14. It replaces UBDN6G.

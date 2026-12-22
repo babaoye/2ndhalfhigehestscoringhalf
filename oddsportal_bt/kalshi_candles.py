@@ -24,7 +24,15 @@ _last = [0.0]
 
 
 def ts(s):
-    return int(dt.datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp())
+    # Python 3.10 fromisoformat needs 0, 3 or 6 fraction digits; Kalshi sometimes sends 2
+    s = s.replace("Z", "+00:00")
+    if "." in s:
+        head, rest = s.split(".", 1)
+        i = 0
+        while i < len(rest) and rest[i].isdigit():
+            i += 1
+        s = head + "." + rest[:i].ljust(6, "0")[:6] + rest[i:]
+    return int(dt.datetime.fromisoformat(s).timestamp())
 
 
 def get(u, tries=4):
