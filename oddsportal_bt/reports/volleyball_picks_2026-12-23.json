@@ -1,18 +1,1 @@
-[
- {
-  "ko": "2026-12-23 20:30",
-  "lg": "Belgium - Liga Heren",
-  "game": "Tectum Achel v Volley Roeselare",
-  "market": "Total points",
-  "stat": "ft/tot",
-  "pick": "Over 129.5",
-  "price": 1.39,
-  "book": 0.6721698113207547,
-  "model": 0.81,
-  "mu": 173.29092879314902,
-  "eventId": "sr:match:72983822",
-  "marketId": "238",
-  "specifier": "total=129.5",
-  "outcomeId": "12"
- }
-]
+[]

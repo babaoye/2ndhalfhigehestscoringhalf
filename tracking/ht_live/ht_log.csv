@@ -4,7 +4,7 @@ logged,eventId,league,game,ko,ht_score,status_seen,hsh_1h,hsh_2h,hsh_eq,h2_o05,h
 2026-12-23 10:50,sr:match:111111114566254,"Myanmar - MFF League, Women",Yangon United v Myawady FC,2026-12-23 10:00,0:0,HT,,,,,,,,,,,,,0.5,,,,,,,,,
 2026-12-23 10:50,sr:match:75375614,Turkiye - U19 Gelisim Ligi,Karamursel Iy Spor v Emar Anadolu SC,2026-12-23 10:00,0:0,HT,,,,,,,,,,,,1.18,0.5,7.0,3.0,5.0,54.0,0.0,1,1:0,2nd half,2026-12-23
 2026-12-23 10:50,sr:match:77280466,Thailand - U21 Youngster League,Pattaya United v Nongbua Pitchaya FC,2026-12-23 10:00,1:0,HT,,,,,,,,,,,,1.12,1.5,10.0,3.0,4.0,45.0,0.0,1,2:0,Equal,2026-12-23
-2026-12-23 11:25,sr:match:77689384,Japan - Emperor Cup,Sanfrecce Hiroshima v Gamba Osaka,2026-12-23 10:30,0:1,HT,,,,,,,,,,,,1.16,1.5,12.0,11.0,9.0,28.0,0.0,,,,
+2026-12-23 11:25,sr:match:77689384,Japan - Emperor Cup,Sanfrecce Hiroshima v Gamba Osaka,2026-12-23 10:30,0:1,HT,,,,,,,,,,,,1.16,1.5,12.0,11.0,9.0,28.0,0.0,0,0:1,1st half,2026-12-23
 2026-12-23 11:50,sr:match:77499738,Turkiye - Turkiye Kupasi,Bandirmaspor v Genclerbirligi SK,2026-12-23 11:00,0:0,HT,,,,,,,,,,,,1.32,0.5,5.0,1.0,2.0,38.0,0.0,,,,
 2026-12-23 11:50,sr:match:77689378,Japan - Emperor Cup,Shimizu S-Pulse v Kashima Antlers,2026-12-23 11:00,0:0,HT,,,,,,,,,,,,1.25,0.5,8.0,4.0,9.0,45.0,0.0,,,,
 2026-12-23 11:50,sr:match:73690308,Greece - U19 Super League,PAOK Thessaloniki v AE Kifisia,2026-12-23 11:00,1:0,HT,,,,,,,,,,,,1.14,1.5,9.0,5.0,8.0,44.0,0.0,,,,
@@ -22,3 +22,4 @@ logged,eventId,league,game,ko,ht_score,status_seen,hsh_1h,hsh_2h,hsh_eq,h2_o05,h
 2026-12-23 12:50,sr:match:78083490,Iraq - Premier Division League,AL Ramadi v Kadhimiya Sports Club,2026-12-23 12:00,1:0,HT,,,,,,,,,,,,1.35,1.5,7.0,3.0,5.0,59.0,0.0,,,,
 2026-12-23 12:50,sr:match:75379400,Turkiye - U19 Gelisim Ligi,Hudavendigar Dikkaldirimspor Osmangazi Gen Spor v Baglarbasispor,2026-12-23 12:00,0:1,HT,,,,,,,,,,,,,1.5,11.0,4.0,7.0,52.0,0.0,,,,
 2026-12-23 12:55,sr:match:77977292,Iraq - First Division,Baladiyat AL Mosul SC v Afak SC,2026-12-23 12:00,0:0,HT,,,,,,,,,,,,1.35,0.5,10.0,4.0,3.0,48.0,0.0,,,,
+2026-12-23 13:20,sr:match:72942642,Thailand - Thai League 1,Sukhothai FC v BG Pathum United,2026-12-23 12:30,0:1,HT,,,,,,,,,,,,1.25,1.5,12.0,5.0,1.0,36.0,0.0,,,,

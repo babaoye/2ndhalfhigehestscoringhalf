@@ -1,0 +1,27 @@
+{
+ "code": null,
+ "odds": 1.2,
+ "legs": [
+  {
+   "ko": "2026-12-23 15:45",
+   "lg": "International - PDC World Championship",
+   "game": "Smith, Raymond v Soutar, Alan",
+   "market": "Soutar, Alan total 180s",
+   "pick": "Under 6.5",
+   "price": 1.2,
+   "book": 0.7893304443,
+   "model": 0.896123989348473,
+   "est": 0.8840685380969742,
+   "tier": 1,
+   "why": "cell setsFT3 0.85: n=390 win=0.8923076923076924",
+   "type": "darts 386 away 180s | Under",
+   "sport": "darts",
+   "eventId": "sr:match:77222270",
+   "marketId": "386",
+   "specifier": "total=6.5",
+   "outcomeId": "13",
+   "now": 1.2,
+   "score": -0.6758426690337769
+  }
+ ]
+}
