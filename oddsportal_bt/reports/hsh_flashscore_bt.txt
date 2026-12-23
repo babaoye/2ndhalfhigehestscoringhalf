@@ -1,0 +1,43 @@
+=== Flashscore 2H Highest Scoring Half & Live HT Backtest (110721 matches) ===
+Split <2025-07-01: 74592 | >=2025-07-01: 36129
+Base rates ALL: 2H>1H= 43.8% (n=110721) | 1H>2H= 29.5% (n=110721) | Equal= 26.7% (n=110721)
+
+== A) PRE-MATCH 2H > 1H (rolling 15-game 2H-1H goal diff, no lookahead) ==
+  2H-1H goal diff [-99.0, 0.0): OLD  42.3% (n=10483) | NEW  43.9% (n= 5099)
+  2H-1H goal diff [ 0.0, 0.3): OLD  43.7% (n=23121) | NEW  43.2% (n=11721)
+  2H-1H goal diff [ 0.3, 0.6): OLD  44.5% (n=22667) | NEW  45.1% (n=12009)
+  2H-1H goal diff [ 0.6, 1.0): OLD  43.9% (n= 9750) | NEW  45.3% (n= 5476)
+  2H-1H goal diff [ 1.0,99.0): OLD  43.6% (n=  727) | NEW  44.6% (n=  428)
+
+== A2) PRE-MATCH 2H > 1H by rolling 2H-1H SHOT diff ==
+  2H-1H shot diff [-99.0, 0.0): OLD  40.6% (n= 2254) | NEW  41.8% (n= 1086)
+  2H-1H shot diff [ 0.0, 1.5): OLD  43.1% (n=25418) | NEW  43.9% (n=10925)
+  2H-1H shot diff [ 1.5, 3.0): OLD  44.0% (n=28838) | NEW  44.1% (n=16556)
+  2H-1H shot diff [ 3.0, 5.0): OLD  45.2% (n=10018) | NEW  45.8% (n= 5983)
+  2H-1H shot diff [ 5.0,99.0): OLD  49.5% (n=  220) | NEW  48.1% (n=  183)
+
+== A3) PRE-MATCH 2H Over 0.5 & Over 1.5 by rolling 2H goals/match ==
+  2H avg [0.0,1.3): O0.5 OLD  73.1% (n=21144) NEW  74.2% (n= 8955) | O1.5 NEW  39.3% (n= 8955)
+  2H avg [1.3,1.6): O0.5 OLD  77.4% (n=24054) NEW  77.5% (n=12930) | O1.5 NEW  44.2% (n=12930)
+  2H avg [1.6,1.9): O0.5 OLD  80.3% (n=16457) NEW  80.8% (n= 9437) | O1.5 NEW  49.1% (n= 9437)
+  2H avg [1.9,2.3): O0.5 OLD  81.6% (n= 4896) NEW  83.2% (n= 3140) | O1.5 NEW  53.5% (n= 3140)
+  2H avg [2.3,9.0): O0.5 OLD  88.3% (n=  197) NEW  87.8% (n=  271) | O1.5 NEW  64.9% (n=  271)
+
+== B) LIVE HALFTIME 0-0 (33722 matches) -> 2H Over 0.5 (= 2H HSH!) & 2H Over 1.5 ==
+  ALL HT 0-0           | O0.5 OLD  74.2% (n=22976) NEW  75.2% (n=10746) | O1.5 NEW  41.5% (n=10746)
+  1H Shots >= 10       | O0.5 OLD  76.8% (n= 9890) NEW  76.6% (n= 5455) | O1.5 NEW  44.1% (n= 5455)
+  1H Shots >= 14       | O0.5 OLD  77.7% (n= 3064) NEW  79.2% (n= 1887) | O1.5 NEW  46.9% (n= 1887)
+  1H SOT >= 4          | O0.5 OLD  77.3% (n= 6047) NEW  77.1% (n= 3211) | O1.5 NEW  44.0% (n= 3211)
+  1H SOT >= 6          | O0.5 OLD  77.0% (n= 1559) NEW  76.8% (n=  799) | O1.5 NEW  44.7% (n=  799)
+  1H Corners >= 5      | O0.5 OLD  75.5% (n= 9487) NEW  76.1% (n= 5036) | O1.5 NEW  42.6% (n= 5036)
+  1H Corners >= 7      | O0.5 OLD  76.9% (n= 3778) NEW  77.5% (n= 1993) | O1.5 NEW  44.1% (n= 1993)
+  1H xG >= 1.0         | O0.5 OLD  78.1% (n= 1918) NEW  78.9% (n= 2384) | O1.5 NEW  45.9% (n= 2384)
+  1H xG >= 1.5         | O0.5 OLD  83.1% (n=  490) NEW  82.2% (n=  698) | O1.5 NEW  48.0% (n=  698)
+  1H SOT>=4 & C>=5     | O0.5 OLD  78.2% (n= 3377) NEW  79.6% (n= 1828) | O1.5 NEW  46.0% (n= 1828)
+  1H Sh>=12 & SOT>=4   | O0.5 OLD  77.8% (n= 3268) NEW  78.4% (n= 1843) | O1.5 NEW  45.0% (n= 1843)
+
+== C) LIVE HALFTIME 1-GOAL (40222 matches) -> 2H Over 0.5 & 2H Over 1.5 (= 2H HSH) ==
+  ALL HT 1-goal        | O0.5 OLD  77.4% (n=27137) NEW  78.8% (n=13085) | O1.5 (=HSH) NEW  46.0% (n=13085)
+  1H Shots >= 14       | O0.5 OLD  81.1% (n= 4921) NEW  82.0% (n= 3009) | O1.5 (=HSH) NEW  50.5% (n= 3009)
+  1H SOT >= 6          | O0.5 OLD  80.4% (n= 3803) NEW  81.3% (n= 2024) | O1.5 (=HSH) NEW  50.9% (n= 2024)
+  1H xG >= 1.5         | O0.5 OLD  82.8% (n= 1799) NEW  82.7% (n= 2294) | O1.5 (=HSH) NEW  49.9% (n= 2294)

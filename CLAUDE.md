@@ -75,8 +75,9 @@ python ../oddsportal_bt/tier_status.py      # check live progress of the day's t
 ## Archiving (see tracking/ARCHIVE_PLAN.md): runs automatically via Windows Task Scheduler
 | Task | Time (Lagos) | Script | Saves to | Check |
 |---|---|---|---|---|
-| SportyBet price archive 0900 / 1700 | 09:00, 17:00 | `oddsportal_bt/run_sporty_archive.cmd` → `sporty_archive.py` | tracking/sportybet_archive/ | `python sporty_archive.py status`, `sporty_archive_log.txt` |
+| SportyBet price archive 0900 / 1300 / 1700 / 1930 | 09:00, 13:00, 17:00, 19:30 | `oddsportal_bt/run_sporty_archive.cmd` → `sporty_archive.py` | tracking/sportybet_archive/ | `python sporty_archive.py status`, `sporty_archive_log.txt` |
 | Sportradar results saver 0600 | 06:00 | `oddsportal_bt/run_sr_results.cmd` → `sr_results.py` | tracking/sportradar_results/ | `python sr_results.py status`, `sr_results_log.txt` |
+| SportyBet halftime logger | every 5 min | pythonw `ht_logger.py` (no window) | tracking/ht_live/ (every HT 0-0/1-0/0-1 game: all live prices + 1H stats, result filled later) | `python ht_logger.py status`, `ht_logger_log.txt` |
 
 The PC must be on (a missed run starts when it wakes). The tasks live in Windows, not in git: on a new computer
 run `pwsh -File oddsportal_bt\setup_schedules.ps1` once to create them.

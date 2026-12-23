@@ -51,3 +51,5 @@ Related: [[calculated-risk-plan]], [[fd-calibration]], [[sportradar-free-history
 sportradar_results and settles via `sr_settle.py` (football + basketball). Checked against SportyBet's settled legs:
 99.5% agree; shots-on-target is the only market that disagrees (SportyBet's SOT source differs from Sportradar's), so
 SOT is flagged NOISY. Run `python market_audit.py` then `--by-market` daily. Cells need weeks of days before any tier use.
+
+- **SportyBet halftime logger, every 5 minutes (added 2026-12-23).** ht_logger.py runs under pythonw, so no window opens. For every live game at halftime with a score of 0-0, 1-0 or 0-1, it saves SportyBet's full live market list and Sportradar's 1st-half stats (tracking/ht_live/), then fills in the 2nd-half result once the game ends. Purpose: the Flashscore (110k games) and Sportradar (21k games) data agree on the halftime 2nd-half goal rates (HT 0-0 -> 2H goal about 74%; with 1H xG >= 1.5 about 82-83%), but we had no SportyBet halftime prices. Check it with `python ht_logger.py status` after 2-3 weeks.

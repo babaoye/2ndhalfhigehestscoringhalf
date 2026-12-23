@@ -29,3 +29,12 @@ foreach ($t in $tasks) {
     Register-ScheduledTask -TaskName $t.Name -Action $act -Trigger (New-ScheduledTaskTrigger -Daily -At $t.At) -Settings $set -Force | Out-Null
     "{0}: next run {1}" -f $t.Name, (Get-ScheduledTask -TaskName $t.Name | Get-ScheduledTaskInfo).NextRunTime
 }
+
+# Halftime price logger (ht_logger.py): every 5 minutes, all day. Runs with pythonw (no console window popping up every
+# 5 minutes); the script writes its own log to ht_logger_log.txt.
+$pyw = Join-Path (Split-Path $py) "pythonw.exe"
+$act = New-ScheduledTaskAction -Execute $pyw -Argument "-u ht_logger.py --log=ht_logger_log.txt" -WorkingDirectory $dir
+$trg = New-ScheduledTaskTrigger -Once -At (Get-Date).Date -RepetitionInterval (New-TimeSpan -Minutes 5)
+$set = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 4) -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+Register-ScheduledTask -TaskName "SportyBet halftime logger" -Action $act -Trigger $trg -Settings $set -Force | Out-Null
+"SportyBet halftime logger: next run {0}" -f (Get-ScheduledTask -TaskName "SportyBet halftime logger" | Get-ScheduledTaskInfo).NextRunTime

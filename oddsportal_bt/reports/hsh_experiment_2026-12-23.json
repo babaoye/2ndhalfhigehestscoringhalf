@@ -1,0 +1,19 @@
+{
+ "code": "MTWMNF",
+ "odds": 2.1,
+ "legs": [
+  {
+   "eventId": "sr:match:72341508",
+   "marketId": "52",
+   "specifier": "",
+   "outcomeId": "438",
+   "now": 2.1,
+   "est": 0.487,
+   "game": "Huddersfield v Blackpool FC",
+   "pick": "Highest Scoring Half - 2nd half",
+   "ko": "2026-12-26 16:00",
+   "lg": "England - League One"
+  }
+ ],
+ "note": "EXPERIMENT, not Tier 1/2: hsh_team_test filter TEST 48.7% (n=1063), train 46.6%"
+}

@@ -1,0 +1,86 @@
+FootyStats 2nd-half-highest backtest | 29710 games with pre-match data, 22 leagues | TRAIN 20346 (< 2025-07-01) | TEST 9364
+Base rate 2H > 1H: TRAIN 44.1% | TEST 44.4% | 1H > 2H 29.5% | equal 26.3%
+Break-even at SportyBet 2.10: 47.6% (46.8% with multibet bonus)
+
+== FootyStats '2H Over 0.5 %' (their prediction) ==
+  band                   TRAIN 2H>1H        TEST 2H>1H
+  [     0,    60)     44.1% (n= 1532)   43.2% (n=  683)
+  [    60,    70)     42.4% (n= 2575)   43.0% (n= 1036)
+  [    70,    80)     44.9% (n= 6057)   44.7% (n= 2740)
+  [    80,    90)     44.4% (n= 6248)   44.8% (n= 2780)
+  [    90,   101)     43.7% (n= 3934)   44.8% (n= 2125)
+
+== FootyStats 2H% minus 1H% (Over 0.5): their implied 'which half' ==
+  band                   TRAIN 2H>1H        TEST 2H>1H
+  [  -100,   -10)     43.9% (n= 2282)   43.8% (n= 1230)
+  [   -10,     0)     44.6% (n= 2302)   43.5% (n= 1096)
+  [     0,    10)     43.4% (n= 6510)   44.4% (n= 2989)
+  [    10,    20)     44.9% (n= 4812)   44.5% (n= 1969)
+  [    20,    30)     44.7% (n= 2642)   46.1% (n= 1132)
+  [    30,   101)     43.5% (n= 1798)   44.3% (n=  948)
+
+== FootyStats 2H% minus 1H% (Over 1.5) ==
+  band                   TRAIN 2H>1H        TEST 2H>1H
+  [  -100,     0)     44.3% (n= 4356)   44.5% (n= 1916)
+  [     0,    10)     43.0% (n= 5299)   45.2% (n= 2349)
+  [    10,    20)     44.6% (n= 4582)   44.0% (n= 2089)
+  [    20,    30)     45.3% (n= 3185)   42.4% (n= 1429)
+  [    30,    40)     45.6% (n= 1487)   43.0% (n=  695)
+  [    40,   101)     42.3% (n= 1437)   47.7% (n=  886)
+
+== FootyStats pre-match xG (both teams) ==
+  band                   TRAIN 2H>1H        TEST 2H>1H
+  [     0,     2)     41.5% (n= 1089)   46.6% (n=  204)
+  [     2,   2.5)     43.7% (n= 6751)   41.2% (n= 1388)
+  [   2.5,     3)     44.6% (n= 8356)   45.0% (n= 3733)
+  [     3,   3.5)     45.0% (n= 3342)   44.7% (n= 2882)
+  [   3.5,    99)     42.8% (n=  808)   45.5% (n= 1157)
+
+== Bookmaker draw chance (devigged) ==
+  band                   TRAIN 2H>1H        TEST 2H>1H
+  [     0,   0.2)     45.3% (n= 2293)   46.4% (n= 1080)
+  [   0.2,  0.22)     44.6% (n= 1140)   47.9% (n=  637)
+  [  0.22,  0.25)     44.1% (n= 3314)   44.1% (n= 1792)
+  [  0.25,  0.28)     44.9% (n= 7244)   44.4% (n= 3332)
+  [  0.28,  0.31)     42.5% (n= 5306)   42.5% (n= 2083)
+  [  0.31,     1)     43.8% (n= 1049)   45.2% (n=  434)
+
+== Bookmaker Over 2.5 chance (1/odds) ==
+  band                   TRAIN 2H>1H        TEST 2H>1H
+  [     0,  0.45)     43.5% (n= 2781)   43.3% (n= 1004)
+  [  0.45,   0.5)     43.4% (n= 3454)   43.3% (n= 1402)
+  [   0.5,  0.55)     43.1% (n= 4732)   43.4% (n= 1986)
+  [  0.55,   0.6)     45.8% (n= 3785)   45.0% (n= 1799)
+  [   0.6,  0.65)     44.5% (n= 3240)   47.4% (n= 1360)
+  [  0.65,   0.7)     45.2% (n= 1346)   45.1% (n=  956)
+  [   0.7,     1)     44.0% (n= 1008)   43.5% (n=  857)
+
+== Model (logistic) fitted on TRAIN, judged on TEST (9364 games) ==
+  predicted chance band   real 2H>1H        (break-even 47.6% at 2.10)
+  [0.00,0.40)              41.8% (n=   55)
+  [0.40,0.44)              43.1% (n= 3361)
+  [0.44,0.47)              45.3% (n= 5332)
+  [0.47,0.50)              45.5% (n=  517)
+  [0.50,0.53)              41.4% (n=   29)
+  [0.53,1.00)              38.6% (n=   70)
+  top 10% of games by model: 45.1% (n=937) | value at 2.10 = 0.948
+  top 5% of games by model: 43.7% (n=469) | value at 2.10 = 0.918
+  top 2% of games by model: 43.1% (n=188) | value at 2.10 = 0.905
+
+== Model (boosted trees) fitted on TRAIN, judged on TEST (9364 games) ==
+  predicted chance band   real 2H>1H        (break-even 47.6% at 2.10)
+  [0.00,0.40)               0.0% (n=    1)
+  [0.40,0.44)              44.3% (n= 3696)
+  [0.44,0.47)              44.6% (n= 5418)
+  [0.47,0.50)              42.6% (n=  249)
+  [0.50,0.53)               0.0% (n=    0)
+  [0.53,1.00)               0.0% (n=    0)
+  top 10% of games by model: 45.7% (n=938) | value at 2.10 = 0.960
+  top 5% of games by model: 42.8% (n=470) | value at 2.10 = 0.898
+  top 2% of games by model: 42.6% (n=188) | value at 2.10 = 0.894
+
+== FootyStats '2H Over 0.5 %' vs real 2H Over 0.5 (calibration) ==
+  FootyStats says [0,70)%: real TRAIN 75.7% (n=4107) | TEST 78.1% (n=1719)
+  FootyStats says [70,80)%: real TRAIN 78.2% (n=6057) | TEST 79.6% (n=2740)
+  FootyStats says [80,90)%: real TRAIN 79.8% (n=6248) | TEST 79.5% (n=2780)
+  FootyStats says [90,101)%: real TRAIN 80.7% (n=3934) | TEST 81.0% (n=2125)

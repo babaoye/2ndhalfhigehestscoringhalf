@@ -1,0 +1,24 @@
+logged,eventId,league,game,ko,ht_score,status_seen,hsh_1h,hsh_2h,hsh_eq,h2_o05,h2_u05,h2_o15,h2_u15,h2_o25,h2_u25,h2_home_o05,h2_away_o05,ft_next_over,ft_next_line,shots_1h,sot_1h,corners_1h,dang_att_1h,red_1h,g2,ft_score,hsh_result,settled
+2026-12-23 10:20,sr:match:73576808,Indonesia - Super League,Madura United v Persita Tangerang,2026-12-23 09:30,0:1,HT,,,,,,,,,,,,1.18,1.5,11.0,3.0,9.0,51.0,0.0,1,1:1,Equal,2026-12-23
+2026-12-23 10:35,sr:match:111111114795620,Vietnam - U19 V-League,Tay Ninh U19 v Khanh Hoa U19,2026-12-23 09:30,0:0,HT,,,,,,,,,,,,1.24,0.5,,,,,,,,,
+2026-12-23 10:50,sr:match:111111114566254,"Myanmar - MFF League, Women",Yangon United v Myawady FC,2026-12-23 10:00,0:0,HT,,,,,,,,,,,,,0.5,,,,,,,,,
+2026-12-23 10:50,sr:match:75375614,Turkiye - U19 Gelisim Ligi,Karamursel Iy Spor v Emar Anadolu SC,2026-12-23 10:00,0:0,HT,,,,,,,,,,,,1.18,0.5,7.0,3.0,5.0,54.0,0.0,1,1:0,2nd half,2026-12-23
+2026-12-23 10:50,sr:match:77280466,Thailand - U21 Youngster League,Pattaya United v Nongbua Pitchaya FC,2026-12-23 10:00,1:0,HT,,,,,,,,,,,,1.12,1.5,10.0,3.0,4.0,45.0,0.0,1,2:0,Equal,2026-12-23
+2026-12-23 11:25,sr:match:77689384,Japan - Emperor Cup,Sanfrecce Hiroshima v Gamba Osaka,2026-12-23 10:30,0:1,HT,,,,,,,,,,,,1.16,1.5,12.0,11.0,9.0,28.0,0.0,,,,
+2026-12-23 11:50,sr:match:77499738,Turkiye - Turkiye Kupasi,Bandirmaspor v Genclerbirligi SK,2026-12-23 11:00,0:0,HT,,,,,,,,,,,,1.32,0.5,5.0,1.0,2.0,38.0,0.0,,,,
+2026-12-23 11:50,sr:match:77689378,Japan - Emperor Cup,Shimizu S-Pulse v Kashima Antlers,2026-12-23 11:00,0:0,HT,,,,,,,,,,,,1.25,0.5,8.0,4.0,9.0,45.0,0.0,,,,
+2026-12-23 11:50,sr:match:73690308,Greece - U19 Super League,PAOK Thessaloniki v AE Kifisia,2026-12-23 11:00,1:0,HT,,,,,,,,,,,,1.14,1.5,9.0,5.0,8.0,44.0,0.0,,,,
+2026-12-23 11:50,sr:match:111111114798350,Vietnam - U19 V-League,The Cong Viettel II U19 v Cong An Ha Noi U19,2026-12-23 11:00,1:0,HT,,,,,,,,,,,,1.65,1.5,,,,,,,,,
+2026-12-23 11:55,sr:match:73873860,"Turkiye - Super Lig, Women",1207 Antalyaspor Kadin FK v Yuksekova SK,2026-12-23 11:00,0:1,HT,,,,,,,,,,,,1.14,1.5,9.0,3.0,3.0,40.0,0.0,,,,
+2026-12-23 11:55,sr:match:73873864,"Turkiye - Super Lig, Women",Sile Bilgidoga v Unye Kadin SK,2026-12-23 11:00,0:1,HT,,,,,,,,,,,,,1.5,16.0,6.0,4.0,65.0,0.0,,,,
+2026-12-23 11:55,sr:match:73873854,"Turkiye - Super Lig, Women",Trabzonspor AS v Kayseri FK,2026-12-23 11:00,0:0,HT,,,,,,,,,,,,,0.5,10.0,2.0,5.0,59.0,0.0,,,,
+2026-12-23 12:00,sr:match:77689380,Japan - Emperor Cup,Yokohama FC v Yokohama F Marinos,2026-12-23 11:00,0:0,HT,,,,,,,,,,,,1.27,0.5,4.0,2.0,1.0,45.0,0.0,,,,
+2026-12-23 12:15,sr:match:75378056,Turkiye - U19 Gelisim Ligi,Inkilap Fsk v Guzide Gebzespor,2026-12-23 11:20,0:0,HT,,,,,,,,,,,,1.12,0.5,9.0,5.0,3.0,48.0,0.0,,,,
+2026-12-23 12:20,sr:match:111111114368220,"Hong Kong, China - U22 Premier League",Southern District FC v Hong Kong Rangers FC,2026-12-23 11:30,0:1,HT,,,,,,,,,,,,,1.5,,,,,,,,,
+2026-12-23 12:50,sr:match:72942638,Thailand - Thai League 1,Rasisalai United v Prachuap FC,2026-12-23 12:00,0:0,HT,,,,,,,,,,,,1.16,0.5,14.0,3.0,3.0,40.0,0.0,,,,
+2026-12-23 12:50,sr:match:73436584,Turkiye Amateur - U19 PAF Ligi,Fenerbahce v Goztepe,2026-12-23 12:00,0:0,HT,,,,,,,,,,,,1.18,0.5,10.0,3.0,3.0,50.0,0.0,,,,
+2026-12-23 12:50,sr:match:77977290,Iraq - First Division,AL Sinaa v Aliyat AL Shorta SC,2026-12-23 12:00,0:0,HT,,,,,,,,,,,,1.42,0.5,5.0,2.0,7.0,35.0,0.0,,,,
+2026-12-23 12:50,sr:match:111111114785662,Cambodia - Hun Sen Cup,Angkor Tiger FC v Siem Reap United,2026-12-23 12:00,0:0,HT,,,,,,,,,,,,,0.5,,,,,,,,,
+2026-12-23 12:50,sr:match:78083490,Iraq - Premier Division League,AL Ramadi v Kadhimiya Sports Club,2026-12-23 12:00,1:0,HT,,,,,,,,,,,,1.35,1.5,7.0,3.0,5.0,59.0,0.0,,,,
+2026-12-23 12:50,sr:match:75379400,Turkiye - U19 Gelisim Ligi,Hudavendigar Dikkaldirimspor Osmangazi Gen Spor v Baglarbasispor,2026-12-23 12:00,0:1,HT,,,,,,,,,,,,,1.5,11.0,4.0,7.0,52.0,0.0,,,,
+2026-12-23 12:55,sr:match:77977292,Iraq - First Division,Baladiyat AL Mosul SC v Afak SC,2026-12-23 12:00,0:0,HT,,,,,,,,,,,,1.35,0.5,10.0,4.0,3.0,48.0,0.0,,,,
