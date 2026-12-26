@@ -489,3 +489,23 @@ kalshi_pre overlap once a few weeks have built up; until then any Kalshi-vs-Spor
 match). First run: 137 Kalshi games matched, 119 SportyBet legs at est >= 0.78, best value 1.019, so **0 legs**: SportyBet
 prices these main lines at about Kalshi's chance. One leg (GSW-DAL handicap @1.19, value 1.033) passed on an earlier run
 minutes before and then moved. Legs are TIER 2 only until the disagreement test passes.
+
+## 26 Dec 2026: 'big odds' slips seen online (table tennis Under, darts no-180)
+
+**Table tennis points markets at SportyBet's REAL prices** (`oddsportal_bt/tt_totals_bt.py`: 1,701 archived games
+20-25 Dec, 1,568 settled from SportyBet's own gameScore, 15,256 outcomes). Every market returns < 1 per unit:
+| Market | Result |
+|---|---|
+| Total points Under (the slip's 'Under 78.5 @1.77') | won 54.0% at avg @1.78 (needs 56.2%) -> return 0.96. Moldova Setka 67% (n=106, watch), Ukraine Setka 53.9% (n=553), Czech Setka 42.3% (n=104) |
+| Total points Over | 46-45% -> 0.80-0.86 |
+| Point handicap, 1st game totals/handicap, odd/even, player totals | 0.80-0.99 (1st-game handicap Away 0.3-0.4 band 1.015, n=309: noise level) |
+Verdict: **no edge** in SportyBet table tennis points markets on 5 days of data. Re-run weekly as the archive grows
+(about 300 TT games a day); test Moldova Setka Under and player-level tendencies when n >= 500.
+
+**Darts MODUS 'first player to score a 180: None'** (slip prices 2.76-6.06 = 16-36% implied): MODUS 2020 (1,435
+matches with 180s, Flashscore) had NO 180 in 9.5% of matches (16% in 4-leg matches, 7.6% in 7-9 legs). Flashscore has
+no MODUS 180s from 2021 on; no free source found (Darts Orakel 403, Mastercaller / modusdarts.tv no MODUS stats).
+Sportradar match stats DO carry '180 thrown' per player and per set (seen on PDC games in sportradar_results), so
+when MODUS resumes in January the archive + sr_results saver collect its prices and (if Sportradar covers MODUS) its
+180s automatically. Not testable until then; not bookable.
+
