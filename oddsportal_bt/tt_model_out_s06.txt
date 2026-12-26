@@ -1,0 +1,84 @@
+387997 SportyBet table tennis results, 4625 players
+
+=== STEP 1: is the model right? (history, no prices; best-of-5; both players >= 30 earlier matches)
+-- 237 Home hcp=-2.5
+   model 0.0-0.1: n=   291 model   8.3%  real   6.2%  gap  -2.2 pts
+   model 0.1-0.2: n=  3424 model  16.5%  real  13.5%  gap  -3.0 pts
+   model 0.2-0.3: n= 26924 model  26.8%  real  27.7%  gap  +0.9 pts
+   model 0.3-0.4: n= 99402 model  36.3%  real  37.5%  gap  +1.3 pts
+   model 0.4-0.5: n=124194 model  44.7%  real  44.9%  gap  +0.2 pts
+   model 0.5-0.6: n= 63209 model  53.5%  real  53.5%  gap  +0.0 pts
+   model 0.6-0.7: n= 13344 model  63.6%  real  64.4%  gap  +0.7 pts
+   model 0.7-0.8: n=  2977 model  73.6%  real  77.5%  gap  +3.9 pts
+   model 0.8-0.9: n=   316 model  83.4%  real  88.9%  gap  +5.6 pts
+-- 237 Home hcp=-4.5
+   model 0.0-0.1: n=   753 model   8.1%  real   5.3%  gap  -2.8 pts
+   model 0.1-0.2: n=  8705 model  16.4%  real  16.0%  gap  -0.4 pts
+   model 0.2-0.3: n= 64837 model  26.1%  real  27.5%  gap  +1.4 pts
+   model 0.3-0.4: n=143352 model  34.9%  real  36.1%  gap  +1.2 pts
+   model 0.4-0.5: n= 90014 model  43.7%  real  44.7%  gap  +1.0 pts
+   model 0.5-0.6: n= 21139 model  53.7%  real  55.5%  gap  +1.7 pts
+   model 0.6-0.7: n=  4309 model  63.8%  real  67.9%  gap  +4.1 pts
+   model 0.7-0.8: n=   906 model  73.3%  real  82.6%  gap  +9.2 pts
+-- 237 Home hcp=2.5
+   model 0.1-0.2: n=   337 model  16.5%  real  11.0%  gap  -5.5 pts
+   model 0.2-0.3: n=  2598 model  26.3%  real  21.2%  gap  -5.1 pts
+   model 0.3-0.4: n= 12142 model  36.4%  real  34.1%  gap  -2.3 pts
+   model 0.4-0.5: n= 59199 model  46.5%  real  45.9%  gap  -0.6 pts
+   model 0.5-0.6: n=122114 model  55.3%  real  54.6%  gap  -0.8 pts
+   model 0.6-0.7: n=104428 model  63.7%  real  61.7%  gap  -2.0 pts
+   model 0.7-0.8: n= 29109 model  73.2%  real  72.0%  gap  -1.2 pts
+   model 0.8-0.9: n=  3907 model  83.5%  real  84.5%  gap  +1.0 pts
+   model 0.9-1.0: n=   248 model  91.9%  real  95.2%  gap  +3.3 pts
+-- 238 Under total=72.5
+   model 0.3-0.4: n=293838 model  38.3%  real  41.8%  gap  +3.5 pts
+   model 0.4-0.5: n= 38734 model  42.4%  real  49.0%  gap  +6.6 pts
+   model 0.5-0.6: n=  1426 model  52.9%  real  65.8%  gap +13.0 pts
+-- 238 Under total=74.5
+   model 0.4-0.5: n=327834 model  43.9%  real  47.8%  gap  +3.9 pts
+   model 0.5-0.6: n=  5874 model  53.1%  real  62.9%  gap  +9.8 pts
+   model 0.6-0.7: n=   362 model  62.7%  real  75.7%  gap +13.0 pts
+-- 238 Under total=76.5
+   model 0.4-0.5: n=283364 model  48.5%  real  52.2%  gap  +3.7 pts
+   model 0.5-0.6: n= 49208 model  52.0%  real  57.8%  gap  +5.8 pts
+   model 0.6-0.7: n=  1443 model  62.5%  real  74.4%  gap +11.9 pts
+-- 238 Under total=78.5
+   model 0.5-0.6: n=329095 model  53.2%  real  57.1%  gap  +3.9 pts
+   model 0.6-0.7: n=  4837 model  62.6%  real  71.8%  gap  +9.2 pts
+-- 246 Home hcp=-1.5
+   model 0.2-0.3: n=   451 model  27.8%  real  20.4%  gap  -7.4 pts
+   model 0.3-0.4: n=  9004 model  36.9%  real  32.1%  gap  -4.9 pts
+   model 0.4-0.5: n=142467 model  46.3%  real  44.9%  gap  -1.4 pts
+   model 0.5-0.6: n=171666 model  53.3%  real  52.2%  gap  -1.0 pts
+   model 0.6-0.7: n= 10076 model  63.1%  real  64.6%  gap  +1.5 pts
+   model 0.7-0.8: n=   428 model  72.0%  real  79.0%  gap  +6.9 pts
+-- 247 Under total=18.5
+   model 0.4-0.5: n=326231 model  48.3%  real  48.7%  gap  +0.4 pts
+   model 0.5-0.6: n=  7864 model  51.1%  real  55.2%  gap  +4.1 pts
+largest gap between model and real: 13.0 points
+
+=== STEP 2: value at SportyBet's real prices (1020 archived games with both players rated, 14148 priced outcomes)
+log loss (lower = better)  model 0.6787   SportyBet no-margin 0.6732
+  model x price >= 1.00              n= 1845 won  50.1%  model  59.0%  avg @ 1.89  return 0.926 +-0.044  TRAIN 0.975(868) TEST 0.882(977)  NO EDGE
+  model x price >= 1.02              n= 1479 won  50.3%  model  59.4%  avg @ 1.90  return 0.940 +-0.050  TRAIN 0.972(688) TEST 0.913(791)  NO EDGE
+  model x price >= 1.05              n= 1007 won  51.6%  model  60.6%  avg @ 1.92  return 0.973 +-0.061  TRAIN 1.043(485) TEST 0.909(522)  UNPROVEN
+  model x price >= 1.10              n=  585 won  52.5%  model  62.8%  avg @ 1.94  return 0.998 +-0.080  TRAIN 1.117(268) TEST 0.898(317)  UNPROVEN
+  model x price >= 1.15              n=  349 won  53.0%  model  65.4%  avg @ 1.94  return 1.010 +-0.103  TRAIN 1.105(161) TEST 0.928(188)  UNPROVEN
+
+by market (model x price >= 1.05):
+  237 Away                           n=  300 won  52.3%  model  63.2%  avg @ 1.86  return 0.970 +-0.107  TRAIN 0.980(138) TEST 0.961(162)  UNPROVEN
+  237 Home                           n=  269 won  52.0%  model  63.1%  avg @ 1.86  return 0.968 +-0.114  TRAIN 1.098(129) TEST 0.848(140)  UNPROVEN
+  238 Over                           n=   74 won  48.6%  model  60.1%  avg @ 1.81  return 0.883 +-0.212  TRAIN 0.985(35) TEST 0.791(39)  NOT ENOUGH DATA
+  246 Away                           n=   53 won  54.7%  model  61.2%  avg @ 1.93  return 0.939 +-0.258  TRAIN 1.007(22) TEST 0.890(31)  NOT ENOUGH DATA
+  246 Home                           n=   50 won  68.0%  model  64.4%  avg @ 1.82  return 1.130 +-0.243  TRAIN 1.167(32) TEST 1.064(18)  NOT ENOUGH DATA
+  900103 Over                        n=   25 won  64.0%  model  61.7%  avg @ 1.82  return 1.156 +-0.354  TRAIN 1.201(15) TEST 1.088(10)  NOT ENOUGH DATA
+  900103 Under                       n=    3 won  33.3%  model  59.5%  avg @ 1.81  return 0.600 +-1.200  TRAIN 0.900(2) TEST 0.000(1)  NOT ENOUGH DATA
+  900104 Over                        n=   24 won  45.8%  model  62.7%  avg @ 1.81  return 0.829 +-0.376  TRAIN 0.545(10) TEST 1.031(14)  NOT ENOUGH DATA
+  900106 Over                        n=   44 won  61.4%  model  58.9%  avg @ 1.88  return 1.155 +-0.280  TRAIN 1.289(26) TEST 0.961(18)  NOT ENOUGH DATA
+  900106 Under                       n=   63 won  38.1%  model  46.7%  avg @ 2.44  return 0.918 +-0.300  TRAIN 0.894(24) TEST 0.932(39)  NOT ENOUGH DATA
+  900107 Over                        n=   51 won  45.1%  model  59.2%  avg @ 1.87  return 0.842 +-0.263  TRAIN 0.885(21) TEST 0.812(30)  NOT ENOUGH DATA
+  900107 Under                       n=   51 won  43.1%  model  45.9%  avg @ 2.50  return 1.083 +-0.355  TRAIN 1.163(31) TEST 0.960(20)  NOT ENOUGH DATA
+
+by league (model x price >= 1.05):
+  Setka Cup                          n= 1005 won  51.5%  model  60.6%  avg @ 1.93  return 0.972 +-0.061  TRAIN 1.041(484) TEST 0.907(521)  UNPROVEN
+  Czech Republic - Setka Cup         n=    2 won 100.0%  model  61.7%  avg @ 1.86  return 1.865 +-0.030  TRAIN 1.850(1) TEST 1.880(1)  NOT ENOUGH DATA

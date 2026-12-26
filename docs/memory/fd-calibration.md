@@ -158,3 +158,24 @@ Tests of 21 Dec 2026 (details in tracking/TESTED_MARKETS.md, bottom): UTR tennis
 - 22 Dec all-sports sweep (TESTED_MARKETS.md last section): every short-priced SportyBet market in every sport is now tested or has a stated reason. New Tier 1: cricket "player to score 50: No" (model 0.825+ → 85–90%). New Tier 2: volleyball "exactly N sets: No". Football goal bounds / excluded goals / goals-in-a-row / lead-by-N pass on accuracy but SportyBet prices them fair (best value 1.01). Cricket ducks/catch/run outs/powerplay, table-tennis extra points, darts winner, penalty awarded: FAIL.
 - Kalshi: market-list `previous_*` prices are post-game (24h before download), so never use them. Use kalshi_candles.py → tracking/kalshi_pre (pre-start candle).
 - 2026-12-22 Kalshi on real pre-game prices (655k, Oct 21–Dec 22): calibrated within ~1–2 pts in every sport/family (no edge betting Kalshi). Use Kalshi price as a 'true chance' for SportyBet value checks, but Kalshi-vs-SportyBet disagreement legs are unproven → Tier 2 cap until tested on the SportyBet archive overlap.
+- 2026-12-22 Kalshi on real pre-game prices (655k, Oct 21–Dec 22): calibrated within ~1–2 pts in every sport/family (no edge betting Kalshi). Use Kalshi price as a 'true chance' for SportyBet value checks, but Kalshi-vs-SportyBet disagreement legs are unproven → Tier 2 cap until tested on the SportyBet archive overlap.
+
+2026-12-24: added Jamaica, Iraq Stars League, Albania, Bahrain (SportyBet "Bahrain - Premier League" = Flashscore bahrain/premier-league; "First Division" is the 2nd tier, NOT covered)
+and the alias "United Arab Emirates - Arabian Gulf League" (SportyBet's current name; it was untiered only by the name) to
+collect_fs_more_leagues.py LEAGUES; fl_more_backtest.py rerun (70 leagues). Goals team Under passes in all four (91.9-94.8%,
+TEST 90-95%); match Over 1.5 passes only in the model 0.85 band (pool 82.7%), team Over 0.5 fails in all four (74-78%).
+Cups (Israel State Cup, Kuwait Emir Cup) cannot be backtested on league data: keep them out.
+
+- 2026-12-24 audit: every backtest now counts one leg per match (calib_util.Calib) and writes TEST keys; fl_backtest was pooling 88 leagues (fixed to 22); fd_calib replays the OLD model so it caps Tier 2. Tier 1 cells: fs 61->58, fl 80->75, fl_more 72->69, nhl 8->5.
+
+## FootyStats batch 3 (25 Dec 2026): 22 -> 50 leagues
+User downloaded 86 more Match CSVs (28 leagues x 3 seasons 2023/24-2025/26, + Spain Primera RFEF 2025/26, + Campeonato
+de Portugal A partial). All checked: complete, corners/cards/shots real (no fake zeros); Spain RFEF and CdP have no cards.
+fs_backtest.py re-run on 60,542 matches / 52 files-leagues. Pooled bands moved < 1.5 points, NO band changed tier:
+the live model2 is as calibrated on the 28 unseen leagues as on the original 22 (true out-of-sample check).
+Per league (model 80%+, n>=200, TEST>=82%): 14-18 of ~21 markets pass in each new league; the usual failures are
+goals Over, cards tot Over, fouls tot Under, sot tot Over (same as the old 22).
+longshot.py FS_LG now has 51 SportyBet names (Campeonato de Portugal left out: 84 games). gk_backtest.py keeps its own
+22 leagues (UTID). Old calibration: scratchpad only. Reminder: est_live (football w=0.07) still pulls these legs to
+SportyBet's own chance for the value gate, so more leagues = more candidates, not automatically more bookable legs.
+- 26 Dec 2026: table tennis player model (1 yr SportyBet results, 399k matches) loses to SportyBet's prices (log loss worse; value legs return 0.94) -> no TT edge. MODUS darts 180 model (modussuperseries.com, 20k matches) calibrated within 1.4 pts; value untestable until SportyBet MODUS prices are archived (Jan 2027).

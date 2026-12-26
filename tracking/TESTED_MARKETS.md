@@ -509,3 +509,20 @@ Sportradar match stats DO carry '180 thrown' per player and per set (seen on PDC
 when MODUS resumes in January the archive + sr_results saver collect its prices and (if Sportradar covers MODUS) its
 180s automatically. Not testable until then; not bookable.
 
+**Update 26 Dec (full data):**
+- **Table tennis player model** (`oddsportal_bt/tt_model.py`): one year of SportyBet results (`sporty_results_collect.py 20`,
+  399,151 matches 26 Dec 2025 - 25 Dec 2026, 4,625 players). Point-chance rating per player from earlier matches only,
+  exact game/match score distribution. Raw model over-confident (says 84%, real 73%); with rating gap x0.6 it is calibrated
+  within ~1-2 pts in the bands that hold >95% of matches. On 1,020 archived games at SportyBet's REAL prices (14,148
+  outcomes) it still predicts WORSE than SportyBet (log loss 0.6787 vs 0.6732). Legs with model x price >= 1.02:
+  n=1,479, return 0.940 +-0.050 (TEST 0.913) -> **NO EDGE**. Total points Under alone: too few value legs (<100) ->
+  not enough data. Verdict: SportyBet prices Setka/TT Elite/Czech Liga Pro/TT Cup better than a public-results model.
+- **MODUS darts 180s** (`modus_collect.py` from modussuperseries.com `match-db-stats.php`, 20,372 matches Sep 2022 -
+  Dec 2026; `modus_180_model.py`): no 180 in 15.2% of matches (4 legs 25.3%, 7 legs 9.7%). Player 180-per-leg rate
+  (decayed, shrunk) model is CALIBRATED on 14,611 rated matches: every band with n>=200 within 1.4 pts, TRAIN = TEST
+  (no-180 bands 8.4% / 11.5% / 17.1% / 23.3% / 25.6%; fair prices 11.9 / 8.7 / 5.9 / 4.3 / 3.9). Total 180s Under 3.5 in
+  model band 0.9-1.0: 94.0% (n=2,991, TEST 93.9%); Under 4.5: 95.4% (n=12,085). Slip @2.76 (36%) = almost never
+  justified (model >30% only n=140, not enough data); @6.06 on a 20-25% match = value ~1.3-1.4.
+  **Value not testable yet**: no SportyBet MODUS prices archived (MODUS resumes January). Re-test after ~2 weeks of
+  archived MODUS prices; until then not bookable.
+

@@ -123,3 +123,50 @@ Still open from this section:
 
 Each step ends the same way: write `reports/<name>_calib.json` and add the type to the BIG set in `tiers.py` only if it
 passes the rule above, with league-level weak cells capped at Tier 2.
+
+---
+
+## Full-coverage drive (started 24 Dec 2026 22:15)
+
+Goal: every competition SportyBet lists, in every sport, has enough history to backtest its markets (no "not enough games").
+Measured first (5 days of `tracking/sportybet_archive/`): football 192 competitions (44 with no history at all, mostly cups,
+UEFA/CONMEBOL club games, English non-league, N. Ireland, Wales); basketball 108, volleyball 61, tennis 42, hockey 37,
+handball 24, cricket 20, plus darts, NFL/NCAAF, snooker, futsal, rugby, baseball, table tennis.
+
+| Chain | Source | What | Script |
+|---|---|---|---|
+| 1 | Sportradar (what SportyBet settles on) | every SportyBet football competition, last ~12 months: goal minutes, cards, corners by minute, team stats | `collect_sr_history.py run` -> `tracking/sportradar_history/` |
+| 2 | Flashscore, 4-5 seasons | +132 football competitions (cups, UCL/UEL/UECL, Libertadores, Sudamericana, English non-league, Tercera RFEF groups, Africa, Gulf...) | `collect_fs_more_leagues.py collect` (LEAGUES now 199) -> `flashscore.db` |
+| 3 | Flashscore, 4-5 seasons | newly mapped basketball (67 -> 93 of 108), hockey (28 -> 33), volleyball (47 -> 51), handball, futsal, tennis | `collect_fs_sports.py map` + `collect-all` -> `tracking/fs_sports/fs_sports.db` |
+| 4 | cricsheet, nflverse, CFBD, Sportradar tennis, Flashscore darts | refresh of the dedicated datasets | `collect_cricket.py`, `collect_nfl.py`, `collect_ncaaf.py refresh`, `collect_sr_tennis.py all`, `collect_darts_fs.py collect --group all` |
+
+Mapping notes: hand-checked overrides in `collect_fs_sports.OVERRIDES` (2026-12-24 block) and the football list in
+`collect_fs_more_leagues.LEAGUES` (2026-12-24 block). Left out on purpose: super cups / friendlies (one-off games), and
+names with no sure Flashscore match (Spain U19 Division de Honor, Egypt Division 2 B, Bahrain First Division, Japan
+Football League, Brazil Superliga B volleyball, Australia WNBL, Estonia I Liiga ...). UTR Pro Tennis Tour is not on
+Flashscore (UTR data is separate). Bahrain fix: SportyBet "Bahrain - Premier League" = Flashscore bahrain/premier-league;
+"First Division" is the 2nd tier.
+
+Next, when the downloads finish (Phase B): re-run every backtest on the new data (`fl_more_backtest.py`,
+`hockeyplus_backtest.py`, court/minor sports backtests, darts, cricket); build the goal-order backtest (fb_more_bt
+markets) on Sportradar timelines so all leagues are covered, not only the 22; give cup games each team's history from
+ALL its competitions (the current replay uses league games only, so cups barely qualify). Tier rules unchanged: a new
+league reaches Tier 1 only on its OWN record (>= 200 games, >= 82%, TEST >= 82%).
+
+### Other sports: every SportyBet competition checked (25 Dec 2026)
+- New `oddsportal_bt/collect_sr_sports.py`: Sportradar season fixtures (final + period/quarter/set scores) for every
+  non-football competition in the price archive -> `tracking/sr_sports/`. Basketball 99/108 competitions (139k games),
+  ice hockey 36/37 (93k), volleyball 52/61 (36k), handball 24/24 (22k), futsal, rugby, snooker, baseball all complete.
+- Flashscore: 8 more competitions mapped by hand (team names checked), and tennis doubles added (`--sport tennis-doubles`).
+- Combined Flashscore + Sportradar, the only SportyBet competitions with NO free history anywhere:
+  TT Elite Series (table tennis, the biggest: ~230 events in 6 days), Russia Pro League (volleyball), U20 Friendly Games
+  (hockey), Estonia I Liiga and Belgium Top Division 1 (basketball), Israel Premier League W and Spain Superliga 2 W
+  (volleyball), all esports, boxing. Their history builds only from the daily saver `sr_results.py` (since 20 Dec 2026).
+  Until then they stay capped at Tier 2 (rule 3).
+
+## Added 26 Dec 2026
+| Data | Where | Status |
+|---|---|---|
+| SportyBet results history (any sport; `factsCenter/eventResultList`, keeps ~365 days, points/scores per period, no prices) | `tracking/sporty_results/{sportId}/` via `oddsportal_bt/sporty_results_collect.py <sport>` | Table tennis (20) downloaded: 399,151 matches 26 Dec 2025 - 25 Dec 2026. Other sports: not yet |
+| MODUS Super Series match stats (180s, averages, 100+/140+, checkouts) | `tracking/darts/modus/matches.jsonl` via `oddsportal_bt/modus_collect.py` (modussuperseries.com, public, resumable) | 20,372 matches Sep 2022 - Dec 2026. Re-run to add new matches |
+
